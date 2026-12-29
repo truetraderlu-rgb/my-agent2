@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>모두의 내일 — 로드맵</title>
+  <style>
+    :root {
+      --navy: #142b4c;
+      --navy-2: #1d3a63;
+      --ink: #1f2933;
+      --muted: #5b6572;
+      --line: #d8dde3;
+      --soft: #f2f4f7;
+      --soft-2: #e8ecf1;
+      --white: #ffffff;
+      --blue: #2459bc;
+      --blue-pale: #ebf2ff;
+      --amber: #9b620b;
+      --amber-pale: #fff4df;
+      --green: #147452;
+      --green-pale: #e6f4ea;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--white);
+      color: var(--ink);
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      font-size: 24px;
+      line-height: 1.5;
+      word-break: keep-all;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+
+    .slide {
+      width: 100%;
+      max-width: 1280px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ---- 헤더 ---- */
+    .slide-head {
+      background: var(--navy);
+      color: var(--white);
+      padding: 20px 36px 16px;
+      border-bottom: 3px solid var(--blue);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      background: var(--blue);
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      font-size: 24px;
+      font-weight: 900;
+      flex: 0 0 auto;
+    }
+
+    .brand-name {
+      font-size: 32px;
+      font-weight: 850;
+      letter-spacing: -1px;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 24px;
+      color: #dbe3ea;
+      margin: 4px 0 0;
+      line-height: 1.45;
+      max-width: 960px;
+    }
+
+    .slide-meta {
+      margin-top: 12px;
+      font-size: 24px;
+      color: #b9c8d6;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .slide-meta strong {
+      color: #dbe3ea;
+      font-weight: 700;
+    }
+
+    /* ---- 본문: 3열 ---- */
+    .slide-body {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .col {
+      padding: 24px 28px;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      border-right: 1px solid var(--line);
+    }
+
+    .col:last-child {
+      border-right: none;
+    }
+
+    .col-timeline {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--blue);
+      letter-spacing: 0.04em;
+      margin: 0 0 6px;
+      line-height: 1.4;
+    }
+
+    .col-date {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 0 0 16px;
+      line-height: 1.4;
+    }
+
+    .col-card {
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--blue);
+      border-radius: 12px;
+      padding: 18px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 0;
+    }
+
+    .col-card.focus {
+      border-left-color: var(--amber);
+      background: var(--amber-pale);
+    }
+
+    .col-card.done {
+      border-left-color: var(--green);
+      background: var(--green-pale);
+    }
+
+    .card-label {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .card-label .sub {
+      display: block;
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 4px;
+      letter-spacing: 0;
+    }
+
+    .card-do {
+      margin: 0;
+      padding: 0;
+      font-size: 24px;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+
+    .card-do strong {
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .card-do .num {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 24px;
+      margin-right: 8px;
+      white-space: nowrap;
+    }
+
+    .card-do .num.amber {
+      background: var(--amber);
+    }
+
+    .card-change {
+      margin: 0;
+      padding: 14px 16px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font-size: 24px;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+
+    .card-change .label {
+      display: block;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 6px;
+      letter-spacing: 0.04em;
+    }
+
+    .card-change .change-body {
+      color: var(--ink);
+    }
+
+    .card-change .change-body strong {
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .card-change .yet {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--soft-2);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 24px;
+      white-space: nowrap;
+    }
+
+    /* ---- 시점 표시(왼쪽 수직선 + 점) ---- */
+    .timeline-wrap {
+      display: flex;
+      align-items: stretch;
+      gap: 0;
+      margin-bottom: 16px;
+    }
+
+    .timeline-dot {
+      flex: 0 0 auto;
+      width: 14px;
+      display: grid;
+      place-items: center;
+      border-left: 3px solid var(--blue);
+      margin-right: 12px;
+    }
+
+    .timeline-dot .dot {
+      width: 14px;
+      height: 14px;
+      background: var(--blue);
+      border-radius: 999px;
+      border: 3px solid var(--white);
+      box-shadow: 0 0 0 2px var(--blue);
+    }
+
+    .timeline-dot.amber .dot {
+      background: var(--amber);
+      box-shadow: 0 0 0 2px var(--amber);
+    }
+
+    .timeline-dot.green .dot {
+      background: var(--green);
+      box-shadow: 0 0 0 2px var(--green);
+    }
+
+    .timeline-label {
+      flex: 1;
+      min-width: 0;
+    }
+
+    /* ---- 푸터 ---- */
+    .slide-foot {
+      padding: 14px 36px;
+      background: var(--soft);
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-size: 24px;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .slide-foot strong {
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .slide-foot .accent {
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .slide-foot .note {
+      font-size: 24px;
+      color: var(--muted);
+    }
+
+    /* 숫자 근거 메모 */
+    .basis {
+      margin-top: 6px;
+      padding: 10px 14px;
+      background: var(--soft-2);
+      border-radius: 8px;
+      font-size: 24px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .basis strong {
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    @media (max-width: 900px) {
+      body { padding: 12px; }
+      .slide-head { padding: 16px 20px 12px; }
+      .brand-name { font-size: 26px; }
+      .brand-sub { font-size: 20px; }
+      .slide-body { grid-template-columns: 1fr; }
+      .col { border-right: none; border-bottom: 1px solid var(--line); }
+      .col:last-child { border-bottom: none; }
+      .col-card { min-height: 200px; }
+      .card-label .sub,
+      .card-change .label,
+      .card-change .change-body,
+      .card-do,
+      .basis { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="slide" role="region" aria-label="로드맵 화면">
+
+    <!-- 헤더 -->
+    <header class="slide-head">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">내</div>
+        <div>
+          <p class="brand-name">모두의 내일</p>
+          <p class="brand-sub">몰라서 놓치는 공공 혜택을 누구나 쉽게 찾도록 돕는 맞춤형 추천 서비스</p>
+        </div>
+      </div>
+      <div class="slide-meta">
+        <span><strong>대상</strong> 전국민</span>
+        <span><strong>담당</strong> 김혜인(기획)</span>
+        <span><strong>시점</strong> 2026.12.28 · Day 5 완료</span>
+      </div>
+    </header>
+
+    <!-- 본문: 3열 -->
+    <div class="slide-body">
+
+      <!-- 일주일 뒤 -->
+      <section class="col" aria-label="일주일 뒤 계획">
+        <div class="timeline-wrap">
+          <div class="timeline-dot amber"><div class="dot" aria-hidden="true"></div></div>
+          <div class="timeline-label">
+            <p class="col-timeline">STEP 1</p>
+            <p class="col-date">일주일 뒤</p>
+          </div>
+        </div>
+
+        <div class="col-card focus">
+          <p class="card-label">
+            가장 많았던 틀린 이유 고치기
+            <span class="sub">Day 4에서 확인된 오류 중 가장 큰 것</span>
+          </p>
+
+          <p class="card-do">
+            <span class="num amber">FN 132건</span>
+            추천 누락(실제로 받을 수 있는 혜택을 못 찾아낸 경우)이 132건으로 가장 많아요.
+            지역·소득이 불확실할 때 <strong>"확인 필요"로 넘기는 판정</strong>과
+            추천 로직을 보완해서 FN을 줄여요.
+            함께 <span class="num amber">비2xx 75건</span>
+            공식 링크도 재확인해서 고쳐요.
+          </p>
+
+          <div class="card-change">
+            <span class="label">그때 달라지는 점</span>
+            <p class="change-body">
+              <strong>추천에서 놓치는 혜택이 줄어들어요.</strong>
+              "확인 필요"로 빠지는 사례가 줄고,
+              실제로 받을 수 있는 혜택을 더 많이 찾아내는 쪽으로 바뀌어요.
+            </p>
+          </div>
+
+          <div class="basis">
+            <strong>근거:</strong>
+            FN 132건, 비2xx 75건 — 현황판 기준.
+            목표 FN 수치·감소폭은 topic.html/Day 5에 없어서 <span class="yet">아직</span>.
+          </div>
+        </div>
+      </section>
+
+      <!-- 한 달 뒤 -->
+      <section class="col" aria-label="한 달 뒤 계획">
+        <div class="timeline-wrap">
+          <div class="timeline-dot"><div class="dot" aria-hidden="true"></div></div>
+          <div class="timeline-label">
+            <p class="col-timeline">STEP 2</p>
+            <p class="col-date">한 달 뒤</p>
+          </div>
+        </div>
+
+        <div class="col-card">
+          <p class="card-label">
+            사람 테스트와 점수 측정
+            <span class="sub">실제 이용자 대상 확인 + 공식 자격 대조</span>
+          </p>
+
+          <p class="card-do">
+            실제 이용자(또는 가상 이용자)가 <strong>도움 없이 결과 화면까지 가는지</strong>
+            테스트하고, 공식 자격 조건과 비교해
+            정확도·재현율·정밀도를 <strong>처음으로 측정</strong>해요.
+            Day 4 현황판의 평가 방식(TP·FP·FN·TN)으로 점수를 내요.
+          </p>
+
+          <div class="card-change">
+            <span class="label">그때 달라지는 점</span>
+            <p class="change-body">
+              <strong>정확도와 재현율 숫자를 처음으로 말할 수 있어요.</strong>
+              지금 <span class="yet">미측정</span>인 자격 판정 정확도(Accuracy)와
+              이진 판정률이 <strong>실제 값</strong>으로 바뀌어요.
+              사람 공식 자격 검수가 0건에서 실제 검수 건으로 움직여요.
+            </p>
+          </div>
+
+          <div class="basis">
+            <strong>근거:</strong>
+            정확도·재현율·정밀도 미측정 — modu-naeil-dashboard-day4 기준.
+            topic.html 목표(정확도 90% 이상, 사용자 테스트 5명 중 4명 이상)는
+            topic.html에 있는 값이고, 한 달 뒤 도달 여부는 <span class="yet">아직</span>.
+          </div>
+        </div>
+      </section>
+
+      <!-- 세 달 뒤 -->
+      <section class="col" aria-label="세 달 뒤 계획">
+        <div class="timeline-wrap">
+          <div class="timeline-dot green"><div class="dot" aria-hidden="true"></div></div>
+          <div class="timeline-label">
+            <p class="col-timeline">STEP 3</p>
+            <p class="col-date">세 달 뒤</p>
+          </div>
+        </div>
+
+        <div class="col-card done">
+          <p class="card-label">
+            검수와 안정화
+            <span class="sub">발표용을 넘는 실제 혜택 규모로</span>
+          </p>
+
+          <p class="card-do">
+            평가 대상 <strong>3,026개</strong>를 공식 기관과 대조해 검수하고,
+            <strong>중복 8건</strong>을 재검증해서 걸러요.
+            확인 필요 판정 <strong>1,249건</strong>을 줄이는 조건 보완도 꾸준히 해요.
+            발표용 20~30개 수준을 넘어, <strong>실제로 쓸 수 있는 검수 혜택 규모</strong>로 키워요.
+          </p>
+
+          <div class="card-change">
+            <span class="label">그때 달라지는 점</span>
+            <p class="change-body">
+              <strong>발표용 handful이 아니라 실제 쓸 수 있는 혜택 규모로 커져요.</strong>
+              공식 링크 작동률·출처 확인율·중복 0건에 가까워지고,
+              사람이 검수한 혜택 수가 <strong>의미 있는 숫자</strong>가 돼요.
+            </p>
+          </div>
+
+          <div class="basis">
+            <strong>근거:</strong>
+            평가 대상 3,026개, 중복 8건, 확인 필요 1,249건 — 현황판 기준.
+            세 달 뒤 목표(검수한 실제 혜택 규모 확대, 공식 출처 확인율 100%, 중복 0건)는
+            topic.html 성공 기준에서 가져온 값이고, 실제 도달 값은 <span class="yet">아직</span>.
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 푸터 -->
+    <footer class="slide-foot">
+      <span><strong>모두의 내일</strong> · AX 컨설턴트 양성과정</span>
+      <span class="note">틀린 이유 1위: <span class="accent">FN 132건</span> · FP 0건(잘못된 추천은 아직 없음) · 중복 8건(재검증 필요)</span>
+      <span class="note"><span class="yet">아직</span> = topic.html / Day 5 현황판에 없는 값</span>
+    </footer>
+
+  </div>
+</body>
+</html>
