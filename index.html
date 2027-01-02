@@ -3794,6 +3794,167 @@ img {
       box-shadow: none;
     }
 
+    #result-screen .board {
+      margin: 24px 0 0;
+    }
+
+    #result-screen .board h3 {
+      margin: 0 0 12px;
+      font-size: 1.4rem;
+    }
+
+    .board-cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .board-card {
+      display: grid;
+      gap: 4px;
+      align-content: start;
+      min-height: 112px;
+      padding: 16px 18px;
+      border: 2px solid #e4e8ed;
+      border-radius: 16px;
+      background: #fff;
+      color: #191f28;
+      font: inherit;
+      text-align: left;
+      word-break: keep-all;
+      cursor: pointer;
+    }
+
+    .board-card strong {
+      font-size: 1.1rem;
+    }
+
+    .board-count {
+      margin-right: 2px;
+      font-size: 1.9rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .board-name {
+      font-weight: 700;
+    }
+
+    .board-card.match .board-count { color: #14713c; }
+    .board-card.check .board-count { color: #8a5a00; }
+    .board-card.soon .board-count { color: #b42318; }
+
+    .board-hint,
+    .board-tip {
+      color: #56616f;
+      font-size: 0.9rem;
+      line-height: 1.45;
+    }
+
+    .board-tip {
+      margin: 8px 0 0;
+    }
+
+    .board-card:hover {
+      border-color: #9dbcff;
+    }
+
+    .board-card[aria-pressed="true"] {
+      border-color: #1f59f0;
+      background: #eaf1ff;
+    }
+
+    .board-card:focus-visible,
+    .board-filter button:focus-visible {
+      outline: 3px solid #1f59f0;
+      outline-offset: 2px;
+    }
+
+    .board-filter {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 0 0 12px;
+      padding: 8px 8px 8px 16px;
+      border-radius: 12px;
+      background: #eaf1ff;
+      color: #1746b8;
+      font-weight: 700;
+    }
+
+    .board-filter[hidden] {
+      display: none;
+    }
+
+    .board-filter button {
+      min-height: 44px;
+      padding: 0 14px;
+      border: 0;
+      border-radius: 10px;
+      background: #fff;
+      color: #1746b8;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    #result-screen .need-line {
+      display: block;
+      margin-top: 6px;
+      color: #7a4b00;
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: normal;
+    }
+
+    #result-screen .need-line.ok {
+      color: #14713c;
+    }
+
+    .status-badge.soon,
+    #result-screen .status-badge.soon,
+    .detail-sheet .status-badge.soon {
+      background: #fdecec;
+      color: #b42318;
+    }
+
+    #result-screen .open-analysis {
+      min-height: 48px;
+      margin: 12px 0 4px;
+      padding: 0 18px;
+      border: 0;
+      border-radius: 12px;
+      background: #eaf1ff;
+      color: #1746b8;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media (max-width: 560px) {
+      .board-cards {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .board-card {
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        min-height: 0;
+        padding: 12px 16px;
+      }
+
+      .board-card strong {
+        grid-row: 1 / 3;
+        grid-column: 2;
+      }
+
+      .board-hint {
+        grid-column: 1;
+      }
+    }
+
     .detail-money {
       display: block;
       color: #1f59f0;
@@ -3936,12 +4097,23 @@ img {
       </div>
     </div>
 
+    <section class="board" aria-labelledby="board-title">
+      <h3 id="board-title">내 혜택 현황판</h3>
+      <div class="board-cards">
+        <button type="button" class="board-card match" data-board="match" aria-pressed="false"><span class="board-name">기본 조건 일치</span><strong><span class="board-count">0</span>건</strong><span class="board-hint">더 확인할 조건을 못 찾았어요</span></button>
+        <button type="button" class="board-card check" data-board="check" aria-pressed="false"><span class="board-name">추가 확인 필요</span><strong><span class="board-count">0</span>건</strong><span class="board-hint">몇 가지만 확인하면 돼요</span></button>
+        <button type="button" class="board-card soon" data-board="soon" aria-pressed="false"><span class="board-name">7일 이내 마감</span><strong><span class="board-count">0</span>건</strong><span class="board-hint">마감 날짜가 적힌 것만 세요</span></button>
+      </div>
+      <p class="board-tip">누르면 그 혜택만 모아 볼 수 있어요.</p>
+    </section>
+
     <section class="recommendation" aria-labelledby="recommend-title">
       <h3 id="recommend-title">추천 혜택 3</h3>
       <div id="recommend-list" class="recommendation-list"></div>
     </section>
 
     <h3 class="browse-title" id="browse-title">나에게 맞는 혜택</h3>
+    <p id="board-filter" class="board-filter" hidden><span></span><button type="button">전체 보기</button></p>
     <div class="list-tools">
       <div class="region-box">
         <span class="region-filter-label">지역</span>
@@ -3970,9 +4142,10 @@ img {
     </div>
 
     <div id="tab-panel" class="tab-panel" role="tabpanel"></div>
+    </div>
 
     <section class="saved-section" aria-labelledby="saved-title">
-      <h3 id="saved-title">내가 저장한 혜택</h3>
+      <h3 id="saved-title">저장하거나 준비 중인 혜택</h3>
       <div id="saved-list" class="card-grid saved-grid"></div>
     </section>
 
@@ -3990,10 +4163,10 @@ img {
       <button id="restart" type="button" class="ghost">다시 찾기</button>
     </div>
 
-    <p class="disclaimer">최종 자격은 공식 기관에서 확인하세요. 확인되지 않은 정보는 ‘확인 필요’로 표시했습니다. 이 화면은 공공데이터 수집본 · 검수 전 안내이며, 실제 신청 가능 여부를 보장하지 않아요.</p>
+
+    <p class="disclaimer">최종 자격은 공식 기관에서 확인하세요. 확실하지 않은 정보는 ‘확인 필요’로 표시했어요. 공공데이터를 모아 안내하며, 실제로 받을 수 있는지를 보장하지 않아요.</p>
 
   <style>
-    /* 시니어생활지원 API 연동 스타일 (data.go.kr 15179432) */
     .senior-jobs,
     .health-centers {
       margin-top: 28px;
@@ -4239,11 +4412,13 @@ img {
         <div class="detail-body">
           <h2 id="detail-name" class="detail-name"></h2>
           <div id="detail-amount" class="detail-amount"></div>
+          <div id="detail-analysis"></div>
           <p class="detail-section"><strong>누가 받나요</strong> <span id="detail-target"></span></p>
           <p class="detail-section"><strong>언제 신청하나요</strong> <span id="detail-deadline"></span></p>
           <p class="detail-section"><strong>어떻게 받나요</strong> <span id="detail-method"></span></p>
           <p class="detail-section"><strong>무엇을 받나요</strong></p>
           <div id="detail-support" class="support-text"></div>
+          <div id="detail-prepare"></div>
           <div id="detail-official" class="detail-official"></div>
         </div>
       </section>
@@ -4525,6 +4700,8 @@ img {
 <script src="benefits.js"></script>
 <script src="extra-benefits.js"></script>
 <script src="filters.js"></script>
+<script src="match.js"></script>
+<script src="prepare.js"></script>
 <script src="youth-benefits.js"></script>
 <script src="youth-merge.js"></script>
 <script src="benefit-costs.js"></script>
@@ -5094,13 +5271,9 @@ img {
     }
 
     function judgeAge(benefit, age) {
-      var cond = benefit.age;
       // 나이가 안 적힌 온통청년 정책은 청년 메뉴에서만 보여 줍니다.
-      if (!cond && benefit.source === '온통청년') return state.mode === 'youth' ? '확인 필요' : '안 맞음';
-      // 나이 정보(min/max)가 없는 비온통청년 정책: 연령 제한 없음 → '맞음'
-      if (!cond) return '맞음';
-      if (cond.min === undefined || cond.max === undefined) return '확인 필요';
-      return age >= cond.min && age <= cond.max ? '맞음' : '안 맞음';
+      if (!benefit.age && benefit.source === '온통청년' && state.mode !== 'youth') return { result: '안 맞음', why: '청년 정책이에요' };
+      return window.ModuMatch.judgeAge(benefit, age);
     }
 
     function normalizeSigungu(value, sido) {
@@ -5115,11 +5288,11 @@ img {
     }
 
     function isNationalInstitution(text) {
-      return /한국[^ ]{0,30}(공사|공단|정보원)|대한법률구조공단|노사발전재단|서울올림픽기념국민체육진흥공단|공단/.test(text);
+      return /한국[^ ]{0,30}(공사|공단|정보원|마사회|장학재단)|국방전직교육원|대한법률구조공단|노사발전재단|서울올림픽기념국민체육진흥공단|공단/.test(text);
     }
 
     function inferBenefitRegion(benefit) {
-      var text = String([benefit.agency, benefit.name, benefit.target].join(' ')).replace(/\s+/g, '');
+      var text = String(benefit.agency || '').replace(/\s+/g, '');
       if (isNationalInstitution(text)) {
         return { region: '전국', sigungu: '', known: true, inferred: true };
       }
@@ -5146,26 +5319,15 @@ img {
           return { region: sidoEntries[ai].short, sigungu: '', known: true, inferred: true };
         }
       }
-      // target·name 텍스트에서 시도명/시군구명 추출
-      var entries = [];
+      // 시·도가 없으면 기관 이름의 시·군·구를 봅니다. '중구'의 '중'처럼 한 글자로는 찾지 않고, 여러 곳에 있는 이름도 쓰지 않습니다.
+      var found = [];
       Object.keys(SIGUNGU).forEach(function (sido) {
         SIGUNGU[sido].forEach(function (name) {
-          entries.push({ name: name, base: name.replace(/(시|군|구)$/, ''), sido: sido });
+          var base = name.replace(/(시|군|구)$/, '');
+          if (agencyText.indexOf(name) !== -1 || (base.length > 1 && agencyText.indexOf(base) !== -1)) found.push({ sido: sido, name: name });
         });
       });
-      entries.sort(function (a, b) {
-        return (b.name + b.base).length - (a.name + b.base).length;
-      });
-      for (var i = 0; i < entries.length; i += 1) {
-        if (text.indexOf(entries[i].name) !== -1 || text.indexOf(entries[i].base) !== -1) {
-          return { region: entries[i].sido, sigungu: entries[i].name, known: true, inferred: true };
-        }
-      }
-      for (var j = 0; j < sidoEntries.length; j += 1) {
-        if (text.indexOf(sidoEntries[j].full) !== -1 || text.indexOf(sidoEntries[j].short) !== -1) {
-          return { region: sidoEntries[j].short, sigungu: '', known: true, inferred: true };
-        }
-      }
+      if (found.length === 1) return { region: found[0].sido, sigungu: found[0].name, known: true, inferred: true };
       return { region: '', sigungu: '', known: false, inferred: false };
     }
 
@@ -5179,56 +5341,44 @@ img {
     function judgeRegion(benefit, region, sigungu) {
       var resolved = resolveBenefitRegion(benefit);
       var cond = resolved.region;
-      // region 정보가 없는 혜택은 지역 제한이 없는 전국 혜택으로 간주
-      if (!cond) return '맞음';
-      if (cond === '전국') return '맞음';
+      if (!cond) return { result: '확인 필요', why: '지역 정보가 자료에 없어요' };
+      if (cond === '전국') return { result: '맞음', why: '전국 어디서나 신청할 수 있어요' };
       var conditionSido = normalizeSido(cond);
       if (conditionSido === '경북' && resolved.sigungu === '군위군') conditionSido = '대구';
-      if (conditionSido !== normalizeSido(region)) return '안 맞음';
-      if (benefit.region && benefit.regionCheck) return '확인 필요';
-      var conditionSigungu = resolved.sigungu ? normalizeSigungu(resolved.sigungu, conditionSido) : '';
+      var place = conditionSido + (resolved.sigungu ? ' ' + resolved.sigungu : '');
+      if (conditionSido !== normalizeSido(region)) return { result: '안 맞음', why: place + ' 혜택이에요' };
+      if (benefit.region && benefit.regionCheck) return { result: '확인 필요', why: place + ' 안에서 되는 지역을 확인해야 해요' };
       if (resolved.sigungu) {
+        var conditionSigungu = normalizeSigungu(resolved.sigungu, conditionSido);
         var answerSigungu = normalizeSigungu(sigungu, normalizeSido(region));
-        if (!answerSigungu) return '확인 필요';
-        if (conditionSigungu !== answerSigungu) return '안 맞음';
+        if (!answerSigungu) return { result: '확인 필요', why: place + '에 사는지 확인해 주세요' };
+        if (conditionSigungu !== answerSigungu) {
+          // 기관 이름으로 짐작한 시·군·구는 틀릴 수 있어서, 빼지 않고 확인하게 합니다.
+          return resolved.inferred ? { result: '확인 필요', why: place + ' 기관의 혜택이라 사는 곳 조건을 확인해야 해요' } : { result: '안 맞음', why: place + ' 혜택이에요' };
+        }
       }
-      return '맞음';
+      return { result: '맞음', why: place + ' 주민이 신청할 수 있어요' };
     }
 
     function judgeIncome(benefit, selected) {
-      var cond = benefit.income;
-      if (!cond) return '확인 필요';
-      if (cond.unlimited) return '맞음';
-      if (!cond.brackets || cond.brackets.length === 0) return '확인 필요';
-      // partial=true: 소득 조건을 특정 구간으로 제한하지 않는 경우 (예: 0~200% 범위 내 모두 가능)
-      // 선택한 소득 구간이 조건 brackets 안에 있으면 '맞음', 아니면 '확인 필요'로 완화
-      if (cond.partial) {
-        if (selected && cond.brackets && cond.brackets.indexOf(selected) !== -1) return '맞음';
-        if (selected && cond.brackets.length > 0) return '확인 필요';
-        return '확인 필요';
-      }
-      if (selected === '잘 모름') return '확인 필요';
-      return cond.brackets.indexOf(selected) !== -1 ? '맞음' : '안 맞음';
+      return window.ModuMatch.judgeIncome(benefit, selected);
     }
 
     function checkBenefit(benefit, age, region, sigungu, income) {
-      var ageResult = judgeAge(benefit, age);
-      var regionResult = judgeRegion(benefit, region, sigungu);
-      var incomeResult = judgeIncome(benefit, income);
-      var checks = [
-        { label: '나이', result: ageResult },
-        { label: '지역', result: regionResult },
-        { label: '소득', result: incomeResult }
-      ];
+      var target = window.ModuMatch.judgeTarget(benefit, state.answers);
+      var checks = [['나이', judgeAge(benefit, age)], ['지역', judgeRegion(benefit, region, sigungu)], ['소득', judgeIncome(benefit, income)]]
+        .map(function (item) { return { label: item[0], result: item[1].result, why: item[1].why }; });
+      var basicMatch = checks.every(function (check) { return check.result === '맞음'; });
+      checks.push({ label: '대상', result: target.result, why: target.result === '맞음' ? '원문에서 다른 조건을 찾지 못했어요' : target.asks.join(', ') });
       var hidden = checks.some(function (check) { return check.result === '안 맞음'; });
-      var allMatch = checks.every(function (check) { return check.result === '맞음'; });
-      var pending = checks.filter(function (check) { return check.result === '확인 필요'; });
       return {
         benefit: benefit,
         checks: checks,
+        target: target,
         hidden: hidden,
-        allMatch: allMatch,
-        pending: pending
+        basicMatch: basicMatch,
+        allMatch: !hidden && checks.every(function (check) { return check.result === '맞음'; }),
+        pending: checks.filter(function (check) { return check.result === '확인 필요'; })
       };
     }
 
@@ -5692,7 +5842,7 @@ img {
       if (!Array.isArray(window.BENEFITS) || window.BENEFITS.length === 0) {
         resultMode.textContent = MODE_LABEL[state.mode] + ' 결과';
         resultTitle.textContent = '혜택 데이터를 불러오지 못했어요.';
-        resultSummary.textContent = 'benefits.js 파일을 확인해 주세요. 잠시 후 다시 시도해 주세요.';
+        resultSummary.textContent = '화면을 새로 고치거나 잠시 후 다시 시도해 주세요.';
         conditionText.innerHTML = conditionChips();
         state.evaluated = [];
         updateTabCounts();
@@ -5716,17 +5866,19 @@ img {
       resultMode.textContent = MODE_LABEL[state.mode] + ' 결과';
       fitOnly = true;
       currentRegion = 'all';
+      boardFilter = '';
       regionButtons.forEach(function (button) { button.classList.toggle('is-active', button.dataset.region === 'all'); });
       var resultCount = baseResults().filter(function (result) {
         return isGenerallyShown(result.benefit) && isFit(result.benefit);
       }).length;
-      resultTitle.textContent = resultCount ? '나에게 맞는 혜택 ' + resultCount + '개를 찾았어요' : '딱 맞는 혜택은 아직 없어요';
       var extraLearning = baseResults().filter(function (result) {
         return isGenerallyShown(result.benefit) && !isFit(result.benefit) && isListed(result.benefit);
       }).length;
-      resultSummary.textContent = '고른 관심 분야와 상황에 맞는 것만 모았어요.' +
-        (extraLearning ? ' 신청해 볼 만한 교육 ' + extraLearning + '개도 함께 담았어요.' : '');
+      var listedCount = resultCount + extraLearning;
+      resultTitle.textContent = listedCount ? '내 조건으로 혜택 ' + listedCount + '개를 찾았어요' : '딱 맞는 혜택은 아직 없어요';
+      resultSummary.textContent = extraLearning && resultCount ? '관심 분야와 상황에 맞는 혜택 ' + resultCount + '개에, 신청해 볼 만한 교육 ' + extraLearning + '개를 더했어요.' : '고른 관심 분야와 상황에 맞는 것만 모았어요.';
       updateFitButton();
+      updateBoard();
       conditionText.innerHTML = conditionChips();
 
       updateTabCounts();
@@ -5781,8 +5933,55 @@ img {
         resolved.sigungu === state.answers.sigungu;
     }
 
+    // 현황판: 지금 목록(맞는 것만/전체)을 세 묶음으로 셉니다.
+    var boardFilter = '';
+    var BOARD_NAMES = { match: '기본 조건 일치', check: '추가 확인 필요', soon: '7일 이내 마감' };
+    function daysLeft(benefit) {
+      var end = parseDeadline(benefit.deadline);
+      if (!end || applicationStatus(benefit) === '마감' || applicationStatus(benefit) === '신청 예정') return null;
+      return Math.round((end - new Date(new Date().setHours(0, 0, 0, 0))) / 86400000);
+    }
+    function isSoon(benefit) {
+      var days = daysLeft(benefit);
+      return days !== null && days >= 0 && days <= 7;
+    }
+    function inBoard(result, name) {
+      if (name === 'match') return result.allMatch;
+      if (name === 'check') return !result.allMatch;
+      if (name === 'soon') return isSoon(result.benefit);
+      return true;
+    }
+    function updateBoard() {
+      var items = baseResults().filter(function (result) {
+        return isGenerallyShown(result.benefit) && (!fitOnly || isListed(result.benefit));
+      });
+      document.querySelectorAll('[data-board]').forEach(function (card) {
+        var name = card.dataset.board;
+        card.querySelector('.board-count').textContent = items.filter(function (result) { return inBoard(result, name); }).length;
+        card.setAttribute('aria-pressed', boardFilter === name ? 'true' : 'false');
+      });
+      var bar = document.getElementById('board-filter');
+      bar.hidden = !boardFilter;
+      bar.querySelector('span').textContent = boardFilter ? '‘' + BOARD_NAMES[boardFilter] + '’만 보고 있어요' : '';
+    }
+    function setBoardFilter(name, move) {
+      boardFilter = boardFilter === name ? '' : name;
+      if (boardFilter && benefitSearch) benefitSearch.value = '';
+      currentRegion = 'all';
+      onListFilterChange();
+      selectTab(tabs.filter(function (tab) { return tab.dataset.tab === 'all'; })[0]);
+      updateBoard();
+      if (move && boardFilter) document.getElementById('browse-title').scrollIntoView({ behavior: mascotCanMove() ? 'smooth' : 'auto', block: 'start' });
+    }
+    document.querySelectorAll('[data-board]').forEach(function (card) {
+      card.addEventListener('click', function () { setBoardFilter(card.dataset.board, true); });
+    });
+    document.querySelector('#board-filter button').addEventListener('click', function () { setBoardFilter(boardFilter, false); });
+    document.addEventListener('modu-prepare', function () { renderSaved(); });
+
     function filteredResults() {
       return baseResults().filter(function (result) {
+        if (!inBoard(result, boardFilter)) return false;
         if (statusFilterOnly && applicationStatus(result.benefit) !== '신청 중') return false;
         if (!isGenerallyShown(result.benefit) || (fitOnly && !isListed(result.benefit))) return false;
         return matchesRegion(result.benefit, currentRegion);
@@ -5830,7 +6029,7 @@ img {
 
     function renderTab(category) {
       if (!Array.isArray(window.BENEFITS) || window.BENEFITS.length === 0) {
-        tabPanel.innerHTML = '<div class="empty"><h3>혜택 데이터를 불러오지 못했어요.</h3><p>benefits.js 파일을 확인해 주세요.</p></div>';
+        tabPanel.innerHTML = '<div class="empty"><h3>혜택 데이터를 불러오지 못했어요.</h3><p>화면을 새로 고치거나 잠시 후 다시 시도해 주세요.</p></div>';
         return;
       }
       var query = searchText();
@@ -6106,6 +6305,7 @@ img {
     function applicationStatusLabel(benefit) {
       var status = applicationStatus(benefit);
       if (status === '마감') return '올해 신청 마감 · 다음 공고 확인';
+      if (isSoon(benefit)) return daysLeft(benefit) === 0 ? '오늘 마감' : daysLeft(benefit) + '일 뒤 마감';
       if (benefit.applyLabel) return benefit.applyLabel;
       if (window.ModuFilter.isOldInfo(benefit)) return '지난해 내용 · 올해 것 확인 필요';
       if (status === '신청 중') return /상시/.test(benefit.deadline || '') ? '상시 신청' : '신청 중';
@@ -6128,7 +6328,7 @@ img {
         return check.label === '소득' && check.result === '확인 필요';
       });
       var otherPending = result.pending.some(function (check) {
-        return check.label !== '소득';
+        return check.label !== '소득' && check.label !== '대상';
       });
       var ageOk = result.checks.some(function (check) {
         return check.label === '나이' && check.result === '맞음';
@@ -6159,7 +6359,7 @@ img {
       if (isRestrictedTarget(result.benefit) && (!specific || !specificOption)) return false;
       if (specific && selectedCustom().indexOf(specificOption) === -1) return false;
       if (isLocalBenefit(result.benefit) && !interestMatches(result.benefit, state.answers.interest || [])) return false;
-      if (result.allMatch) return true;
+      if (result.basicMatch) return true;
       if (!isIncomeOnlyPending(result)) return false;
       if (state.answers.income === '잘 모름') return true;
       var brackets = result.benefit.income && result.benefit.income.brackets || [];
@@ -6284,14 +6484,14 @@ img {
       if (isExtraBenefit(benefit)) return '교육·일자리 과정에 맞아요.';
       if ((status === '취업 준비' || status === '퇴직 후 구직 중') && (group === '취업' || (benefit.categories || []).indexOf('일자리') !== -1)) return '일자리를 찾고 계셔서 추천해요.';
       if (customMatches.length) return customReasonPhrase(customMatches[0]) + ' 추천해요.';
-      if (isIncomeOnlyPending(result)) return '소득만 확인되면 받을 가능성이 있어요.';
+      if (isIncomeOnlyPending(result)) return result.target.asks.length ? '몇 가지만 확인되면 받을 가능성이 있어요.' : '소득만 확인되면 받을 가능성이 있어요.';
       if (group === '주거') return '청년 주거 지원에 맞아요.';
       if (group === '취업') return age >= 40 && age <= 69 ? '중장년 취업 지원에 맞아요.' : '청년 취업 지원에 맞아요.';
-      if (group === '생활비') return age >= 60 ? '65세 이상이 받을 수 있는 생활비예요.' : '생활비 지원에 맞아요.';
+      if (group === '생활비') return age >= 65 ? '65세 이상이 받을 수 있는 생활비예요.' : '생활비 지원에 맞아요.';
       if (group === '건강·돌봄') return age >= 60 ? '부모님 건강·돌봄 지원에 맞아요.' : '건강·돌봄 지원에 맞아요.';
       if (isLocalBenefit(benefit)) return '거주 지역에 맞춘 혜택이에요.';
       if (interestMatches(benefit, interests)) {
-        if (age >= 60 && /생활비|수당|현금|생계/.test([benefit.target, benefit.summary, benefit.support].join(' '))) {
+        if (age >= 65 && /생활비|수당|현금|생계/.test([benefit.target, benefit.summary, benefit.support].join(' '))) {
           return '65세 이상이 받을 수 있는 생활비예요.';
         }
         if (age >= 40 && age <= 69) return '중장년 취업·교육 지원에 맞아요.';
@@ -6418,7 +6618,7 @@ img {
 
     function statusBadgeHtml(benefit) {
       var status = applicationStatus(benefit);
-      var kind = status === '신청 중' ? 'open' : status === '마감' ? 'closed' : 'check';
+      var kind = isSoon(benefit) ? 'soon' : status === '신청 중' ? 'open' : status === '마감' ? 'closed' : 'check';
       return '<span class="status-badge ' + kind + '">' + esc(applicationStatusLabel(benefit)) + '</span>';
     }
 
@@ -6440,6 +6640,7 @@ img {
         '<p class="recommendation-detail-line">신청 방법: ' + esc(benefit.method) + '</p>' +
         '<div class="support-text">' + esc(benefit.support || '확인 필요') + '</div>' +
         '<div class="conditions" aria-label="조건별 판정">' + checks + '</div>' +
+        '<button type="button" class="open-analysis" data-open-analysis="' + esc(preferenceKey(benefit)) + '">자격 분석·준비 체크리스트 보기</button>' +
         recommendationOfficialHtml(benefit) +
       '</div>';
     }
@@ -6451,6 +6652,7 @@ img {
         '<div class="recommendation-main">' +
           '<p class="recommendation-name">' + esc(benefit.name) + '</p>' +
           '<p class="recommendation-reason">' + esc(reason) + '</p>' +
+          needLine(result) +
           amountHtml(benefit, 'recommendation-amount') +
           '<p class="row-foot">' + statusBadgeHtml(benefit) + '<span>' + esc(benefit.agency) + '</span></p>' +
         '</div>' +
@@ -6610,6 +6812,16 @@ img {
       return '<span class="list-row-desc">' + esc(text.length > 75 ? text.slice(0, 75).trim() + '…' : text) + '</span>';
     }
 
+    // 더 확인할 조건을 목록에서 바로 알려 줍니다.
+    function needLine(result) {
+      if (result.allMatch) return '<span class="need-line ok">기본 조건 일치</span>';
+      var list = [];
+      result.pending.forEach(function (check) {
+        if (check.label === '대상') list = list.concat(result.target.asks); else list.push(check.label + ' 기준');
+      });
+      return '<span class="need-line">확인할 것: ' + esc(list.slice(0, 2).join(', ')) + (list.length > 2 ? ' 외 ' + (list.length - 2) + '가지' : '') + '</span>';
+    }
+
     function listRowHtml(result) {
       var benefit = result.benefit;
       return '<button type="button" class="list-row" data-detail-key="' + esc(preferenceKey(benefit)) + '">' +
@@ -6617,7 +6829,8 @@ img {
         listDescHtml(benefit) +
         amountHtml(benefit, 'list-row-amount') +
         (isFit(benefit) ? fitLine(benefit) : '') +
-        '<span class="row-foot">' + statusBadgeHtml(benefit) + '<span>' + esc(benefit.agency) + '</span></span></span>' +
+        needLine(result) +
+        '<span class="row-foot">' + statusBadgeHtml(benefit) + window.ModuPrepare.chipHtml(preferenceKey(benefit)) + '<span>' + esc(benefit.agency) + '</span></span></span>' +
         '<span class="menu-arrow" aria-hidden="true">&gt;</span>' +
       '</button>';
     }
@@ -6706,7 +6919,7 @@ img {
         return;
       }
       var saved = state.evaluated.filter(function (result) {
-        return isSaved(result.benefit) && !isHidden(result.benefit);
+        return (isSaved(result.benefit) || window.ModuPrepare.percent(preferenceKey(result.benefit)) > 0) && !isHidden(result.benefit);
       });
       savedList.innerHTML = saved.length ? saved.map(listRowHtml).join('') :
         '<div class="empty"><h3>아직 저장한 혜택이 없어요.</h3></div>';
@@ -6732,6 +6945,9 @@ img {
           savePrefs();
         }
         renderUndoBar();
+        updateFitButton();
+        updateBoard();
+        updateTabCounts();
         renderRecommendations();
         renderTab(currentTab);
         renderSaved();
@@ -6783,6 +6999,8 @@ img {
       document.getElementById('detail-save').dataset.benefitKey = key;
       document.getElementById('detail-hide').dataset.benefitKey = key;
       setDetailSaveText(benefit);
+      document.getElementById('detail-analysis').innerHTML = window.ModuPrepare.analysisHtml(result, recommendationReason(result));
+      document.getElementById('detail-prepare').innerHTML = window.ModuPrepare.checklistHtml(benefit, key, result);
       detailScreen.hidden = false;
       detailScreen.querySelector('.detail-panel').scrollTop = 0;
       document.body.classList.add('detail-open');
@@ -6801,6 +7019,19 @@ img {
       document.body.classList.remove('detail-open');
       if (detailOpener && document.contains(detailOpener)) detailOpener.focus();
     }
+    recommendList.addEventListener('click', function (event) {
+      var button = event.target.closest('[data-open-analysis]');
+      if (button) openDetail(button.dataset.openAnalysis, button);
+    });
+    // 상세 창이 열려 있는 동안 키보드 초점이 뒤 화면으로 나가지 않게 합니다.
+    detailScreen.addEventListener('keydown', function (event) {
+      if (event.key !== 'Tab') return;
+      var list = Array.prototype.filter.call(detailScreen.querySelectorAll('button, a[href], input, summary'), function (item) { return !item.disabled && item.offsetParent; });
+      var first = list[0];
+      var last = list[list.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    });
     [tabPanel, savedList].forEach(function (area) {
       area.addEventListener('click', function (event) {
         var row = event.target.closest('.list-row');
@@ -6825,6 +7056,9 @@ img {
       state.undoHidden = '';
       savePrefs();
       renderUndoBar();
+      updateFitButton();
+      updateBoard();
+      updateTabCounts();
       renderRecommendations();
       renderTab(currentTab);
       renderSaved();
@@ -6861,6 +7095,7 @@ img {
     document.getElementById('fit-toggle').addEventListener('click', function () {
       fitOnly = !fitOnly;
       updateFitButton();
+      updateBoard();
       onListFilterChange();
     });
     if (statusFilterButton) {

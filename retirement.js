@@ -208,7 +208,7 @@
     $('retirement-steps').innerHTML = visiblePlans().map(function (p, i) {
       var checked = done[p.id] === true;
       return '<article class="retirement-step' + (checked ? ' is-done' : '') + '">' +
-        '<div class="retirement-step-head"><h3>' + (i + 1) + '. ' + esc(p.title) + '</h3><span class="retirement-review">' + esc(p.review) + '</span></div>' +
+        '<div class="retirement-step-head"><h3>' + (i + 1) + '. ' + esc(p.title) + '</h3><span class="retirement-review">' + esc(p.review === '검수 필요' ? '공식 안내 확인' : p.review) + '</span></div>' +
         '<p class="retirement-why">' + esc(WHY[p.id] || p.why) + '</p>' +
         '<p class="retirement-deadline"><strong>기한</strong> ' + deadlineHtml(p) + '</p>' +
         (p.id === 'unemployment-benefit' && needCheck ? '<p class="retirement-caution">받을 수 있는지 고용센터(1350)에서 먼저 확인하세요.</p>' : '') +
@@ -219,7 +219,7 @@
         '</article>';
     }).join('');
     $('retirement-warning').innerHTML = notes.map(function (n) {
-      return '<h3>' + esc(n.title) + '</h3><p>' + esc(n.text) + '</p><span class="review">' + esc(n.review) + '</span>';
+      return '<h3>' + esc(n.title) + '</h3><p>' + esc(n.text) + '</p><span class="review">' + esc(n.review === '검수 필요' ? '공식 안내 확인' : n.review) + '</span>';
     }).join('');
     toTop();
   }

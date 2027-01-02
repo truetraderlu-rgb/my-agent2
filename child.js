@@ -339,9 +339,9 @@
     var b = entry.item.benefit;
     return '<details><summary><span class="kid-name">' + esc(b.name) + '</span><span class="kid-sum">' + esc(shortSupport(b)) + '</span>' +
       '<span class="kid-foot">' + (entry.when === 'now' ? '' : '<span class="kid-tag when">' + (entry.when === 'born' && entry.item.sure && entry.item.ranges.every(function (r) { return r[0] >= 12; }) ? '돌 지나면' : WHEN[entry.when]) + '</span>') + deadlineTag(b) + (b.checkedOn === '확인 필요' || !b.checkedOn ? '' : '<span class="kid-tag open">금액·나이 확인함</span>') + (entry.item.sure ? '' : '<span class="kid-tag check">아이 나이 확인 필요</span>') +
-      '<span class="kid-tag">' + entry.item.kind + '</span><span>' + esc(b.agency) + '</span></span></summary>' +
+      '<span class="kid-tag">' + entry.item.kind + '</span>' + window.ModuPrepare.chipHtml(String(b.id || b.name)) + '<span>' + esc(b.agency) + '</span></span></summary>' +
       '<div class="kid-body"><dl><dt>누가 받나요</dt><dd>' + esc(b.target) + '</dd><dt>무엇을 받나요</dt><dd>' + esc(b.support) + '</dd><dt>언제 신청하나요</dt><dd>' + esc(b.deadline) + '</dd><dt>어떻게 신청하나요</dt><dd>' + esc(String(b.method || '').split('||').join(', ')) + '</dd></dl>' +
-      (/^https?:\/\//.test(b.officialUrl || '') ? '<a class="official" href="' + esc(b.officialUrl) + '" target="_blank" rel="noopener">공식 사이트에서 확인하기</a>' : '') + '</div></details>';
+      (/^https?:\/\//.test(b.officialUrl || '') ? '<a class="official" href="' + esc(b.officialUrl) + '" target="_blank" rel="noopener">공식 사이트에서 확인하기</a>' : '') + window.ModuPrepare.checklistHtml(b, String(b.id || b.name)) + '</div></details>';
   }
   function filterButtons(name, list, current) {
     return '<div class="kid-filter" data-filter="' + name + '">' + list.map(function (o) {
