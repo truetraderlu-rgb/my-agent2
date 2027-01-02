@@ -9,7 +9,7 @@
 
   // ---------- 온통청년 자료 다듬기 ----------
   // 개인이 신청해서 받는 게 아닌 사업(시설 짓기, 제도 개선, 대학·기업 지원, 행사 등)
-  var NOT_PERSONAL = /구축|조성|활성화|제도\s*개선|체계|위원회|위원 확대|보좌역|실태조사|통계|지표|모니터링|토론회|국정대화|홍보|축제|기념행사|컨퍼런스|경연대회|경진대회|청렴|근절|고도화|연구소|특성화\s*대학|중심대학|융합대학|공유대학|단과대학|대학원 지원|계약학과|계약정원|학과개편|혁신센터|혁신파크|얼라이언스|펀드|보조인력|보조 인력|의무제|현실화|확산|내실화|제안소|시스템|협력|휴게소|허브|정주여건|특화구역|세무조사|보육센터|근로환경|고충해소|후속관리|연구역량|여건 개선|농업계대학|교육과정 연계|수시|포인트제|인재DB|규제과학|교환|학생교류|채널|시범 설치|진입장벽|인재채용|채용제도/;
+  var NOT_PERSONAL = /건립|복합개발|매입약정형|설치\s*[ㆍ·]?\s*운영|지역인재전형|대학지원체계|특성화대학|대학원\s*지원|혁신인재 양성사업|IP-R&D|박람회 운영|네트워크 운영|단지 조성|구축|조성|활성화|제도\s*개선|체계|위원회|위원 확대|보좌역|실태조사|통계|지표|모니터링|토론회|국정대화|홍보|축제|기념행사|컨퍼런스|경연대회|경진대회|청렴|근절|고도화|연구소|특성화\s*대학|중심대학|융합대학|공유대학|단과대학|대학원 지원|계약학과|계약정원|학과개편|혁신센터|혁신파크|얼라이언스|펀드|보조인력|보조 인력|의무제|현실화|확산|내실화|제안소|시스템|협력|휴게소|허브|정주여건|특화구역|세무조사|보육센터|근로환경|고충해소|후속관리|연구역량|여건 개선|농업계대학|교육과정 연계|수시|포인트제|인재DB|규제과학|교환|학생교류|채널|시범 설치|진입장벽|인재채용|채용제도/;
   // 특정 대학 학생만 신청하는 것
   var ONE_SCHOOL = /^\s*[\[(][^\])]*(?:대|대학교|대학)[\])]/;
   var FACILITY = /(센터|공간|시설|마당|아지트|빌리지|카페|라운지|플랫폼|캠퍼스|금강장|금수장|어람)[^]*(운영|확대)/;
@@ -23,14 +23,15 @@
     })[0];
   }
   function tidy(benefit) {
-    var name = benefit.name || '';
+    benefit.name = String(benefit.name || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+    var name = benefit.name;
     var agency = benefit.agency || '';
     if (NOT_PERSONAL.test(name) || ONE_SCHOOL.test(name)) return false;
     if (benefit.sigungu && WRONG[benefit.region + '|' + benefit.sigungu]) benefit.sigungu = null;
     if (!benefit.region || benefit.region === '전국') {
       // 지자체가 하는 일인데 전국이나 '모름'으로 온 것은 기관과 이름을 보고 지역을 바로잡습니다.
       var sido = SIDO.filter(function (pair) { return agency.indexOf(pair[0]) === 0; })[0];
-      var place = onlyPlace(agency) || onlyPlace(name);
+      var place = onlyPlace(agency) || onlyPlace(name) || (/^태안\s/.test(name) ? '태안군' : '');
       if (place) { benefit.region = Object.keys(places[place])[0]; benefit.sigungu = place; }
       else if (sido) {
         benefit.region = sido[1];
