@@ -2,6 +2,8 @@
 'use strict';
 
 const fs = require('fs');
+const schedule = require('./schedule.js');
+const agencyRules = require('./agency.js');
 
 const API_BASE = 'https://api.odcloud.kr/api/gov24/v3';
 const MAX_CALLS = 300;
@@ -255,34 +257,15 @@ function specialTargets(service) {
   return targets;
 }
 
-// index.html의 parseDeadline과 같은 규칙입니다. 한쪽을 고치면 다른 쪽도 고쳐 주세요.
-function parseDeadline(value) {
-  const text = String(value || '').trim();
-  const pattern = /\b(20\d{2})(\d{2})(\d{2})\b|(\d{4}|\d{2})\s*[.\/년]\s*(\d{1,2})\s*[.\/월]\s*(\d{1,2})|(20\d{2})-(\d{1,2})-(\d{1,2})|[~∼～]\s*(\d{1,2})\s*[.\/월]\s*(\d{1,2})(?!\s*[.\/]?\s*\d)/g;
-  let last = null;
-  let match;
-  while ((match = pattern.exec(text)) !== null) {
-    let year = Number(match[1] || match[4] || match[7] || 0);
-    const month = Number(match[2] || match[5] || match[8] || match[10]);
-    const day = Number(match[3] || match[6] || match[9] || match[11]);
-    if (!year) {
-      if (!last) continue;
-      year = last.getFullYear();
-      if (new Date(year, month - 1, day) < last) year += 1;
-    } else if (year < 100) year += 2000;
-    const date = new Date(year, month - 1, day);
-    if (date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day) continue;
-    last = date;
-  }
-  return last;
+// 끝난 것만 뺍니다. 시작일만 적힌 상시 신청이나 아직 시작 전인 것은 남깁니다.
+function isOver(service) {
+  return schedule.parse(service['신청기한']).state === 'closed';
 }
 
 function exclusionReason(service, conditions) {
   if (!isIndividual(service)) return '대상(비개인/가구)';
   if (/테스트|시연/.test(service['서비스명'] || '')) return '이름(테스트/시연)';
-  const deadline = parseDeadline(service['신청기한']);
-  // 오늘이 마감일인 혜택은 남깁니다.
-  if (deadline && deadline < new Date(new Date().setHours(0, 0, 0, 0))) return '기간 만료';
+  if (isOver(service)) return '기간 만료';
   const age = parseAge(conditions);
   if (age && age.max <= 24 && age.min < 18) return '나이(18세 미만~24세 이하)';
   return null;
@@ -460,6 +443,7 @@ function buildBenefit(service, detail, conditions, regionInfo) {
     region: regionInfo.region,
     sigungu: regionInfo.sigungu,
     regionCheck: regionInfo.regionCheck || false,
+    ...(regionInfo.regionInferred ? { regionInferred: true } : {}),
     income: parseIncome(conditions),
     categories: parseCategories(service),
     specialTarget: specialTargets(service)
@@ -842,7 +826,8 @@ function childRegion(agency) {
   for (const [full, short] of Object.entries(SIDO_ALIASES)) {
     if (name.startsWith(full)) return { region: short, sigungu: null };
   }
-  if (/공단|한국사회보장정보원|한국[가-힣]*(원|공사|재단)/.test(name)) return { region: '전국', sigungu: null };
+  // '공단' 글자만 보고 전국으로 정하지 않습니다. 전국 기관도 '짐작'으로 표시합니다.
+  if (agencyRules.isNational(name)) return { region: '전국', sigungu: null, regionInferred: true };
   return region;
 }
 
@@ -853,10 +838,7 @@ function childReason(service, conditions) {
   if (CHILD_SKIP_NAME_RE.test(name)) return '기관·종사자·성인 대상';
   if (!isIndividual(service)) return '대상(비개인/가구)';
   if (!CHILD_TARGET_RE.test(`${name} ${service['지원대상'] || ''} ${service['선정기준'] || ''}`)) return '아이 혜택 아님';
-  const deadline = parseDeadline(service['신청기한']);
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  if (deadline && deadline < today) return '기간 만료';
+  if (isOver(service)) return '기간 만료';
   const age = parseAge(conditions);
   if (age && age.min >= 50) return '기관·종사자·성인 대상';
   return null;

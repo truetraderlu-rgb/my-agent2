@@ -74,7 +74,7 @@
   }
   function bar(done, total) {
     var p = Math.round(done / total * 100);
-    return '<div class="prep-head"><strong class="prep-text">' + (p === 100 ? '준비 끝! 이제 신청하세요' : '준비 ' + p + '%') + '</strong><span class="prep-count">' + done + ' / ' + total + '</span></div>' +
+    return '<div class="prep-head"><strong class="prep-text">' + (p === 100 ? '준비 끝! 공식 페이지에서 신청하세요' : '준비 ' + p + '%') + '</strong><span class="prep-count">' + done + ' / ' + total + '</span></div>' +
       '<div class="prep-bar" role="progressbar" aria-label="신청 준비 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + p + '"><span style="width:' + p + '%"></span></div>';
   }
   function checklistHtml(b, key, result) {
@@ -109,7 +109,7 @@
       if (chip.dataset.prepChip !== key) return;
       chip.textContent = chipText(key); chip.hidden = !chip.textContent;
     });
-    document.dispatchEvent(new CustomEvent('modu-prepare'));
+    document.dispatchEvent(new CustomEvent('modu-prepare', { detail: { key: key } }));
   }
   document.addEventListener('change', function (event) {
     if (event.target.matches('input[data-prep-item]')) refresh(event.target.closest('.prep'));

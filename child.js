@@ -299,9 +299,18 @@
   }
 
   // ---------- 고르기 ----------
+  // 중앙부처나 전국 기관이 아닌데 '전국'으로 적힌 것, 지역이 비어 있는 것은 이름으로 짐작만 하고 '확인 필요'로 보여 줍니다.
+  function guessed(benefit) {
+    return !benefit.region || benefit.regionInferred || (benefit.region === '전국' && /공단|공사|재단/.test(benefit.agency || '') && !window.ModuAgency.isNational(benefit.agency));
+  }
   function regionKind(benefit) {
+    if (guessed(benefit)) {
+      var guess = regions.infer(benefit);
+      if (!guess.known) return 'maybe';
+      if (guess.region !== '전국' && (guess.region !== answers.sido || (guess.sigungu && guess.sigungu !== answers.sigungu))) return 'faraway';
+      return 'maybe';
+    }
     if (benefit.region === '전국') return 'national';
-    if (!benefit.region) return 'unknown';
     if (benefit.region !== answers.sido) return 'other';
     if (!benefit.sigungu) return 'sido';
     return benefit.sigungu === answers.sigungu ? 'local' : 'other';
@@ -315,22 +324,22 @@
     var list = [];
     items.forEach(function (item) {
       var where = regionKind(item.benefit);
-      if (where === 'other' || where === 'unknown') return;
+      if (where === 'other' || where === 'faraway') return;
       var fits = function (s) { return item.ranges.some(function (r) { return Math.min(r[1], s.to) - Math.max(r[0], s.from) >= (s.from < 0 ? 0 : 3); }); };
       var ageOk = item.sure ? stages.some(fits) : stages.some(function (s) { return s.from >= 0; });
       var when = ageOk ? 'now' : '';
       if (!when && item.sure && preparing && fits(STAGES[1])) when = 'pregnant';
       if (!when && item.sure && (preparing || expecting) && fits(STAGES[2]) && BIRTH.test(item.benefit.name)) when = 'born';
-      if (!when && (preparing || expecting) && where !== 'national' && GROWING.test(item.benefit.name)) when = 'born';
+      if (!when && (preparing || expecting) && where !== 'national' && where !== 'maybe' && GROWING.test(item.benefit.name)) when = 'born';
       if (!when || (when !== 'now' && /군\s*지역/.test(item.benefit.name) && !/군$/.test(answers.sigungu))) return;
       var needs = SITUATIONS.filter(function (s) { return s.name && s.name.test(item.benefit.name.replace(/출산\s*[·ㆍ,]?\s*입양/g, '출산').replace(/^(출산장려금 및) 셋째.*/, '$1')); });
       if (needs.some(function (s) { return chosen.indexOf(s) === -1; })) { hiddenCount += 1; return; }
       var pregnant = answers.stages.indexOf('임신 중') !== -1;
       var major = item.major >= 0 && where === 'national' && (pregnant || when !== 'now' || !/진료비/.test(item.benefit.name));
-      var score = (major ? 1000 - item.major * 10 : 0) + { local: 300, sido: 200, national: 100 }[where] + (item.sure ? 50 : 0) + (needs.length ? 400 : 0) + (item.benefit.id === 'checked-parent-pay' ? 30 : 0) +
+      var score = (major ? 1000 - item.major * 10 : 0) + { local: 300, sido: 200, national: 100, maybe: -200 }[where] + (item.sure ? 50 : 0) + (needs.length ? 400 : 0) + (item.benefit.id === 'checked-parent-pay' ? 30 : 0) +
         (chosen.some(function (s) { return s.boost && s.boost.test(item.benefit.name); }) ? 15 : 0);
       score -= { now: 0, pregnant: 5000, born: 10000 }[when];
-      list.push({ item: item, where: where, when: when, score: score, cash: where !== 'national' && isBirthCash(item.benefit) });
+      list.push({ item: item, where: where, when: when, score: score, cash: where !== 'national' && where !== 'maybe' && isBirthCash(item.benefit) });
     });
     list.sort(function (a, b) { return b.score - a.score; });
     return { list: list, hidden: hiddenCount };
@@ -346,7 +355,10 @@
     var text = clean(String(benefit.deadline || '')).replace(/\s+/g, ' ');
     if (/법 개정|발표 전/.test(text)) return '<span class="kid-tag check">아직 신청 전이에요</span>';
     if (/60일 안에/.test(text)) return '<span class="kid-tag check">출생 후 60일 안에 신청하세요</span>';
-    if (/상시/.test(text)) return '<span class="kid-tag open">상시 신청</span>';
+    var when = window.ModuSchedule.read(benefit);
+    if (when.state === 'open' && when.days !== null && when.days <= 365) return '<span class="kid-tag check">' + window.ModuSchedule.dateText(when.end) + '까지 · ' + (when.days ? 'D-' + when.days : '오늘 마감') + '</span>';
+    if (when.state === 'upcoming') return '<span class="kid-tag check">' + window.ModuSchedule.dateText(when.start) + '부터 신청</span>';
+    if (when.state === 'open' && when.always) return '<span class="kid-tag open">상시 신청</span>';
     if (!text || text === '확인 필요' || text.length > 26) return '<span class="kid-tag check">신청 기간 확인 필요</span>';
     return '<span class="kid-tag check">' + esc(text) + '</span>';
   }
@@ -381,24 +393,26 @@
     else if (!asks.length && need.replace(KNOWN, '').replace(/[^가-힣A-Za-z]/g, '').length > 6) asks.push('원문에 적힌 다른 대상 조건을 읽어 보세요');
     var checks = [
       { label: '시기·나이', result: age[0], why: age[1] },
-      { label: '사는 곳', result: '맞음', why: entry.where === 'national' ? '전국 어디서나 신청할 수 있어요' : (entry.where === 'sido' ? answers.sido : place) + ' 혜택이에요' },
+      entry.where === 'maybe' ? { label: '사는 곳', result: '확인 필요', why: b.agency + '의 혜택이에요. 사는 곳 조건을 확인하세요' } : { label: '사는 곳', result: '맞음', why: entry.where === 'national' ? '전국 어디서나 신청할 수 있어요' : (entry.where === 'sido' ? answers.sido : place) + ' 혜택이에요' },
       { label: '소득', result: income.result, why: income.why }
     ];
     if (asks.length || !oks.length) checks.push({ label: '대상', result: asks.length ? '확인 필요' : '맞음', why: asks.length ? '' : '따로 적힌 조건을 찾지 못했어요' });
     return { benefit: b, checks: checks, target: { asks: asks, oks: oks, except: parts.except }, allMatch: checks.every(function (c) { return c.result === '맞음'; }), collectedOn: window.CHILD_COLLECTED_ON, hideRaw: true };
   }
   function whyText(entry) {
-    var where = entry.where === 'national' ? '전국 어디서나 받을 수 있는' : (entry.where === 'sido' ? answers.sido : answers.sigungu) + '에서 주는';
+    var where = entry.where === 'maybe' ? entry.item.benefit.agency + '의' : entry.where === 'national' ? '전국 어디서나 받을 수 있는' : (entry.where === 'sido' ? answers.sido : answers.sigungu) + '에서 주는';
     return where + ' 혜택이고, ' + (entry.when === 'pregnant' ? '임신하면 바로 챙길 수 있어요.' : entry.when === 'born' ? '아이가 태어나면 챙길 수 있어요.' : entry.item.sure ? '고른 아이 나이에 해당해요.' : '아이 나이는 확인이 필요해요.');
   }
   function cardHtml(entry) {
     var b = entry.item.benefit;
     var result = judge(entry);
+    var when = window.ModuSchedule.read(b);
+    var myKey = window.ModuMy.know(String(b.id || b.name), { name: b.name, agency: b.agency, url: b.officialUrl || '', end: when.state === 'open' ? window.ModuSchedule.iso(when.end) : '', from: 'child' });
     return '<details><summary><span class="kid-name">' + esc(b.name) + '</span><span class="kid-sum">' + esc(shortSupport(b)) + '</span>' +
       '<span class="kid-foot">' + (entry.when === 'now' ? '' : '<span class="kid-tag when">' + (entry.when === 'born' && entry.item.sure && entry.item.ranges.every(function (r) { return r[0] >= 12; }) ? '돌 지나면' : WHEN[entry.when]) + '</span>') + deadlineTag(b) + (b.checkedOn === '확인 필요' || !b.checkedOn ? '' : '<span class="kid-tag open">금액·나이 확인함</span>') + (entry.item.sure ? '' : '<span class="kid-tag check">아이 나이 확인 필요</span>') +
-      '<span class="kid-tag">' + entry.item.kind + '</span>' + window.ModuPrepare.chipHtml(String(b.id || b.name)) + '<span>' + esc(b.agency) + '</span></span></summary>' +
+      '<span class="kid-tag">' + entry.item.kind + '</span>' + window.ModuMy.chipHtml(myKey) + '<span>' + esc(b.agency) + '</span></span></summary>' +
       '<div class="kid-body"><dl><dt>누가 받나요</dt><dd>' + esc(b.target) + '</dd><dt>무엇을 받나요</dt><dd>' + esc(b.support) + '</dd><dt>언제 신청하나요</dt><dd>' + esc(b.deadline) + '</dd><dt>어떻게 신청하나요</dt><dd>' + esc(String(b.method || '').split('||').join(', ')) + '</dd></dl>' +
-      (/^https?:\/\//.test(b.officialUrl || '') ? '<a class="official" href="' + esc(b.officialUrl) + '" target="_blank" rel="noopener">공식 사이트에서 확인하기</a>' : '') + window.ModuPrepare.analysisHtml(result, whyText(entry)) + window.ModuPrepare.checklistHtml(b, String(b.id || b.name), result) + '</div></details>';
+      (/^https?:\/\//.test(b.officialUrl || '') ? '<a class="official" href="' + esc(b.officialUrl) + '" target="_blank" rel="noopener">공식 사이트에서 확인하기</a>' : '') + window.ModuMy.controlHtml(myKey) + window.ModuPrepare.analysisHtml(result, whyText(entry)) + window.ModuPrepare.checklistHtml(b, String(b.id || b.name), result) + '</div></details>';
   }
   function filterButtons(name, list, current) {
     return '<div class="kid-filter" data-filter="' + name + '">' + list.map(function (o) {
@@ -470,7 +484,7 @@
   function showResult() {
     var result = matchAll();
     view = { all: result.list, where: 'all', kind: 'all', when: 'all', query: '', count: 10 };
-    var top = result.list.filter(function (e) { return e.item.sure && e.when === 'now'; }).slice(0, 5);
+    var top = result.list.filter(function (e) { return e.item.sure && e.when === 'now' && e.where !== 'maybe'; }).slice(0, 5);
     var countWhen = function (key) { return result.list.filter(function (e) { return e.when === key; }).length; };
     var later = countWhen('pregnant') + countWhen('born');
     screen.innerHTML = '<div class="kid-result"><div class="kid-head"><div><p class="eyebrow">우리 아이 편 결과</p><h2>' +
@@ -482,6 +496,7 @@
       laterHtml(result.list) +
       '<h3 class="kid-title line">전체 혜택 둘러보기</h3><div class="kid-tools"><label><b>혜택 검색</b><input type="search" id="kid-search" placeholder="예: 출산, 돌봄, 교복"></label>' + (later ? '<div><b>시기</b><div id="kid-when"></div></div>' : '') + '<div><b>지역</b><div id="kid-where"></div></div><div><b>종류</b><div id="kid-kind"></div></div></div>' +
       '<div class="kid-list" id="kid-list"></div><button type="button" class="more-button" id="kid-more" hidden>더 보기</button>' +
+      '<h3 class="kid-title line">나의 혜택</h3><div data-my-list>' + window.ModuMy.listHtml() + '</div>' +
       '<p class="kid-note">최종 자격과 금액, 신청 기간은 공식 기관에서 꼭 확인하세요. 공공데이터를 모아 안내하는 민간 서비스예요.' + (window.CHILD_COLLECTED_ON ? ' 자료를 모은 날: ' + esc(window.CHILD_COLLECTED_ON) : '') + '</p>' +
       '<div class="result-actions"><button type="button" class="ghost" id="kid-restart">처음으로</button></div></div>';
     renderList();
@@ -502,6 +517,7 @@
     var countWhere = function (keys) { return searched.filter(function (e) { return keys.indexOf(e.where) !== -1; }).length; };
     var wheres = [['all', '전체 지역', searched.length], ['local', answers.sigungu, countWhere(['local'])], ['sido', answers.sido + ' 전체', countWhere(['local', 'sido'])]];
     if (answers.sido === answers.sigungu) wheres.splice(1, 1);
+    if (countWhere(['maybe'])) wheres.push(['maybe', '지역 확인 필요', countWhere(['maybe'])]);
     $('kid-where').innerHTML = filterButtons('where', wheres, view.where);
     $('kid-kind').innerHTML = filterButtons('kind', [['all', '전체', inWhere.length]].concat(['지원금', '돌봄', '건강', '교육', '생활'].map(function (k) {
       return [k, k, inWhere.filter(function (e) { return e.item.kind === k; }).length];

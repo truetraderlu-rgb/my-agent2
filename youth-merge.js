@@ -31,10 +31,12 @@
     if (!benefit.region || benefit.region === '전국') {
       // 지자체가 하는 일인데 전국이나 '모름'으로 온 것은 기관과 이름을 보고 지역을 바로잡습니다.
       var sido = SIDO.filter(function (pair) { return agency.indexOf(pair[0]) === 0; })[0];
+      // 이름을 보고 짐작한 지역이라는 표시입니다. 이것만으로 자격을 정하지 않습니다.
       var place = onlyPlace(agency) || onlyPlace(name) || (/^태안\s/.test(name) ? '태안군' : '');
-      if (place) { benefit.region = Object.keys(places[place])[0]; benefit.sigungu = place; }
+      if (place) { benefit.region = Object.keys(places[place])[0]; benefit.sigungu = place; benefit.regionInferred = true; }
       else if (sido) {
         benefit.region = sido[1];
+        benefit.regionInferred = true;
         var words = agency.split(/\s+/).slice(1).filter(function (w) { return places[w] && places[w][sido[1]]; });
         benefit.sigungu = words[0] || null;
       }
