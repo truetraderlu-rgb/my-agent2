@@ -35,7 +35,7 @@
   }
   function parse(value, now) {
     var today = midnight(now);
-    var text = String(value || '').replace(/\([월화수목금토일]\)/g, '').replace(/\s+/g, ' ').trim();
+    var text = String(value || '').replace(/\([월화수목금토일]\)/g, '').replace(/(?:오전|오후)?\s*\d{1,2}:\d{2}/g, ' ').replace(/(\d{1,2})월\s*(\d{1,2})일\s*([~∼～〜])\s*(\d{1,2})일/g, '$1월 $2일 $3 $1월 $4일').replace(/\s+/g, ' ').trim();
     var out = { state: 'unknown', start: null, end: null, days: null, startsIn: null, always: /상시|연중\s*(?:신청|접수|가능)|수시\s*(?:신청|접수)/.test(text), budget: /예산[^.]{0,8}소진|선착순/.test(text) };
     return settle(out, rangesIn(text), text, today);
   }
@@ -59,6 +59,8 @@
       }
       if (out.end && out.end < today) out.state = out.always ? 'unknown' : 'closed';
       else if (out.start && out.start > today) out.state = 'upcoming';
+      // 지난해에 시작해 '예산 소진 시까지'인 사업은 해가 바뀌면 열려 있는지 알 수 없습니다.
+      else if (!out.end && !out.always && out.start && out.start.getFullYear() < today.getFullYear() && /소진|선착순|인원\s*마감/.test(text)) out.state = 'unknown';
       else if (out.end || out.start || out.always) out.state = 'open';
     }
     if (out.state === 'open' && out.end) out.days = Math.round((out.end - today) / DAY);
