@@ -2,8 +2,9 @@
 (function () {
   'use strict';
   var KEY = 'modu-prepare-v2';
-  // 자료를 모은 날. 혜택별 확인일이 없을 때 대신 알려 줍니다. 자료를 새로 받으면 이 날짜도 바꿔 주세요.
-  var COLLECTED_ON = '2026-12-23';
+  // 자료를 모은 날. 혜택별 확인일이 없을 때 대신 알려 줍니다. 자료를 새로 받으면 benefits.js에 적힌 날짜를 씁니다.
+  var COLLECTED_ON = window.BENEFITS_COLLECTED_ON || '2026-12-23';
+  var boxCount = 0;
   var store = {};
   try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (error) { store = {}; }
 
@@ -30,16 +31,17 @@
       return result.target.asks.map(function (t) { return line({ label: '대상', why: t }, 'wait', '?'); }).join('');
     }).join('');
     var except = (result.target.except || []).join(' ');
-    var checked = b.checkedOn && b.checkedOn !== '확인 필요' ? dots(b.checkedOn) : '혜택별 확인일 기록 없음 (자료 받은 날 ' + dots(COLLECTED_ON) + ')';
+    var checked = b.checkedOn && b.checkedOn !== '확인 필요' ? dots(b.checkedOn) : '혜택별 확인일 기록 없음 (자료 받은 날 ' + dots(result.collectedOn || COLLECTED_ON) + ')';
     var source = b.source === '온통청년' ? '온통청년' : b.source || '정부 공공서비스 정보';
-    return '<section class="an-box" aria-labelledby="an-title"><h3 id="an-title">신청 자격 분석</h3>' +
+    var titleId = 'an-title-' + (boxCount += 1);
+    return '<section class="an-box" aria-labelledby="' + titleId + '"><h3 id="' + titleId + '">신청 자격 분석</h3>' +
       '<p class="an-sum">' + (no.length ? '맞지 않는 조건이 있어요.' : result.allMatch ? '확인한 기본 조건에 모두 맞아요.' : '<b>' + (wait.length - (result.target.asks.length ? 1 : 0) + result.target.asks.length) + '가지</b>만 더 확인하면 돼요.') + '</p>' +
       group('충족한 조건', okHtml) + group('더 확인할 조건', waitHtml) + group('맞지 않는 조건', no.map(function (c) { return line(c, 'no', '×'); }).join('')) +
       (except ? '<p class="an-note"><b>이런 분은 제외될 수 있어요</b> ' + esc(except.length > 260 ? except.slice(0, 260) + '…' : except) + '</p>' : '') +
       '<dl class="an-facts"><div><dt>추천 이유</dt><dd>' + esc(reason) + '</dd></div>' +
       '<div><dt>공식 출처</dt><dd>' + esc(b.agency || '확인 필요') + ' · ' + esc(source) + (/^https?:\/\//.test(b.officialUrl || '') ? '<br><a href="' + esc(b.officialUrl) + '" target="_blank" rel="noopener">공식 페이지 열기<span class="sr-only"> (새 창)</span></a>' : '') + '</dd></div>' +
       '<div><dt>정보 확인일</dt><dd>' + esc(checked) + '</dd></div></dl>' +
-      (b.target && b.target !== '확인 필요' ? '<details class="an-raw"><summary>원문에 적힌 대상 그대로 보기</summary><p>' + esc(b.target) + '</p></details>' : '') +
+      (!result.hideRaw && b.target && b.target !== '확인 필요' ? '<details class="an-raw"><summary>원문에 적힌 대상 그대로 보기</summary><p>' + esc(b.target) + '</p></details>' : '') +
       '<p class="an-tip">원문 글을 자동으로 읽은 결과예요. 최종 자격은 담당 기관이 정해요.</p></section>';
   }
 

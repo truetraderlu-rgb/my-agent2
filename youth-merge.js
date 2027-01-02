@@ -67,7 +67,7 @@
     // 같은 혜택이면 온통청년의 신청 기간을 쓰고, 나머지는 기존 내용을 지킵니다.
     var same = merged[at];
     if (periods.length || benefit.deadline === '상시신청') {
-      merged[at] = Object.assign({}, same, { deadline: benefit.deadline, applicationStatus: benefit.applicationStatus, applyLabel: benefit.applyLabel, checkedOn: benefit.checkedOn });
+      merged[at] = Object.assign({}, same, { deadline: benefit.deadline, applicationStatus: benefit.applicationStatus, applyLabel: benefit.applyLabel, checkedOn: benefit.checkedOn, periods: periods });
     }
   });
   window.BENEFITS = merged;

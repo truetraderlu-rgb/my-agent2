@@ -255,18 +255,22 @@ function specialTargets(service) {
   return targets;
 }
 
+// index.html의 parseDeadline과 같은 규칙입니다. 한쪽을 고치면 다른 쪽도 고쳐 주세요.
 function parseDeadline(value) {
   const text = String(value || '').trim();
-  if (!text) return null;
-  const pattern = /(\d{4}|\d{2})\s*[.\/년]\s*(\d{1,2})\s*[.\/월]\s*(\d{1,2})/g;
+  const pattern = /\b(20\d{2})(\d{2})(\d{2})\b|(\d{4}|\d{2})\s*[.\/년]\s*(\d{1,2})\s*[.\/월]\s*(\d{1,2})|(20\d{2})-(\d{1,2})-(\d{1,2})|[~∼～]\s*(\d{1,2})\s*[.\/월]\s*(\d{1,2})(?!\s*[.\/]?\s*\d)/g;
   let last = null;
   let match;
   while ((match = pattern.exec(text)) !== null) {
-    const year = Number(match[1]) < 100 ? Number(match[1]) + 2000 : Number(match[1]);
-    const month = Number(match[2]);
-    const day = Number(match[3]);
+    let year = Number(match[1] || match[4] || match[7] || 0);
+    const month = Number(match[2] || match[5] || match[8] || match[10]);
+    const day = Number(match[3] || match[6] || match[9] || match[11]);
+    if (!year) {
+      if (!last) continue;
+      year = last.getFullYear();
+      if (new Date(year, month - 1, day) < last) year += 1;
+    } else if (year < 100) year += 2000;
     const date = new Date(year, month - 1, day);
-    if (Number.isNaN(date.getTime())) continue;
     if (date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day) continue;
     last = date;
   }
@@ -277,7 +281,8 @@ function exclusionReason(service, conditions) {
   if (!isIndividual(service)) return '대상(비개인/가구)';
   if (/테스트|시연/.test(service['서비스명'] || '')) return '이름(테스트/시연)';
   const deadline = parseDeadline(service['신청기한']);
-  if (deadline && deadline < new Date()) return '기간 만료';
+  // 오늘이 마감일인 혜택은 남깁니다.
+  if (deadline && deadline < new Date(new Date().setHours(0, 0, 0, 0))) return '기간 만료';
   const age = parseAge(conditions);
   if (age && age.max <= 24 && age.min < 18) return '나이(18세 미만~24세 이하)';
   return null;
@@ -801,7 +806,9 @@ async function main() {
     console.warn(`요청한 ${limit}개를 채우지 못했습니다. ${benefits.length}개만 저장합니다.`);
   }
 
-  const output = `window.BENEFITS = ${JSON.stringify(benefits, null, 2)};\n`;
+  if (benefits.length < 100) throw new Error(`혜택이 ${benefits.length}개뿐이라 저장하지 않았습니다. 기존 파일은 그대로예요.`);
+  const collectedOn = new Date().toLocaleDateString('sv-SE');
+  const output = `window.BENEFITS_COLLECTED_ON = '${collectedOn}';\nwindow.BENEFITS = ${JSON.stringify(benefits, null, 2)};\n`;
   const temporaryPath = `${outPath}.tmp`;
   fs.writeFileSync(temporaryPath, output, 'utf8');
 

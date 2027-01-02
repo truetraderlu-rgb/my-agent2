@@ -71,35 +71,6 @@
     line-height: 1.2;
   }
 
-  .brand-lockup {
-    display: inline-flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1px;
-  }
-
-  .brand-tagline {
-    color: var(--muted);
-    font-size: 0.75rem;
-    font-weight: 600;
-    line-height: 1.2;
-  }
-
-  .brand-trust {
-    padding: 4px 8px;
-    border-radius: 999px;
-    background: var(--soft);
-    color: var(--muted);
-    font-size: 0.72rem;
-    font-weight: 700;
-    white-space: nowrap;
-  }
-
-  .brand:hover .brand-text,
-  .brand:focus-visible .brand-text {
-    color: var(--blue);
-  }
-
   .brand:focus-visible {
     outline: 3px solid var(--blue);
     outline-offset: 3px;
@@ -112,16 +83,6 @@
     max-width: 180px;
     flex: 0 0 auto;
     display: block;
-  }
-
-  .brand-home {
-    margin-left: 2px;
-    padding: 4px 8px;
-    border-radius: 999px;
-    background: var(--soft);
-    color: var(--blue);
-    font-size: 0.78rem;
-    font-weight: 700;
   }
 
   .hero {
@@ -286,13 +247,6 @@
     transition: width 0.2s ease;
   }
 
-  .question-card {
-    padding: 26px;
-    background: var(--white);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-  }
-
   .question-title {
     margin: 0 0 8px;
     color: var(--navy);
@@ -316,12 +270,6 @@
   .field label {
     font-size: 1.05rem;
     font-weight: 700;
-  }
-
-  .field .required {
-    margin-left: 4px;
-    color: var(--blue);
-    font-size: 0.9rem;
   }
 
   input,
@@ -380,13 +328,6 @@
     color: var(--no-ink);
     font-size: 1rem;
     font-weight: 700;
-  }
-
-  .quiz-actions {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    margin-top: 24px;
   }
 
   .primary,
@@ -573,88 +514,12 @@
     min-height: 220px;
   }
 
-  .card-list {
-    display: grid;
-    gap: 20px;
-  }
-
   .card {
     min-width: 0;
     padding: 26px;
     background: var(--white);
     border: 1px solid var(--line);
     border-radius: 18px;
-  }
-
-  .card-head {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    align-items: flex-start;
-    padding: 14px 18px;
-    background: var(--card-head-bg, #eef4ff);
-    border-bottom: 1px solid var(--line, #d0d9e8);
-    border-radius: 18px 18px 0 0;
-  }
-
-  .card-head h3 {
-    margin: 0;
-    color: var(--navy);
-    font-size: 1.4rem;
-    line-height: 1.4;
-    font-weight: 700;
-  }
-
-  .badge {
-    flex: 0 0 auto;
-    padding: 6px 11px;
-    border-radius: 999px;
-    font-size: 0.9rem;
-    font-weight: 700;
-  }
-
-  .badge.match {
-    background: var(--match-bg);
-    color: var(--match-ink);
-  }
-
-  .badge.pending {
-    background: var(--pending-bg);
-    color: var(--pending-ink);
-  }
-
-  .result-line {
-    margin: 10px 0 16px;
-    font-weight: 700;
-  }
-
-  .result-line.match {
-    color: var(--match-ink);
-  }
-
-  .result-line.pending {
-    color: var(--pending-ink);
-  }
-
-  .facts {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px 22px;
-    margin: 0;
-  }
-
-  .facts div {
-    margin: 0;
-  }
-
-  .facts dt {
-    color: var(--muted);
-    font-size: 0.9rem;
-    font-weight: 700;
-  }
-
-  .facts dd {
-    margin: 2px 0 0;
   }
 
   .conditions {
@@ -685,46 +550,6 @@
   .check.no {
     background: var(--no-bg);
     color: var(--no-ink);
-  }
-
-  .card-summary {
-    margin: 0;
-    padding: 12px 18px;
-    color: var(--ink);
-    font-size: 1.1rem;
-    line-height: 1.7;
-    background: var(--card-summary-bg, #f8faff);
-    border-top: 1px solid var(--line, #e2e8f0);
-    border-bottom: 1px solid var(--line, #e2e8f0);
-  }
-
-  .card-key-facts {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .card-details {
-    margin-top: 16px;
-    padding-top: 12px;
-    border-top: 1px solid var(--line);
-  }
-
-  .card-details summary {
-    cursor: pointer;
-    color: var(--blue);
-    font-size: 0.95rem;
-    font-weight: 700;
-  }
-
-  .card-details[open] summary {
-    margin-bottom: 12px;
-  }
-
-  .card-details .conditions {
-    margin: 12px 0 0;
-  }
-
-  .card-foot {
-    margin-top: 8px;
   }
 
   .official {
@@ -791,24 +616,14 @@
       min-height: 120px;
     }
 
-    .search,
-    .quiz-actions {
+    .search {
       grid-template-columns: 1fr;
-    }
-
-    .quiz-actions .ghost,
-    .quiz-actions .primary {
-      width: 100%;
     }
   }
 
   @media (max-width: 560px) {
     .hero-top {
       flex-direction: column;
-    }
-
-    .brand-tagline {
-      display: none;
     }
 
     .brand {
@@ -818,10 +633,6 @@
     .brand-mark {
       height: 30px;
       max-width: 150px;
-    }
-
-    .facts {
-      grid-template-columns: 1fr;
     }
 
     .checkbox-grid {
@@ -900,12 +711,6 @@
 
   .mode-range {
     color: var(--muted);
-  }
-
-  .question-card {
-    border-color: var(--line);
-    border-radius: 22px;
-    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06);
   }
 
   .question-title {
@@ -1033,86 +838,6 @@
     box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
   }
 
-  .card-head h3 {
-    color: var(--ink);
-    font-size: 1.45rem;
-    letter-spacing: -0.01em;
-  }
-
-  .card-conditions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 14px 0 10px;
-    padding: 10px 14px;
-    background: #f4f7fb;
-    border-radius: 12px;
-  }
-
-  .card-conditions .check-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 5px 10px;
-    border-radius: 8px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    line-height: 1.4;
-  }
-
-  .card-conditions .check-tag.ok {
-    background: #e8f5ec;
-    color: #14532d;
-  }
-
-  .card-conditions .check-tag.wait {
-    background: #fff4d6;
-    color: #7a4b00;
-  }
-
-  .card-conditions .check-tag.no {
-    background: #fdeceb;
-    color: #9b1c1c;
-  }
-
-  .card-conditions .check-tag-icon {
-    font-size: 1rem;
-    line-height: 1;
-  }
-
-  .card-meta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 10px;
-    margin: 10px 0 6px;
-  }
-
-  .card-deadline {
-    color: var(--blue);
-    font-size: 1rem;
-    font-weight: 700;
-    white-space: nowrap;
-  }
-
-  .card-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    color: var(--muted);
-    font-size: 0.9rem;
-  }
-
-  .card-tags span {
-    padding: 2px 8px;
-    background: var(--soft);
-    border-radius: 6px;
-  }
-
-  .card-key-facts {
-    gap: 14px 18px;
-  }
-
   .empty {
     border-radius: 18px;
   }
@@ -1127,17 +852,9 @@
       padding: 20px;
     }
 
-    .question-card {
-      padding: 22px;
-    }
-
     .tabs {
       margin-inline: -4px;
       padding: 4px;
-    }
-
-    .card-key-facts {
-      grid-template-columns: 1fr;
     }
   }
 .recommendation {
@@ -1154,32 +871,6 @@
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 14px;
-  }
-
-  .recommendation-card {
-    padding: 18px;
-    background: var(--white);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-  }
-
-  .recommendation-head {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    align-items: flex-start;
-  }
-
-  .recommendation-head h4 {
-    margin: 0;
-    font-size: 1.05rem;
-    color: var(--ink);
-  }
-
-  .recommendation-agency {
-    margin: 4px 0 10px;
-    color: var(--muted);
-    font-size: 0.9rem;
   }
 
   .cost-box {
@@ -1209,12 +900,6 @@
     color: var(--ink);
     font-size: 1.15rem;
     font-weight: 700;
-  }
-
-  .cost-missing {
-    margin: 0;
-    color: var(--muted);
-    font-size: 1rem;
   }
 
   .cost-note {
@@ -1263,12 +948,6 @@
     gap: 10px;
     color: var(--ink);
     font-size: 0.9rem;
-  }
-
-  .target-note {
-    margin: 8px 0 0;
-    color: #8a4b00;
-    font-size: 0.85rem;
   }
 
   @media (max-width: 760px) {
@@ -1391,32 +1070,8 @@
     line-height: 1.45;
   }
 
-  .recommendation-card {
-    min-width: 0;
-  }
-
-  .card-summary {
-    display: block;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .card-target {
-    margin: 6px 0 0;
-    color: var(--muted);
-    font-size: 0.95rem;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
   .card .cost-amount {
     font-size: 1.65rem;
-  }
-
-  .recommendation-card .cost-amount {
-    font-size: 1.15rem;
   }
 
   .recommendation-reason {
@@ -1488,21 +1143,6 @@
     padding: 24px 0 48px;
   }
 
-  .edit-head {
-    margin-bottom: 18px;
-  }
-
-  .edit-head h2 {
-    margin: 0;
-    color: var(--navy);
-    font-size: 1.8rem;
-    line-height: 1.35;
-  }
-
-  .edit-head .summary {
-    margin-top: 8px;
-  }
-
   .edit-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1543,10 +1183,6 @@
     color: #b42318;
     font-size: 0.9rem;
     line-height: 1.4;
-  }
-
-  .edit-wide {
-    grid-column: 1 / -1;
   }
 
   .edit-details {
@@ -1700,17 +1336,6 @@
     .income-table {
       min-width: 460px;
     }
-  }
-.card-actions {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-    margin-top: 10px;
-  }
-
-  .card-actions button,
-  .saved-section .card-actions button {
-    min-height: 40px;
   }
 
   .saved-section {
@@ -2003,11 +1628,6 @@ img {
     animation: none;
   }
 
-  .question-card {
-    position: relative;
-    padding-right: 124px;
-  }
-
   .recommendation {
     position: relative;
     padding-right: 110px;
@@ -2065,10 +1685,6 @@ img {
       padding: 42px 0 10px;
     }
 
-    .question-card {
-      padding-right: 104px;
-    }
-
     .recommendation {
       padding-right: 94px;
     }
@@ -2108,10 +1724,6 @@ img {
       width: 70px;
       max-width: 70px;
       padding: 14px 0 0;
-    }
-
-    .question-card {
-      padding-right: 92px;
     }
 
     .result-mascot {
@@ -3262,23 +2874,6 @@ img {
       word-break: keep-all;
     }
 
-    #result-screen .list-row-meta {
-      display: block;
-      margin-top: 4px;
-      color: #6b7684;
-      font-size: 0.95rem;
-      line-height: 1.5;
-    }
-
-    #result-screen .list-row-status {
-      display: block;
-      margin-top: 4px;
-      color: #6b7684;
-      font-size: 0.82rem;
-      line-height: 1.4;
-      word-break: keep-all;
-    }
-
     #result-screen .status-filter {
       min-height: 40px;
       padding: 0 14px;
@@ -4167,8 +3762,7 @@ img {
     <p class="disclaimer">최종 자격은 공식 기관에서 확인하세요. 확실하지 않은 정보는 ‘확인 필요’로 표시했어요. 공공데이터를 모아 안내하며, 실제로 받을 수 있는지를 보장하지 않아요.</p>
 
   <style>
-    .senior-jobs,
-    .health-centers {
+    .senior-jobs {
       margin-top: 28px;
       padding-top: 24px;
       border-top: 1px solid #e4e8ed;
@@ -4190,8 +3784,7 @@ img {
       line-height: 1.5;
     }
 
-    .sjp-list,
-    .phc-list {
+    .sjp-list {
       display: grid;
       gap: 12px;
       margin-top: 4px;
@@ -4233,10 +3826,6 @@ img {
       margin-top: 2px;
     }
 
-    .sjp-body {
-      margin: 0 0 10px;
-    }
-
     .sjp-org {
       margin: 0 0 4px;
       color: #6b7684;
@@ -4249,25 +3838,6 @@ img {
       color: #6b7684;
       font-size: 0.88rem;
       line-height: 1.5;
-    }
-
-    .sjp-type {
-      margin: 0;
-      color: #8a96a6;
-      font-size: 0.88rem;
-      line-height: 1.5;
-    }
-
-    .sjp-file-note {
-      margin: 6px 0 0;
-      color: #6b7684;
-      font-size: 0.88rem;
-      line-height: 1.5;
-    }
-
-    .sjp-file-note a {
-      color: #1f59f0;
-      font-weight: 600;
     }
 
     .sjp-foot {
@@ -4294,108 +3864,13 @@ img {
       background: #1747b8;
     }
 
-    .phc-card {
-      padding: 16px 18px;
-      border: 1px solid #e4e8ed;
-      border-radius: 14px;
-      background: #ffffff;
-    }
-
-    .phc-head {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      margin-bottom: 8px;
-    }
-
-    .phc-name {
-      flex: 1 1 auto;
-      margin: 0;
-      color: #191f28;
-      font-size: 1.1rem;
-      font-weight: 700;
-      line-height: 1.4;
-      word-break: keep-all;
-    }
-
-    .phc-type {
-      flex: 0 0 auto;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: #f2f4f6;
-      color: #4b5563;
-      font-size: 0.78rem;
-      font-weight: 700;
-      white-space: nowrap;
-      margin-top: 2px;
-    }
-
-    .phc-body {
-      margin: 0;
-    }
-
-    .phc-region {
-      margin: 0 0 4px;
-      color: #6b7684;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-
-    .phc-addr {
-      margin: 0 0 4px;
-      color: #4b5563;
-      font-size: 0.95rem;
-      line-height: 1.5;
-      word-break: keep-all;
-    }
-
-    .phc-tel {
-      margin: 0 0 4px;
-      color: #4b5563;
-      font-size: 0.95rem;
-      line-height: 1.5;
-    }
-
-    .phc-coord {
-      margin: 0;
-      color: #8a96a6;
-      font-size: 0.82rem;
-      line-height: 1.5;
-    }
-
-    .senior-loading {
-      padding: 16px;
-      text-align: center;
-      color: #8a96a6;
-      font-size: 0.95rem;
-      background: #f2f4f6;
-      border-radius: 14px;
-    }
-
-    .senior-error {
-      margin-top: 12px;
-    }
-
-    .senior-error .empty {
-      border-color: #fce4e4;
-      background: #fff5f5;
-    }
-
     @media (max-width: 560px) {
       .sjp-card {
         padding: 14px 16px;
       }
 
-      .phc-card {
-        padding: 14px 14px;
-      }
-
       .sjp-title {
         font-size: 1.05rem;
-      }
-
-      .phc-name {
-        font-size: 1rem;
       }
     }
   </style>
@@ -4556,21 +4031,9 @@ img {
         line-height: 1.4;
       }
 
-      #retirement-screen .retirement-review,
-      #retirement-screen .retirement-warning .review {
-        display: inline-block;
-        padding: 6px 10px;
-        border-radius: 999px;
-        background: #f2f4f6;
-        color: #4b5563;
-        font-size: 0.85rem;
-        font-weight: 700;
-      }
-
       #retirement-screen .retirement-why,
       #retirement-screen .retirement-deadline,
-      #retirement-screen .retirement-meta,
-      #retirement-screen .retirement-note {
+      #retirement-screen .retirement-meta {
         margin: 10px 0 0;
         color: #374151;
         line-height: 1.6;
@@ -4807,7 +4270,6 @@ img {
 
     var INCOME_OPTIONS = ['0~50%', '51~75%', '76~100%', '101~200%', '200% 초과', '잘 모름'];
     var MODE_LABEL = { youth: '청년 편', '5060': '5060 편', parents: '부모님 편' };
-    var MODE_TITLE = { youth: '청년 혜택 결과', '5060': '5060 혜택 결과', parents: '부모님 혜택 결과' };
     var MODE_RANGES = { youth: [19, 39], '5060': [40, 69], parents: [60, 120] };
 
     var MODE_QUESTIONS = {
@@ -4903,7 +4365,6 @@ img {
     var quizError = document.getElementById('quiz-error');
     var prevButton = document.getElementById('prev');
     var next = document.getElementById('next');
-    var startScreen = document.querySelector('.hero');
     var quizScreen = document.getElementById('quiz-screen');
     var resultScreen = document.getElementById('result-screen');
     var resultMode = document.getElementById('result-mode');
@@ -4918,7 +4379,7 @@ img {
     var editErrors = document.getElementById('edit-errors');
     var editCancelButton = document.getElementById('edit-cancel');
     var editAnswers = null;
-    var nextSteps = document.getElementById('next-steps');
+    var nextStepsBox = document.getElementById('next-steps');
     var recommendList = document.getElementById('recommend-list');
     var tabPanel = document.getElementById('tab-panel');
     var currentTab = 'all';
@@ -4933,16 +4394,6 @@ img {
     var undoBar = document.getElementById('undo-bar');
     var undoButton = document.getElementById('undo-hide');
     var detailScreen = document.getElementById('detail-screen');
-    var detailName = document.getElementById('detail-name');
-    var detailAmount = document.getElementById('detail-amount');
-    var detailTarget = document.getElementById('detail-target');
-    var detailDeadline = document.getElementById('detail-deadline');
-    var detailMethod = document.getElementById('detail-method');
-    var detailOfficial = document.getElementById('detail-official');
-    var detailSave = document.getElementById('detail-save');
-    var detailHide = document.getElementById('detail-hide');
-    var detailClose = document.getElementById('detail-close');
-    var detailLastFocus = null;
     var STORAGE_KEY = 'modu-custom-prefs-v1';
     var HISTORY_SUPPORTED = !!(window.history && window.history.pushState);
 
@@ -5263,13 +4714,6 @@ img {
       return commonQuestions(prefix, isParents).concat(MODE_QUESTIONS[mode], customQuestion(mode));
     }
 
-    function ageGroup(age) {
-      if (age >= 19 && age <= 39) return '청년';
-      if (age >= 40 && age <= 69) return '중장년';
-      if (age >= 60) return '부모님';
-      return '전체';
-    }
-
     function judgeAge(benefit, age) {
       // 나이가 안 적힌 온통청년 정책은 청년 메뉴에서만 보여 줍니다.
       if (!benefit.age && benefit.source === '온통청년' && state.mode !== 'youth') return { result: '안 맞음', why: '청년 정책이에요' };
@@ -5382,40 +4826,8 @@ img {
       };
     }
 
-    function tabOrder(mode, answers) {
-      var interest = (answers.interest || '').trim();
-      var status = (answers.status || '').trim();
-      if (mode === 'parents') {
-        if (interest === '문화') return ['문화', '혜택', '교육', '일자리'];
-        if (interest === '일자리') return ['일자리', '혜택', '교육', '문화'];
-        return ['혜택', '교육', '일자리', '문화'];
-      }
-      if (mode === '5060') {
-        if (interest === '주거' || interest === '금융') return ['혜택', '교육', '일자리', '문화'];
-        if (status === '곧 퇴직' || status === '퇴직 후 구직 중' || interest === '취업' || interest === '일자리') {
-          return ['일자리', '교육', '혜택', '문화'];
-        }
-        if (status === '혜택·여가가 궁금함' || interest === '문화') {
-          return ['문화', '혜택', '교육', '일자리'];
-        }
-        if (interest === '교육') return ['교육', '일자리', '혜택', '문화'];
-        return ['혜택', '교육', '일자리', '문화'];
-      }
-      if (interest === '주거' || interest === '금융') return ['혜택', '교육', '일자리', '문화'];
-      if (interest === '교육') return ['교육', '일자리', '혜택', '문화'];
-      if (interest === '취업' || status === '재직' || status === '취업 준비') {
-        return ['일자리', '교육', '혜택', '문화'];
-      }
-      if (interest === '문화') return ['문화', '혜택', '교육', '일자리'];
-      return ['혜택', '교육', '일자리', '문화'];
-    }
-
-    function nextSteps(mode) {
-      return NEXT_STEPS[mode] || NEXT_STEPS.youth;
-    }
-
     function renderNextSteps() {
-      nextSteps.innerHTML = nextStepsList(state.mode).map(function (step, index) {
+      nextStepsBox.innerHTML = nextStepsList(state.mode).map(function (step, index) {
         return '<li><strong>' + (index + 1) + '. ' + esc(step.title) + '</strong><br><span>' + esc(step.reason) + '</span></li>';
       }).join('');
     }
@@ -5937,7 +5349,11 @@ img {
     var boardFilter = '';
     var BOARD_NAMES = { match: '기본 조건 일치', check: '추가 확인 필요', soon: '7일 이내 마감' };
     function daysLeft(benefit) {
-      var end = parseDeadline(benefit.deadline);
+      var now = new Date();
+      var today = now.getFullYear() + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
+      // 신청 기간이 여러 번이면 지금 열려 있는 기간의 끝나는 날을 씁니다.
+      var open = (benefit.periods || []).filter(function (p) { return p[0] <= today && p[1] >= today; })[0];
+      var end = parseDeadline(open ? open[1] : benefit.deadline);
       if (!end || applicationStatus(benefit) === '마감' || applicationStatus(benefit) === '신청 예정') return null;
       return Math.round((end - new Date(new Date().setHours(0, 0, 0, 0))) / 86400000);
     }
@@ -6268,18 +5684,23 @@ img {
       return !!findCost(benefit) || !!supportAmountSnippet(benefit.support);
     }
 
+    // 신청 기간 글에서 마지막 날짜를 읽습니다. 2027.1.31 / 2027-01-31 / 20270131 / '2027. 2. 2. ~ 11. 30.'처럼 끝에 연도가 없는 것도 읽어요.
     function parseDeadline(value) {
       if (!value) return null;
       var text = String(value);
-      var pattern = /(\d{4}|\d{2})\s*[.\/년]\s*(\d{1,2})\s*[.\/월]\s*(\d{1,2})/g;
+      var pattern = /\b(20\d{2})(\d{2})(\d{2})\b|(\d{4}|\d{2})\s*[.\/년]\s*(\d{1,2})\s*[.\/월]\s*(\d{1,2})|(20\d{2})-(\d{1,2})-(\d{1,2})|[~∼～]\s*(\d{1,2})\s*[.\/월]\s*(\d{1,2})(?!\s*[.\/]?\s*\d)/g;
       var last = null;
       var match;
       while ((match = pattern.exec(text)) !== null) {
-        var year = Number(match[1]) < 100 ? Number(match[1]) + 2000 : Number(match[1]);
-        var month = Number(match[2]);
-        var day = Number(match[3]);
+        var year = Number(match[1] || match[4] || match[7] || 0);
+        var month = Number(match[2] || match[5] || match[8] || match[10]);
+        var day = Number(match[3] || match[6] || match[9] || match[11]);
+        if (!year) {
+          if (!last) continue;
+          year = last.getFullYear();
+          if (new Date(year, month - 1, day) < last) year += 1;
+        } else if (year < 100) year += 2000;
         var date = new Date(year, month - 1, day);
-        if (Number.isNaN(date.getTime())) continue;
         if (date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day) continue;
         last = date;
       }
@@ -6385,10 +5806,6 @@ img {
 
     function representativeGroup(benefit) {
       return REPRESENTATIVE_BENEFITS[benefit.name] || '';
-    }
-
-    function isRepresentativeBenefit(benefit) {
-      return !!representativeGroup(benefit);
     }
 
     function isLocalBenefit(benefit) {
@@ -6833,83 +6250,6 @@ img {
         '<span class="row-foot">' + statusBadgeHtml(benefit) + window.ModuPrepare.chipHtml(preferenceKey(benefit)) + '<span>' + esc(benefit.agency) + '</span></span></span>' +
         '<span class="menu-arrow" aria-hidden="true">&gt;</span>' +
       '</button>';
-    }
-
-    function shortDescription(benefit) {
-      var summary = benefit.summary;
-      if (!summary) return '확인 필요';
-      if (summary.length <= 75) return esc(summary);
-      return esc(summary.substring(0, 75) + '…');
-    }
-
-    function cardHtml(result) {
-      var benefit = result.benefit;
-      var target = displayTarget(benefit);
-      var deadline = deadlineLabel(benefit);
-      var restricted = isRestrictedTarget(benefit);
-      var pending = result.pending.map(function (check) { return check.label + ' 조건'; });
-      var isMatch = result.allMatch;
-      var badge = restricted ? '확인 필요' : (isMatch ? '기본 조건 맞음' : '확인 필요');
-      var badgeClass = restricted || !isMatch ? 'pending' : 'match';
-      var reason;
-      if (restricted) {
-        reason = '대상 확인 필요. 최종 자격은 공식 기관에서 확인하세요.';
-      } else if (isMatch) {
-        reason = '기본 조건에 맞아요. 최종 자격은 공식 기관에서 확인하세요.';
-      } else {
-        reason = '확인 필요. 받을 가능성이 있어요. 확인할 내용: ' + pending.join(', ') + '.';
-      }
-      // 태그 생성
-      var tags = [];
-      var categories = benefit.categories || [];
-      if (categories.length) {
-        tags.push(esc(categories.join(' · ')));
-      }
-      var age = benefit.age;
-      if (age && age.min !== undefined && age.max !== undefined) {
-        tags.push(esc(age.min + '~' + age.max + '세'));
-      }
-      var agency = benefit.agency;
-      if (agency) {
-        tags.push(esc(agency));
-      }
-
-      var checks = result.checks.map(function (check) {
-        var state = check.result === '맞음' ? 'ok' : check.result === '안 맞음' ? 'no' : 'wait';
-        return '<span class="check ' + state + '">' + esc(check.label) + ': ' + esc(check.result) + '</span>';
-      }).join('');
-      var link = officialLinkHtml(benefit);
-
-      return '' +
-        '<article class="card">' +
-          '<div class="card-head">' +
-            '<h3>' + esc(benefit.name) + '</h3>' +
-            '<span class="badge ' + badgeClass + '">' + badge + '</span>' +
-          '</div>' +
-          '<p class="card-summary">' + shortDescription(benefit) + '</p>' +
-          '<div class="cost-wrap">' + costHtml(benefit) + '</div>' +
-          '<p class="card-target">' + esc(target) + '</p>' +
-          '<div class="card-meta">' +
-            '<span class="card-deadline">' + esc(deadline) + '</span>' +
-            (tags.length ? '<span class="card-tags">' + tags.join(' · ') + '</span>' : '') +
-          '</div>' +
-          '<div class="card-conditions" aria-label="조건별 판정">' + checks + '</div>' +
-          '<div class="card-foot">' + link + '</div>' +
-          '<div class="card-actions">' +
-            '<button type="button" class="ghost small" data-card-action="hide" data-benefit-key="' + esc(preferenceKey(benefit)) + '">관심 없어요</button>' +
-            '<button type="button" class="ghost small" data-card-action="save" data-benefit-key="' + esc(preferenceKey(benefit)) + '">' + (isSaved(benefit) ? '저장됨' : '저장') + '</button>' +
-          '</div>' +
-          '<details class="card-details">' +
-            '<summary>자세히 보기</summary>' +
-            '<div class="support-text">' + esc(benefit.support || '확인 필요') + '</div>' +
-            '<dl class="facts">' +
-              '<div><dt>대상</dt><dd>' + esc(cleanTarget(benefit.target) || '확인 필요') + '</dd></div>' +
-              '<div><dt>신청 방법</dt><dd>' + esc(benefit.method) + '</dd></div>' +
-              '<div><dt>담당 기관</dt><dd>' + esc(benefit.agency) + '</dd></div>' +
-              '<div><dt>정보 확인일</dt><dd>' + esc(benefit.checkedOn || '확인 필요') + '</dd></div>' +
-            '</dl>' +
-          '</details>' +
-        '</article>';
     }
 
     function renderSaved() {

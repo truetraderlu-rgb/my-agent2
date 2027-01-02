@@ -11,26 +11,34 @@
   // 부모가 직접 신청하는 혜택이 아니거나 대학생·기관용인 것
   var SKIP = /보육시설 지방세|기관 안내|시설운영|시설등지원|기관 운영|전담기관|모니터링|강사매칭|지도인력|인력 양성|인력양성|행정가|학자금대출|근로장학금|후학습자|국가장학금|인문100년|희망사다리|전문기술인재|예술체육비전|글로벌 현장학습|방송통신|농업교육|취업지원|현장실습|비즈쿨|지식재산|기후변화 미래|지자체사업|국립부설학교/;
 
-  // 정부 자료에 빠졌거나 옛날 내용인 혜택을 복지로 공식 안내로 바로잡은 것 (2026-12-23 확인)
+  // 정부 자료에 빠졌거나 옛날 내용인 혜택을 공식 안내로 바로잡은 것 (2027-01-02 확인)
   var allowanceAge = Math.min(13, 9 + Math.max(0, new Date().getFullYear() - 2026));
+  var NEW_BABY = '2027년 1월 1일 이후 태어난 아이는 7월부터 새 제도로 바뀔 예정이에요. 그 전까지는 이 혜택을 먼저 받고, 7월 이후 차액을 받아요.';
+  var WHEN_APPLY = '2027년 1월 20일까지 태어난 아이는 출생 후 60일 안에 신청하세요. 그래야 태어난 달부터 받아요.\n1월 21일부터 태어난 아이는 신청서 없이 계좌 확인 동의만 하면 태어난 달부터 받을 예정이에요.';
   var CHECKED = [
     {
-      id: 'checked-parent-pay', name: '부모급여', agency: '보건복지부', region: '전국', sigungu: null,
+      id: 'checked-parent-pay', name: '부모급여', agency: '보건복지부', region: '전국', sigungu: null, income: { unlimited: true },
       summary: '만 2세 미만 아이를 키우는 가정에 매달 지급해요.',
       target: '만 2세 미만(0~23개월) 모든 아동. 소득 기준 없음',
-      support: '2026년 기준 0세 월 100만 원, 1세 월 50만 원\n어린이집을 이용하면 보육료를 뺀 차액을 지급',
-      deadline: '출생 후 60일 안에 신청하면 태어난 달부터 받아요. 늦으면 신청한 달부터 받아요.',
-      method: '복지로 온라인신청||주민센터 방문신청', checkedOn: '2026-12-23',
-      officialUrl: 'https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309189_1141.html'
+      support: '0세 월 100만 원, 1세 월 50만 원\n어린이집을 이용하면 보육료를 뺀 차액을 지급\n' + NEW_BABY,
+      deadline: WHEN_APPLY, method: '복지로 온라인신청||주민센터 방문신청', checkedOn: '2027-01-02',
+      officialUrl: 'https://www.bokjiro.go.kr'
     },
     {
-      id: 'checked-child-pay', name: '아동수당', agency: '보건복지부', region: '전국', sigungu: null,
+      id: 'checked-child-pay', name: '아동수당', agency: '보건복지부', region: '전국', sigungu: null, income: { unlimited: true },
       summary: '아이를 키우는 가정에 매달 지급해요.',
-      target: '만 ' + allowanceAge + '세 미만 모든 아동. 소득 기준 없음\n대상 나이가 2026년 9세 미만에서 2030년 13세 미만까지 해마다 한 살씩 늘어나요.',
-      support: '아동 1인당 월 10만 원\n비수도권·인구감소지역은 월 5천 원~2만 원 추가 (2026년 기준)',
-      deadline: '상시신청. 출생 후 60일 안에 신청하면 태어난 달부터 받아요.',
-      method: '복지로 온라인신청||주민센터 방문신청', checkedOn: '2026-12-23',
-      officialUrl: 'https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1309692_1114.html'
+      target: '만 ' + allowanceAge + '세 미만 모든 아동. 소득 기준 없음\n대상 나이가 2027년 10세 미만에서 2030년 13세 미만까지 해마다 한 살씩 늘어나요.',
+      support: '아동 1인당 월 10만 원 (사는 곳에 따라 조금 더 받을 수 있어요)\n' + NEW_BABY,
+      deadline: WHEN_APPLY, method: '복지로 온라인신청||주민센터 방문신청', checkedOn: '2027-01-02',
+      officialUrl: 'https://www.bokjiro.go.kr'
+    },
+    {
+      id: 'checked-welcome', name: '아이맞이지원금 (2027년 7월 시행 예정)', agency: '보건복지부', region: '전국', sigungu: null, income: { unlimited: true }, kidRange: [0, 11], ask: '2027년 1월 1일 이후 태어났는지 확인하세요',
+      summary: '첫만남이용권과 부모급여를 합친 새 지원금이에요. 7월부터 줄 예정이에요.',
+      target: '2027년 1월 1일 이후 태어난 아이. 2026년까지 태어난 아이는 기존 제도를 그대로 받아요.',
+      support: '첫째 1,000만 원, 둘째 1,200만 원, 셋째 이상 1,500만 원 (우대지역은 500만 원 더)\n태어나고 1년 동안 네 번에 나눠 받을 예정\n1~6월에 태어난 아이는 먼저 받은 첫만남이용권·부모급여를 빼고 차액을 받아요.\n아동수당도 7월부터 월 20만~30만 원인 아동기본수당으로 바뀔 예정이에요.',
+      deadline: '예산은 정해졌지만 법 개정과 신청 방법은 아직 발표 전이에요.', method: '아직 신청할 수 없어요||보건복지상담센터(129)에 문의', checkedOn: '2027-01-02',
+      officialUrl: 'https://www.mohw.go.kr'
     }
   ];
   data = CHECKED.concat(data.filter(function (b) {
@@ -62,7 +70,7 @@
     { label: '북한이탈·보훈 가족이에요', name: /북한이탈|북향민|탈북|보훈|유공자|참전/ },
     { label: '학교 밖이거나 도움이 급해요', name: /학교\s*밖|가정\s*밖|위기|피해|학대|고립|은둔|쉼터|두드림|학업중단|양육비 이행|양육비 선지급|실종|보호출산|입양숙려|청소년\s*산모|청소년\s*부모|청소년\s*한부모|회복지원/ }
   ];
-  var MAJOR = ['임신·출산 진료비', '임신출산 진료비', '첫만남이용권', '부모급여', '아동수당', '영유아보육료', '가정양육수당', '시간제보육', '아이돌봄 서비스', '아이돌봄서비스', '산모·신생아 건강관리', '육아휴직', '늘봄', '교육급여', '난임부부 시술비'];
+  var MAJOR = ['임신·출산 진료비', '임신출산 진료비', '첫만남이용권', '부모급여', '아동수당', '아이맞이지원금', '영유아보육료', '가정양육수당', '시간제보육', '아이돌봄 서비스', '아이돌봄서비스', '산모·신생아 건강관리', '육아휴직', '늘봄', '교육급여', '난임부부 시술비'];
   var KINDS = [
     { label: '돌봄', test: /돌봄|돌보미|보육|어린이집|시간제|방과후|늘봄/ },
     { label: '건강', test: /건강|의료|검진|접종|진료|난임|산모|치료|약제비|안경|치과|산후|위생|영양/ },
@@ -71,7 +79,7 @@
   ];
 
   // 임신 준비 중·임신 중이면, 앞으로 받을 수 있는 혜택도 미리 보여 줍니다.
-  var BIRTH = /출산|출생|첫만남|산후|신생아|산모|부모급여|아동수당|영아|아기|탄생|백일|첫돌|육아/;
+  var BIRTH = /아이맞이|출산|출생|첫만남|산후|신생아|산모|부모급여|아동수당|영아|아기|탄생|백일|첫돌|육아/;
   var GROWING = /천사지원금|돌맞이|키움수당|성장지원금|성장양육지원금|통장개설축하금|^양육지원금|행복꾸러미|영유아 양육비/;
   var WHEN = { now: '지금', pregnant: '임신하면', born: '태어나면' };
   function isBirthCash(benefit) {
@@ -124,6 +132,7 @@
     return ranges;
   }
   function childAges(benefit) {
+    if (benefit.kidRange) return { ranges: [benefit.kidRange], sure: true };
     var major = MAJOR.some(function (word) { return benefit.name.indexOf(word) !== -1; });
     var byName = wordsFrom(benefit.name);
     var exact = agesFrom(benefit.name + ' ' + benefit.target);
@@ -201,12 +210,17 @@
     '#child-screen .kid-tag.open{background:#e3f5e9;color:#14532d}' +
     '#child-screen .kid-tag.check{background:#fff4d6;color:#7a4b00}' +
     '#child-screen .kid-body{padding:0 22px 22px;color:#191f28;line-height:1.6}' +
-    '#child-screen .kid-body dt{margin-top:14px;color:#6b7684;font-weight:700}' +
-    '#child-screen .kid-body dd{margin:2px 0 0;white-space:pre-line;overflow-wrap:anywhere}' +
+    '#child-screen .kid-body>dl dt{margin-top:14px;color:#6b7684;font-weight:700}' +
+    '#child-screen .kid-body>dl dd{margin:2px 0 0;white-space:pre-line;overflow-wrap:anywhere}' +
     '#child-screen .kid-body .official{width:100%;min-height:52px;margin-top:18px}' +
     '#child-screen .kid-hidden{margin:14px 0 0;color:#6b7684}' +
     '#child-screen .kid-note{margin:30px 0 0;color:#6b7684;font-size:.92rem;line-height:1.6}' +
     '#child-screen .kid-empty{padding:26px;border:1px dashed #cfd7e2;border-radius:18px;background:#fff;text-align:center}' +
+    '#child-screen .kid-plan{margin:24px 0 0;border-color:#c9dafd}#child-screen .kid-plan h4{margin:22px 0 10px;color:#1f59f0;font-size:1.1rem}#child-screen .kid-plan ol{display:grid;gap:10px;margin:0;padding:0;list-style:none}' +
+    '#child-screen .kid-plan li{padding:16px;border:1px solid #e4e8ed;border-radius:14px;background:#fff;word-break:keep-all}#child-screen .kid-plan li p{margin:6px 0 0;color:#374151}#child-screen .kid-plan li.is-done>b{color:#6b7684;text-decoration:line-through}' +
+    '#child-screen .kid-when span{color:#56616f;font-weight:700}#child-screen .kid-when strong{display:block;color:#1f59f0;font-size:1.08rem}' +
+    '#child-screen .kid-step-foot{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:8px}#child-screen .kid-step-foot label{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:700;cursor:pointer}#child-screen .kid-step-foot input{width:22px;height:22px;min-height:22px;accent-color:#1f59f0}#child-screen .kid-step-foot a{display:inline-flex;align-items:center;min-height:44px;color:#1f59f0;font-weight:700}' +
+    '#child-screen .kid-due{display:block;font-weight:700}#child-screen .kid-due input{display:block;width:100%;max-width:320px;min-height:52px;margin-top:6px;padding:10px 14px;border:1px solid #d7dde6;border-radius:12px;background:#fff;color:#191f28;font:inherit}#child-screen .kid-due-note{margin:6px 0 0;color:#56616f;font-size:.92rem}' +
     '@media(max-width:760px){#child-screen .kid-card{margin-top:16px;padding:20px 18px 24px;border-radius:20px}#child-screen .ask-row .quiz-mascot{width:84px;max-width:84px}#child-screen .ask-bubble h2{font-size:1.25rem}#child-screen .ask-bubble p{font-size:.95rem}#child-screen .kid-options{gap:8px}#child-screen .kid-options label{padding:10px 12px;gap:9px;font-size:.95rem}#child-screen .kid-head h2{font-size:1.45rem}#child-screen .kid-head img{width:78px}#child-screen .kid-result{padding-top:20px}#child-screen summary{padding:18px 44px 18px 16px}#child-screen .kid-tools{padding:18px 16px}}';
   document.head.appendChild(css);
 
@@ -330,18 +344,61 @@
   }
   function deadlineTag(benefit) {
     var text = clean(String(benefit.deadline || '')).replace(/\s+/g, ' ');
+    if (/법 개정|발표 전/.test(text)) return '<span class="kid-tag check">아직 신청 전이에요</span>';
     if (/60일 안에/.test(text)) return '<span class="kid-tag check">출생 후 60일 안에 신청하세요</span>';
     if (/상시/.test(text)) return '<span class="kid-tag open">상시 신청</span>';
     if (!text || text === '확인 필요' || text.length > 26) return '<span class="kid-tag check">신청 기간 확인 필요</span>';
     return '<span class="kid-tag check">' + esc(text) + '</span>';
   }
+  // 대상 글에서 이 말들을 지우고도 글자가 많이 남으면, 우리가 모르는 조건이 더 있다고 봅니다.
+  var KNOWN = /\d+|개월|미만|이하|이상|까지|부터|이후|영유아|유아|영아|신생아|아동|어린이|자녀|아이|학생|초등|중학|고등|청소년|임산부|임신부|임신|산모|출산|출생|부모|보호자|가정|가구|모든|소득|재산|기준|없음|무관|상관|제한|지원|대상|해당|신청|확인된|또는|으로|에게|하는|있는|태어난|키우는|생후|연령|만|세|명|의|은|는|이|가|을|를|및|등|중|인|과|와|도/g;
+  // 카드를 펼쳤을 때 보여 줄 '신청 자격 분석'. 판단은 어른용과 같은 규칙(match.js)을 씁니다.
+  function judge(entry) {
+    var b = entry.item.benefit;
+    var place = answers.sido + (answers.sigungu !== answers.sido ? ' ' + answers.sigungu : '');
+    var stage = answers.stages.join(', ');
+    var age = !entry.item.sure ? ['확인 필요', '자료에 아이 나이가 안 적혀 있어요'] :
+      entry.when === 'pregnant' ? ['확인 필요', '임신을 확인한 뒤 신청할 수 있어요'] :
+        entry.when === 'born' ? ['확인 필요', '아이가 태어난 뒤 신청할 수 있어요'] : ['맞음', '고른 시기(' + stage + ')에 해당하는 혜택이에요'];
+    if (entry.when === 'born' && answers.stages.indexOf('임신 중') !== -1 && /산모.{0,4}신생아\s*건강관리/.test(b.name)) age[1] = '출산 예정일 40일 전부터 신청할 수 있어요';
+    var income = window.ModuMatch.judgeIncome(b, '');
+    var parts = window.ModuMatch.splitTarget(b.target);
+    var need = parts.need.join(' ');
+    var asks = [];
+    var oks = [];
+    SITUATIONS.forEach(function (s) {
+      if (!s.name) return;
+      var picked = (answers.situations || []).indexOf(s.label) !== -1;
+      if (picked && s.name.test(b.name + ' ' + need)) oks.push(s.label);
+      else if (!picked && s.name.test(need)) asks.push("원문에 '" + need.match(s.name)[0] + "' 이야기가 있어요. 꼭 맞아야 하는 조건인지 확인하세요");
+    });
+    var stay = need.match(/\d+\s*(?:개월|년|일)\s*(?:이상|전부터)[^\n.]{0,14}(?:거주|주민등록|주소)|(?:거주|주민등록|주소)[^\n.]{0,22}\d+\s*(?:개월|년|일)\s*(?:이상|전부터)/);
+    if (stay) asks.push('얼마나 살았는지 확인하세요: ' + stay[0].replace(/\s+/g, ' '));
+    if (/(?:어린이집|유치원)[^\n]{0,12}(?:이용|재원|다니는)/.test(need)) asks.push('어린이집이나 유치원을 다니는지 확인하세요');
+    if (/고용보험|피보험|육아휴직|근로자/.test(b.name + need)) asks.push('고용보험에 들어 있는 직장인인지 확인하세요');
+    if (window.ModuMatch.isBlank(need)) asks.push('원문에 대상이 자세히 안 적혀 있어요');
+    else if (b.ask) asks.push(b.ask);
+    else if (!asks.length && need.replace(KNOWN, '').replace(/[^가-힣A-Za-z]/g, '').length > 6) asks.push('원문에 적힌 다른 대상 조건을 읽어 보세요');
+    var checks = [
+      { label: '시기·나이', result: age[0], why: age[1] },
+      { label: '사는 곳', result: '맞음', why: entry.where === 'national' ? '전국 어디서나 신청할 수 있어요' : (entry.where === 'sido' ? answers.sido : place) + ' 혜택이에요' },
+      { label: '소득', result: income.result, why: income.why }
+    ];
+    if (asks.length || !oks.length) checks.push({ label: '대상', result: asks.length ? '확인 필요' : '맞음', why: asks.length ? '' : '따로 적힌 조건을 찾지 못했어요' });
+    return { benefit: b, checks: checks, target: { asks: asks, oks: oks, except: parts.except }, allMatch: checks.every(function (c) { return c.result === '맞음'; }), collectedOn: window.CHILD_COLLECTED_ON, hideRaw: true };
+  }
+  function whyText(entry) {
+    var where = entry.where === 'national' ? '전국 어디서나 받을 수 있는' : (entry.where === 'sido' ? answers.sido : answers.sigungu) + '에서 주는';
+    return where + ' 혜택이고, ' + (entry.when === 'pregnant' ? '임신하면 바로 챙길 수 있어요.' : entry.when === 'born' ? '아이가 태어나면 챙길 수 있어요.' : entry.item.sure ? '고른 아이 나이에 해당해요.' : '아이 나이는 확인이 필요해요.');
+  }
   function cardHtml(entry) {
     var b = entry.item.benefit;
+    var result = judge(entry);
     return '<details><summary><span class="kid-name">' + esc(b.name) + '</span><span class="kid-sum">' + esc(shortSupport(b)) + '</span>' +
       '<span class="kid-foot">' + (entry.when === 'now' ? '' : '<span class="kid-tag when">' + (entry.when === 'born' && entry.item.sure && entry.item.ranges.every(function (r) { return r[0] >= 12; }) ? '돌 지나면' : WHEN[entry.when]) + '</span>') + deadlineTag(b) + (b.checkedOn === '확인 필요' || !b.checkedOn ? '' : '<span class="kid-tag open">금액·나이 확인함</span>') + (entry.item.sure ? '' : '<span class="kid-tag check">아이 나이 확인 필요</span>') +
       '<span class="kid-tag">' + entry.item.kind + '</span>' + window.ModuPrepare.chipHtml(String(b.id || b.name)) + '<span>' + esc(b.agency) + '</span></span></summary>' +
       '<div class="kid-body"><dl><dt>누가 받나요</dt><dd>' + esc(b.target) + '</dd><dt>무엇을 받나요</dt><dd>' + esc(b.support) + '</dd><dt>언제 신청하나요</dt><dd>' + esc(b.deadline) + '</dd><dt>어떻게 신청하나요</dt><dd>' + esc(String(b.method || '').split('||').join(', ')) + '</dd></dl>' +
-      (/^https?:\/\//.test(b.officialUrl || '') ? '<a class="official" href="' + esc(b.officialUrl) + '" target="_blank" rel="noopener">공식 사이트에서 확인하기</a>' : '') + window.ModuPrepare.checklistHtml(b, String(b.id || b.name)) + '</div></details>';
+      (/^https?:\/\//.test(b.officialUrl || '') ? '<a class="official" href="' + esc(b.officialUrl) + '" target="_blank" rel="noopener">공식 사이트에서 확인하기</a>' : '') + window.ModuPrepare.analysisHtml(result, whyText(entry)) + window.ModuPrepare.checklistHtml(b, String(b.id || b.name), result) + '</div></details>';
   }
   function filterButtons(name, list, current) {
     return '<div class="kid-filter" data-filter="' + name + '">' + list.map(function (o) {
@@ -358,11 +415,57 @@
     var born = pick('born');
     if (!pregnant.length && !born.length) return '';
     var cash = born.filter(function (e) { return e.cash; }).sort(function (a, b) { return b.score - a.score; }).slice(0, 3);
-    var basic = born.filter(function (e) { return e.where === 'national' && /^(첫만남이용권|부모급여|아동수당)/.test(e.item.benefit.name); });
+    var basic = born.filter(function (e) { return e.where === 'national' && /^(첫만남이용권|부모급여|아동수당|아이맞이지원금)/.test(e.item.benefit.name); });
     var place = answers.sido + (answers.sigungu !== answers.sido ? ' ' + answers.sigungu : '');
     return section('임신하면 받을 수 있어요', '임신을 확인한 뒤 신청하는 혜택이에요.', pregnant.slice(0, 4)) +
       section('아이가 태어나면 받을 수 있어요', cash.length ? esc(place) + '에서 주는 돈과 전국 공통 혜택이에요. 몇째 아이인지, 얼마나 살았는지에 따라 금액이 달라질 수 있어요.'
         : '전국 공통 혜택이에요. ' + esc(place) + '에서 따로 주는 출산지원금은 우리 자료에서 못 찾았어요. 빠졌을 수도 있으니 주민센터에 꼭 물어보세요.', cash.concat(basic));
+  }
+  // ---------- 임신·출산 순서표 ----------
+  var BIRTH_KEY = 'modu-birth-done';
+  var dueDate = '';
+  var BIRTH_STEPS = [
+    { title: '임신을 확인하면', items: [
+      { id: 'voucher', name: '임신·출산 진료비 신청하기', text: '임신 1회에 100만 원, 쌍둥이 이상은 태아 한 명당 100만 원이에요. 국민행복카드로 받아요.', when: '확인하면 바로', url: 'https://www.gov.kr', site: '정부24' },
+      { id: 'onestop', name: '맘편한임신으로 한 번에 신청하기', text: '엽산·철분제, 산모 건강관리 같은 지원을 한 번에 신청해요. 보건소나 주민센터에서도 돼요.', when: '확인하면 바로', url: 'https://www.gov.kr', site: '정부24' }
+    ] },
+    { title: '임신 중에', items: [
+      { id: 'leave', name: '회사와 휴가 일정 정하기', text: '출산전후휴가는 90일(쌍둥이 이상 120일)이고, 출산 뒤에 45일(쌍둥이 이상 60일)은 남겨야 해요.', when: '출산 전', url: 'https://www.work24.go.kr', site: '고용24' },
+      { id: 'partner', name: '배우자 출산전후휴가 20일 정하기', text: '직장에 다니는 배우자가 쓸 수 있어요. 유급이고 나눠 쓸 수 있어요.', when: '예정일 50일 전부터 출산 후 120일까지', from: -50, to: 120, url: 'https://www.work24.go.kr', site: '고용24' },
+      { id: 'helper', name: '산모·신생아 건강관리 신청하기', text: '건강관리사가 집으로 와서 산모와 아기를 돌봐 줘요. 소득 기준이 있지만 지역마다 더 넓게 지원하기도 해요.', when: '예정일 40일 전부터 출산 후 60일까지', from: -40, to: 60, url: 'https://www.bokjiro.go.kr', site: '복지로' }
+    ] },
+    { title: '아이가 태어나면', items: [
+      { id: 'register', name: '출생신고 하기', text: '주민센터에 가거나 온라인으로 신고해요.', when: '태어나고 1개월 안에', month: 1, url: 'https://www.gov.kr', site: '정부24' },
+      { id: 'birth-onestop', name: '행복출산으로 한 번에 신청하기', text: '첫만남이용권, 부모급여, 아동수당, 지역 출산지원금을 출생신고할 때 같이 신청해요. 2027년 1월 21일부터 태어난 아이는 아동수당·부모급여·첫만남이용권 신청이 간단해질 예정이에요.', when: '태어난 날을 포함해 60일 안에', to: 59, url: 'https://www.gov.kr', site: '정부24' },
+      { id: 'leave-pay', name: '출산전후휴가·육아휴직 급여 신청하기', text: '고용보험에 들어 있는 직장인이 받아요. 회사가 확인서를 먼저 내야 해요.', when: '휴가를 시작하고 1개월 뒤부터, 끝난 뒤 12개월 안에', url: 'https://www.work24.go.kr', site: '고용24' }
+    ] }
+  ];
+  function loadBirth() { try { return JSON.parse(localStorage.getItem(BIRTH_KEY)) || {}; } catch (e) { return {}; } }
+  function dayText(base, add, month) {
+    var d = month ? new Date(base.getFullYear(), base.getMonth() + month, base.getDate()) : new Date(base.getFullYear(), base.getMonth(), base.getDate() + add);
+    if (month && d.getDate() !== base.getDate()) d = new Date(base.getFullYear(), base.getMonth() + month + 1, 0);
+    return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일';
+  }
+  function birthListHtml() {
+    var done = loadBirth();
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dueDate);
+    var base = m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
+    var number = 0;
+    return BIRTH_STEPS.map(function (group) {
+      return '<h4>' + group.title + '</h4><ol>' + group.items.map(function (i) {
+        number += 1;
+        var date = !base ? '' : i.month ? dayText(base, 0, i.month) + '까지' : i.from !== undefined ? dayText(base, i.from) + ' ~ ' + dayText(base, i.to) : i.to !== undefined ? dayText(base, i.to) + '까지' : '';
+        return '<li class="' + (done[i.id] ? 'is-done' : '') + '"><b>' + number + '. ' + i.name + '</b><p>' + i.text + '</p><p class="kid-when"><span>기한</span> ' + i.when + (date ? '<strong>' + date + '</strong>' : '') + '</p>' +
+          '<div class="kid-step-foot"><label><input type="checkbox" data-birth="' + i.id + '"' + (done[i.id] ? ' checked' : '') + '>했어요</label><a href="' + i.url + '" target="_blank" rel="noopener">' + i.site + ' 열기<span class="sr-only"> (새 창)</span></a></div></li>';
+      }).join('') + '</ol>';
+    }).join('');
+  }
+  function birthHtml() {
+    var picked = ['임신 준비 중', '임신 중', '돌 전 (0세)'].filter(function (s) { return answers.stages.indexOf(s) !== -1; });
+    if (!picked.length) return '';
+    return '<details class="kid-plan"' + (picked.indexOf('임신 중') !== -1 ? ' open' : '') + '><summary><span class="kid-name">임신부터 출산까지 할 일 순서표</span><span class="kid-sum">놓치기 쉬운 기한을 순서대로 모았어요</span></summary><div class="kid-body">' +
+      '<label class="kid-due">출산 예정일이나 태어난 날 (선택)<input type="date" id="kid-due" value="' + esc(dueDate) + '"></label><p class="kid-due-note">넣으면 날짜를 계산해 드려요. 이 날짜는 저장하지 않아요.</p>' +
+      '<div id="kid-plan-list">' + birthListHtml() + '</div><p class="kid-due-note">기한은 2027년 1월 2일에 공식 안내로 확인했어요. 신청 전에 한 번 더 확인하세요.</p></div></details>';
   }
   function showResult() {
     var result = matchAll();
@@ -374,6 +477,7 @@
       (result.list.length ? (later ? '지금부터 출산 후까지, ' : '우리 아이 ') + '혜택 ' + result.list.length + '개를 찾았어요' : '조건에 맞는 혜택을 못 찾았어요') + '</h2></div><img src="images/mascot.webp" alt=""></div>' +
       '<div class="kid-chips">' + answers.stages.concat([answers.sido + (answers.sigungu !== answers.sido ? ' ' + answers.sigungu : '')], answers.situations || []).map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('') + '</div>' +
       (result.hidden ? '<p class="kid-hidden">한부모·장애·저소득처럼 조건이 있는 혜택 ' + result.hidden + '개는 뺐어요. 해당하면 이전 질문에서 골라 주세요.</p>' : '') +
+      birthHtml() +
       (top.length ? '<h3 class="kid-title">먼저 확인할 혜택 ' + top.length + '개</h3><div class="kid-list kid-top-list">' + top.map(cardHtml).join('') + '</div>' : '') +
       laterHtml(result.list) +
       '<h3 class="kid-title line">전체 혜택 둘러보기</h3><div class="kid-tools"><label><b>혜택 검색</b><input type="search" id="kid-search" placeholder="예: 출산, 돌봄, 교복"></label>' + (later ? '<div><b>시기</b><div id="kid-when"></div></div>' : '') + '<div><b>지역</b><div id="kid-where"></div></div><div><b>종류</b><div id="kid-kind"></div></div></div>' +
@@ -428,6 +532,19 @@
     if (again) again.focus({ preventScroll: true });
   });
   screen.addEventListener('change', function (event) {
+    var birth = event.target.dataset.birth;
+    if (birth) {
+      var done = loadBirth();
+      if (event.target.checked) done[birth] = 1; else delete done[birth];
+      try { localStorage.setItem(BIRTH_KEY, JSON.stringify(done)); } catch (e) { /* 저장이 막힌 브라우저 */ }
+      event.target.closest('li').classList.toggle('is-done', event.target.checked);
+      return;
+    }
+    if (event.target.id === 'kid-due') {
+      dueDate = event.target.value;
+      $('kid-plan-list').innerHTML = birthListHtml();
+      return;
+    }
     if (event.target.id !== 'kid-sido') return;
     var list = regions.sigungu[event.target.value] || [];
     $('kid-sigungu').innerHTML = '<option value="">선택해 주세요</option>' + list.map(function (n) { return '<option' + (list.length === 1 ? ' selected' : '') + '>' + esc(n) + '</option>'; }).join('');
@@ -444,6 +561,7 @@
     event.preventDefault();
     event.stopPropagation();
     answers = {};
+    dueDate = '';
     step = 0;
     open();
     remember('pushState');

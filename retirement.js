@@ -6,6 +6,7 @@
   var screen = $('retirement-screen');
   var hero = document.querySelector('.hero');
   var plans = window.RETIREMENT_PLANS || [];
+  var groups = window.RETIREMENT_GROUPS || [];
   var notes = window.RETIREMENT_NOTES || [];
   if (!startButton || !screen || !hero || !plans.length) return;
 
@@ -13,27 +14,13 @@
   var FORCED = '정년·계약 만료·권고사직·해고';
   var QUIT = '스스로 그만둠';
   var UNKNOWN = '잘 모름';
-  var SIDO = ['서울', '부산', '대구', '인천', '광주', '대전', '울산', '세종', '경기', '강원', '충북', '충남', '전북', '전남', '경북', '경남', '제주'];
+  var SIDO = (window.ModuRegions && window.ModuRegions.sidos) || ['서울', '부산', '대구', '인천', '전남광주통합특별시', '대전', '울산', '세종', '경기', '강원', '충북', '충남', '전북', '경북', '경남', '제주'];
   var QUESTIONS = [
     { id: 'date', title: '언제 퇴직하셨어요?', desc: '회사를 마지막으로 다닌 날을 골라 주세요.' },
     { id: 'reason', title: '왜 퇴직하셨어요?', desc: '이유에 따라 먼저 확인할 일이 달라져요.', options: [FORCED, QUIT, UNKNOWN] },
     { id: 'age', title: '나이를 알려 주세요', desc: '만 나이를 숫자로 입력해 주세요.' },
     { id: 'sido', title: '어디에 사세요?', desc: '사는 지역의 고용센터를 이용하게 돼요.', options: SIDO }
   ];
-  var WHY = {
-    'retirement-pension': '퇴직금은 퇴직 후 14일 안에 받는 게 원칙이에요. 회사에 이직확인서도 처리해 달라고 같이 말하세요. 실업급여 신청에 필요해요.',
-    'unemployment-benefit': '늦게 신청하면 받을 수 있는 날이 남아 있어도 못 받을 수 있어요. 가장 먼저 신청하세요.',
-    'unemployment-credit': '실업급여를 받는 동안 국민연금 보험료 일부를 지원받아 가입 기간을 이어갈 수 있어요.',
-    'health-insurance': '퇴직하면 건강보험료가 달라져요. 지역보험료와 회사 다닐 때 내던 보험료(임의계속가입)를 비교해 보세요.',
-    'middle-age-center': '40세 이상이면 재취업과 경력 설계 상담을 받을 수 있어요.',
-    'training-card': '교육비를 지원받을 수 있어요. 실업급여를 받는 동안에는 훈련장려금을 함께 받지 못하는 것이 원칙이에요.'
-  };
-  var DEADLINE = {
-    'unemployment-credit': '실업급여가 끝난 달의 다음 달 15일까지',
-    'health-insurance': '첫 지역보험료 고지서를 받으면 납부기한을 확인하세요. 그날부터 2개월 안에 신청해야 해요.',
-    'middle-age-center': '정해진 기한 없음',
-    'training-card': '교육 과정마다 달라요'
-  };
   var answers = {};
   var step = 0;
 
@@ -55,11 +42,14 @@
     '#retirement-screen .retirement-result-head{flex-wrap:wrap}' +
     'body #retirement-screen .retirement-actions{flex-wrap:wrap;justify-content:flex-start}' +
     '#retirement-screen .retirement-actions button{min-height:48px;padding:0 16px;font-size:1rem}' +
-    '#retirement-screen .retirement-review{flex:0 0 auto}' +
-    '#retirement-screen .retirement-step h3,#retirement-screen h2{word-break:keep-all}' +
+    '#retirement-screen .retirement-step,#retirement-screen h2{word-break:keep-all}' +
+    '#retirement-screen .retirement-step-head h4{margin:0;color:#191f28;font-size:1.2rem;line-height:1.4}' +
+    '#retirement-screen .retirement-group{display:grid;gap:12px;margin-top:20px}#retirement-screen .retirement-group>h3{margin:0;color:#1f59f0;font-size:1.35rem}#retirement-screen .retirement-group>p{margin:-8px 0 0;color:#56616f}' +
+    '#retirement-screen .retirement-progress-line{margin:0;padding:12px 16px;border-radius:12px;background:#eef2ff;color:#1746b8;font-weight:700}' +
+    '#retirement-screen .retirement-step-foot{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:12px}#retirement-screen .retirement-step-foot>*{margin:0;min-height:44px}' +
     '#retirement-screen .retirement-date{color:#1f59f0;font-size:1.15rem;font-weight:800}' +
     '#retirement-screen .retirement-caution{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#fff4d6;color:#7a4b00;font-weight:700}' +
-    '#retirement-screen .retirement-step.is-done h3{color:#6b7684;text-decoration:line-through}' +
+    '#retirement-screen .retirement-step.is-done h4{color:#6b7684;text-decoration:line-through}' +
     '@media print{.topbar,footer,.retirement-save-note{display:none!important}body{background:#fff!important}#retirement-screen .retirement-step{break-inside:avoid}}';
   document.head.appendChild(css);
 
@@ -181,45 +171,62 @@
     history.back();
   }
 
+  // 답에 맞게 고르고, 스스로 그만둔 분에게는 국민취업지원제도를 위로 올립니다.
   function visiblePlans() {
     var age = +answers.age;
-    return plans.filter(function (p) {
-      if (p.id === 'unemployment-credit') return age < 60;
+    var list = plans.filter(function (p) {
+      if (p.id === 'unemployment-credit' || p.id === 'pension-pause') return age < 60;
       if (p.id === 'middle-age-center') return age >= 40;
+      if (p.id === 'job-support') return age <= 69;
       return true;
+    }).map(function (p) {
+      return p.id === 'job-support' && answers.reason === QUIT ? Object.assign({}, p, { group: 'now' }) : p;
     });
+    return groups.reduce(function (all, g) { return all.concat(list.filter(function (p) { return p.group === g.id; })); }, []);
   }
   function deadlineHtml(p) {
     var from = parseDate(answers.date);
-    var end = null;
-    if (p.deadlineType === 'retirementPlusDays') end = addDays(from, p.days);
-    if (p.deadlineType === 'retirementPlusMonths') end = addMonths(from, p.months);
-    if (!end) return esc(DEADLINE[p.id] || '공식 안내에서 확인하세요');
+    var d = p.deadline;
+    if (typeof d === 'string') return esc(d);
+    var end = d.days ? addDays(from, d.days) : d.months ? addMonths(from, d.months) :
+      d.nextMonthDay ? new Date(from.getFullYear(), from.getMonth() + 1, d.nextMonthDay) : new Date(from.getFullYear() + 1, 4, 31);
     var gap = dayGap(end);
-    var left = gap > 0 ? gap + '일 남았어요' : gap === 0 ? '오늘까지예요' : '기한이 지났어요. 고용노동부(1350)에 문의하세요';
-    return '<span class="retirement-date">' + dateText(end) + '</span> · ' + left;
+    var left = gap > 0 ? gap + '일 남았어요' : gap === 0 ? '오늘까지예요' : p.overdue;
+    return '<span class="retirement-date">' + (d.nextYearMay ? (from.getFullYear() + 1) + '년 5월 1일 ~ 31일' : dateText(end) + '까지') + '</span> · ' + esc(left) + (p.note ? '<br>' + esc(p.note) : '');
+  }
+  function stepHtml(p, number, done) {
+    var checked = done[p.id] === true;
+    var benefit = p.id === 'unemployment-benefit';
+    return '<article class="retirement-step' + (checked ? ' is-done' : '') + '">' +
+      '<div class="retirement-step-head"><h4>' + number + '. ' + esc(p.title) + '</h4></div>' +
+      '<p class="retirement-why">' + esc(p.why) + '</p>' +
+      '<p class="retirement-deadline"><strong>기한</strong> ' + deadlineHtml(p) + '</p>' +
+      (benefit && answers.reason !== FORCED ? '<p class="retirement-caution">' + (answers.reason === QUIT ? '스스로 그만두면 못 받는 경우가 많아요. 예외도 있으니 고용센터(1350)에 먼저 확인하세요.' : '받을 수 있는지 고용센터(1350)에서 먼저 확인하세요.') + '</p>' : '') +
+      (benefit ? '<p class="retirement-meta"><strong>어디서</strong> ' + esc(answers.sido) + ' 지역 고용센터</p>' : '') +
+      '<p class="retirement-meta"><strong>문의</strong> ' + esc(p.tel) + '</p>' +
+      '<div class="retirement-step-foot"><label class="retirement-done"><input type="checkbox" data-plan="' + esc(p.id) + '"' + (checked ? ' checked' : '') + '>했어요</label>' +
+      '<a class="retirement-official" href="' + esc(p.url) + '" target="_blank" rel="noopener">공식 사이트 열기<span class="sr-only"> (새 창)</span></a></div>' +
+      '</article>';
+  }
+  function progressText() {
+    var done = loadDone();
+    var list = visiblePlans();
+    return list.filter(function (p) { return done[p.id] === true; }).length + ' / ' + list.length + '개 했어요';
   }
   function renderResult() {
     var done = loadDone();
-    var needCheck = answers.reason !== FORCED;
+    var list = visiblePlans();
+    var number = 0;
     $('retirement-quiz').hidden = true;
     $('retirement-result').hidden = false;
-    $('retirement-summary').textContent = '위에서부터 하나씩 하면 돼요. 최종 자격과 기한은 공식 기관에서 확인하세요.';
-    $('retirement-steps').innerHTML = visiblePlans().map(function (p, i) {
-      var checked = done[p.id] === true;
-      return '<article class="retirement-step' + (checked ? ' is-done' : '') + '">' +
-        '<div class="retirement-step-head"><h3>' + (i + 1) + '. ' + esc(p.title) + '</h3><span class="retirement-review">' + esc(p.review === '검수 필요' ? '공식 안내 확인' : p.review) + '</span></div>' +
-        '<p class="retirement-why">' + esc(WHY[p.id] || p.why) + '</p>' +
-        '<p class="retirement-deadline"><strong>기한</strong> ' + deadlineHtml(p) + '</p>' +
-        (p.id === 'unemployment-benefit' && needCheck ? '<p class="retirement-caution">받을 수 있는지 고용센터(1350)에서 먼저 확인하세요.</p>' : '') +
-        (p.id === 'unemployment-benefit' ? '<p class="retirement-meta"><strong>어디서</strong> ' + esc(answers.sido) + ' 지역 고용센터</p>' : '') +
-        '<p class="retirement-meta"><strong>확인일</strong> ' + esc(p.checkedOn) + '</p>' +
-        (p.url ? '<a class="retirement-official" href="' + esc(p.url) + '" target="_blank" rel="noopener">공식 사이트 열기</a><br>' : '') +
-        '<label class="retirement-done"><input type="checkbox" data-plan="' + esc(p.id) + '"' + (checked ? ' checked' : '') + '>했어요</label>' +
-        '</article>';
+    $('retirement-summary').textContent = '위에서부터 하나씩 하면 돼요. 최종 자격과 기한은 공식 기관에서 확인하세요. (내용 확인일 ' + String(window.RETIREMENT_CHECKED_ON || '').replace(/-/g, '.') + ')';
+    $('retirement-steps').innerHTML = '<p class="retirement-progress-line" id="retirement-count" aria-live="polite">' + progressText() + '</p>' + groups.map(function (g) {
+      var items = list.filter(function (p) { return p.group === g.id; });
+      if (!items.length) return '';
+      return '<section class="retirement-group"><h3>' + esc(g.title) + '</h3><p>' + esc(g.desc) + '</p>' + items.map(function (p) { number += 1; return stepHtml(p, number, done); }).join('') + '</section>';
     }).join('');
     $('retirement-warning').innerHTML = notes.map(function (n) {
-      return '<h3>' + esc(n.title) + '</h3><p>' + esc(n.text) + '</p><span class="review">' + esc(n.review === '검수 필요' ? '공식 안내 확인' : n.review) + '</span>';
+      return '<h3>' + esc(n.title) + '</h3><p>' + esc(n.text) + '</p>';
     }).join('');
     toTop();
   }
@@ -274,6 +281,7 @@
     done[id] = event.target.checked;
     saveDone(done);
     event.target.closest('.retirement-step').classList.toggle('is-done', event.target.checked);
+    $('retirement-count').textContent = progressText();
   });
   $('retirement-share').addEventListener('click', share);
   $('retirement-print').addEventListener('click', function () { window.print(); });
