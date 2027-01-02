@@ -49,7 +49,7 @@
   // 온통청년은 해가 바뀌면 지난해 정책을 마감합니다. 지난해에 모은 자료의 '상시'는 지금도 열려 있다고 보지 않습니다.
   var stale = String(window.YOUTH_COLLECTED_ON || '').slice(0, 4) < today.slice(0, 4);
 
-  function dayText(iso) { var p = iso.split('-'); return Number(p[1]) + '월 ' + Number(p[2]) + '일'; }
+  function dayText(iso) { var p = iso.split('-'); return (p[0] === today.slice(0, 4) ? '' : p[0] + '년 ') + Number(p[1]) + '월 ' + Number(p[2]) + '일'; }
   function keyOf(benefit) {
     return String(benefit.name || '').replace(/\(.*?\)|\[.*?\]/g, '').replace(/20\d\d\s*년?(도)?/g, '').replace(/(지원사업|지원|사업|안내|모집|공고|신청)/g, '').replace(/[^가-힣a-z0-9]/gi, '').toLowerCase() +
       '|' + (benefit.region || '') + '|' + (benefit.sigungu || '');
