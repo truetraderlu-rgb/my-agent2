@@ -4498,6 +4498,33 @@ window.CHILD_BENEFITS = [
   "field": "보육·교육"
  },
  {
+  "id": "312000000315",
+  "name": "서대문구 아빠 육아휴직장려금",
+  "summary": "서대문구 1년 이상 거주 고용노동부 육아휴직급여 수급 아빠께 장려금 30만원 지원합니다",
+  "support": "○ 지원내용 : 육아휴직기간 1개월당 30만원 지급 \n  ※가구당 최대 150만원\n  (서대문구 아빠육아휴직장려금 지원 이력이 있는 육아휴직급여 대상 가정의 경우 이전에 지원된 급여분 합쳐서 최대 150만원까지 지원)\n\n  ※ 6+6 특례급여 관련 꼭 확인해주세요\n  - 현재는 6+6제도를 받고 있지 않지만 아기 18개월 내에 혹시라도 계획이 있으십니까?\n  -  아기 출생후 18개월 내에 부가 먼저 육아휴직을 시작하여 일반육아휴직급여를 수령 중 또는 후 이어서 모가 육아휴직을 사용할 경우 첫번째 육아휴직자인 부가 받은 일반급여는 특례급여로 전환됩니다. - 사후관리를 통하여 서대문구 아빠육아휴직장려금 환수 예정\n\n○ 신청기간 : 육아휴직 시작일 이후 1개월부터 종료일 이후 12개월 이내 \n\n○ 지급일자 : 매월 15일까지 신청 시 당월 말일 지급 / 15일이후 신청 시 익월 말일 지급 \n                       \n○  문        의 : 서대문구 가족정책과(☎02-330-1834)",
+  "target": "연속해서 현재까지 1년 이상 서대문구에 거주한 고용보험 육아휴직급여 남성수급자\n -  육아휴직 대상 자녀도 서대문구에 동시에 주민등록이 되어있어야 함\n\n※ 고용보험 미가입자(프리랜서, 자영업자, 공무원 등)은 지원제외\n  -  6+6부모육아휴직급여 특례 지원(고용보험법 시행령 제95조3 특례적용자)의 경우 특례 종료 후 지원 가능",
+  "deadline": "2026.1.2. ~ 예산 소진시까지",
+  "method": "직접입력",
+  "agency": "서울특별시 서대문구",
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116102&bnefType=all&svcId=312000000315",
+  "checkedOn": "확인 필요",
+  "age": {
+   "min": 19,
+   "max": 64
+  },
+  "region": "서울",
+  "sigungu": "서대문구",
+  "regionCheck": false,
+  "income": {
+   "unlimited": true
+  },
+  "categories": [
+   "교육"
+  ],
+  "specialTarget": [],
+  "field": "보육·교육"
+ },
+ {
   "id": "312000000318",
   "name": "(서대문구)난임부부 지원(시술 후 원외약제비 청구)",
   "summary": "난임시술관련 약제비 지원",
@@ -13197,33 +13224,6 @@ window.CHILD_BENEFITS = [
   "field": "보육·교육"
  },
  {
-  "id": "373000000113",
-  "name": "울주 청소년 성장지원금 지원",
-  "summary": "청소년에게 도서구입비, 악기, 운동기구 구입비, 전자기기, 문화활동비 등 지원",
-  "support": "○ 지원항목 : 도서구입비, 전자기기, 악기·화구·운동기구 구입, 문화활동비 등\n\n○ 지원방법 : 1인당 최대 1,000천원 바우처 지급\n- 교통비 20만원(1회,선불교통카드)\n- 바우처포인트 분기별 200천원씩 지급(신청한 날이 속하는 분기부터 지급.소급불가)\n\n○ 전출 또는 타 사업 중복, 자격이행 추가서류 미제출 시 지원중지",
-  "target": "○ 신청일 기준, 1년 이상 연속하여 군에 주민등록을 두고 있는 19세이면서, 대학입학 또는 입학예정, 대학진학을 목표로 하는 청소년\n\n ※ 2026년 시행기준 지원대상자 : 2007. 1. 1. ~ 12. 31. 출생자\n(단, 2007년 출생자가 아니라도 학업유예 및 조기입학 등의 사유로 2007년 출생자와 같은 시기에 졸업하는 자 포함)",
-  "deadline": "2026.2.9.~11.30.까지(집중신청기간 : 2.9.~3.31.)",
-  "method": "기타 온라인신청||방문신청",
-  "agency": "울산광역시 울주군",
-  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002751&bnefType=all&svcId=373000000113",
-  "checkedOn": "확인 필요",
-  "age": {
-   "min": 19,
-   "max": 19
-  },
-  "region": "울산",
-  "sigungu": "울주군",
-  "regionCheck": false,
-  "income": {
-   "unlimited": true
-  },
-  "categories": [
-   "교육"
-  ],
-  "specialTarget": [],
-  "field": "보육·교육"
- },
- {
   "id": "373000000119",
   "name": "울주군 출산장려금 지원",
   "summary": "출산가정에 출산장려금 지원",
@@ -16792,6 +16792,35 @@ window.CHILD_BENEFITS = [
   ],
   "specialTarget": [],
   "field": "보건·의료"
+ },
+ {
+  "id": "400000000128",
+  "name": "35세 이상 고위험 임산부 기형아 검사비 지원",
+  "summary": "오산시 거주35세 이상 고위험임산부에게 기형아 검사비 본인 부담금 1인 최대 30만원 지원",
+  "support": "○ 지원금액: 기형아 검사비 및 기형아 검사 관련 진료비(진찰료) 본인 부담금 1인 최대 30만원 지원\n○ 신청횟수: 임신당 1회 신청 가능(다태아더라도 임신당 최대 30만원 한도 내 1회 지원, 검사 횟수가 여러 번인 경우에도 영수증을 합산하여 1회에 한하여 신청 가능)\n○ 신청자격: 임산부 본인 또는 배우자에 한해 대리 신청 가능\n○ 세부사항: 진료 및 검사일이 2026년 1월 1일 이후 건에 대해 지원\n○ 지원가능 항목:지원가능 검사항목: 태반 호르몬검사(PAPP-A), 목둘레투명대 검사, 알파피토프로테인(AFP), 에스트리올(uE3), 베타에이치씨지(hCG), 인히비에이검사(inhibin A),   니프티(NIPT), 양수천자검사, 융모막검사 등\n○ 지원제외항목\n    · 기형아 검사와 관련없는 일반 진료비 및 약제비\n    · 간이영수증(수기용)으로 발급받은 진료비\n    · 외국의료기관에서 발생한 진료비 \n    · 후원단체에서 대납한 진료비\n    · 입원료, 식대, 제증명료 등 기형아검사와 관련없는 진료 수술비 등\n○ 중복불가서비스: 국민행복카드(임신출산 진료비 바우처)와 중복 불가",
+  "target": "검사일 기준 6개월 이전부터 청구일까지 지속적으로 오산시에 주민등록주소를 두고 거주한 35세 이상 임산부*\n* 검사일 기준 연 나이 35세 이상으로 1991년생 이상\n※ 외국인 임산부의 경우, 배우자가 주민등록상 대한민국 국적자여야 하며, 이 경우에도 임산부 본인은 오산시에 6개월 이상 거주하며 외국인등록사실증명을 보유해야 함",
+  "deadline": "태아 기형아 검사일로부터 6개월 이내(2026. 1. 1. 이후인 건에 한하여 지원)",
+  "method": "정부24온라인신청||방문신청",
+  "agency": "경기도 오산시",
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2171919&bnefType=all&svcId=400000000128",
+  "checkedOn": "확인 필요",
+  "age": {
+   "min": 35,
+   "max": 48
+  },
+  "region": "경기",
+  "sigungu": null,
+  "regionCheck": false,
+  "income": {
+   "unlimited": true
+  },
+  "categories": [
+   "혜택"
+  ],
+  "specialTarget": [
+   "임산부"
+  ],
+  "field": "임신·출산"
  },
  {
   "id": "401000000104",
@@ -37624,6 +37653,33 @@ window.CHILD_BENEFITS = [
   "field": "보육·교육"
  },
  {
+  "id": "522000000295",
+  "name": "칠곡군 다자녀 가구 인플루엔자 예방접종 지원",
+  "summary": "칠곡군 다자녀 가구 인플루엔자 예방접종비 지원",
+  "support": "서비스 개요\n\n○ 서비스대상\n  - 접종일 현재 칠곡군에 주민등록을 둔 2자녀 이상 가구 중 아래 대상자\n    가. 부모(단, 막내 자녀가 18세 이하인 경우로 한정한다)\n    나. 18세 이하의 자녀(2008년 1월 1일생 ~ 2011. 12월 31일생)\n    *주소지가 칠곡군이 아니면 접종 대상에서 제외됩니다.\n\n○ 신청기간\n  - 매년 10. 1.부터 예산 소진 시까지\n    ※ 세부 일정은 예방접종 계획 및 예산 집행 상황에 따라 변동될 수 있음\n\n○ 신청방법\n  - 정부24 온라인 신청\n  - 방문 신청: 구비서류를 지참하여 보건소\n\n○ 구비서류\n  - 인플루엔자 예방접종 지원 신청서(개인정보 처리내용 확인 포함)\n  - 주민등록등본(최근 1개월 이내 발급 분)\n  - 가족관계증명서(주민등록등본으로 다자녀 여부 또는 가족관계 확인이 어려운 경우 지참,  최근 1개월 이내 발급 분)\n\n○ 접수기관: 칠곡군보건소\n\n서비스 상세\n\n서비스 지원대상\n○ 접종일 현재 칠곡군에 주민등록을 둔 2자녀 이상 가구 중 아래 대상자\n  가. 부모(단, 막내 자녀가 18세 이하인 경우로 한정한다)\n  나. 18세 이하의 자녀(2008년 1월 1일생 ~ 2011. 12월 31일생)\n  ※ 주소지, 자녀 수, 막내 자녀 연령 및 가족관계 확인 후 지원됩니다.\n  ※ 국가예방접종 대상자 제외\n\n신청기간\n○ 매년 10. 1.부터 예산 소진 시까지\n  ※ 세부 일정은 예방접종 계획 및 예산 집행 상황에 따라 변동될 수 있음\n\n지원내용\n○ 다자녀 가구 인플루엔자 예방접종비 연 1회 지원\n○ 지원범위: 인플루엔자 예방접종비\n○ 접종기관: 칠곡군 관내 지정 위탁의료기관\n○ 지원방법: 온라인 또는 방문 사전 신청 → 보건소 승인 안내 문자 수신 후 관내 지정 위탁의료기관에서 접종\n  ※ 접종 전 대상자 확인…",
+  "target": "○ 접종일 현재 칠곡군에 주민등록을 둔 2자녀 이상 가구 중 아래 대상자\n    가. 부모(단, 막내 자녀가 18세 이하인 경우로 한정한다)\n    나. 18세 이하의 자녀(2008년 1월 1일생 ~ 2011. 12월 31일생)\n     *주소지가 칠곡군이 아니면 접종 대상에서 제외됩니다.",
+  "deadline": "2026. 10. 1. 부터 예산 소진시까지",
+  "method": "방문신청",
+  "agency": "경상북도 칠곡군",
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2185720&bnefType=all&svcId=522000000295",
+  "checkedOn": "확인 필요",
+  "age": {
+   "min": 0,
+   "max": 120
+  },
+  "region": "경북",
+  "sigungu": "칠곡군",
+  "regionCheck": false,
+  "income": {
+   "unlimited": true
+  },
+  "categories": [
+   "혜택"
+  ],
+  "specialTarget": [],
+  "field": "보건·의료"
+ },
+ {
   "id": "523000000127",
   "name": "임신부 산전검사 지원",
   "summary": "임신부에게 산전검사 지원",
@@ -42356,6 +42412,35 @@ window.CHILD_BENEFITS = [
   "field": "보건·의료"
  },
  {
+  "id": "554000000208",
+  "name": "광주시 임신축하금 지원",
+  "summary": "2027.1.1 이후 임신확인한 관내 임산부에게  임신 1회당 20만원(광주사랑카드) 지원",
+  "support": "○ 광주시 임신축하금 지원\n - 2027. 1. 1. 이후 임신 확인을 받은 광주시 거주 임산부에게 임신 1회당 20만원을 광주사랑카드(지역화폐)로 지급",
+  "target": "○ 지원대상\n  • 2027. 1. 1. 이후 임신 확인을 받은 임산부로서, 신청일 현재 광주시에 주민등록을 두고 실제 거주\n   -「재한외국인 처우 기본법」 제2조제3호에 따른 결혼이민자로서, 신청일 현재 광주시에 외국인등록이 되어 있고 실제 거주하는 임산부\n  ※ 임신 확인일은 최초 발급 임신확인서 기준\n  ※ 유·사산 포함, 소득·재산·거주기간 제한 없음",
+  "deadline": "2027년 1월 1일 ~",
+  "method": "정부24온라인신청||방문신청",
+  "agency": "경기도 광주시",
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191425&bnefType=all&svcId=554000000208",
+  "checkedOn": "확인 필요",
+  "age": {
+   "min": 18,
+   "max": 54
+  },
+  "region": "경기",
+  "sigungu": "광주시",
+  "regionCheck": false,
+  "income": {
+   "unlimited": true
+  },
+  "categories": [
+   "혜택"
+  ],
+  "specialTarget": [
+   "임산부"
+  ],
+  "field": "임신·출산"
+ },
+ {
   "id": "557000000104",
   "name": "가정위탁 양육 지원",
   "summary": "가정위탁 아동을 위해 양육보조금 지원",
@@ -45001,6 +45086,35 @@ window.CHILD_BENEFITS = [
   "field": "임신·출산"
  },
  {
+  "id": "627000000113",
+  "name": "대구광역시 다자녀가정 고등학교 입학축하금 지원",
+  "summary": "고등학교 입학축하금  둘째자녀 30만원,  셋째자녀 이상 50만원 대구로페이 충전 지원",
+  "support": "○   2026년도 대구시 소재의 고등학교 1학년에 입학한 재학생 \n      - 둘째자녀 30만원, 셋째자녀 이상 50만원 지원 \n     \n        * (제외) 1회 지원받은 고등학교 재 입학대상자, 대안교육기관 재학생\n       \n       ** 접수건은 접수 심사과정중에 보완이 필요한 경우엔 개별 문자로 요청함",
+  "target": "<추가 신청 대상> 2026년도 대구시 소재 고등학교 1학년에 입학하여 재학중인 둘째이상 자녀 가정 중 당초 신청기간('26.4.1. ~ 6.2.)내 미신청자로 당초 지원조건을 현재까지 유지한 대상자\n ** 신청자는 학생의 부 또는 모(조부모_신청시 입학생과 동일 주민등록이어야 함)\n *** 첫째자녀가 고등학교 입학한 경우는 지원대상이 아님\n\n<자격요건>\n○ 공고일(2026.4.1.) 기준 이전 1년 이상 연속으로 부 또는 모가 대구시에 주민등록이 된 가정(조손가정 포함)\n   * 조손가정은 대상학생과 조부 또는 조모와  주민등록이 동일하고, 학생의 출생순위를 확인을 위한 증빙서류(학생 부모 기준으로 '가족관계증명서') 필요\n     -> 대상 학생 부모와의 가족관계 등\n   * 거주기간 연속 1년 이상( 2025.4.1.부터 현재까지(신청시점)  대구시 외 지역 간 전입, 전출 없어야 함)\n\n○ 공고일 당해 년도(2026년) 둘째 이상 자녀가 대구시 소재 고등학교 1학년에 입학한 재학생\n     *초등교육법에 의한 국립,공립,사립 고등학교(인가 대안학교 포함)\n     * 제외: 대안교육등록기관(근거_대안교육기관에 관한 법률)\n     * 1회 지원받은 고등학교 재 입학생 등은 지원에서 제외함",
+  "deadline": "2026.8.24.(월)9:00~9.30.(수)18:00(온라인 24:00)",
+  "method": "직접입력",
+  "agency": "대구광역시",
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001543&bnefType=all&svcId=627000000113",
+  "checkedOn": "확인 필요",
+  "age": {
+   "min": 15,
+   "max": 19
+  },
+  "region": "대구",
+  "sigungu": null,
+  "regionCheck": false,
+  "income": {
+   "unlimited": true
+  },
+  "categories": [
+   "혜택"
+  ],
+  "specialTarget": [
+   "임산부"
+  ],
+  "field": "임신·출산"
+ },
+ {
   "id": "627000000120",
   "name": "대구형 산모 건강관리사 지원",
   "summary": "기준중위소득 150% 이하 출산가정에 산모건강관리사 또는 민간산후조리원 이용료 등 지원",
@@ -45354,6 +45468,33 @@ window.CHILD_BENEFITS = [
    "임산부"
   ],
   "field": "임신·출산"
+ },
+ {
+  "id": "627000000759",
+  "name": "대구광역시 다자녀가정 상수도요금 감면",
+  "summary": "부모와 자녀모두 대구시에 주민등록을 둔 3자녀이상(막내19세미만)다자녀가정 상수도요금 감면",
+  "support": "사업기간 : 2026년 9월 1일 ~ 상시\n지원대상 : 부모와 자녀모두 대구광역시에 주민등록을 둔 3자녀이상(막내자녀가 19세 미만)인 다자녀가정\n감면범위 : 가정용 상수도요금 월3천원\n신청방법 : 온라인(대구상수도사업본부 홈페이지 / PC또는 모바일) 또는 상수도사업본부 지역사업소\n신청기간 : 2026년 7월 6일 부터\n     ※ 요금감면은 접수일기준 9월1일 이후 최초로 도래하는 요금고지분부터",
+  "target": "부모와 자녀모두 대구광역시에 주민등록을 둔 3자녀이상(막내자녀 19세미만)인 다자녀가정",
+  "deadline": "2026-07-06 ~",
+  "method": "기타 온라인신청||방문신청",
+  "agency": "대구광역시",
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2182616&bnefType=all&svcId=627000000759",
+  "checkedOn": "확인 필요",
+  "age": {
+   "min": 18,
+   "max": 120
+  },
+  "region": "대구",
+  "sigungu": null,
+  "regionCheck": false,
+  "income": {
+   "unlimited": true
+  },
+  "categories": [
+   "교육"
+  ],
+  "specialTarget": [],
+  "field": "보육·교육"
  },
  {
   "id": "628000000102",
@@ -47295,6 +47436,35 @@ window.CHILD_BENEFITS = [
   "field": "임신·출산"
  },
  {
+  "id": "631000000726",
+  "name": "(울산광역시) 임신부부 백일해 예방접종 지원",
+  "summary": "임신 27~36주, 분만 1개월 이내 임산부 및 배우자에게 백일해 예방접종(Tdap) 지원",
+  "support": "(대 상) 임신 27~36주, 분만 1개월 이내 임산부 및 배우자 \n- 신청일 기준 울산광역시에 주민등록을 둔 거주자\n- 외국인인 경우, 부부 중 1명은 한국 국적을 가진 울산시민\n- 사실혼인 경우, 주민등록상 같은 주소지에 거주하는 경우에 한함\n\n(지 원) 백일해 예방접종(Tdap) 1회\n- 임신부 : 매 임신 시 마다\n- 배우자 : 접종간격 10년 경과한 자",
+  "target": "(임산부) 임신 27~36주 및 분만 1개월 이내 \n(배우자) 임산부의 배우자",
+  "deadline": "2026.02.02 ~  예산 소진시까지",
+  "method": "방문신청",
+  "agency": "울산광역시",
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167621&bnefType=all&svcId=631000000726",
+  "checkedOn": "확인 필요",
+  "age": {
+   "min": 18,
+   "max": 60
+  },
+  "region": "울산",
+  "sigungu": null,
+  "regionCheck": false,
+  "income": {
+   "unlimited": true
+  },
+  "categories": [
+   "혜택"
+  ],
+  "specialTarget": [
+   "임산부"
+  ],
+  "field": "보건·의료"
+ },
+ {
   "id": "631000000728",
   "name": "3(손)자녀 이상 가정 상･하수도요금 감면",
   "summary": "울산광역시에 주민등록을 둔 만 18세 미만 (손)자녀 3명 이상 가정에 상하수도 요금 감면",
@@ -47753,6 +47923,35 @@ window.CHILD_BENEFITS = [
   ],
   "specialTarget": [],
   "field": "보육·교육"
+ },
+ {
+  "id": "641000000693",
+  "name": "임산부 친환경농산물 공급지원",
+  "summary": "임산부(임신부+출산부)에게 친환경농산물 등 공급지원",
+  "support": "○ 지원대상 \n- 2025년 1월 1일 이후 출산한 산모와 신청일 현재 임신부\n\n○ 지원내용 \n- 임산부(임신부+출산부)에게 친환경농산물, 유기가공식품 등을 꾸러미 형태로 거주지까지 공급\n\n○ 신청기간 : 2026.6월 17일~30일\n\n○ 배송기간 : 2026.7월 20일 ~12월 15일",
+  "target": "○ 2025.1.1일 이후 출산한 산모 또는 신청일 현재 임신부\n (임신확인서, 출생증명서, 산모수첩 등을 통해 임신 및 출산 사실이 확인된 임산부)",
+  "deadline": "2026년 6월 17일 ~ 30일",
+  "method": "방문신청||직접입력",
+  "agency": "경기도",
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148316&bnefType=all&svcId=641000000693",
+  "checkedOn": "확인 필요",
+  "age": {
+   "min": 15,
+   "max": 49
+  },
+  "region": "경기",
+  "sigungu": null,
+  "regionCheck": false,
+  "income": {
+   "unlimited": true
+  },
+  "categories": [
+   "혜택"
+  ],
+  "specialTarget": [
+   "임산부"
+  ],
+  "field": "임신·출산"
  },
  {
   "id": "641000000697",
@@ -57904,6 +58103,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -57931,6 +58131,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -57958,6 +58159,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -57985,6 +58187,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "brackets": [
     "0~50%",
@@ -58017,6 +58220,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58044,6 +58248,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58071,6 +58276,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58098,6 +58304,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "brackets": [
     "0~50%",
@@ -58132,6 +58339,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58159,6 +58367,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58186,6 +58395,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58212,9 +58422,10 @@ window.CHILD_BENEFITS = [
    "min": 0,
    "max": 120
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58239,9 +58450,10 @@ window.CHILD_BENEFITS = [
    "min": 0,
    "max": 120
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58325,6 +58537,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58352,6 +58565,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58379,6 +58593,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58405,9 +58620,10 @@ window.CHILD_BENEFITS = [
    "min": 13,
    "max": 18
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58439,6 +58655,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58635,6 +58852,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "brackets": [
     "0~50%",
@@ -58668,6 +58886,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58695,6 +58914,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58722,6 +58942,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58749,6 +58970,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58775,9 +58997,10 @@ window.CHILD_BENEFITS = [
    "min": 18,
    "max": 120
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58804,9 +59027,10 @@ window.CHILD_BENEFITS = [
    "min": 19,
    "max": 64
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58831,9 +59055,10 @@ window.CHILD_BENEFITS = [
    "min": 19,
    "max": 64
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58861,6 +59086,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "brackets": [
     "0~50%"
@@ -58894,6 +59120,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -58921,6 +59148,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "brackets": [
     "0~50%"
@@ -58981,9 +59209,10 @@ window.CHILD_BENEFITS = [
    "min": 9,
    "max": 24
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59010,9 +59239,10 @@ window.CHILD_BENEFITS = [
    "min": 0,
    "max": 120
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59039,9 +59269,10 @@ window.CHILD_BENEFITS = [
    "min": 0,
    "max": 120
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59068,9 +59299,10 @@ window.CHILD_BENEFITS = [
    "min": 3,
    "max": 12
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59097,9 +59329,10 @@ window.CHILD_BENEFITS = [
    "min": 18,
    "max": 120
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59127,6 +59360,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59154,6 +59388,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59181,6 +59416,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59208,6 +59444,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59235,6 +59472,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59259,9 +59497,10 @@ window.CHILD_BENEFITS = [
    "min": 0,
    "max": 17
   },
-  "region": null,
+  "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "brackets": [
     "0~50%"
@@ -59294,6 +59533,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59322,6 +59562,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -59349,6 +59590,7 @@ window.CHILD_BENEFITS = [
   "region": "전국",
   "sigungu": null,
   "regionCheck": false,
+  "regionInferred": true,
   "income": {
    "unlimited": true
   },
@@ -60666,7 +60908,7 @@ window.CHILD_BENEFITS = [
    "min": 0,
    "max": 120
   },
-  "region": "전국",
+  "region": null,
   "sigungu": null,
   "regionCheck": false,
   "income": {
@@ -60783,7 +61025,7 @@ window.CHILD_BENEFITS = [
    "min": 0,
    "max": 120
   },
-  "region": "전국",
+  "region": null,
   "sigungu": null,
   "regionCheck": false,
   "income": {
@@ -66114,6 +66356,35 @@ window.CHILD_BENEFITS = [
   "method": "방문신청",
   "agency": "재단법인경상북도인재평생교육재단",
   "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2152541&bnefType=all&svcId=O00408400003",
+  "checkedOn": "확인 필요",
+  "age": {
+   "min": 19,
+   "max": 120
+  },
+  "region": null,
+  "sigungu": null,
+  "regionCheck": false,
+  "income": {
+   "unlimited": true
+  },
+  "categories": [
+   "교육"
+  ],
+  "specialTarget": [
+   "장애인"
+  ],
+  "field": "보육·교육"
+ },
+ {
+  "id": "O00408400005",
+  "name": "2026년 경상북도 장애인 평생교육이용권 2차",
+  "summary": "평생교육강좌 수강료 및 해당 강좌에 필요한 교재비에 사용할 수 있는 평생교육이용권 지원",
+  "support": "<장애인 평생교육이용권 지원 개요>\n\n- 신청기간 : 2026. 5. 4.(월) 10:00 ~ 5. 26.(화) 18:00\n\n- 신청대상 : 경상북도내 주소를 둔 19세 이상(2007. 12. 31. 이전 출생자) 성인 중 「장애인복지법」상 등록 장애인\n\n- 신청방법 : 정부24 누리집(plus.gov.kr) 온라인 신청 및 접수부서 방문 오프라인 신청",
+  "target": "<지원대상>\n\n- 신청자격 : 경상북도내 주소를 둔 19세 이상 성인 중 「장애인복지법」상 등록 장애인\n※ 2007. 12. 31. 이전 출생자\n\n- 지원규모 : 230명(저소득층(기초생활수급자, 차상위계층 등) 우선 선정)       \n\n※포항시, 경주시, 구미시, 영주시, 고령군은 1차 공고시 지원인원 마감※\n\n※ 시군별 지원규모 공고문 필히 참조  ( 포항시, 경주시, 구미시, 영주시, 고령군은 1차 공고시 지원인원 마감 )",
+  "deadline": "2026. 5. 4.(월) 10:00 ~ 5. 26.(화) 18:00",
+  "method": "방문신청",
+  "agency": "재단법인경상북도인재평생교육재단",
+  "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2179916&bnefType=all&svcId=O00408400005",
   "checkedOn": "확인 필요",
   "age": {
    "min": 19,

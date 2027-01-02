@@ -5573,7 +5573,7 @@ img {
       detailScreen.hidden = false;
       detailScreen.querySelector('.detail-panel').scrollTop = 0;
       document.body.classList.add('detail-open');
-      window.ModuAssistant.show(document.getElementById('detail-assistant'), result, state.answers);
+      window.ModuAssistant.show(document.getElementById('detail-assistant'), result);
       document.getElementById('detail-close').focus();
       if (prepare && when.state !== 'closed') document.getElementById('detail-prepare').scrollIntoView({ block: 'start' });
       pushHistory('result');
@@ -5773,6 +5773,15 @@ img {
 
     [fontSizeDown, fontSizeUp].forEach(function (el) {
       if (el) el.addEventListener('click', function () { changeFontSize(el === fontSizeDown ? -1 : 1); });
+    });
+
+    // AI 상담사가 쓸 자격 판단과 내 조건 (지금은 연결된 AI가 없어 쓰이지 않음)
+    window.ModuAssistant.connect({
+      answers: function () { return state.answers; },
+      check: function (benefit) {
+        var known = (state.evaluated || []).filter(function (item) { return item.benefit === benefit; })[0];
+        return known || null;
+      }
     });
 
     syncFontSelects();
