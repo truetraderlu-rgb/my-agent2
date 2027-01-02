@@ -251,7 +251,8 @@
       step = Number(entry.childStep) || 0;
       open();
     },
-    hide: function () { screen.hidden = true; }
+    hide: function () { screen.hidden = true; },
+    answers: function () { return screen.hidden ? null : { sido: answers.sido, sigungu: answers.sigungu, custom: answers.situations || [], children: answers.stages || [] }; }
   };
 
   function optionList(list, chosen) {
