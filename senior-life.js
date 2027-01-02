@@ -8,12 +8,19 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+  // 어르신이 직접 신청하는 공고만 남깁니다. 합격자 발표, 기관 모집, 직원 채용은 뺍니다.
+  var FOR_SENIOR = /노인|어르신|시니어|실버|소일거리|환경지킴이/;
+  var NOT_FOR = /합격|선정|수행기관(?!\s*참여자)|위탁|보조금|담당자|직원|전담|사회복지사|생활지원사|수행인력|취업지원센터/;
+  function usable(job) {
+    var old = String(job.title).match(/20\d\d/);
+    return FOR_SENIOR.test(job.title) && !NOT_FOR.test(job.title) && !(old && Number(old[0]) < new Date().getFullYear());
+  }
   function card(job) {
     var link = /^https?:\/\//.test(job.url || '') ? job.url : '';
     return '<article class="sjp-card"><div class="sjp-head"><h4 class="sjp-title">' + esc(job.title) + '</h4><span class="sjp-badge">일자리 공고</span></div>' +
       '<p class="sjp-org">' + esc([job.agency, job.sigungu && String(job.agency).indexOf(job.sigungu) === -1 ? job.sigungu : ''].filter(Boolean).join(' · ')) + '</p>' +
       (job.date ? '<p class="sjp-date">올라온 날 ' + esc(job.date.replace(/-/g, '.')) + '</p>' : '') +
-      (link ? '<div class="sjp-foot"><a class="sjp-official" href="' + esc(link) + '" target="_blank" rel="noopener">공고 보기</a></div>' : '') + '</article>';
+      (link ? '<div class="sjp-foot"><a class="sjp-official" href="' + esc(link) + '" target="_blank" rel="noopener">공고 보기</a></div>' : '<p class="sjp-date">' + esc(job.sigungu || job.region) + ' 누리집이나 주민센터에서 이 제목으로 찾아보세요.</p>') + '</article>';
   }
   function show(mode, answers) {
     if (box) box.hidden = true;
@@ -24,6 +31,7 @@
     limit.setDate(limit.getDate() - 90);
     var since = limit.getFullYear() + '-' + ('0' + (limit.getMonth() + 1)).slice(-2) + '-' + ('0' + limit.getDate()).slice(-2);
     var jobs = data.jobs.filter(function (job) {
+      if (!usable(job)) return false;
       return job.region === answers.sido && (!job.sigungu || job.sigungu === answers.sigungu) && (!job.date || job.date >= since);
     }).sort(function (a, b) {
       return (b.sigungu ? 1 : 0) - (a.sigungu ? 1 : 0) || String(b.date).localeCompare(String(a.date));

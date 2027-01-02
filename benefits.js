@@ -1,3 +1,4 @@
+window.BENEFITS_COLLECTED_ON = '2027-01-03';
 window.BENEFITS = [
   {
     "id": "SSE000000170",
@@ -901,6 +902,32 @@ window.BENEFITS = [
     },
     "region": "서울",
     "sigungu": "영등포구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "324000000116",
+    "name": "효행장려금 지급",
+    "summary": "100세 이상 직계존속과 함께 거주하는 가정에 효행장려금(연1회, 20만원) 지원",
+    "support": "○ 지급내용: 효행장려금 지급\r\n○ 지급금액: 20만원(연1회)",
+    "target": "○ 관내 100세 이상 직계존속 어르신과 주민등록상 한 가구를 구성하고 실제 함께 생활하는 가정\r\n - 100세 이상의 부모 또는 조부모 등 직계존속과 함께 생활하며 실질적으로 부양\r\n - 신청일 기준 현재 서울특별시 강동구에 1년이상 연속하여 주민등록 상 주소를 두고 계속 거주한 자",
+    "deadline": "2026.09.22.(화) ~ 2026.10.9.(금)",
+    "method": "방문신청",
+    "agency": "서울특별시 강동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005825&bnefType=all&svcId=324000000116",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 100,
+      "max": 120
+    },
+    "region": "서울",
+    "sigungu": "강동구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -2540,25 +2567,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "326000000247",
-    "name": "서구 청년 자격증 응시료 지원",
-    "summary": "연나이 19세 ~ 39세 청년 자격증 시험 응시료 지원",
-    "support": "1인당 연 1회  20만원 한도 응시료 지원 (여러 시험 합산 가능)",
-    "target": "서구에 1년 이상 주민등록을 둔 연나이 19세 ~ 39세 미취업, 사업자 등록 사실이 없는 청년",
-    "deadline": "20260201~20261215",
-    "method": "기타 온라인신청",
-    "agency": "부산광역시 서구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124102&bnefType=all&svcId=326000000247",
+    "id": "333000000507",
+    "name": "해운대구 청년 구직활동비 지원",
+    "summary": "구직활동 비용 1인당 20만원 한도",
+    "support": "구직활동 비용 1인당 20만원 한도\r\n - 교육/학습비: 학원, 인터넷 수강, 컨설팅 등\r\n - 시험응시료: 어학, 국가자격, 한국사 등\r\n - 면접비: 증명사진 등\r\n - 숙밥/교통비: 부산시 외 지역 구직활동 시 \r\n - 교재구입비: 구직에 필요한 교재 구매 지원\r\n - AI디지털학습비: 한컴, MS오피스, 어도비, Chat GPT, Gemini 등",
+    "target": "○ (나  이) 19~39세 (1986.1.1. 이후 ~ 2007.12.31. 이전 출생) - 2026년 기\r\n - 단, 병역기간은 나이 산정에서 제외(최대 24개월)\r\n \r\n○ (거  주) 해운대구에 주민등록을 두고 계속 거주 중인 자\r\n *주민등록 상 2026.3.9.까지 해운대구 전입처리된 자(참여기간 내 거주 유지 필요)\r\n\r\n○ (학  력) 최종학력** 기준 졸업(중퇴·제적)자 **가장 마지막으로 입학한 학교\r\n - 단, 대학교 4학년(재학생), 검정고시 합격자, 대학원 수료자, 방송통신·사이버대학, 학점은행제 재학생 지원 가능\r\n - 해외학교의 졸업 증명은 번역 공증 또는 외국어번역행정사 번역확인 필요 \r\n\r\n○ (미취업) 고용보험(상용) 미가입 및 사업자 등록이 안된 자\r\n - 단, 고용보험 가입자 중 주 근로시간 30시간 미만 또는 1년 이하 단기계약 근로자의 경우 미취업으로 간주(본인이 증명)\r\n\r\n○ (소  득) 기준중위소득 150% 이하 가구인 자\r\n - 산정기준: 최근 3개월간(2026.6~8월) 가구*** 건강보험료 부과액 합계의 평균\r\n ※ 건강보험 가입자 기준 부과액, 장기요양보험료 제외\r\n ***가구구성은 본인이 포함된 건강보험료 세대 기준(주민등록 무관)",
+    "deadline": "해운대구청 홈페이지(해청이랑) 공고 확인",
+    "method": "직접입력",
+    "agency": "부산광역시 해운대구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128539&bnefType=all&svcId=333000000507",
     "checkedOn": "확인 필요",
     "age": {
       "min": 19,
       "max": 39
     },
     "region": "부산",
-    "sigungu": "서구",
+    "sigungu": "해운대구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "일자리"
@@ -2592,22 +2625,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "328000000108",
-    "name": "영도 청년 자격증 응시료 지원",
-    "summary": "영도 거주 19~39세 미취업 청년에게  자격증 등 응시료 최대 10만원 한도 내 지원",
-    "support": "-영도 청년 자격증 응시료 지원-\r\n  ❍ 신청기간 : 2026. 1. 1. ~ 2026. 12. 31.\r\n  ❍ 신 청 처 : 영도구 홈페이지 내 영도 청년 자격증 응시료 지원사업 게시판\r\n       ※ 영도구 홈페이지 → 분야별정보 → 청년 → 영도 청년 자격증 응시료 지원사업 \r\n  ❍ 지원대상 : 신청일 기준 아래 요건을 모두 충족하는 자 \r\n   - 1년 이상 영도구 주민등록을 둔 19~39세 미취업 청년(신청일 기준)\r\n     ※ 정부직접일자리(공공근로, 희망근로 등)참여자도 지원 가능   \r\n   - 영도구에 1년 이상 주민등록을 둔 자 \r\n   - 2026. 1. 1.부터 실시한 어학시험 ․ 국가기술자격증 시험 응시자\r\n     ※ 자격증 최종 취득 여부 무관 \r\n   - 동일년도 영도구 청소년 자격증 응시료 지원을 받지 않은 자, 유사 지원사업의 지원을 받지 않은 자  \r\n  ❍ 지원내용 : 아래 시험의 응시료 실비(1인당 10만원 한도, 횟수 제한 없음)\r\n    ► 어학시험 : 토익, 토익스피킹, 오픽, 텝스, 지텔프, 플렉스, HSK, JPT, JLPT\r\n      ※ 명시된 9종에 대해서만 지원\r\n    ► 국가기술자격증 [세부 종목은 Q-Net(www.q-net.or.kr) 홈페이지를 통해 확인 가능]",
-    "target": "❍ 지원대상 : 신청일 기준 아래 요건을 모두 충족하는 자 \r\n   - 19~39세 미취업 청년(신청일 기준)\r\n     ※ 정부직접일자리(공공근로, 희망근로 등)참여자도 지원 가능   \r\n   - 영도구에 1년 이상 주민등록을 둔 자 \r\n   - 2026. 1. 1.부터 실시한 어학시험 ․ 국가기술자격증 시험 응시자\r\n     ※ 자격증 최종 취득 여부 무관 \r\n   - 동일년도 영도구 청소년 자격증 응시료 지원을 받지 않은 자, 유사 지원 사업에서 지원을 받지 않은 자",
-    "deadline": "2026.01.01~2026.12.31",
-    "method": "기타 온라인신청",
-    "agency": "부산광역시 영도구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100604&bnefType=all&svcId=328000000108",
+    "id": "335000000110",
+    "name": "청년 구직응원 패키지 지원",
+    "summary": "금정구 1년 이상 주 18세~39세 미취업청년 대상 자격증응시료 및 이력서 사진촬영비 지원",
+    "support": "○ 청년 구직응원 패키지 지원\r\n - 자격증(어학ㆍ한국사ㆍ국가자격) 응시료 및 이력서 사진 촬영비 지원\r\n  ㆍ 자격증 응시료: 1인 연1회 10만원 한도 실비지원\r\n  ㆍ 이력서 사진 촬영비: 1인 연1회 3만원 한도 실비지원",
+    "target": "○ 지원대상: 금정구에  주민등록 된 18세 이상 39세 이하 미취업 청년\r\n - 금정구청 홈페이지 및 정부24(혜택알리미)에서 지원 세부 자격 확인 후 신청",
+    "deadline": "2026.4.~ 9.  매월 1~10일 신청 ※ 26년 선착순 마감완료",
+    "method": "직접입력",
+    "agency": "부산광역시 금정구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110225&bnefType=all&svcId=335000000110",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 18,
       "max": 39
     },
     "region": "부산",
-    "sigungu": "영도구",
+    "sigungu": "금정구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -2644,34 +2677,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "333000000507",
-    "name": "해운대구 청년 구직활동비 지원",
-    "summary": "구직활동 비용 1인당 20만원 한도",
-    "support": "구직활동 비용 1인당 20만원 한도\r\n - 교육/학습비: 학원, 인터넷 수강, 컨설팅 등\r\n - 시험응시료: 어학, 국가자격, 한국사 등\r\n - 면접비: 증명사진 등\r\n - 숙밥/교통비: 부산시 외 지역 구직활동 시 \r\n - 교재구입비: 구직에 필요한 교재 구매 지원\r\n - AI디지털학습비: 한컴, MS오피스, 어도비, Chat GPT, Gemini 등",
-    "target": "○ (나  이) 19~39세 (1986.1.1. 이후 ~ 2007.12.31. 이전 출생) - 2026년 기\r\n - 단, 병역기간은 나이 산정에서 제외(최대 24개월)\r\n \r\n○ (거  주) 해운대구에 주민등록을 두고 계속 거주 중인 자\r\n *주민등록 상 2026.3.9.까지 해운대구 전입처리된 자(참여기간 내 거주 유지 필요)\r\n\r\n○ (학  력) 최종학력** 기준 졸업(중퇴·제적)자 **가장 마지막으로 입학한 학교\r\n - 단, 대학교 4학년(재학생), 검정고시 합격자, 대학원 수료자, 방송통신·사이버대학, 학점은행제 재학생 지원 가능\r\n - 해외학교의 졸업 증명은 번역 공증 또는 외국어번역행정사 번역확인 필요 \r\n\r\n○ (미취업) 고용보험(상용) 미가입 및 사업자 등록이 안된 자\r\n - 단, 고용보험 가입자 중 주 근로시간 30시간 미만 또는 1년 이하 단기계약 근로자의 경우 미취업으로 간주(본인이 증명)\r\n\r\n○ (소  득) 기준중위소득 150% 이하 가구인 자\r\n - 산정기준: 최근 3개월간(2026.6~8월) 가구*** 건강보험료 부과액 합계의 평균\r\n ※ 건강보험 가입자 기준 부과액, 장기요양보험료 제외\r\n ***가구구성은 본인이 포함된 건강보험료 세대 기준(주민등록 무관)",
-    "deadline": "해운대구청 홈페이지(해청이랑) 공고 확인",
-    "method": "직접입력",
-    "agency": "부산광역시 해운대구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128539&bnefType=all&svcId=333000000507",
+    "id": "338000000419",
+    "name": "청년 신혼부부 주거자금 대출이자 지원",
+    "summary": "구입 전월세 목적 금융권 대출 실행한 청년, 신혼부부 100만원 한도 대출이자 지원",
+    "support": "○ 추진기간: 2026년 8월 ~ 12월\r\n○ 사업내용: 구입·전월세 목적으로 금융권 대출을 실행한 청년 및\r\n                      신혼부부에 가구 당 최대 100만원 한도의 대출 이자 지원\r\n○ 사업인원: 요건을 충족하는 청년 및 신혼부부 200가구(청년 100, 신혼부부 100 가구)\r\n○ 소요예산 : 금101,000천원",
+    "target": "○ 사업기간: 2026. 8. ~ 10. \r\n○ 지원대상: 요건을 충족하는 청년 및 신혼부부(18세 ~ 39세)\r\n○ 지원규모: 200가구(청년 100, 신혼부부 100)\r\n○ 지원내용: 구입·전월세 목적으로 금융권 대출을 실행한 청년 · 신혼부부에 \r\n                      가구당 최대 100만원 한도의 대출 이자 지원\r\n\r\n* 상세 요건은 공고문을 통해서 확인",
+    "deadline": "상세 신청시기는 공고문을 통해 확인",
+    "method": "기타 온라인신청",
+    "agency": "부산광역시 수영구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169719&bnefType=all&svcId=338000000419",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 18,
       "max": 39
     },
     "region": "부산",
-    "sigungu": "해운대구",
+    "sigungu": "수영구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -2706,27 +2733,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "335000000110",
-    "name": "청년 구직응원 패키지 지원",
-    "summary": "금정구 1년 이상 주 18세~39세 미취업청년 대상 자격증응시료 및 이력서 사진촬영비 지원",
-    "support": "○ 청년 구직응원 패키지 지원\r\n - 자격증(어학ㆍ한국사ㆍ국가자격) 응시료 및 이력서 사진 촬영비 지원\r\n  ㆍ 자격증 응시료: 1인 연1회 10만원 한도 실비지원\r\n  ㆍ 이력서 사진 촬영비: 1인 연1회 3만원 한도 실비지원",
-    "target": "○ 지원대상: 금정구에  주민등록 된 18세 이상 39세 이하 미취업 청년\r\n - 금정구청 홈페이지 및 정부24(혜택알리미)에서 지원 세부 자격 확인 후 신청",
-    "deadline": "2026.4.~ 9.  매월 1~10일 신청 ※ 26년 선착순 마감완료",
-    "method": "직접입력",
-    "agency": "부산광역시 금정구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110225&bnefType=all&svcId=335000000110",
+    "id": "339000000244",
+    "name": "청년면접컨설팅 「면접 A to Z」 운영",
+    "summary": "상하반기 면접 컨설팅 제공",
+    "support": "사상구 거주 또는 활동하는 청년 취업준비생에게\r\n상,하반기 반기별 면접 컨설팅 제공",
+    "target": "- 사상구 거주 또는 활동하는 취업준비생\r\n- 19~39세",
+    "deadline": "상하반기 운영",
+    "method": "방문신청||직접입력",
+    "agency": "부산광역시 사상구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128532&bnefType=all&svcId=339000000244",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 19,
       "max": 39
     },
     "region": "부산",
-    "sigungu": "금정구",
+    "sigungu": "사상구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
+      "교육",
       "일자리"
     ],
     "specialTarget": []
@@ -2764,28 +2792,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "338000000419",
-    "name": "청년 신혼부부 주거자금 대출이자 지원",
-    "summary": "구입 전월세 목적 금융권 대출 실행한 청년, 신혼부부 100만원 한도 대출이자 지원",
-    "support": "○ 추진기간: 2026년 8월 ~ 12월\r\n○ 사업내용: 구입·전월세 목적으로 금융권 대출을 실행한 청년 및\r\n                      신혼부부에 가구 당 최대 100만원 한도의 대출 이자 지원\r\n○ 사업인원: 요건을 충족하는 청년 및 신혼부부 200가구(청년 100, 신혼부부 100 가구)\r\n○ 소요예산 : 금101,000천원",
-    "target": "○ 사업기간: 2026. 8. ~ 10. \r\n○ 지원대상: 요건을 충족하는 청년 및 신혼부부(18세 ~ 39세)\r\n○ 지원규모: 200가구(청년 100, 신혼부부 100)\r\n○ 지원내용: 구입·전월세 목적으로 금융권 대출을 실행한 청년 · 신혼부부에 \r\n                      가구당 최대 100만원 한도의 대출 이자 지원\r\n\r\n* 상세 요건은 공고문을 통해서 확인",
-    "deadline": "상세 신청시기는 공고문을 통해 확인",
-    "method": "기타 온라인신청",
-    "agency": "부산광역시 수영구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169719&bnefType=all&svcId=338000000419",
+    "id": "340000000106",
+    "name": "기장군 장학금 지원",
+    "summary": "기장군 관내 학생에게 장학금 지원",
+    "support": "○ 기장군 성적우수,복지,다자녀, 특기장학금 지원\r\n - 대학생(성적우수,복지,다자녀,특기장학금) : 학기 등록금 실제 납부금액(최대 200만원)\r\n - 초·중·고등학생 (특기장학금): 1인당 50만원",
+    "target": "○ 공고일 기준 부모 또는 학생 본인이 주민등록상 연속하여 1년 이상 기장군에 계속 거주하고 있는 자로서 각 장학금 종류의 신청 자격을 충족하는 자",
+    "deadline": "상반기(5월), 하반기(10월) [예정, 변동가능]",
+    "method": "방문신청",
+    "agency": "부산광역시 기장군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001605&bnefType=all&svcId=340000000106",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 39
+      "min": 6,
+      "max": 34
     },
     "region": "부산",
-    "sigungu": "수영구",
+    "sigungu": "기장군",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -2816,28 +2844,27 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "339000000244",
-    "name": "청년면접컨설팅 「면접 A to Z」 운영",
-    "summary": "상하반기 면접 컨설팅 제공",
-    "support": "사상구 거주 또는 활동하는 청년 취업준비생에게\r\n상,하반기 반기별 면접 컨설팅 제공",
-    "target": "- 사상구 거주 또는 활동하는 취업준비생\r\n- 19~39세",
-    "deadline": "상하반기 운영",
+    "id": "341000000312",
+    "name": "청년 사업자 임대료 지원 사업",
+    "summary": "청년 사업자(19~39세) 임차료 월 40만원 한도 최대 5개월 지원",
+    "support": "- 공고일 기준 중구에 주민등록을 두고, 사업장 소재지가 중구 관내에 있는 청년사업자(19세 ~ 39세)\r\n- 사무실 임차료 지원(월 40만원 한도, 최대 5개월)",
+    "target": "공고일 기준 중구에 주민등록을 두고, 사업장 소재지가 중구 관내에 있는 청년사업자(19세 ~ 39세)",
+    "deadline": "4월 중",
     "method": "방문신청||직접입력",
-    "agency": "부산광역시 사상구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128532&bnefType=all&svcId=339000000244",
+    "agency": "대구광역시 중구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2173527&bnefType=all&svcId=341000000312",
     "checkedOn": "확인 필요",
     "age": {
       "min": 19,
       "max": 39
     },
-    "region": "부산",
-    "sigungu": "사상구",
+    "region": "대구",
+    "sigungu": "중구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육",
       "일자리"
     ],
     "specialTarget": []
@@ -2865,113 +2892,6 @@ window.BENEFITS = [
     },
     "categories": [
       "문화"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "340000000106",
-    "name": "기장군 장학금 지원",
-    "summary": "기장군 관내 학생에게 장학금 지원",
-    "support": "○ 기장군 성적우수,복지,다자녀, 특기장학금 지원\r\n - 대학생(성적우수,복지,다자녀,특기장학금) : 학기 등록금 실제 납부금액(최대 200만원)\r\n - 초·중·고등학생 (특기장학금): 1인당 50만원",
-    "target": "○ 공고일 기준 부모 또는 학생 본인이 주민등록상 연속하여 1년 이상 기장군에 계속 거주하고 있는 자로서 각 장학금 종류의 신청 자격을 충족하는 자",
-    "deadline": "상반기(5월), 하반기(10월) [예정, 변동가능]",
-    "method": "방문신청",
-    "agency": "부산광역시 기장군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001605&bnefType=all&svcId=340000000106",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 6,
-      "max": 34
-    },
-    "region": "부산",
-    "sigungu": "기장군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "308000000119",
-    "name": "입양축하금 지원",
-    "summary": "입양한 가정에 일정 금액의 축하금 지원",
-    "support": "○ 서비스내용: ｢국내입양에 관한 특별법｣상 허가를 받은 입양기관에 의해 아동을 국내입양한 가정 중에 일정 금액의 축하금을 지원\r\n○ 서비스금액: 입양아동 1명당 60만원 지급 (장애 아동일 경우 120만원 지급)",
-    "target": "○ 지원대상: 입양신고일 3개월 전부터 서울특별시 강북구에 주민등록을 두고 입양축하금 신청일까지 실제 거주하고 있는 입양아동의 부 또는 모 (단, 국가와 지방자치단체에 등록된 입양기관에서 아동을 입양한 부모로 함)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "서울특별시 강북구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003994&bnefType=all&svcId=308000000119",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 44
-    },
-    "region": "서울",
-    "sigungu": "강북구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "341000000312",
-    "name": "청년 사업자 임대료 지원 사업",
-    "summary": "청년 사업자(19~39세) 임차료 월 40만원 한도 최대 5개월 지원",
-    "support": "- 공고일 기준 중구에 주민등록을 두고, 사업장 소재지가 중구 관내에 있는 청년사업자(19세 ~ 39세)\r\n- 사무실 임차료 지원(월 40만원 한도, 최대 5개월)",
-    "target": "공고일 기준 중구에 주민등록을 두고, 사업장 소재지가 중구 관내에 있는 청년사업자(19세 ~ 39세)",
-    "deadline": "4월 중",
-    "method": "방문신청||직접입력",
-    "agency": "대구광역시 중구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2173527&bnefType=all&svcId=341000000312",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 39
-    },
-    "region": "대구",
-    "sigungu": "중구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "309000000125",
-    "name": "저소득층 국민건강보험료 지원",
-    "summary": "저소득 어르신 세대에게 국민건강보험료 지원",
-    "support": "○ 국민건강보험 지역가입자 중 보험료 부과금액이 최저보험료 (2026년 기준 22,800원) 이하인 만65세 이상 저소득 어르신가구에게 국민건강보험료 지원",
-    "target": "○ 국민건강보험료 부과금액이 최저보험료 (2026년 기준 22,800원) 이하인 만65세 이상 어르신 세대",
-    "deadline": "신청불필요",
-    "method": "신청불필요",
-    "agency": "서울특별시 도봉구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000501&bnefType=all&svcId=309000000125",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "서울",
-    "sigungu": "도봉구",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
     ],
     "specialTarget": []
   },
@@ -3008,28 +2928,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "311000000103",
-    "name": "독거어르신 야쿠르트 지원",
-    "summary": "수급자 및 차상위 독거어르신에게 야쿠르트 배달 지원",
-    "support": "○ 저소득 독거 어르신의 안부확인을 위하여 야쿠르트를 배달",
-    "target": "○ 65세 이상 수급자 및 차상위 독거어르신",
+    "id": "308000000119",
+    "name": "입양축하금 지원",
+    "summary": "입양한 가정에 일정 금액의 축하금 지원",
+    "support": "○ 서비스내용: ｢국내입양에 관한 특별법｣상 허가를 받은 입양기관에 의해 아동을 국내입양한 가정 중에 일정 금액의 축하금을 지원\r\n○ 서비스금액: 입양아동 1명당 60만원 지급 (장애 아동일 경우 120만원 지급)",
+    "target": "○ 지원대상: 입양신고일 3개월 전부터 서울특별시 강북구에 주민등록을 두고 입양축하금 신청일까지 실제 거주하고 있는 입양아동의 부 또는 모 (단, 국가와 지방자치단체에 등록된 입양기관에서 아동을 입양한 부모로 함)",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "서울특별시 은평구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000533&bnefType=all&svcId=311000000103",
+    "agency": "서울특별시 강북구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003994&bnefType=all&svcId=308000000119",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 18,
+      "max": 44
     },
     "region": "서울",
-    "sigungu": "은평구",
+    "sigungu": "강북구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -3063,25 +2980,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "316000000149",
-    "name": "한의약 치매 건강증진사업",
-    "summary": "총명침시술(16~20회) 및 한약 처방, 건강상담",
-    "support": "○ 대    상 : 만 60세 이상 지역 주민\r\n※ 치매환자 및 치매안심센터 서비스 이용자 제외   \r\n○ 모집인원 : 46명\r\n○ 지원기준 : 인지선별검사 결과 인지기능 저하 \r\n○ 지원내용 : 총명침시술(16~20회) 및 한약 처방, 건강상담 \r\n                     ※ 최소 16회 침 치료 진행해야 함.  \r\n                     중도 탈락 시 추후 선정에 어려움 있음 \r\n○ 비      용 : 무료",
-    "target": "만 60세 이상 구로구 지역 주민 중 치매 위험군(인지저하)",
-    "deadline": "2월~11월",
+    "id": "309000000125",
+    "name": "저소득층 국민건강보험료 지원",
+    "summary": "저소득 어르신 세대에게 국민건강보험료 지원",
+    "support": "○ 국민건강보험 지역가입자 중 보험료 부과금액이 최저보험료 (2026년 기준 22,800원) 이하인 만65세 이상 저소득 어르신가구에게 국민건강보험료 지원",
+    "target": "○ 국민건강보험료 부과금액이 최저보험료 (2026년 기준 22,800원) 이하인 만65세 이상 어르신 세대",
+    "deadline": "신청불필요",
     "method": "신청불필요",
-    "agency": "서울특별시 구로구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167521&bnefType=all&svcId=316000000149",
+    "agency": "서울특별시 도봉구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000501&bnefType=all&svcId=309000000125",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "구로구",
+    "sigungu": "도봉구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -3115,25 +3035,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "319000000129",
-    "name": "동작구 미혼모부 자립지원비 지원",
-    "summary": "○ 자립지원비 최대 1,200천원/년 지급(5년간 6,000천원 한도 지원)",
-    "support": "○ 자립지원비 최대 1,200천원/년 지급(5년간 6천만원 한도 지원)\r\n  ※ 고용노동부 내일배움카드 소진 시 지급,\r\n  ※ 여성가족부 청소년 한부모 검정고시 학습지원사업과 중복지원 제외",
-    "target": "○ 동작구에 6개월 이상 거주하는 법정한부모가족 중 미혼모부",
+    "id": "311000000103",
+    "name": "독거어르신 야쿠르트 지원",
+    "summary": "수급자 및 차상위 독거어르신에게 야쿠르트 배달 지원",
+    "support": "○ 저소득 독거 어르신의 안부확인을 위하여 야쿠르트를 배달",
+    "target": "○ 65세 이상 수급자 및 차상위 독거어르신",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "서울특별시 동작구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806022&bnefType=all&svcId=319000000129",
+    "agency": "서울특별시 은평구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000533&bnefType=all&svcId=311000000103",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 60
+      "min": 65,
+      "max": 120
     },
     "region": "서울",
-    "sigungu": "동작구",
+    "sigungu": "은평구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -3167,22 +3090,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "323000000107",
-    "name": "(송파구)참전유공자 사망위로금 지원",
-    "summary": "참전유공자 사망 시 유족에게 사망위로금 지원",
-    "support": "○ 6.25참전 및 월남 참전유공자의 유족 중 신청자에게 50만원 계좌이체\r\n - 신청기간 : 참전유공자 사망일로부터 1년이내\r\n - 지원금액 : 50만원\r\n - 지원형태 : 신청한 유족 계좌로 계좌이체",
-    "target": "○ 보훈처에 등록된 6.25참전 및 월남참전유공자의 유족\r\n - 송파구에 거주하고 계셨던 6.25 및 월남참전유공자가 사망시, 유족(1명)이 신청가능",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "서울특별시 송파구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001484&bnefType=all&svcId=323000000107",
+    "id": "316000000149",
+    "name": "한의약 치매 건강증진사업",
+    "summary": "총명침시술(16~20회) 및 한약 처방, 건강상담",
+    "support": "○ 대    상 : 만 60세 이상 지역 주민\r\n※ 치매환자 및 치매안심센터 서비스 이용자 제외   \r\n○ 모집인원 : 46명\r\n○ 지원기준 : 인지선별검사 결과 인지기능 저하 \r\n○ 지원내용 : 총명침시술(16~20회) 및 한약 처방, 건강상담 \r\n                     ※ 최소 16회 침 치료 진행해야 함.  \r\n                     중도 탈락 시 추후 선정에 어려움 있음 \r\n○ 비      용 : 무료",
+    "target": "만 60세 이상 구로구 지역 주민 중 치매 위험군(인지저하)",
+    "deadline": "2월~11월",
+    "method": "신청불필요",
+    "agency": "서울특별시 구로구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167521&bnefType=all&svcId=316000000149",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "송파구",
+    "sigungu": "구로구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -3219,28 +3142,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "327000000102",
-    "name": "저소득 노인세대 국민건강보험료 지원",
-    "summary": "저소득노인세대에게 건강보험료 지원",
-    "support": "○ 주민등록상 65세 이상인 저소득노인세대로서 보험료가 최저보험료이하인 세대 건강보험료(장기요양보험료 포함) 지원",
-    "target": "○ 부과된 보험료가 최저보험료이하인 저소득노인세대",
-    "deadline": "매월신청(자체산정)",
-    "method": "직접입력",
-    "agency": "부산광역시 동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001151&bnefType=all&svcId=327000000102",
+    "id": "319000000129",
+    "name": "동작구 미혼모부 자립지원비 지원",
+    "summary": "○ 자립지원비 최대 1,200천원/년 지급(5년간 6,000천원 한도 지원)",
+    "support": "○ 자립지원비 최대 1,200천원/년 지급(5년간 6천만원 한도 지원)\r\n  ※ 고용노동부 내일배움카드 소진 시 지급,\r\n  ※ 여성가족부 청소년 한부모 검정고시 학습지원사업과 중복지원 제외",
+    "target": "○ 동작구에 6개월 이상 거주하는 법정한부모가족 중 미혼모부",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "서울특별시 동작구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806022&bnefType=all&svcId=319000000129",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 18,
+      "max": 60
     },
-    "region": "부산",
-    "sigungu": "동구",
+    "region": "서울",
+    "sigungu": "동작구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -3274,28 +3194,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "328000000102",
-    "name": "참전유공자 지원",
-    "summary": "차상위계층이하인 참전유공자에게 위로금, 명예수당 지원",
-    "support": "(지원대상 )  참전유공자\r\n-  참전유공자 명예수당 : 차상위계층 이하인자 \r\n- 참전유공자 사망위로금 : 참전유공자의 유가족\r\n\r\n(지원내용) 현금지원 \r\n- 참전유공자의 사망위로금 : 1회 20만원\r\n- 참전유공자 명예수당 지원  : 월 10만원 \r\n\r\n(신청방법) 개인신청절차 불필요(보훈청 통보 명단으로 갈음)\r\n\r\n(구비서류) 신청서, 참전유공자증, 통장사본",
-    "target": "○ 참전유공자 중 차상위계층이하",
+    "id": "323000000107",
+    "name": "(송파구)참전유공자 사망위로금 지원",
+    "summary": "참전유공자 사망 시 유족에게 사망위로금 지원",
+    "support": "○ 6.25참전 및 월남 참전유공자의 유족 중 신청자에게 50만원 계좌이체\r\n - 신청기간 : 참전유공자 사망일로부터 1년이내\r\n - 지원금액 : 50만원\r\n - 지원형태 : 신청한 유족 계좌로 계좌이체",
+    "target": "○ 보훈처에 등록된 6.25참전 및 월남참전유공자의 유족\r\n - 송파구에 거주하고 계셨던 6.25 및 월남참전유공자가 사망시, 유족(1명)이 신청가능",
     "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "부산광역시 영도구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000681&bnefType=all&svcId=328000000102",
+    "method": "방문신청",
+    "agency": "서울특별시 송파구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001484&bnefType=all&svcId=323000000107",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
-    "region": "부산",
-    "sigungu": "영도구",
+    "region": "서울",
+    "sigungu": "송파구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -3329,22 +3246,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "329000000103",
-    "name": "저소득 노인 국민건강보험료 지원",
-    "summary": "저소득노인에게 건강보험료 지원",
-    "support": "○ 부산진구에 주소를 둔 「국민건강보험법」에 따른 지역 가입자로서 보험료가 보건복지부장관이 정하여 고시하는 최저보험료 이하인 노인세대",
-    "target": "○ 부산진구에 주소를 둔 「국민건강보험법」에 따른 지역 가입자로서 보험료가 보건복지부장관이 정하여 고시하는 최저보험료 이하인 노인세대",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "부산광역시 부산진구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001540&bnefType=all&svcId=329000000103",
+    "id": "327000000102",
+    "name": "저소득 노인세대 국민건강보험료 지원",
+    "summary": "저소득노인세대에게 건강보험료 지원",
+    "support": "○ 주민등록상 65세 이상인 저소득노인세대로서 보험료가 최저보험료이하인 세대 건강보험료(장기요양보험료 포함) 지원",
+    "target": "○ 부과된 보험료가 최저보험료이하인 저소득노인세대",
+    "deadline": "매월신청(자체산정)",
+    "method": "직접입력",
+    "agency": "부산광역시 동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001151&bnefType=all&svcId=327000000102",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "부산진구",
+    "sigungu": "동구",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -3384,25 +3301,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "331000000108",
-    "name": "참전유공자 사망위로금 지급",
-    "summary": "참전유공자의 명예선양을 위해 참전유공자의 유가족에게 1회에 한해 사망위로금 지급",
-    "support": "○ 부산광역시 남구 참전유공자 예우 및 지원에 관한 조례에 따라 국가에 헌신 공헌한 참전유공자와 유족을 예우하고 구민의 애국정신 함양에 이바지함을 목적으로 함\r\n\r\n○ 지원내용\r\n사망일 당시 부산광역시 남구에 주민등록을 두고 있는 참전유공자*가 사망할 경우, 그 유가족에게 사망위로금을 지원 *국가보훈처에 참전유공자로 등록된 사람\r\n- 지급금액 : 1회 20만원\r\n- 신청방법 : 관할 행정복지센터 방문 및 신청서 접수\r\n- 신청기한 : 참전유공자 사망일로부터 1년 \r\n- 신청범위 : 참전유공자의 유가족으로, 배우자 - 자녀 - 부모 순으로 지원\r\n\r\n○ 구비서류 : 참전유공자증(또는 확인서), 사망확인서, 가족관계증명서 등 유가족임을 증명할 수 있는 서류 및 신청자의 통장사본",
-    "target": "○ 참전유공자",
+    "id": "328000000102",
+    "name": "참전유공자 지원",
+    "summary": "차상위계층이하인 참전유공자에게 위로금, 명예수당 지원",
+    "support": "(지원대상 )  참전유공자\r\n-  참전유공자 명예수당 : 차상위계층 이하인자 \r\n- 참전유공자 사망위로금 : 참전유공자의 유가족\r\n\r\n(지원내용) 현금지원 \r\n- 참전유공자의 사망위로금 : 1회 20만원\r\n- 참전유공자 명예수당 지원  : 월 10만원 \r\n\r\n(신청방법) 개인신청절차 불필요(보훈청 통보 명단으로 갈음)\r\n\r\n(구비서류) 신청서, 참전유공자증, 통장사본",
+    "target": "○ 참전유공자 중 차상위계층이하",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "부산광역시 남구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005038&bnefType=all&svcId=331000000108",
+    "method": "신청불필요",
+    "agency": "부산광역시 영도구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000681&bnefType=all&svcId=328000000102",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "남구",
+    "sigungu": "영도구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -3442,25 +3362,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "332000000104",
-    "name": "출산장려금 지원",
-    "summary": "자녀 양육에 소요되는 경제적 부담을 경감하기 위한 출산지원금 지급",
-    "support": "[첫만남이용권 ]\r\n - 첫째아 200만원(보호자의 국민행복카드로 바우처 지급)\r\n - 둘째이후 300만원  \r\n    ※ '24.1.1. 이후 출생아로, 출생일로부터 2년이 경과되지 않은 출생아\r\n\r\n[부산시 출산지원금]\r\n  - 둘째 이후 100만원(일시금, 현금 지급)\r\n\r\n[ 북구 출산장려금]\r\n  - 둘째 20만원(일시금, 현금)\r\n  - 셋째이후 1,000만원(12회 분할, 현금 지급)",
-    "target": "[ 첫만남이용권 ]\r\n - 출생신고되어 주민등록번호를 부여받은 아동 ※ '24.1.1. 이후 출생아로 출생일로부터 2년이 경과되지 않은 출생아\r\n - 별도의 신청기간은 없으나, 바우처 유효기간(주민등록상 출생일로부터 2년 이내)을 고려하여 출생일로부터 2개월 이전에 신청하여야 사용가능\r\n \r\n[부산시 출산지원금]\r\n  - 부모 중 1명과 둘째 이후 출생 자녀가 그 자녀의 출생신고일 현재  부산광역시 내 동일 주소지에 함께 주민등록을 두고 거주\r\n  - 주민등록상 출생일로부터 3개월 이내 신청\r\n\r\n[ 북구 출산장려금]\r\n   - 자녀 출생신고일 당시 부모 중 1명과 두(세)자녀가 모두 부산 북구 내 동일 주소지에 주민등록을 두고 거주\r\n     ※ 보호자와 기존자녀들의 북구 거주기간 6개월 충족 조건\r\n   - 주민등록상 출생일로부터 3개월 이내 신청, 분할지급 기간 중에도 계속 북구 거주",
-    "deadline": "출생일로부터 3개월 이내",
-    "method": "방문신청",
-    "agency": "부산광역시 북구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806305&bnefType=all&svcId=332000000104",
+    "id": "329000000103",
+    "name": "저소득 노인 국민건강보험료 지원",
+    "summary": "저소득노인에게 건강보험료 지원",
+    "support": "○ 부산진구에 주소를 둔 「국민건강보험법」에 따른 지역 가입자로서 보험료가 보건복지부장관이 정하여 고시하는 최저보험료 이하인 노인세대",
+    "target": "○ 부산진구에 주소를 둔 「국민건강보험법」에 따른 지역 가입자로서 보험료가 보건복지부장관이 정하여 고시하는 최저보험료 이하인 노인세대",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "부산광역시 부산진구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001540&bnefType=all&svcId=329000000103",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 60
+      "min": 65,
+      "max": 120
     },
     "region": "부산",
-    "sigungu": "북구",
+    "sigungu": "부산진구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -3494,28 +3417,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "333000000370",
-    "name": "해운대구 노인 성인용 보행기 지원",
-    "summary": "65세 이상 저소득 노인에게 성인용보행기 또는 지팡이 지원",
-    "support": "○ 지원대상 : 해운대구에 거주하는 65세 이상 기초수급(생계,의료) 및 차상위계층 노인 중 노인장기요양등급외 자 및 보행불편 노인\r\n\r\n○ 지원물품 : 성인용 보행기 20대(25만원 이내) 또는 지팡이 20개(10만원 이내)\r\n\r\n○ 지원범위 : 기초생활수급자 전액(100%), 차상위계층 일부(94%) 지원",
-    "target": "○ 관내 65세 이상 저소득노인\r\n - 기초생활수급자(의료, 생계급여) / 차상위계층",
+    "id": "331000000108",
+    "name": "참전유공자 사망위로금 지급",
+    "summary": "참전유공자의 명예선양을 위해 참전유공자의 유가족에게 1회에 한해 사망위로금 지급",
+    "support": "○ 부산광역시 남구 참전유공자 예우 및 지원에 관한 조례에 따라 국가에 헌신 공헌한 참전유공자와 유족을 예우하고 구민의 애국정신 함양에 이바지함을 목적으로 함\r\n\r\n○ 지원내용\r\n사망일 당시 부산광역시 남구에 주민등록을 두고 있는 참전유공자*가 사망할 경우, 그 유가족에게 사망위로금을 지원 *국가보훈처에 참전유공자로 등록된 사람\r\n- 지급금액 : 1회 20만원\r\n- 신청방법 : 관할 행정복지센터 방문 및 신청서 접수\r\n- 신청기한 : 참전유공자 사망일로부터 1년 \r\n- 신청범위 : 참전유공자의 유가족으로, 배우자 - 자녀 - 부모 순으로 지원\r\n\r\n○ 구비서류 : 참전유공자증(또는 확인서), 사망확인서, 가족관계증명서 등 유가족임을 증명할 수 있는 서류 및 신청자의 통장사본",
+    "target": "○ 참전유공자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "부산광역시 해운대구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002332&bnefType=all&svcId=333000000370",
+    "agency": "부산광역시 남구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005038&bnefType=all&svcId=331000000108",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "해운대구",
+    "sigungu": "남구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -3549,22 +3469,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "334000000124",
-    "name": "독립유공자 수당 지원",
-    "summary": "독립유공자 유족에게 매월 수당 지급",
-    "support": "○ 대상 : 독립유공자 유족 \r\n\r\n○ 시기 : 매월 25일\r\n\r\n○ 내용 :  10만원 지급",
-    "target": "○ 독립유공자 유족",
-    "deadline": "신청불요",
-    "method": "신청불필요",
-    "agency": "부산광역시 사하구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003705&bnefType=all&svcId=334000000124",
+    "id": "332000000104",
+    "name": "출산장려금 지원",
+    "summary": "자녀 양육에 소요되는 경제적 부담을 경감하기 위한 출산지원금 지급",
+    "support": "[첫만남이용권 ]\r\n - 첫째아 200만원(보호자의 국민행복카드로 바우처 지급)\r\n - 둘째이후 300만원  \r\n    ※ '24.1.1. 이후 출생아로, 출생일로부터 2년이 경과되지 않은 출생아\r\n\r\n[부산시 출산지원금]\r\n  - 둘째 이후 100만원(일시금, 현금 지급)\r\n\r\n[ 북구 출산장려금]\r\n  - 둘째 20만원(일시금, 현금)\r\n  - 셋째이후 1,000만원(12회 분할, 현금 지급)",
+    "target": "[ 첫만남이용권 ]\r\n - 출생신고되어 주민등록번호를 부여받은 아동 ※ '24.1.1. 이후 출생아로 출생일로부터 2년이 경과되지 않은 출생아\r\n - 별도의 신청기간은 없으나, 바우처 유효기간(주민등록상 출생일로부터 2년 이내)을 고려하여 출생일로부터 2개월 이전에 신청하여야 사용가능\r\n \r\n[부산시 출산지원금]\r\n  - 부모 중 1명과 둘째 이후 출생 자녀가 그 자녀의 출생신고일 현재  부산광역시 내 동일 주소지에 함께 주민등록을 두고 거주\r\n  - 주민등록상 출생일로부터 3개월 이내 신청\r\n\r\n[ 북구 출산장려금]\r\n   - 자녀 출생신고일 당시 부모 중 1명과 두(세)자녀가 모두 부산 북구 내 동일 주소지에 주민등록을 두고 거주\r\n     ※ 보호자와 기존자녀들의 북구 거주기간 6개월 충족 조건\r\n   - 주민등록상 출생일로부터 3개월 이내 신청, 분할지급 기간 중에도 계속 북구 거주",
+    "deadline": "출생일로부터 3개월 이내",
+    "method": "방문신청",
+    "agency": "부산광역시 북구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806305&bnefType=all&svcId=332000000104",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
-      "max": 120
+      "min": 18,
+      "max": 60
     },
     "region": "부산",
-    "sigungu": "사하구",
+    "sigungu": "북구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -3601,22 +3521,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "337000000115",
-    "name": "재가서비스(세탁,반찬,난방) 지원",
-    "summary": "저소득층 어르신에게 세탁, 반찬, 난방 등 재가서비스 지원",
-    "support": "❍ 사 업 명 : 거제종합사회복지관 재가지원사업\r\n ❍ 사업기간 : 2026. 1월 ~ 12월(1년)\r\n ❍ 지원대상: 기초수급·차상위 등 저소득 노인, 장애인, 거동불편세대\r\n ❍ 지원내용: 밑반찬지원서비스, 세탁지원서비스, 난방지원서비스\r\n ❍ 신청방법: 방문신청(연제구 거제종합사회복지관)\r\n ❍ 문      의: 거제종합사회복지관 507-8171",
-    "target": "○ 연제구 거주 저소득 취약계층",
+    "id": "333000000370",
+    "name": "해운대구 노인 성인용 보행기 지원",
+    "summary": "65세 이상 저소득 노인에게 성인용보행기 또는 지팡이 지원",
+    "support": "○ 지원대상 : 해운대구에 거주하는 65세 이상 기초수급(생계,의료) 및 차상위계층 노인 중 노인장기요양등급외 자 및 보행불편 노인\r\n\r\n○ 지원물품 : 성인용 보행기 20대(25만원 이내) 또는 지팡이 20개(10만원 이내)\r\n\r\n○ 지원범위 : 기초생활수급자 전액(100%), 차상위계층 일부(94%) 지원",
+    "target": "○ 관내 65세 이상 저소득노인\r\n - 기초생활수급자(의료, 생계급여) / 차상위계층",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "부산광역시 연제구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000133&bnefType=all&svcId=337000000115",
+    "agency": "부산광역시 해운대구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002332&bnefType=all&svcId=333000000370",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "연제구",
+    "sigungu": "해운대구",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -3659,28 +3579,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "339000000101",
-    "name": "저소득 노인세대 국민건강보험료 지원",
-    "summary": "저소득 만 65세 이상의 노인세대에게 건강보험료 지원",
-    "support": "○ 사상구에 주소를 둔 국민건강보험 지역가입자로서「국민건강보험법」제75조에 따라 보험료를 경감 받고 있는 자 중 \r\n     매월 보험료 부과금액이 최저보험료 미만인 노인세대",
-    "target": "○ 만65세 이상의 노인 중 기초생활수급 혜택을 받지 못하는 저소득 세대",
-    "deadline": "없음",
+    "id": "334000000124",
+    "name": "독립유공자 수당 지원",
+    "summary": "독립유공자 유족에게 매월 수당 지급",
+    "support": "○ 대상 : 독립유공자 유족 \r\n\r\n○ 시기 : 매월 25일\r\n\r\n○ 내용 :  10만원 지급",
+    "target": "○ 독립유공자 유족",
+    "deadline": "신청불요",
     "method": "신청불필요",
-    "agency": "부산광역시 사상구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000160&bnefType=all&svcId=339000000101",
+    "agency": "부산광역시 사하구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003705&bnefType=all&svcId=334000000124",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "사상구",
+    "sigungu": "사하구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -3714,25 +3631,83 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "340000000113",
-    "name": "장기요양급여 본인일부부담금 지원",
-    "summary": "기장군 거주 2년 이상, 기장군 관내 장기요양 기관 이용 노인에게 본인부담금 일부 지원",
-    "support": "시설 및 재가장기요양급여 이용자의 본인일부부담금 지원",
-    "target": "○ 장기요양등급판정받고 기장군 관내 소재의 기관에서 재가급여 또는 시설급여를 받고 있는 노인\r\n○ 신청월 기준 기장군 2년이상 거주한 노인",
-    "deadline": "장기요양기관으로 신청마감일 알림 공문발송",
-    "method": "직접입력",
-    "agency": "부산광역시 기장군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003244&bnefType=all&svcId=340000000113",
+    "id": "337000000115",
+    "name": "재가서비스(세탁,반찬,난방) 지원",
+    "summary": "저소득층 어르신에게 세탁, 반찬, 난방 등 재가서비스 지원",
+    "support": "❍ 사 업 명 : 거제종합사회복지관 재가지원사업\r\n ❍ 사업기간 : 2026. 1월 ~ 12월(1년)\r\n ❍ 지원대상: 기초수급·차상위 등 저소득 노인, 장애인, 거동불편세대\r\n ❍ 지원내용: 밑반찬지원서비스, 세탁지원서비스, 난방지원서비스\r\n ❍ 신청방법: 방문신청(연제구 거제종합사회복지관)\r\n ❍ 문      의: 거제종합사회복지관 507-8171",
+    "target": "○ 연제구 거주 저소득 취약계층",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "부산광역시 연제구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000133&bnefType=all&svcId=337000000115",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "기장군",
+    "sigungu": "연제구",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "373000000113",
+    "name": "울주 청소년 성장지원금 지원",
+    "summary": "청소년에게 도서구입비, 악기, 운동기구 구입비, 전자기기, 문화활동비 등 지원",
+    "support": "○ 지원항목 : 도서구입비, 전자기기, 악기·화구·운동기구 구입, 문화활동비 등\r\n\r\n○ 지원방법 : 1인당 최대 1,000천원 바우처 지급\r\n- 교통비 20만원(1회,선불교통카드)\r\n- 바우처포인트 분기별 200천원씩 지급(신청한 날이 속하는 분기부터 지급.소급불가)\r\n\r\n○ 전출 또는 타 사업 중복, 자격이행 추가서류 미제출 시 지원중지",
+    "target": "○ 신청일 기준, 1년 이상 연속하여 군에 주민등록을 두고 있는 19세이면서, 대학입학 또는 입학예정, 대학진학을 목표로 하는 청소년\r\n\r\n ※ 2026년 시행기준 지원대상자 : 2007. 1. 1. ~ 12. 31. 출생자\r\n(단, 2007년 출생자가 아니라도 학업유예 및 조기입학 등의 사유로 2007년 출생자와 같은 시기에 졸업하는 자 포함)",
+    "deadline": "2026.2.9.~11.30.까지(집중신청기간 : 2.9.~3.31.)",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "울산광역시 울주군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002751&bnefType=all&svcId=373000000113",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 19
+    },
+    "region": "울산",
+    "sigungu": "울주군",
     "regionCheck": false,
     "income": {
       "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "339000000101",
+    "name": "저소득 노인세대 국민건강보험료 지원",
+    "summary": "저소득 만 65세 이상의 노인세대에게 건강보험료 지원",
+    "support": "○ 사상구에 주소를 둔 국민건강보험 지역가입자로서「국민건강보험법」제75조에 따라 보험료를 경감 받고 있는 자 중 \r\n     매월 보험료 부과금액이 최저보험료 미만인 노인세대",
+    "target": "○ 만65세 이상의 노인 중 기초생활수급 혜택을 받지 못하는 저소득 세대",
+    "deadline": "없음",
+    "method": "신청불필요",
+    "agency": "부산광역시 사상구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000160&bnefType=all&svcId=339000000101",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "부산",
+    "sigungu": "사상구",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -3769,22 +3744,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "345000000102",
-    "name": "참전유공자 사망위로금 지원",
-    "summary": "참전유공자 사망 시 유족 중 선순위자에게 사망위로금 지원",
-    "support": "○ 지원근거 : 대구광역시 북구 국가보훈대상자 예우 및 지원에 관한 조례 제7조\r\n\r\n○ 지원대상 : 참전유공자 사망 시 유족 중 선순위자\r\n\r\n○ 지원금액 : 1인 100,000원\r\n\r\n○ 지원시기 : 신청시 지급",
-    "target": "○ 참전유공자 사망 시 유족 중 선순위자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "대구광역시 북구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003958&bnefType=all&svcId=345000000102",
+    "id": "340000000113",
+    "name": "장기요양급여 본인일부부담금 지원",
+    "summary": "기장군 거주 2년 이상, 기장군 관내 장기요양 기관 이용 노인에게 본인부담금 일부 지원",
+    "support": "시설 및 재가장기요양급여 이용자의 본인일부부담금 지원",
+    "target": "○ 장기요양등급판정받고 기장군 관내 소재의 기관에서 재가급여 또는 시설급여를 받고 있는 노인\r\n○ 신청월 기준 기장군 2년이상 거주한 노인",
+    "deadline": "장기요양기관으로 신청마감일 알림 공문발송",
+    "method": "직접입력",
+    "agency": "부산광역시 기장군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003244&bnefType=all&svcId=340000000113",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
-    "region": "대구",
-    "sigungu": "북구",
+    "region": "부산",
+    "sigungu": "기장군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -3821,28 +3796,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "348000000363",
-    "name": "신혼부부 결혼 축하 바우처 지원",
-    "summary": "달성군에 주민등록을 두고 관내 및 관외에서 혼인신고 한 가정에 호텔숙박권 지원",
-    "support": "호텔아젤리아 1박 숙박권 및 조식권 지급\r\n  - 10만원 상당*2매\r\n  - 사용기한 : 발행일로부터 12개월",
-    "target": "달성군에 주민등록을 두고 2026. 1. 1. 이후에 관내 또는 관외에서 혼인신고 한 가정",
+    "id": "345000000102",
+    "name": "참전유공자 사망위로금 지원",
+    "summary": "참전유공자 사망 시 유족 중 선순위자에게 사망위로금 지원",
+    "support": "○ 지원근거 : 대구광역시 북구 국가보훈대상자 예우 및 지원에 관한 조례 제7조\r\n\r\n○ 지원대상 : 참전유공자 사망 시 유족 중 선순위자\r\n\r\n○ 지원금액 : 1인 100,000원\r\n\r\n○ 지원시기 : 신청시 지급",
+    "target": "○ 참전유공자 사망 시 유족 중 선순위자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "대구광역시 달성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003407&bnefType=all&svcId=348000000363",
+    "agency": "대구광역시 북구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003958&bnefType=all&svcId=345000000102",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 50
+      "min": 60,
+      "max": 120
     },
     "region": "대구",
-    "sigungu": "달성군",
+    "sigungu": "북구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "문화"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -3875,6 +3850,64 @@ window.BENEFITS = [
     },
     "categories": [
       "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "348000000363",
+    "name": "신혼부부 결혼 축하 바우처 지원",
+    "summary": "달성군에 주민등록을 두고 관내 및 관외에서 혼인신고 한 가정에 호텔숙박권 지원",
+    "support": "호텔아젤리아 1박 숙박권 및 조식권 지급\r\n  - 10만원 상당*2매\r\n  - 사용기한 : 발행일로부터 12개월",
+    "target": "달성군에 주민등록을 두고 2026. 1. 1. 이후에 관내 또는 관외에서 혼인신고 한 가정",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "대구광역시 달성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003407&bnefType=all&svcId=348000000363",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 50
+    },
+    "region": "대구",
+    "sigungu": "달성군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "문화"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "383000000553",
+    "name": "안양시 청년 이사비 지원",
+    "summary": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)",
+    "support": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)",
+    "target": "○ 기간 내 안양시로 전입 또는 안양시 내에서 이사 후 전입신고 완료한 청년가구\r\n - {주민등록등본상 동거인(가족 등)이 있는 경우에도 지원 가능}\r\n - 19세~39세 이하\r\n - 세대주 및 임대차계약서 기준 임차인은 신청자 청년 본인이어야 함\r\n\r\n○ 소득기준 : 가구당 기준 중위소득 150% 이하\r\n\r\n○ 재산기준 : 신청자 청년 본인 무주택자\r\n\r\n○ 거주기준 :  거래금액 2억원 이하 전월세 거주              \r\n     ※ 거래금액 = 임차보증금 + (월세액 x 100)",
+    "deadline": "(상반기) 3월  (하반기) 7월 예정",
+    "method": "기타 온라인신청",
+    "agency": "경기도 안양시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128512&bnefType=all&svcId=383000000553",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 39
+    },
+    "region": "경기",
+    "sigungu": "안양시",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -4510,6 +4543,64 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "402000000146",
+    "name": "청년 학자금대출 장기연체자 학자금상환 지원",
+    "summary": "학자금대출 조기상환을 위한 납입금 일부를 지원합니다.",
+    "support": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\r\n  ❍ 사업기간: 2026년 상반기 예정\r\n  ❍ 추진방법: 공개모집\r\n  ❍ 사업내용 : 장기연체자 신용회복 지원, 장기연체자 학자금 상환 지원\r\n\r\n□ 장기연체자 학자금상환 지원\r\n - 지원액: 채무액 범위 내 최대 100만원\r\n - 주요내용: 부실채무를 꾸준히 변제한 청년의 경제적 재기를 위한 학자금 조기 상환 지원\r\n - 추진방법: 시에서 학자금 대출 원리금 일부를 지원\r\n                      ※  한국장학재단에 소요금액 교부[개인계좌로 지급되지 않음]\r\n - 예산액: 15,000천원(이차보전금)",
+    "target": "□ 장기연체자 학자금상환 지원\r\n - 군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년\r\n - 분활상환약정 1년 이상 유지하고 약정금액의 50%이상을 상환한 장기연체자 중 가구소득인정액이 기준중위소득 150% 이하인 자\r\n※ 장기연체채권 보유여부 등은 한국장학재단에서 별도심사",
+    "deadline": "2026년 상반기 예정",
+    "method": "기타 온라인신청",
+    "agency": "경기도 군포시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170518&bnefType=all&svcId=402000000146",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 39
+    },
+    "region": "경기",
+    "sigungu": "군포시",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "371000000104",
+    "name": "동구 출산지원금 지원",
+    "summary": "출산가정에 자녀순위별로 출산장려금 차등 지원",
+    "support": "○ 동구 관내 모든 출산가정에 출생 자녀순위별 출산장려금 차등 지원\r\n - 1자녀 60만원, 2자녀 100만원, 3자녀 이상 100만원",
+    "target": "○ 울산 동구 관내에 출생신고한 모든 출산가정\r\n\r\n○ 부모 중 1명 이상이 출생일 기준 1개월 전부터 동구 거주 및 주민등록상 등재되어 있어야 함",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "울산광역시 동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002698&bnefType=all&svcId=371000000104",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "울산",
+    "sigungu": "동구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "403000000128",
     "name": "청년 취업(면접) 지원 패키지[면접정장 무료대여]",
     "summary": "면접을 앞둔 관내 청년들에게 정장을 무료로 대여해 줌으로써 청년들의 구직활동을 지원함",
@@ -4536,22 +4627,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "371000000104",
-    "name": "동구 출산지원금 지원",
-    "summary": "출산가정에 자녀순위별로 출산장려금 차등 지원",
-    "support": "○ 동구 관내 모든 출산가정에 출생 자녀순위별 출산장려금 차등 지원\r\n - 1자녀 60만원, 2자녀 100만원, 3자녀 이상 100만원",
-    "target": "○ 울산 동구 관내에 출생신고한 모든 출산가정\r\n\r\n○ 부모 중 1명 이상이 출생일 기준 1개월 전부터 동구 거주 및 주민등록상 등재되어 있어야 함",
+    "id": "372000000102",
+    "name": "치매환자 배회감지기 대여",
+    "summary": "치매환자에게 배회감지기 무상대여 및 수리비 지원",
+    "support": "○ 관내 주소지를 둔 실종 위험이 있는 치매환자에게 배회감지기 대여 본인부담금 지원\r\n\r\n ※ 단말기 분실 및 수리비용은 최초 1회만 지원\r\n ※ 분실변상은 제품가격 기준으로 내구연한에 사용일을 감가하여 산정",
+    "target": "○ 관내 주소지를 둔 치매환자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "울산광역시 동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002698&bnefType=all&svcId=371000000104",
+    "agency": "울산광역시 북구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000594&bnefType=all&svcId=372000000102",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
+      "min": 65,
+      "max": 120
     },
     "region": "울산",
-    "sigungu": "동구",
+    "sigungu": "북구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -4594,22 +4685,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "372000000102",
-    "name": "치매환자 배회감지기 대여",
-    "summary": "치매환자에게 배회감지기 무상대여 및 수리비 지원",
-    "support": "○ 관내 주소지를 둔 실종 위험이 있는 치매환자에게 배회감지기 대여 본인부담금 지원\r\n\r\n ※ 단말기 분실 및 수리비용은 최초 1회만 지원\r\n ※ 분실변상은 제품가격 기준으로 내구연한에 사용일을 감가하여 산정",
-    "target": "○ 관내 주소지를 둔 치매환자",
+    "id": "373000000116",
+    "name": "울주군 신혼부부 주거비용 지원",
+    "summary": "신혼부부에게 주거비용 지원",
+    "support": "○ 신혼부부 가구의 소득 수준에 따라 최대 2년간 월 5만원/7만원/9만원 차등지원",
+    "target": "○ 아래의 조건을 모두 총족한 신혼부부\r\n - 신청일 기준 혼인신고일이 1년 이내인 신혼부부\r\n - 신청일 기준 부부 모두 울주군에 6개월 이상 거주 중인 가구\r\n - 부부합산소득이 기준중위소득 200%(8,398천원) 이하인 가구(2인 가구 기준)",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "울산광역시 북구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000594&bnefType=all&svcId=372000000102",
+    "method": "기타 온라인신청",
+    "agency": "울산광역시 울주군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002778&bnefType=all&svcId=373000000116",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 18,
+      "max": 44
     },
     "region": "울산",
-    "sigungu": "북구",
+    "sigungu": "울주군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -4646,25 +4737,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "373000000116",
-    "name": "울주군 신혼부부 주거비용 지원",
-    "summary": "신혼부부에게 주거비용 지원",
-    "support": "○ 신혼부부 가구의 소득 수준에 따라 최대 2년간 월 5만원/7만원/9만원 차등지원",
-    "target": "○ 아래의 조건을 모두 총족한 신혼부부\r\n - 신청일 기준 혼인신고일이 1년 이내인 신혼부부\r\n - 신청일 기준 부부 모두 울주군에 6개월 이상 거주 중인 가구\r\n - 부부합산소득이 기준중위소득 200%(8,398천원) 이하인 가구(2인 가구 기준)",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "울산광역시 울주군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002778&bnefType=all&svcId=373000000116",
+    "id": "378000000147",
+    "name": "저소득 노인가구 국민건강보험료 지원",
+    "summary": "저소득 노인가구에 건강보험료 및 장기요양보험료 지원",
+    "support": "○ 건강보험료(15,970원 이하)납부에 어려움을 겪는 저소득노인 가구에 건강보험료 및 장기요양보험료 지원",
+    "target": "○ 주민등록상 65세 이상 개별가구로서 『국민건강보험법』 제6조제3항에 의한 지역가입자중 건강보험료가 월15,970원(부과보험료) 이하인 개별가구",
+    "deadline": "국민건강보험공단에서 선정 후 시에서 가구원 정보 검토 후 확정",
+    "method": "신청불필요",
+    "agency": "경기도 성남시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001320&bnefType=all&svcId=378000000147",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
+      "min": 65,
+      "max": 120
     },
-    "region": "울산",
-    "sigungu": "울주군",
+    "region": "경기",
+    "sigungu": "성남시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -4698,29 +4793,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "378000000147",
-    "name": "저소득 노인가구 국민건강보험료 지원",
-    "summary": "저소득 노인가구에 건강보험료 및 장기요양보험료 지원",
-    "support": "○ 건강보험료(15,970원 이하)납부에 어려움을 겪는 저소득노인 가구에 건강보험료 및 장기요양보험료 지원",
-    "target": "○ 주민등록상 65세 이상 개별가구로서 『국민건강보험법』 제6조제3항에 의한 지역가입자중 건강보험료가 월15,970원(부과보험료) 이하인 개별가구",
-    "deadline": "국민건강보험공단에서 선정 후 시에서 가구원 정보 검토 후 확정",
-    "method": "신청불필요",
-    "agency": "경기도 성남시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001320&bnefType=all&svcId=378000000147",
+    "id": "382000000133",
+    "name": "국가보훈대상자 보훈명예수당",
+    "summary": "60세 이상 국가보훈대상자에게 보훈명예수당 지원",
+    "support": "의정부시 주민등록된 국가보훈대상자에게 월 1회 13만원 지원(65세 이상), 8만원 지원(60~64세)",
+    "target": "○ 60세 이상 의정부시 주민등록된 국가보훈대상자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경기도 의정부시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003283&bnefType=all&svcId=382000000133",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "성남시",
+    "sigungu": "의정부시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -4754,22 +4845,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "382000000133",
-    "name": "국가보훈대상자 보훈명예수당",
-    "summary": "60세 이상 국가보훈대상자에게 보훈명예수당 지원",
-    "support": "의정부시 주민등록된 국가보훈대상자에게 월 1회 13만원 지원(65세 이상), 8만원 지원(60~64세)",
-    "target": "○ 60세 이상 의정부시 주민등록된 국가보훈대상자",
+    "id": "394000000130",
+    "name": "방문건강관리서비스",
+    "summary": "건강관리가 필요한 지역주민에게 방문건강관리 서비스 지원",
+    "support": "○ 건강취약계층 대상으로 보건소 간호사가 가정을 직접 방문하여 건강문제를 포괄적으로 파악한 후 맞춤형 건강관리서비스 제공\r\n - 기초건강체크 및 건강상담, 영양제, 유산균 등 필요물품 지원, 건강교육 등",
+    "target": "○ 건강관리서비스 이용 및 접근이 어려우며, 건강관리가 필요한 지역사회 주민(우선순위대상자 : 만 65세 이상, 기초생활수급자, 독거노인 등)",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경기도 의정부시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003283&bnefType=all&svcId=382000000133",
+    "agency": "경기도 고양시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005734&bnefType=all&svcId=394000000130",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "의정부시",
+    "sigungu": "고양시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -4806,29 +4897,26 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "383000000112",
-    "name": "신혼부부 주택매입 및 전세자금 대출이자 지원",
-    "summary": "신혼부부에게 주택매입자금 및 주택전세자금 대출이자 지원",
-    "support": "○  주택매입 및 전세자금 대출이자 잔액의 1% 지원, 최대 100만원(연 1회)\r\n      - 신혼부부 해당 기간 내 최대 2회 지원",
-    "target": "○ 아래 조건을 모두 충족하는 신혼부부\r\n ▸ 부부 모두 안양시에 주민등록 되어 있는 세대\r\n ▸ 부부 합산 연소득 8천만원 이하이며, 금융권 대출 세대\r\n ▸(주택매입) 안양시 1주택 소유, (전세자금) 세대구성원 전원 무주택\r\n ▸7년 이내 혼인신고를 완료한 부부 중 연소자가 만49세 이하",
-    "deadline": "공고문 내 신청 기간 참고",
-    "method": "기타 온라인신청",
-    "agency": "경기도 안양시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001404&bnefType=all&svcId=383000000112",
+    "id": "398000000118",
+    "name": "노인 목욕비 지원",
+    "summary": "만 65세 이상 기초생계수급자에게 목욕 이용권 지급",
+    "support": "○ 만 65세 이상 기초생계.의료수급 노인에게 분기별 30,000원 목욕 이용권 제공",
+    "target": "○ 구리시 거주 만65세 이상 기초생계",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경기도 구리시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004047&bnefType=all&svcId=398000000118",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 49
+      "min": 65,
+      "max": 120
     },
     "region": "경기",
-    "sigungu": "안양시",
+    "sigungu": "구리시",
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
+        "0~50%"
       ],
       "partial": true
     },
@@ -4870,22 +4958,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "394000000130",
-    "name": "방문건강관리서비스",
-    "summary": "건강관리가 필요한 지역주민에게 방문건강관리 서비스 지원",
-    "support": "○ 건강취약계층 대상으로 보건소 간호사가 가정을 직접 방문하여 건강문제를 포괄적으로 파악한 후 맞춤형 건강관리서비스 제공\r\n - 기초건강체크 및 건강상담, 영양제, 유산균 등 필요물품 지원, 건강교육 등",
-    "target": "○ 건강관리서비스 이용 및 접근이 어려우며, 건강관리가 필요한 지역사회 주민(우선순위대상자 : 만 65세 이상, 기초생활수급자, 독거노인 등)",
+    "id": "405000000629",
+    "name": "한부모가족 복지시설 퇴소자 자립지원금 지원",
+    "summary": "한부모가족 복지시설 퇴소자에게 자립지원금 지원",
+    "support": "○  1) 출산지원형에 1년 이상 또는 양육지원형(모성의집)에 1년 6개월 이상 거주 후 퇴소하여 관내거주 예정인 세대로서\r\n      2) 입소기간 중 직업교육 후 자격증 취득 또는 취업하여 3개월 이상 안정적인 생활을 하는 자 또는 입소기간 중 중,고등,대학교를 졸업한 자  \r\n○ 지원내용 : 세대별 자립지원금 15,000천원 지급\r\n - 주택 또는 사무실 임차보증금, 학자금 등 사용가능",
+    "target": "○ 한부모가족복지시설 퇴소자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경기도 고양시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005734&bnefType=all&svcId=394000000130",
+    "agency": "경기도 용인시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000077&bnefType=all&svcId=405000000629",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 18,
+      "max": 44
     },
     "region": "경기",
-    "sigungu": "고양시",
+    "sigungu": "용인시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -4922,28 +5010,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "398000000118",
-    "name": "노인 목욕비 지원",
-    "summary": "만 65세 이상 기초생계수급자에게 목욕 이용권 지급",
-    "support": "○ 만 65세 이상 기초생계.의료수급 노인에게 분기별 30,000원 목욕 이용권 제공",
-    "target": "○ 구리시 거주 만65세 이상 기초생계",
+    "id": "406000000103",
+    "name": "참전명예수당",
+    "summary": "참전유공자에게 참전명예수당 지원",
+    "support": "○ 파주시 내 참전 유공자에게 연 1회 80만원 지급",
+    "target": "○ 국가보훈부에 6.25 및 월남 참전유공자로 등록되어 있는 파주시민",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경기도 구리시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004047&bnefType=all&svcId=398000000118",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경기도 파주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000747&bnefType=all&svcId=406000000103",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "구리시",
+    "sigungu": "파주시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -4977,28 +5062,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "405000000629",
-    "name": "한부모가족 복지시설 퇴소자 자립지원금 지원",
-    "summary": "한부모가족 복지시설 퇴소자에게 자립지원금 지원",
-    "support": "○  1) 출산지원형에 1년 이상 또는 양육지원형(모성의집)에 1년 6개월 이상 거주 후 퇴소하여 관내거주 예정인 세대로서\r\n      2) 입소기간 중 직업교육 후 자격증 취득 또는 취업하여 3개월 이상 안정적인 생활을 하는 자 또는 입소기간 중 중,고등,대학교를 졸업한 자  \r\n○ 지원내용 : 세대별 자립지원금 15,000천원 지급\r\n - 주택 또는 사무실 임차보증금, 학자금 등 사용가능",
-    "target": "○ 한부모가족복지시설 퇴소자",
+    "id": "407000000113",
+    "name": "여성 창업 초기물품 지원",
+    "summary": "창업여성에게 창업 초기시 물품 구입금 지원",
+    "support": "○ 이천시 여성을 대상으로 하여 창업 초기시 물품 구입금 지원\r\n\r\n ※ 서류 제출 → 심사 후 선정",
+    "target": "○ 이천시 관내 거주 여성 (필수)  \r\n\r\n○ 새일센터를 통해 창업한 여성(필수)    \r\n\r\n○ 사업장이 이천시 관내 위치(필수)",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경기도 용인시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000077&bnefType=all&svcId=405000000629",
+    "agency": "경기도 이천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005263&bnefType=all&svcId=407000000113",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
       "max": 44
     },
     "region": "경기",
-    "sigungu": "용인시",
+    "sigungu": "이천시",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -5029,28 +5114,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "406000000103",
-    "name": "참전명예수당",
-    "summary": "참전유공자에게 참전명예수당 지원",
-    "support": "○ 파주시 내 참전 유공자에게 연 1회 80만원 지급",
-    "target": "○ 국가보훈부에 6.25 및 월남 참전유공자로 등록되어 있는 파주시민",
+    "id": "407000000520",
+    "name": "이천시 난임부부 시술비 지원(추가 10% 지원)",
+    "summary": "이천시 난임부부 시술비 추가 지원\r\n- 급여 부분 10% 지원 급여 전액 지원, 비급여 제외",
+    "support": "이천시 난임부부 시술비 추가 지원\r\n- 급여 부분 10% 지원(급여 전액 지원, 비급여 제외)\r\n- 예상 환급 비용(신선 10만원 내외, 동결 5만원 내외, 인공 2-3만원 내외)\r\n  : 이는 대략적인 금액이며 개인 시술 비용에 따라 크게 차이 날 수 있음",
+    "target": "신청일 기준 최근 6개월 이상 이천시 거주 중(여성기준)\r\n2025.1.1.이후 지원결정통지서를 발급 받은 자",
     "deadline": "상시신청",
     "method": "정부24온라인신청||방문신청",
-    "agency": "경기도 파주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000747&bnefType=all&svcId=406000000103",
+    "agency": "경기도 이천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2129317&bnefType=all&svcId=407000000520",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
-      "max": 120
+      "min": 18,
+      "max": 54
     },
     "region": "경기",
-    "sigungu": "파주시",
+    "sigungu": "이천시",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -5081,28 +5166,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "407000000113",
-    "name": "여성 창업 초기물품 지원",
-    "summary": "창업여성에게 창업 초기시 물품 구입금 지원",
-    "support": "○ 이천시 여성을 대상으로 하여 창업 초기시 물품 구입금 지원\r\n\r\n ※ 서류 제출 → 심사 후 선정",
-    "target": "○ 이천시 관내 거주 여성 (필수)  \r\n\r\n○ 새일센터를 통해 창업한 여성(필수)    \r\n\r\n○ 사업장이 이천시 관내 위치(필수)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경기도 이천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005263&bnefType=all&svcId=407000000113",
+    "id": "408000000520",
+    "name": "안성시 대학생 학자금 대출 이자 지원",
+    "summary": "대학(원)생에게 학자금 대출이자 지원",
+    "support": "○ 한국장학재단에서 대출받은 학자금에 대한 이자 지원",
+    "target": "○ 공고일 기준 안성시에 주민등록을 두고 있는 대학생 및 대학원생(휴학생 포함)",
+    "deadline": "상반기(3~5월 중), 하반기(9~11월 중)",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경기도 안성시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000130&bnefType=all&svcId=408000000520",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 40
     },
     "region": "경기",
-    "sigungu": "이천시",
+    "sigungu": "안성시",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "일자리"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -5133,28 +5218,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "407000000520",
-    "name": "이천시 난임부부 시술비 지원(추가 10% 지원)",
-    "summary": "이천시 난임부부 시술비 추가 지원\r\n- 급여 부분 10% 지원 급여 전액 지원, 비급여 제외",
-    "support": "이천시 난임부부 시술비 추가 지원\r\n- 급여 부분 10% 지원(급여 전액 지원, 비급여 제외)\r\n- 예상 환급 비용(신선 10만원 내외, 동결 5만원 내외, 인공 2-3만원 내외)\r\n  : 이는 대략적인 금액이며 개인 시술 비용에 따라 크게 차이 날 수 있음",
-    "target": "신청일 기준 최근 6개월 이상 이천시 거주 중(여성기준)\r\n2025.1.1.이후 지원결정통지서를 발급 받은 자",
+    "id": "409000000106",
+    "name": "노인 성인용 보행기 지원",
+    "summary": "장기요양 등급외 판정을 받은 저소득 어르신에게 보행기 지원",
+    "support": "○ 복지용구 미 수혜자인 노인장기요양 등급 외 판정자들에게 보행기 구입비용 지원\r\n - 기초생활수급자 : 최대 20만원\r\n - 차상위계층 : 최대 16만원",
+    "target": "○ 노인장기요양등급 외 A, B 판정자 중\r\n - 기초생활수급자(생계, 의료, 주거급여 수급자)\r\n - 차상위계층",
     "deadline": "상시신청",
     "method": "정부24온라인신청||방문신청",
-    "agency": "경기도 이천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2129317&bnefType=all&svcId=407000000520",
+    "agency": "경기도 김포시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006331&bnefType=all&svcId=409000000106",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 54
+      "min": 65,
+      "max": 120
     },
     "region": "경기",
-    "sigungu": "이천시",
+    "sigungu": "김포시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -5188,22 +5276,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "408000000520",
-    "name": "안성시 대학생 학자금 대출 이자 지원",
-    "summary": "대학(원)생에게 학자금 대출이자 지원",
-    "support": "○ 한국장학재단에서 대출받은 학자금에 대한 이자 지원",
-    "target": "○ 공고일 기준 안성시에 주민등록을 두고 있는 대학생 및 대학원생(휴학생 포함)",
-    "deadline": "상반기(3~5월 중), 하반기(9~11월 중)",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경기도 안성시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000130&bnefType=all&svcId=408000000520",
+    "id": "409000000114",
+    "name": "북부지역 찾아가는 인지선별검사",
+    "summary": "북부지역의 마을회관(경로당) 및 보건진료소를 방문하여 인지선별검사(CIST)를 시행",
+    "support": "북부보건센터로 방문이 어려운 북부지역(월곶면, 대곶면, 양촌읍, 통진읍, 하성면)의 마을회관(경로당)을 방문하여 인지선별검사(CIST)를 시행.",
+    "target": "북부지역 거주 만60세 이상 주민",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "경기도 김포시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809938&bnefType=all&svcId=409000000114",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 40
+      "min": 60,
+      "max": 120
     },
     "region": "경기",
-    "sigungu": "안성시",
+    "sigungu": "김포시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -5240,22 +5328,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "409000000106",
-    "name": "노인 성인용 보행기 지원",
-    "summary": "장기요양 등급외 판정을 받은 저소득 어르신에게 보행기 지원",
-    "support": "○ 복지용구 미 수혜자인 노인장기요양 등급 외 판정자들에게 보행기 구입비용 지원\r\n - 기초생활수급자 : 최대 20만원\r\n - 차상위계층 : 최대 16만원",
-    "target": "○ 노인장기요양등급 외 A, B 판정자 중\r\n - 기초생활수급자(생계, 의료, 주거급여 수급자)\r\n - 차상위계층",
+    "id": "414000000108",
+    "name": "노인용보조보행차 본인부담비용지원",
+    "summary": "저소득보행불편자에게 보행보조기 구입비 50% 지원",
+    "support": "○ 보행보조기 구입시 50% 지원(15만원 이내)",
+    "target": "○ 65세이상 요양등급외A,B, 저소득보행불편자",
     "deadline": "상시신청",
     "method": "정부24온라인신청||방문신청",
-    "agency": "경기도 김포시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006331&bnefType=all&svcId=409000000106",
+    "agency": "경기도 연천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004008&bnefType=all&svcId=414000000108",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "김포시",
+    "sigungu": "연천군",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -5295,28 +5383,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "409000000114",
-    "name": "북부지역 찾아가는 인지선별검사",
-    "summary": "북부지역의 마을회관(경로당) 및 보건진료소를 방문하여 인지선별검사(CIST)를 시행",
-    "support": "북부보건센터로 방문이 어려운 북부지역(월곶면, 대곶면, 양촌읍, 통진읍, 하성면)의 마을회관(경로당)을 방문하여 인지선별검사(CIST)를 시행.",
-    "target": "북부지역 거주 만60세 이상 주민",
+    "id": "416000000101",
+    "name": "치매환자 조호물품(기저귀) 지원",
+    "summary": "치매환자에게 연 한도 내의 조호물품 제공",
+    "support": "○  치매환자에게 연 한도 내의 조호물품 제공",
+    "target": "○ 치매안심센터에 등록된 재가(집에 거주하는) 치매환자",
     "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "경기도 김포시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809938&bnefType=all&svcId=409000000114",
+    "method": "방문신청",
+    "agency": "경기도 가평군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000206&bnefType=all&svcId=416000000101",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "김포시",
+    "sigungu": "가평군",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -5347,22 +5435,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "414000000108",
-    "name": "노인용보조보행차 본인부담비용지원",
-    "summary": "저소득보행불편자에게 보행보조기 구입비 50% 지원",
-    "support": "○ 보행보조기 구입시 50% 지원(15만원 이내)",
-    "target": "○ 65세이상 요양등급외A,B, 저소득보행불편자",
+    "id": "418000000242",
+    "name": "노인 무료급식 지원",
+    "summary": "만 60세 이상 저소득층 노인에게 무료급식 및 배달 지원",
+    "support": "○ 경로식당 : 결식우려 저소득층 노인에게 무료식사 제공\r\n\r\n○ 식사배달 : 거동불편 취약계층 노인에게 식사배달\r\n\r\n○ 오지마을 반찬배달 : 오지마을 영양결핍 우려 노인에게 반찬 지원",
+    "target": "○ 만 60세 이상 저소득층 노인(기초생활수급자,차상위자)",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경기도 연천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004008&bnefType=all&svcId=414000000108",
+    "method": "방문신청||직접입력",
+    "agency": "강원특별자치도 춘천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004843&bnefType=all&svcId=418000000242",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
-    "region": "경기",
-    "sigungu": "연천군",
+    "region": "강원",
+    "sigungu": "춘천시",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -5405,25 +5493,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "416000000101",
-    "name": "치매환자 조호물품(기저귀) 지원",
-    "summary": "치매환자에게 연 한도 내의 조호물품 제공",
-    "support": "○  치매환자에게 연 한도 내의 조호물품 제공",
-    "target": "○ 치매안심센터에 등록된 재가(집에 거주하는) 치매환자",
+    "id": "420000000150",
+    "name": "경로식당 무료급식 지원",
+    "summary": "60세 이상 저소득층 노인에게 급식(중식) 제공",
+    "support": "○ 60세 이상 저소득층 노인에게 급식(중식) 제공",
+    "target": "○ 60세 이상 기초생활보장 수급자, 차상위계층 등",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경기도 가평군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000206&bnefType=all&svcId=416000000101",
+    "agency": "강원특별자치도 강릉시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000571&bnefType=all&svcId=420000000150",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
-    "region": "경기",
-    "sigungu": "가평군",
+    "region": "강원",
+    "sigungu": "강릉시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -5460,22 +5551,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "418000000242",
-    "name": "노인 무료급식 지원",
-    "summary": "만 60세 이상 저소득층 노인에게 무료급식 및 배달 지원",
-    "support": "○ 경로식당 : 결식우려 저소득층 노인에게 무료식사 제공\r\n\r\n○ 식사배달 : 거동불편 취약계층 노인에게 식사배달\r\n\r\n○ 오지마을 반찬배달 : 오지마을 영양결핍 우려 노인에게 반찬 지원",
-    "target": "○ 만 60세 이상 저소득층 노인(기초생활수급자,차상위자)",
+    "id": "421000000633",
+    "name": "저소득 독거노인 건강음료 지원",
+    "summary": "만 65세 이상 독거노인을 대상으로 음료지원 및 안부 확인",
+    "support": "○ 노인돌보미를 통한 음료지원 및 안부확인",
+    "target": "○ 만 65세 이상 독거노인\r\n - 기초생활수급자 및 차상위 독거노인\r\n - 건강음료 구입이 어려운 독거노인(산간오지지역)\r\n - 부양의무자가 없는 홀로 사는 독거노인",
     "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "강원특별자치도 춘천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004843&bnefType=all&svcId=418000000242",
+    "method": "방문신청",
+    "agency": "강원특별자치도 동해시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002219&bnefType=all&svcId=421000000633",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
     "region": "강원",
-    "sigungu": "춘천시",
+    "sigungu": "동해시",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -5515,31 +5606,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "420000000150",
-    "name": "경로식당 무료급식 지원",
-    "summary": "60세 이상 저소득층 노인에게 급식(중식) 제공",
-    "support": "○ 60세 이상 저소득층 노인에게 급식(중식) 제공",
-    "target": "○ 60세 이상 기초생활보장 수급자, 차상위계층 등",
-    "deadline": "상시신청",
+    "id": "424000000149",
+    "name": "삼척향토장학재단 향토 장학금",
+    "summary": "대학생 및 고등학생을 대상으로 장학금 지급",
+    "support": "○ 대학생 및 고등학생 대상 장학금 지급(자세한 사항 공고문 참조)",
+    "target": "○ 본인 또는 친권자의 주소가 공고일 이전부터 현재까지 연속하여 주민등록상 삼척시에 2년 이상 거주한 자이며, 공고일 현재 만 49세 이하인 자",
+    "deadline": "장학금 지급 신청기간 별도공고 예정",
     "method": "방문신청",
-    "agency": "강원특별자치도 강릉시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000571&bnefType=all&svcId=420000000150",
+    "agency": "강원특별자치도 삼척시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001040&bnefType=all&svcId=424000000149",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
-      "max": 120
+      "min": 0,
+      "max": 49
     },
     "region": "강원",
-    "sigungu": "강릉시",
+    "sigungu": "삼척시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -5570,22 +5658,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "421000000633",
-    "name": "저소득 독거노인 건강음료 지원",
-    "summary": "만 65세 이상 독거노인을 대상으로 음료지원 및 안부 확인",
-    "support": "○ 노인돌보미를 통한 음료지원 및 안부확인",
-    "target": "○ 만 65세 이상 독거노인\r\n - 기초생활수급자 및 차상위 독거노인\r\n - 건강음료 구입이 어려운 독거노인(산간오지지역)\r\n - 부양의무자가 없는 홀로 사는 독거노인",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "강원특별자치도 동해시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002219&bnefType=all&svcId=421000000633",
+    "id": "425000000630",
+    "name": "저소득 노인 국민건강보험료 지원",
+    "summary": "저소득 노인세대 국민건강보험료 지원",
+    "support": "○ 국민건강보험료 및 노인장기요양보험료 부과금액 기준 월 15000원이하 노인세대의 국민건강보험료 지원",
+    "target": "○ 관내거주 만 65세이상 국민건강보험료 및 노인장기요양보험료 부과금액 기준 월19,500원 이하 노인세대",
+    "deadline": "신청 불필요",
+    "method": "신청불필요",
+    "agency": "강원특별자치도 홍천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001145&bnefType=all&svcId=425000000630",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "강원",
-    "sigungu": "동해시",
+    "sigungu": "홍천군",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -5631,28 +5719,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "424000000149",
-    "name": "삼척향토장학재단 향토 장학금",
-    "summary": "대학생 및 고등학생을 대상으로 장학금 지급",
-    "support": "○ 대학생 및 고등학생 대상 장학금 지급(자세한 사항 공고문 참조)",
-    "target": "○ 본인 또는 친권자의 주소가 공고일 이전부터 현재까지 연속하여 주민등록상 삼척시에 2년 이상 거주한 자이며, 공고일 현재 만 49세 이하인 자",
-    "deadline": "장학금 지급 신청기간 별도공고 예정",
+    "id": "426000000110",
+    "name": "선택 예방접종 비용 지원",
+    "summary": "대상포진 예방접종 지원",
+    "support": "○ 어르신 대상포진 예방접종비용 지원사업\r\n\r\n- 신청일 기준 군에 1년 이상 주민등록을 두고 거주하는 65세이상 군민으로서, 다음 각 목의 구분에 따라 접종비용 지원대상에 해당하는 사람 \r\n\r\n가. 생백신 또는 유전자재조합백신(이하 “사백신”이라 한다) 중 1종을 선택하여 신청할 것(다만, 동일 백신에 대한 접종을 완료한 경우는 제외한다.)\r\n\r\n나. 사백신은 다음의 각 세목에 해당하는 경우로 할 것\r\n\r\n 1) 과거 동일 백신 접종 이력이 없는 사람\r\n\r\n 2) 과거 생백신을 접종한 사람으로서, 해당 접종일로부터 5년이 경과한 경우",
+    "target": "○ 어르신 \r\n - 횡성군에 1년이상 주민등록을 둔 65이상 어르신",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "강원특별자치도 삼척시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001040&bnefType=all&svcId=424000000149",
+    "agency": "강원특별자치도 횡성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002144&bnefType=all&svcId=426000000110",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
-      "max": 49
+      "min": 65,
+      "max": 120
     },
     "region": "강원",
-    "sigungu": "삼척시",
+    "sigungu": "횡성군",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -5683,31 +5771,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "425000000630",
-    "name": "저소득 노인 국민건강보험료 지원",
-    "summary": "저소득 노인세대 국민건강보험료 지원",
-    "support": "○ 국민건강보험료 및 노인장기요양보험료 부과금액 기준 월 15000원이하 노인세대의 국민건강보험료 지원",
-    "target": "○ 관내거주 만 65세이상 국민건강보험료 및 노인장기요양보험료 부과금액 기준 월19,500원 이하 노인세대",
-    "deadline": "신청 불필요",
-    "method": "신청불필요",
-    "agency": "강원특별자치도 홍천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001145&bnefType=all&svcId=425000000630",
+    "id": "426100000003",
+    "name": "횡성형 청년일자리(전입근로수당.정착지원금)",
+    "summary": "○ 전입근로자 정착지원금 지원",
+    "support": "공고문 사업대상기업('산업집적활성화 및 공장설립에 관한 법률 시행령' 제2조 제1항에 따라 제조업체 중 상시근로자 5명 이상, 공장등록일로부터 3년 이내(*신청일기준)인 기업) 재직 중으로,\r\n○ 전입근로수당 1인당 월20만원 \r\n○ 가족동반 전입 시 정착지원금 1가구당 월30만원 추가 지원\r\n○ 전입일로부터 과거 3년간 횡성군 주민등록 등재 사실이 없는 배우자,  자녀 등 2인 이상이 동반 전입한 가구",
+    "target": "○ 과거 3년동안 횡성군에 주민등록을 등재한 사실이 없는 18세 이상 45세이하 청년 등 근로자\r\n  ※ 2026. 1. 1. 기준 1981년 ~ 2008년 출생자\r\n  ※ 이직: 지원중단. 단, 사업대상기업으로 1개월 이내 이직하는 경우는 지원 계속 인정\r\n   - 대상기업에 취업하여 3개월 이상 정규직으로 재직이 확인된 자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "강원특별자치도 횡성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128430&bnefType=all&svcId=426100000003",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 18,
+      "max": 45
     },
     "region": "강원",
-    "sigungu": "홍천군",
+    "sigungu": "횡성군",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -5741,22 +5826,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "426000000110",
-    "name": "선택 예방접종 비용 지원",
-    "summary": "대상포진 예방접종 지원",
-    "support": "○ 어르신 대상포진 예방접종비용 지원사업\r\n\r\n- 신청일 기준 군에 1년 이상 주민등록을 두고 거주하는 65세이상 군민으로서, 다음 각 목의 구분에 따라 접종비용 지원대상에 해당하는 사람 \r\n\r\n가. 생백신 또는 유전자재조합백신(이하 “사백신”이라 한다) 중 1종을 선택하여 신청할 것(다만, 동일 백신에 대한 접종을 완료한 경우는 제외한다.)\r\n\r\n나. 사백신은 다음의 각 세목에 해당하는 경우로 할 것\r\n\r\n 1) 과거 동일 백신 접종 이력이 없는 사람\r\n\r\n 2) 과거 생백신을 접종한 사람으로서, 해당 접종일로부터 5년이 경과한 경우",
-    "target": "○ 어르신 \r\n - 횡성군에 1년이상 주민등록을 둔 65이상 어르신",
+    "id": "428000000106",
+    "name": "노인 안질환 의료비(백내장) 지원",
+    "summary": "만 60세 이상 지역주민(관내1년이상 거주자) 백내장 수술비 지원 단안30/양안60 이내",
+    "support": "지원대상 : 만 60세 이상 지역주민(관내 1년이상 거주자) / 수술후 1년 이내 신청 (1년 초과신청시 지원 불가)\r\n지원내용 : 백내장 수술비(환자본인부담금 한함) / 건강보험료 기준 중위소득 100%이하 가구\r\n                  (유사사업으로 백내장 수술비 지원 받은 경우 제외(중복지원 불가))\r\n지원범위 : 의료비 환자 본인부담금 한함 ( 단안 최대 30만원/양안 최대 60만원 이내)\r\n신청서류 : 수술비신청(청구서)서 / 수술확인서 또는 진단서 / 진료비영수증(원본) / 건강보험료 납부 확인서 / 개인정보제공 및 활용 동의서 (환자 및 건강보험가입자)\r\n                  행정정보 공동이용 사전 동의서(환자 및 건강보험가입자) / 통장사본 (가족 통장 사용시 가족관계증명서 제출) \r\n                  기초생활 수급자 및 차상위 계층증명서, 한부모 가족증명서 ( 해당자에 한함, 신청일 기준 최근1개월 이내) \r\n                   ※ 접수된 서류는 반환되지 않음.",
+    "target": "지원대상 : 만 60세 이상 지역주민(관내 1년이상 거주자) 수술후 1년 이내 신청(1년 초과 신청시 미지원대상)\r\n                  건강보험료 기준 중위소득 100%이하 가구",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "강원특별자치도 횡성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002144&bnefType=all&svcId=426000000110",
+    "agency": "강원특별자치도 평창군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002025&bnefType=all&svcId=428000000106",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "강원",
-    "sigungu": "횡성군",
+    "sigungu": "평창군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -5793,110 +5878,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "426100000003",
-    "name": "횡성형 청년일자리(전입근로수당.정착지원금)",
-    "summary": "○ 전입근로자 정착지원금 지원",
-    "support": "공고문 사업대상기업('산업집적활성화 및 공장설립에 관한 법률 시행령' 제2조 제1항에 따라 제조업체 중 상시근로자 5명 이상, 공장등록일로부터 3년 이내(*신청일기준)인 기업) 재직 중으로,\r\n○ 전입근로수당 1인당 월20만원 \r\n○ 가족동반 전입 시 정착지원금 1가구당 월30만원 추가 지원\r\n○ 전입일로부터 과거 3년간 횡성군 주민등록 등재 사실이 없는 배우자,  자녀 등 2인 이상이 동반 전입한 가구",
-    "target": "○ 과거 3년동안 횡성군에 주민등록을 등재한 사실이 없는 18세 이상 45세이하 청년 등 근로자\r\n  ※ 2026. 1. 1. 기준 1981년 ~ 2008년 출생자\r\n  ※ 이직: 지원중단. 단, 사업대상기업으로 1개월 이내 이직하는 경우는 지원 계속 인정\r\n   - 대상기업에 취업하여 3개월 이상 정규직으로 재직이 확인된 자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "강원특별자치도 횡성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128430&bnefType=all&svcId=426100000003",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 45
-    },
-    "region": "강원",
-    "sigungu": "횡성군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "449000000521",
-    "name": "청년인턴",
-    "summary": "관내 우수 중견기업과 우수 청년인재 연계 후 인건비 지원",
-    "support": "청년 미취업자와 관내 우수한 중견기업의 인턴십 프로그램을 연계하여 인건비지원(최대3개월, 최저임금지원)",
-    "target": "18세~39세 미취업청년",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "충청남도 천안시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170435&bnefType=all&svcId=449000000521",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 39
-    },
-    "region": "충남",
-    "sigungu": "천안시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "428000000106",
-    "name": "노인 안질환 의료비(백내장) 지원",
-    "summary": "만 60세 이상 지역주민(관내1년이상 거주자) 백내장 수술비 지원 단안30/양안60 이내",
-    "support": "지원대상 : 만 60세 이상 지역주민(관내 1년이상 거주자) / 수술후 1년 이내 신청 (1년 초과신청시 지원 불가)\r\n지원내용 : 백내장 수술비(환자본인부담금 한함) / 건강보험료 기준 중위소득 100%이하 가구\r\n                  (유사사업으로 백내장 수술비 지원 받은 경우 제외(중복지원 불가))\r\n지원범위 : 의료비 환자 본인부담금 한함 ( 단안 최대 30만원/양안 최대 60만원 이내)\r\n신청서류 : 수술비신청(청구서)서 / 수술확인서 또는 진단서 / 진료비영수증(원본) / 건강보험료 납부 확인서 / 개인정보제공 및 활용 동의서 (환자 및 건강보험가입자)\r\n                  행정정보 공동이용 사전 동의서(환자 및 건강보험가입자) / 통장사본 (가족 통장 사용시 가족관계증명서 제출) \r\n                  기초생활 수급자 및 차상위 계층증명서, 한부모 가족증명서 ( 해당자에 한함, 신청일 기준 최근1개월 이내) \r\n                   ※ 접수된 서류는 반환되지 않음.",
-    "target": "지원대상 : 만 60세 이상 지역주민(관내 1년이상 거주자) 수술후 1년 이내 신청(1년 초과 신청시 미지원대상)\r\n                  건강보험료 기준 중위소득 100%이하 가구",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "강원특별자치도 평창군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002025&bnefType=all&svcId=428000000106",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
-      "max": 120
-    },
-    "region": "강원",
-    "sigungu": "평창군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "450000000143",
-    "name": "공주시 군복무 청년 상해보험",
-    "summary": "공주시 군 복무 청년(현역병)을 대상으로 지자체 차원의 상해 보험을 가입, 혜택지원",
-    "support": "○ 공주시 군복무 청년 상해보험\r\n   - 가입대상 : 공주시에 주소를 두고 군 복무 중인 청년(육 · 해· 공군 현역병, 상근예비역, 의무경찰, 의무소방 등 현역병)\r\n   - 제외대상 : 직업 군인, 사회복무요원, 산업기능요원\r\n   - 가입절차 : 별도 가입절차 없이 보험기간 중 전입자 자동가입, 전출자 자동해지\r\n   - 보장내용 : 군 복무 중(휴가, 외출 포함) 사망과 상해, 질병 후유장해 보장\r\n   - 보상접수처 : 070-4693-1655",
-    "target": "○ 공주시에 주소를 두고 있는 현역 군 복무 청년(육 · 해· 공군 현역병, 상근예비역, 의무경찰, 의무소방 등 현역병)",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "충청남도 공주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104419&bnefType=all&svcId=450000000143",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 32
-    },
-    "region": "충남",
-    "sigungu": "공주시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "429000000758",
     "name": "출산용품 상품권 지원",
     "summary": "출생아를 위한 출산용품 상품권 지원",
@@ -5923,22 +5904,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "452000000321",
-    "name": "청년내일카드",
-    "summary": "중소․중견기업 등에 취업한 만 18~39세 아산시 청년들의 복지혜택을 지원",
-    "support": "- 청년내일 (열정)카드 참여 및 지급 자격: 관내 중소․중견기업에 취업한 자로 아래 각호 모두에 해당하는 자\r\n① 참여신청일 기준 만 18~39세인 자\r\n② 인정신청일 기준 (신청일로부터 6개월 이내) 아산시에 주소를 둔 자\r\n③ 근속기간이 6개월 이상인 자 (다만, 입사일로부터 5개월 이내 참여 신청 조건)\r\n④ 기준 중위소득 150%이하인 자로 월 평균 보수액이 3,846,357원 이하 근로자\r\n   * 건강보험료 본인부담금 1인 가구 기준 직장가입자 138,277원 이하 / 보험료율 인상 시 기준 금액 변경\r\n\r\n- 접수방법: 청년센터 누리집 상시접수* 실시\r\n   * 청년아지트 나와유 누리집 온라인 신청 (로그인→대메뉴→청년내일카드→신청하기)\r\n\r\n- 지원액: 총 150만원 (6개월 × 25만원) 지급\r\n   * 본인명의 내일카드(체크카드) 개설 후, 카드 연계 통장으로 입금 (사후 정산)",
-    "target": "- 청년내일 (열정)카드 참여 및 지급 자격: 관내 중소․중견기업에 취업한 자로 아래 각호 모두에 해당하는 자\r\n① 참여신청일 기준 만 18~39세인 자\r\n② 인정신청일 기준 (신청일로부터 6개월 이내) 아산시에 주소를 둔 자\r\n③ 근속기간이 6개월 이상인 자 (다만, 입사일로부터 5개월 이내 참여 신청 조건)\r\n④ 기준 중위소득 150%이하인 자로 월 평균 보수액이 3,846,357원 이하 근로자\r\n   * 건강보험료 본인부담금 1인 가구 기준 직장가입자 138,277원 이하 / 보험료율 인상 시 기준 금액 변경",
-    "deadline": "’26년 1월 ~ 예산 소진 시까지",
-    "method": "기타 온라인신청",
-    "agency": "충청남도 아산시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128412&bnefType=all&svcId=452000000321",
+    "id": "449000000521",
+    "name": "청년인턴",
+    "summary": "관내 우수 중견기업과 우수 청년인재 연계 후 인건비 지원",
+    "support": "청년 미취업자와 관내 우수한 중견기업의 인턴십 프로그램을 연계하여 인건비지원(최대3개월, 최저임금지원)",
+    "target": "18세~39세 미취업청년",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "충청남도 천안시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170435&bnefType=all&svcId=449000000521",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
       "max": 39
     },
     "region": "충남",
-    "sigungu": "아산시",
+    "sigungu": "천안시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -5975,31 +5956,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "453000000172",
-    "name": "청년 신혼부부 주택 전세자금 대출이자 지원",
-    "summary": "소득기준, 주택기준 등에 부합하는 신혼가구에 주택 전세자금 대출잔액의 2.5%이내 지원",
-    "support": "○ 지원대상\r\n  1. 부부모두 6개월 이상 서산시에 주민등록을 둔 무주택가구로 최근 7년 이내 혼인신고 한 신혼부부\r\n  2. 부부 중 1명 이상이 만 18세 이상~만39세 이하인 자\r\n  3. 1,2금융권을 통해 주택 전세자금을 대출받은 경우\r\n○ 소득기준 : 부부합산 연소득 기준중위소득 180% 이하 가구\r\n○ 주택기준\r\n    - 서산시 소재 주거용 주택(전용면적 85㎡이하)에 전세가액 2.5억원 이하의 임차주택이며, 금융권 전세자금대출 용도에「주택」,「임차」,「전세」등으로 명기된 경우(오피스텔 포함) \r\n○ 지원액 : 주택 전세자금 대출잔액의 2.5%이내(최대 100만원, 유자녀는 최대 150만원) 지원\r\n○ 지원기간 : 연 1회(최대 5년)\r\n○ 지급방법 : 개인별 계좌입금",
-    "target": "○ 부부 중 1명이 만18세 이상~만 39세 이하인 기준중위소득 180%이하 가구\r\n   - 신청일 기준 신혼부부 중 1명이 만 18세 이상 만 39세 이하에 해당할 것\r\n   - 신청일 기준 혼인신고일이 7년 이내일 것 \r\n   - 신청일 기준 부부 모두 6개월 이상 서산시에 주민등록을 두고 있고, 서산시 소재 주거용 주택(전용면적 85㎡ 이하)에 전세가액 2.5억원 이하의 임차계약을 체결하였을 것 \r\n   - 부부합산 기준중위소득 180% 이하일 것 \r\n   - 부부가 무주택자일 것",
+    "id": "450000000143",
+    "name": "공주시 군복무 청년 상해보험",
+    "summary": "공주시 군 복무 청년(현역병)을 대상으로 지자체 차원의 상해 보험을 가입, 혜택지원",
+    "support": "○ 공주시 군복무 청년 상해보험\r\n   - 가입대상 : 공주시에 주소를 두고 군 복무 중인 청년(육 · 해· 공군 현역병, 상근예비역, 의무경찰, 의무소방 등 현역병)\r\n   - 제외대상 : 직업 군인, 사회복무요원, 산업기능요원\r\n   - 가입절차 : 별도 가입절차 없이 보험기간 중 전입자 자동가입, 전출자 자동해지\r\n   - 보장내용 : 군 복무 중(휴가, 외출 포함) 사망과 상해, 질병 후유장해 보장\r\n   - 보상접수처 : 070-4693-1655",
+    "target": "○ 공주시에 주소를 두고 있는 현역 군 복무 청년(육 · 해· 공군 현역병, 상근예비역, 의무경찰, 의무소방 등 현역병)",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청남도 서산시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002597&bnefType=all&svcId=453000000172",
+    "method": "직접입력",
+    "agency": "충청남도 공주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104419&bnefType=all&svcId=450000000143",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 39
+      "min": 19,
+      "max": 32
     },
     "region": "충남",
-    "sigungu": "서산시",
+    "sigungu": "공주시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -6033,6 +6008,116 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "452000000321",
+    "name": "청년내일카드",
+    "summary": "중소․중견기업 등에 취업한 만 18~39세 아산시 청년들의 복지혜택을 지원",
+    "support": "- 청년내일 (열정)카드 참여 및 지급 자격: 관내 중소․중견기업에 취업한 자로 아래 각호 모두에 해당하는 자\r\n① 참여신청일 기준 만 18~39세인 자\r\n② 인정신청일 기준 (신청일로부터 6개월 이내) 아산시에 주소를 둔 자\r\n③ 근속기간이 6개월 이상인 자 (다만, 입사일로부터 5개월 이내 참여 신청 조건)\r\n④ 기준 중위소득 150%이하인 자로 월 평균 보수액이 3,846,357원 이하 근로자\r\n   * 건강보험료 본인부담금 1인 가구 기준 직장가입자 138,277원 이하 / 보험료율 인상 시 기준 금액 변경\r\n\r\n- 접수방법: 청년센터 누리집 상시접수* 실시\r\n   * 청년아지트 나와유 누리집 온라인 신청 (로그인→대메뉴→청년내일카드→신청하기)\r\n\r\n- 지원액: 총 150만원 (6개월 × 25만원) 지급\r\n   * 본인명의 내일카드(체크카드) 개설 후, 카드 연계 통장으로 입금 (사후 정산)",
+    "target": "- 청년내일 (열정)카드 참여 및 지급 자격: 관내 중소․중견기업에 취업한 자로 아래 각호 모두에 해당하는 자\r\n① 참여신청일 기준 만 18~39세인 자\r\n② 인정신청일 기준 (신청일로부터 6개월 이내) 아산시에 주소를 둔 자\r\n③ 근속기간이 6개월 이상인 자 (다만, 입사일로부터 5개월 이내 참여 신청 조건)\r\n④ 기준 중위소득 150%이하인 자로 월 평균 보수액이 3,846,357원 이하 근로자\r\n   * 건강보험료 본인부담금 1인 가구 기준 직장가입자 138,277원 이하 / 보험료율 인상 시 기준 금액 변경",
+    "deadline": "’26년 1월 ~ 예산 소진 시까지",
+    "method": "기타 온라인신청",
+    "agency": "충청남도 아산시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128412&bnefType=all&svcId=452000000321",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 39
+    },
+    "region": "충남",
+    "sigungu": "아산시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "431000000105",
+    "name": "경로식당 무료급식 지원",
+    "summary": "식사를 거를 우려가 있는 65세 이상 노인에게 무료급식 제공",
+    "support": "○ 무료급식 제공 : 관내 5개 단체에서 주 1회 또는 월 6회 제공",
+    "target": "○ 식사를 거를 우려가 있는 65세 이상 노인",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "강원특별자치도 화천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000894&bnefType=all&svcId=431000000105",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "강원",
+    "sigungu": "화천군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "453000000172",
+    "name": "청년 신혼부부 주택 전세자금 대출이자 지원",
+    "summary": "소득기준, 주택기준 등에 부합하는 신혼가구에 주택 전세자금 대출잔액의 2.5%이내 지원",
+    "support": "○ 지원대상\r\n  1. 부부모두 6개월 이상 서산시에 주민등록을 둔 무주택가구로 최근 7년 이내 혼인신고 한 신혼부부\r\n  2. 부부 중 1명 이상이 만 18세 이상~만39세 이하인 자\r\n  3. 1,2금융권을 통해 주택 전세자금을 대출받은 경우\r\n○ 소득기준 : 부부합산 연소득 기준중위소득 180% 이하 가구\r\n○ 주택기준\r\n    - 서산시 소재 주거용 주택(전용면적 85㎡이하)에 전세가액 2.5억원 이하의 임차주택이며, 금융권 전세자금대출 용도에「주택」,「임차」,「전세」등으로 명기된 경우(오피스텔 포함) \r\n○ 지원액 : 주택 전세자금 대출잔액의 2.5%이내(최대 100만원, 유자녀는 최대 150만원) 지원\r\n○ 지원기간 : 연 1회(최대 5년)\r\n○ 지급방법 : 개인별 계좌입금",
+    "target": "○ 부부 중 1명이 만18세 이상~만 39세 이하인 기준중위소득 180%이하 가구\r\n   - 신청일 기준 신혼부부 중 1명이 만 18세 이상 만 39세 이하에 해당할 것\r\n   - 신청일 기준 혼인신고일이 7년 이내일 것 \r\n   - 신청일 기준 부부 모두 6개월 이상 서산시에 주민등록을 두고 있고, 서산시 소재 주거용 주택(전용면적 85㎡ 이하)에 전세가액 2.5억원 이하의 임차계약을 체결하였을 것 \r\n   - 부부합산 기준중위소득 180% 이하일 것 \r\n   - 부부가 무주택자일 것",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청남도 서산시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002597&bnefType=all&svcId=453000000172",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 39
+    },
+    "region": "충남",
+    "sigungu": "서산시",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "432000000226",
+    "name": "취업지망생 능력개발 지원사업",
+    "summary": "취업지망생 능력개발 지원금 지급",
+    "support": "○ 구직활동에 필요한 취업 관련 비용 지원: 1인 최대 80만원 지원\r\n○ 운전면허증 최초 취득 시 소용비용 지원: 1인 최대 50만원 지원(수강료)",
+    "target": "①~③요건을 모두 충족한 자\r\n① 신청일기준 18세~49세 미취업 청년\r\n② 주민등록상 주소지가 신청일 이후 지원금 지급일까지 계속 양구군으로, 신청시 양구군 거주기간이 1년 이상인 자\r\n③ 구직등록을 한 미취업 청년으로, 사업자등록 사실이 없는 자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "강원특별자치도 양구군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000307&bnefType=all&svcId=432000000226",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 49
+    },
+    "region": "강원",
+    "sigungu": "양구군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "454000000181",
     "name": "보호종료아동 자립지원 사업(자체)",
     "summary": "맞춤형 사례관리비 지원, 학원비 및 훈련장려수당등 지원, 보호종료아동자립수당 추가지원",
@@ -6059,22 +6144,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "431000000105",
-    "name": "경로식당 무료급식 지원",
-    "summary": "식사를 거를 우려가 있는 65세 이상 노인에게 무료급식 제공",
-    "support": "○ 무료급식 제공 : 관내 5개 단체에서 주 1회 또는 월 6회 제공",
-    "target": "○ 식사를 거를 우려가 있는 65세 이상 노인",
+    "id": "432000000230",
+    "name": "치매 무료검사 지원",
+    "summary": "60세 이상 지역주민에게 치매무료검사 지원",
+    "support": "○ 60세 이상 지역주민에게 치매무료검사 지원",
+    "target": "○ 60세이상 지역주민",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "강원특별자치도 화천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000894&bnefType=all&svcId=431000000105",
+    "agency": "강원특별자치도 양구군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000760&bnefType=all&svcId=432000000230",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "강원",
-    "sigungu": "화천군",
+    "sigungu": "양구군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -6111,116 +6196,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "432000000226",
-    "name": "취업지망생 능력개발 지원사업",
-    "summary": "취업지망생 능력개발 지원금 지급",
-    "support": "○ 구직활동에 필요한 취업 관련 비용 지원: 1인 최대 80만원 지원\r\n○ 운전면허증 최초 취득 시 소용비용 지원: 1인 최대 50만원 지원(수강료)",
-    "target": "①~③요건을 모두 충족한 자\r\n① 신청일기준 18세~49세 미취업 청년\r\n② 주민등록상 주소지가 신청일 이후 지원금 지급일까지 계속 양구군으로, 신청시 양구군 거주기간이 1년 이상인 자\r\n③ 구직등록을 한 미취업 청년으로, 사업자등록 사실이 없는 자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "강원특별자치도 양구군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000307&bnefType=all&svcId=432000000226",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 49
-    },
-    "region": "강원",
-    "sigungu": "양구군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "457000000157",
-    "name": "부여군 청년셰어하우스 운영",
-    "summary": "지역 청년에게 저렴한 월세로 주거지원",
-    "support": "지역 청년에게 저렴한 월세로 주거지원 \r\n1. 대상 : 관내 주민등록을 두고 거주하거나 전입하고자 하는 무주택자인 18~39세 청년 또는 신혼부부\r\n2. 내용 : 1인 1실, 1년(1년 연장 가능, 최대2년)",
-    "target": "관내 주민등록을 두고 거주하거나 전입하고자 하는 무주택자 중 기준 중위소득 150%이하인 18~39세 청년 또는 신혼부부",
-    "deadline": "홈페이지 공고를 통한 모집",
-    "method": "방문신청",
-    "agency": "충청남도 부여군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128287&bnefType=all&svcId=457000000157",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 39
-    },
-    "region": "충남",
-    "sigungu": "부여군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "432000000230",
-    "name": "치매 무료검사 지원",
-    "summary": "60세 이상 지역주민에게 치매무료검사 지원",
-    "support": "○ 60세 이상 지역주민에게 치매무료검사 지원",
-    "target": "○ 60세이상 지역주민",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "강원특별자치도 양구군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000760&bnefType=all&svcId=432000000230",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
-      "max": 120
-    },
-    "region": "강원",
-    "sigungu": "양구군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "461000000308",
-    "name": "자립준비청년(보호종료아동) 대학생활안정자금 지원",
-    "summary": "보호종료및 보호종료 5년이내 아동 중 대학 진학시 대학생활안정자금 지원(최초 1회만 지원)",
-    "support": "2023년 대학진학자부터 적용\r\n(지원조건)\r\n-「고등교육법」제2조에 따른 대학 진학자\r\n- 「평생교육법」제32조 및 제33조에 따라 전문대학 또는 대학졸업자와 동등한 학력·학위가 인정되는 평생교육시설(사이버대학, 학정은행제) 진학자\r\n(지원금액) 1인 200만원(일시금)\r\n(지원방법) 신청자 명의 계좌로 현금 지급",
-    "target": "o 도내 양육시설, 공동생활가정, 가정위탁 보호종료아동(보호연장아동 포함) 및 보호종료 5년 이내 아동 중 대학진학자임과 동시에 주민등록상 도내 거주자",
-    "deadline": "등록금 납입일로부터 6개월 이내",
-    "method": "방문신청",
-    "agency": "충청남도 예산군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128397&bnefType=all&svcId=461000000308",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 34
-    },
-    "region": "충남",
-    "sigungu": "예산군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "433000000124",
     "name": "노인장기요양보험 재가서비스 제공",
     "summary": "장기요양등급판정을 받은 기초생활수급자에게 재가서비스 지원",
@@ -6250,22 +6225,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "470000000103",
-    "name": "남원시 신혼부부 및 청년 주택 전세자금 대출이자 지원",
-    "summary": "무주택 신혼부부 및 청년에게 대출잔액의 최대 3% 대출이자 지원",
-    "support": "○ 관내 주소를 두고 거주하는 무주택 대상자, 주택임대 용도의 대출을 받은 자로\r\n - 혼인신고일 기준 7년 이내, 합산 연소득 9,500만원 이하의 신혼부부\r\n - 만19세 이상 39세 이하, 연소득 5,000만원 이하의 미혼청년에게\r\n 주택 전세자금 대출잔액의 최대 3% 지원(가구당 연 최대 200만원 이내)",
-    "target": "○ 관내 거주하는 무주택 신혼부부 및 청년으로 아래 조건에 부합하는 자 \r\n - 신혼부부\r\n  · 혼인신고일 기준 7년 이내\r\n  · 부부합산 연소득 9,500만원 이하\r\n  · 공고일 현재 부부 모두 임차대상 주소지에 주민등록 등재 및 실제 거주\r\n  · 주택전세자금을 금융권 대출로 받은 자로, 본인 및 배우자 소유의 주택이 없는 자\r\n - 청년\r\n  · 만19세 이상 만39세 이하의 혼인중이 아닌 자\r\n  · 연소득 5,000만원 이하\r\n  · 공고일 현재 임차대상 주소지에 주민등록 등재 및 실제 거주\r\n  · 주택전세자금을 금융권 대출로 받은 자로, 본인 소유의 주택이 없는 자",
-    "deadline": "공고 시",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "전북특별자치도 남원시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000134&bnefType=all&svcId=470000000103",
+    "id": "457000000157",
+    "name": "부여군 청년셰어하우스 운영",
+    "summary": "지역 청년에게 저렴한 월세로 주거지원",
+    "support": "지역 청년에게 저렴한 월세로 주거지원 \r\n1. 대상 : 관내 주민등록을 두고 거주하거나 전입하고자 하는 무주택자인 18~39세 청년 또는 신혼부부\r\n2. 내용 : 1인 1실, 1년(1년 연장 가능, 최대2년)",
+    "target": "관내 주민등록을 두고 거주하거나 전입하고자 하는 무주택자 중 기준 중위소득 150%이하인 18~39세 청년 또는 신혼부부",
+    "deadline": "홈페이지 공고를 통한 모집",
+    "method": "방문신청",
+    "agency": "충청남도 부여군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128287&bnefType=all&svcId=457000000157",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
       "max": 39
     },
-    "region": "전북",
-    "sigungu": "남원시",
+    "region": "충남",
+    "sigungu": "부여군",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -6313,31 +6288,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "471000000113",
-    "name": "청년부부주택수당",
-    "summary": "김제시에 주소를 둔 중위소득 180% 이하 무주택 청년부부에게 청년부부주택수당 지급",
-    "support": "○ 세대당 분기별 30만원 지급(5년간)",
-    "target": "○ 신청일 기준 김제시에 주민등록을 둔 중위소득 180%이하 무주택 청년부부(만18세이상 - 만39세이하)",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "전북특별자치도 김제시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002551&bnefType=all&svcId=471000000113",
+    "id": "461000000308",
+    "name": "자립준비청년(보호종료아동) 대학생활안정자금 지원",
+    "summary": "보호종료및 보호종료 5년이내 아동 중 대학 진학시 대학생활안정자금 지원(최초 1회만 지원)",
+    "support": "2023년 대학진학자부터 적용\r\n(지원조건)\r\n-「고등교육법」제2조에 따른 대학 진학자\r\n- 「평생교육법」제32조 및 제33조에 따라 전문대학 또는 대학졸업자와 동등한 학력·학위가 인정되는 평생교육시설(사이버대학, 학정은행제) 진학자\r\n(지원금액) 1인 200만원(일시금)\r\n(지원방법) 신청자 명의 계좌로 현금 지급",
+    "target": "o 도내 양육시설, 공동생활가정, 가정위탁 보호종료아동(보호연장아동 포함) 및 보호종료 5년 이내 아동 중 대학진학자임과 동시에 주민등록상 도내 거주자",
+    "deadline": "등록금 납입일로부터 6개월 이내",
+    "method": "방문신청",
+    "agency": "충청남도 예산군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128397&bnefType=all&svcId=461000000308",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 39
+      "max": 34
     },
-    "region": "전북",
-    "sigungu": "김제시",
+    "region": "충남",
+    "sigungu": "예산군",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -6374,28 +6343,34 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "488000000112",
-    "name": "체육청년 사회 첫걸음 지원",
-    "summary": "고흥군체육회로 채용된 청년직원에게 적금 지원",
-    "support": "○ 체육청년 첫걸음지원(28,896), 퇴직적금 지원(6,984)",
-    "target": "○ 고흥군체육회로 채용된 직원 임용일 기준 만 34세 이하",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 고흥군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002754&bnefType=all&svcId=488000000112",
+    "id": "470000000103",
+    "name": "남원시 신혼부부 및 청년 주택 전세자금 대출이자 지원",
+    "summary": "무주택 신혼부부 및 청년에게 대출잔액의 최대 3% 대출이자 지원",
+    "support": "○ 관내 주소를 두고 거주하는 무주택 대상자, 주택임대 용도의 대출을 받은 자로\r\n - 혼인신고일 기준 7년 이내, 합산 연소득 9,500만원 이하의 신혼부부\r\n - 만19세 이상 39세 이하, 연소득 5,000만원 이하의 미혼청년에게\r\n 주택 전세자금 대출잔액의 최대 3% 지원(가구당 연 최대 200만원 이내)",
+    "target": "○ 관내 거주하는 무주택 신혼부부 및 청년으로 아래 조건에 부합하는 자 \r\n - 신혼부부\r\n  · 혼인신고일 기준 7년 이내\r\n  · 부부합산 연소득 9,500만원 이하\r\n  · 공고일 현재 부부 모두 임차대상 주소지에 주민등록 등재 및 실제 거주\r\n  · 주택전세자금을 금융권 대출로 받은 자로, 본인 및 배우자 소유의 주택이 없는 자\r\n - 청년\r\n  · 만19세 이상 만39세 이하의 혼인중이 아닌 자\r\n  · 연소득 5,000만원 이하\r\n  · 공고일 현재 임차대상 주소지에 주민등록 등재 및 실제 거주\r\n  · 주택전세자금을 금융권 대출로 받은 자로, 본인 소유의 주택이 없는 자",
+    "deadline": "공고 시",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "전북특별자치도 남원시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000134&bnefType=all&svcId=470000000103",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 34
+      "max": 39
     },
-    "region": "전남광주통합특별시",
-    "sigungu": "고흥군",
+    "region": "전북",
+    "sigungu": "남원시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
-      "문화"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -6426,25 +6401,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "489000000418",
-    "name": "가정위탁아동 대학진학 자금 지원",
-    "summary": "가정위탁아동 대학진학 시 1,500천원/1인/1회 지원",
-    "support": "가정위탁아동 대학진학 자금 지원\r\n가정위탁아동 대학진학 시 1,500천원/1인/1회 지원",
-    "target": "가정위탁세대 아동 중 대학에 입학한 아동",
+    "id": "471000000113",
+    "name": "청년부부주택수당",
+    "summary": "김제시에 주소를 둔 중위소득 180% 이하 무주택 청년부부에게 청년부부주택수당 지급",
+    "support": "○ 세대당 분기별 30만원 지급(5년간)",
+    "target": "○ 신청일 기준 김제시에 주민등록을 둔 중위소득 180%이하 무주택 청년부부(만18세이상 - 만39세이하)",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 보성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116726&bnefType=all&svcId=489000000418",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "전북특별자치도 김제시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002551&bnefType=all&svcId=471000000113",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 17,
-      "max": 25
+      "min": 18,
+      "max": 39
     },
-    "region": "전남광주통합특별시",
-    "sigungu": "보성군",
+    "region": "전북",
+    "sigungu": "김제시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -6478,28 +6459,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "492000000142",
-    "name": "강진군민장학재단 장학금 지원",
-    "summary": "- 관내 거주 가구 중 중학생부터 대학원생까지 조건을 검토해 장학금을 지급(가구당 1명)",
-    "support": "- 공고일 현재 본인 또는 보호자가 강진군 내에 1년 이상 주소를 두고 실제 거주하고 있는 자\r\n  - 중･고등학생의 경우 강진군 관내 학교에 재학 중인 자\r\n  - 대학(원)생의 경우 강진군 관내 고등학교를 졸업하고 재학 중인 자",
-    "target": "- 공고일 현재 본인 또는 보호자가 강진군 내에 1년 이상 주소를 두고 실제 거주하고 있는 자\r\n  - 중･고등학생의 경우 강진군 관내 학교에 재학 중인 자\r\n  - 대학(원)생의 경우 강진군 관내 고등학교를 졸업하고 재학 중인 자\r\n   ☞ 관내중 졸업 후 관외고 졸업자의 경우 성적우수분야(관외고교졸업)에 신청\r\n   ☞ 특기자분야(고등학생)는 관외고 재학생도 관내 중학교 졸업한 경우 신청 가능\r\n   ☞ 귀농인자녀 분야(대학생)는 강진군 관내 고등학교 졸업생을 우선 선발하되, 귀농일 기준 관외 중‧고등학교 졸업생도 후순위로 선발 가능\r\n  - 당해 학기에 타 장학금 수혜 대학생은 등록금(본인 실납입 금액 50만원 이상) 범위 내 중복수혜 가능\r\n  - 1가족당 1명만 신청(형제 및 자매 또는 장학금 종류별로 중복 지급할 수 없음)",
-    "deadline": "상반기(2월 중), 하반기(8월 중)",
+    "id": "488000000112",
+    "name": "체육청년 사회 첫걸음 지원",
+    "summary": "고흥군체육회로 채용된 청년직원에게 적금 지원",
+    "support": "○ 체육청년 첫걸음지원(28,896), 퇴직적금 지원(6,984)",
+    "target": "○ 고흥군체육회로 채용된 직원 임용일 기준 만 34세 이하",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "전남광주통합특별시 강진군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=807688&bnefType=all&svcId=492000000142",
+    "agency": "전남광주통합특별시 고흥군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002754&bnefType=all&svcId=488000000112",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 12,
-      "max": 35
+      "min": 18,
+      "max": 34
     },
     "region": "전남광주통합특별시",
-    "sigungu": "강진군",
+    "sigungu": "고흥군",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "문화"
     ],
     "specialTarget": []
   },
@@ -6533,22 +6514,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "494000000140",
-    "name": "영암군 군 복무 청년 상해보험 가입 서비스",
-    "summary": "○ 영암군에 주소를 두고 군 복무 중인 청년에게 상해보험 자동 가입 지원",
-    "support": "○ 상해보험 자동 가입 : 상해·질병 사망 등 총 12개 항목 최대 5천만원 한도 보장\r\n ※ 타 제도 보상과 관계없이 중복보상 가능",
-    "target": "○ 보험 가입기간 중 영암군에 주민등록을 두고 군 복무 중이거나 신규 입영하는 자(육군, 상근예비역, 해군, 공군, 의무경찰 등) \r\n ※ 직업군인 및 대체복무자(사회복무요원 등)는 가입 제외",
-    "deadline": "접수기관 별 상이",
+    "id": "489000000418",
+    "name": "가정위탁아동 대학진학 자금 지원",
+    "summary": "가정위탁아동 대학진학 시 1,500천원/1인/1회 지원",
+    "support": "가정위탁아동 대학진학 자금 지원\r\n가정위탁아동 대학진학 시 1,500천원/1인/1회 지원",
+    "target": "가정위탁세대 아동 중 대학에 입학한 아동",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "전남광주통합특별시 영암군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004561&bnefType=all&svcId=494000000140",
+    "agency": "전남광주통합특별시 보성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116726&bnefType=all&svcId=489000000418",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 32
+      "min": 17,
+      "max": 25
     },
     "region": "전남광주통합특별시",
-    "sigungu": "영암군",
+    "sigungu": "보성군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -6588,28 +6569,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "497000000110",
-    "name": "청년농업인 영농정착 지원",
-    "summary": "청년농업인에게 영농기반 시설 지원",
-    "support": "농협 청년농업희망카드를 발급하여 바우처 방식으로 사업대상자에게 영농정착지원금 지급",
-    "target": "○ 만40세 미만 청년농업인",
-    "deadline": "연도별 상이",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "전남광주통합특별시 영광군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004224&bnefType=all&svcId=497000000110",
+    "id": "492000000142",
+    "name": "강진군민장학재단 장학금 지원",
+    "summary": "- 관내 거주 가구 중 중학생부터 대학원생까지 조건을 검토해 장학금을 지급(가구당 1명)",
+    "support": "- 공고일 현재 본인 또는 보호자가 강진군 내에 1년 이상 주소를 두고 실제 거주하고 있는 자\r\n  - 중･고등학생의 경우 강진군 관내 학교에 재학 중인 자\r\n  - 대학(원)생의 경우 강진군 관내 고등학교를 졸업하고 재학 중인 자",
+    "target": "- 공고일 현재 본인 또는 보호자가 강진군 내에 1년 이상 주소를 두고 실제 거주하고 있는 자\r\n  - 중･고등학생의 경우 강진군 관내 학교에 재학 중인 자\r\n  - 대학(원)생의 경우 강진군 관내 고등학교를 졸업하고 재학 중인 자\r\n   ☞ 관내중 졸업 후 관외고 졸업자의 경우 성적우수분야(관외고교졸업)에 신청\r\n   ☞ 특기자분야(고등학생)는 관외고 재학생도 관내 중학교 졸업한 경우 신청 가능\r\n   ☞ 귀농인자녀 분야(대학생)는 강진군 관내 고등학교 졸업생을 우선 선발하되, 귀농일 기준 관외 중‧고등학교 졸업생도 후순위로 선발 가능\r\n  - 당해 학기에 타 장학금 수혜 대학생은 등록금(본인 실납입 금액 50만원 이상) 범위 내 중복수혜 가능\r\n  - 1가족당 1명만 신청(형제 및 자매 또는 장학금 종류별로 중복 지급할 수 없음)",
+    "deadline": "상반기(2월 중), 하반기(8월 중)",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 강진군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=807688&bnefType=all&svcId=492000000142",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 39
+      "min": 12,
+      "max": 35
     },
     "region": "전남광주통합특별시",
-    "sigungu": "영광군",
+    "sigungu": "강진군",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -6640,22 +6621,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "498000000472",
-    "name": "청년 전세보증금반환보증 보증료 지원",
-    "summary": "청년 임차인이 가입·납부한 보증금반환보증 보증료 지원",
-    "support": "o 사업대상 : 전세보증금 반환보증에 가입한 무주택 청년 임차인\r\n o 지원내용 : 청년 임차인이 가입·납부한 보증금반환보증 보증료 지원\r\n o 신청방법 : 장성군청 민원봉사과 접수\r\n o 신청 구비서류\r\n  ① 보증료 지원 신청서, 서약서 (서식1, 서식2)\r\n  ② 전세보증금반환보증 보증증서, 보증료 납부 증빙서류(납부액 기재)\r\n  ③ 임대차계약서, 부동산 등기사항 전부증명서\r\n  ④ 주민등록등본, 혼인관계증명서(기혼자)\r\n  ⑤ 본인명의 통장 사본\r\n  ⑥ 전년도 소득금액증명(신청일이 7.1 이전인 경우 전전년도 소득금액증명)\r\n   - 소득이 없어 소득금액증명이 발급되지 않는 경우 '사실증명' 제출\r\n   - 기혼자는 배우자의 소득증빙 서류 필수 제출",
-    "target": "신청일 기준 보증 효력이 유효한 전세보증금반환보증(HUG, HF, SGI)에 가입한 임차보증금 3억원 이하, 연소득 ➊(청년) 5천만원, ➋(청년 외) 6천만원, ➌(신혼부부) 7.5천만원 이하 무주택 임차인",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "전남광주통합특별시 장성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114521&bnefType=all&svcId=498000000472",
+    "id": "494000000140",
+    "name": "영암군 군 복무 청년 상해보험 가입 서비스",
+    "summary": "○ 영암군에 주소를 두고 군 복무 중인 청년에게 상해보험 자동 가입 지원",
+    "support": "○ 상해보험 자동 가입 : 상해·질병 사망 등 총 12개 항목 최대 5천만원 한도 보장\r\n ※ 타 제도 보상과 관계없이 중복보상 가능",
+    "target": "○ 보험 가입기간 중 영암군에 주민등록을 두고 군 복무 중이거나 신규 입영하는 자(육군, 상근예비역, 해군, 공군, 의무경찰 등) \r\n ※ 직업군인 및 대체복무자(사회복무요원 등)는 가입 제외",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 영암군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004561&bnefType=all&svcId=494000000140",
     "checkedOn": "확인 필요",
     "age": {
       "min": 19,
-      "max": 39
+      "max": 32
     },
     "region": "전남광주통합특별시",
-    "sigungu": "장성군",
+    "sigungu": "영암군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -6692,28 +6673,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "499000000110",
-    "name": "대학 신입생 장학금 지원",
-    "summary": "고등학교 졸업자에게 장학금 지원",
-    "support": "○ 완도군 관내 고등학교 졸업자 학생 또는 보호자에게 장학금 지원",
-    "target": "○ 관내 고등학교 졸업자",
-    "deadline": "선발연도 공고에 따름",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "전남광주통합특별시 완도군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000585&bnefType=all&svcId=499000000110",
+    "id": "497000000110",
+    "name": "청년농업인 영농정착 지원",
+    "summary": "청년농업인에게 영농기반 시설 지원",
+    "support": "농협 청년농업희망카드를 발급하여 바우처 방식으로 사업대상자에게 영농정착지원금 지급",
+    "target": "○ 만40세 미만 청년농업인",
+    "deadline": "연도별 상이",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "전남광주통합특별시 영광군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004224&bnefType=all&svcId=497000000110",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 34
+      "max": 39
     },
     "region": "전남광주통합특별시",
-    "sigungu": "완도군",
+    "sigungu": "영광군",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -6744,22 +6725,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "499000000140",
-    "name": "지역인재육성 장학금 지원",
-    "summary": "지역 재학생 및 대학생에게 장학금 지원",
-    "support": "○ 완도군 관내지역 학생 또는 보호자에게 장학금 지원",
-    "target": "○ 관내 지역 재학생 및 대학생",
-    "deadline": "선발연도 공고에 따름",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 완도군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004983&bnefType=all&svcId=499000000140",
+    "id": "498000000472",
+    "name": "청년 전세보증금반환보증 보증료 지원",
+    "summary": "청년 임차인이 가입·납부한 보증금반환보증 보증료 지원",
+    "support": "o 사업대상 : 전세보증금 반환보증에 가입한 무주택 청년 임차인\r\n o 지원내용 : 청년 임차인이 가입·납부한 보증금반환보증 보증료 지원\r\n o 신청방법 : 장성군청 민원봉사과 접수\r\n o 신청 구비서류\r\n  ① 보증료 지원 신청서, 서약서 (서식1, 서식2)\r\n  ② 전세보증금반환보증 보증증서, 보증료 납부 증빙서류(납부액 기재)\r\n  ③ 임대차계약서, 부동산 등기사항 전부증명서\r\n  ④ 주민등록등본, 혼인관계증명서(기혼자)\r\n  ⑤ 본인명의 통장 사본\r\n  ⑥ 전년도 소득금액증명(신청일이 7.1 이전인 경우 전전년도 소득금액증명)\r\n   - 소득이 없어 소득금액증명이 발급되지 않는 경우 '사실증명' 제출\r\n   - 기혼자는 배우자의 소득증빙 서류 필수 제출",
+    "target": "신청일 기준 보증 효력이 유효한 전세보증금반환보증(HUG, HF, SGI)에 가입한 임차보증금 3억원 이하, 연소득 ➊(청년) 5천만원, ➋(청년 외) 6천만원, ➌(신혼부부) 7.5천만원 이하 무주택 임차인",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "전남광주통합특별시 장성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114521&bnefType=all&svcId=498000000472",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 6,
-      "max": 34
+      "min": 19,
+      "max": 39
     },
     "region": "전남광주통합특별시",
-    "sigungu": "완도군",
+    "sigungu": "장성군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -6801,28 +6782,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "510000000113",
-    "name": "영천주소 군장병 상해보험료 지원",
-    "summary": "영천주소 군장병 상해보험료 지원",
-    "support": "○ 영천주소 군장병 상해보험료 지원\r\n - 가입대상: 영천에 주소를 둔 현역 군복무 청년\r\n  ㆍ육·해·공군 현역, 상근예비역, 의무(해양) 경찰, 의무소방원 등\r\n  ㆍ직업군인, 직업경찰, 직업소방원 제외\r\n - 가입방법: 보험기간 중 군 입대시 자동 가입(전입자 자동가입, 전출자 자동 해지)\r\n - 보장범위: 군 복무 중(휴가, 외출 포함), 타 보험사 개인보험 등 중복 보상",
-    "target": "○ 가입대상: 영천에 주소를 둔 현역 군복무 청년\r\n   - 육·해·공군 현역, 상근예비역, 의무(해양) 경찰, 의무소방원 등\r\n   - 직업군인, 직업경찰, 직업소방원 제외",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "경상북도 영천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806034&bnefType=all&svcId=510000000113",
+    "id": "499000000110",
+    "name": "대학 신입생 장학금 지원",
+    "summary": "고등학교 졸업자에게 장학금 지원",
+    "support": "○ 완도군 관내 고등학교 졸업자 학생 또는 보호자에게 장학금 지원",
+    "target": "○ 관내 고등학교 졸업자",
+    "deadline": "선발연도 공고에 따름",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "전남광주통합특별시 완도군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000585&bnefType=all&svcId=499000000110",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 37
+      "min": 18,
+      "max": 34
     },
-    "region": "경북",
-    "sigungu": "영천시",
+    "region": "전남광주통합특별시",
+    "sigungu": "완도군",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -6853,22 +6834,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "512000000104",
-    "name": "청년 정착지원금 지원",
-    "summary": "사업참가기업에 채용된 참여청년에게 정착지원금 지급",
-    "support": "○ 사업참가기업에 채용된 참여청년의 지역정착을 위한 수당성 경비\r\n\r\n○ 경북도내 주소지를 둔 청년에 한하여 1인 월 최대 35만원 지급",
-    "target": "○ 정착 지원 사업에 참여중인 기업에 근무하는 만18세 ~ 39세 이하 경북도내 주소지를 둔 청년",
-    "deadline": "상시신청",
+    "id": "499000000140",
+    "name": "지역인재육성 장학금 지원",
+    "summary": "지역 재학생 및 대학생에게 장학금 지원",
+    "support": "○ 완도군 관내지역 학생 또는 보호자에게 장학금 지원",
+    "target": "○ 관내 지역 재학생 및 대학생",
+    "deadline": "선발연도 공고에 따름",
     "method": "방문신청",
-    "agency": "경상북도 문경시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000646&bnefType=all&svcId=512000000104",
+    "agency": "전남광주통합특별시 완도군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004983&bnefType=all&svcId=499000000140",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 39
+      "min": 6,
+      "max": 34
     },
-    "region": "경북",
-    "sigungu": "문경시",
+    "region": "전남광주통합특별시",
+    "sigungu": "완도군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -6895,6 +6876,114 @@ window.BENEFITS = [
     },
     "region": "충남",
     "sigungu": "서천군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "510000000113",
+    "name": "영천주소 군장병 상해보험료 지원",
+    "summary": "영천주소 군장병 상해보험료 지원",
+    "support": "○ 영천주소 군장병 상해보험료 지원\r\n - 가입대상: 영천에 주소를 둔 현역 군복무 청년\r\n  ㆍ육·해·공군 현역, 상근예비역, 의무(해양) 경찰, 의무소방원 등\r\n  ㆍ직업군인, 직업경찰, 직업소방원 제외\r\n - 가입방법: 보험기간 중 군 입대시 자동 가입(전입자 자동가입, 전출자 자동 해지)\r\n - 보장범위: 군 복무 중(휴가, 외출 포함), 타 보험사 개인보험 등 중복 보상",
+    "target": "○ 가입대상: 영천에 주소를 둔 현역 군복무 청년\r\n   - 육·해·공군 현역, 상근예비역, 의무(해양) 경찰, 의무소방원 등\r\n   - 직업군인, 직업경찰, 직업소방원 제외",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "경상북도 영천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806034&bnefType=all&svcId=510000000113",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 37
+    },
+    "region": "경북",
+    "sigungu": "영천시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "459000000114",
+    "name": "치매 조기검진 지원",
+    "summary": "60세 이상 지역주민에게 치매검진(선별,진단,감별검사) 지원",
+    "support": "○ 60세 이상 지역주민에 대한 치매조기검진비 지원\r\n - 인지선별검사\r\n - 인지저하자 치매 진단검사 지원\r\n - 진단검사 결과 추가검사 필요시 치매 감별검사 지원",
+    "target": "○ 주민등록 상 청양군 주소를 둔 60세 이상 지역주민\r\n    (소득기준에 따라 구분 지원)\r\n\r\n   - 기준중위소득 120% 이하인 자(국비지원)\r\n   - 기준중위소득 120% 초과인 자(군비지원)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청남도 청양군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002371&bnefType=all&svcId=459000000114",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 60,
+      "max": 120
+    },
+    "region": "충남",
+    "sigungu": "청양군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "101~200%",
+        "200% 초과"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "512000000104",
+    "name": "청년 정착지원금 지원",
+    "summary": "사업참가기업에 채용된 참여청년에게 정착지원금 지급",
+    "support": "○ 사업참가기업에 채용된 참여청년의 지역정착을 위한 수당성 경비\r\n\r\n○ 경북도내 주소지를 둔 청년에 한하여 1인 월 최대 35만원 지급",
+    "target": "○ 정착 지원 사업에 참여중인 기업에 근무하는 만18세 ~ 39세 이하 경북도내 주소지를 둔 청년",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상북도 문경시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000646&bnefType=all&svcId=512000000104",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 39
+    },
+    "region": "경북",
+    "sigungu": "문경시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "459000000152",
+    "name": "청년취업수당",
+    "summary": "면접수당, 성공수당, 근속수당 지급",
+    "support": "○ 사업대상 : 청양군에 거주하고 청양군 소재 기업체의 면접을 보거나 취업한 만18세~45세 청년\r\n○ 사업내용 : 면접수당, 성공수당, 근속수당\r\n - 면접수당 :  공식적인 채용공고를 통한 면접 응시자\r\n  ㆍ지원금액 : 면접 1회 100,000원(최대 3회, 300,000원)\r\n - 성공수당 : 면접수당을 지급받은 자중 사업장에 3개월 초과 근무자\r\n  ㆍ지원금액 : 1,000,000원(1인당 1회 한정)\r\n - 근속수당 : 성공수당을 지급받은 자 중 6개월 초과 ~ 12개월 이하 재직자\r\n  ㆍ지원금액 : 월 100,000원 최대 12개월(1회 최대 600,000원)\r\n○ 지원방식 : 현금,청양사랑상품권",
+    "target": "○ 청양군에 거주하고 청양군 소재 기업체의 면접을 보거나 취업한 만18세~45세 청년\r\n - 면접수당 : 공식적인 채용공고(청양군일자리정보센터,청양군일자리정보망,고용24)를 통한 면접 응시자\r\n - 성공수당 : 면접수당을 지급받은 자중 사업장에 3개월 초과 근무자\r\n - 근속수당 : 성공수당을 지급받은 자 중 6개월 초과 ~ 12개월 이하 재직자",
+    "deadline": "상시신청",
+    "method": "방문신청||직접입력",
+    "agency": "충청남도 청양군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2101301&bnefType=all&svcId=459000000152",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 45
+    },
+    "region": "충남",
+    "sigungu": "청양군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -6937,32 +7026,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "459000000114",
-    "name": "치매 조기검진 지원",
-    "summary": "60세 이상 지역주민에게 치매검진(선별,진단,감별검사) 지원",
-    "support": "○ 60세 이상 지역주민에 대한 치매조기검진비 지원\r\n - 인지선별검사\r\n - 인지저하자 치매 진단검사 지원\r\n - 진단검사 결과 추가검사 필요시 치매 감별검사 지원",
-    "target": "○ 주민등록 상 청양군 주소를 둔 60세 이상 지역주민\r\n    (소득기준에 따라 구분 지원)\r\n\r\n   - 기준중위소득 120% 이하인 자(국비지원)\r\n   - 기준중위소득 120% 초과인 자(군비지원)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청남도 청양군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002371&bnefType=all&svcId=459000000114",
+    "id": "460000000168",
+    "name": "홍성사랑장학회 장학생 선발 및 장학금 지원",
+    "summary": "홍성사랑장학회 장학생 선발 및 장학금 지원",
+    "support": "○  홍성사랑장학회 장학생 선발 및 장학금 지원\r\n\r\n- 공고일 기준 군에 1년 이상 주민등록을 둔 학생 또는 군민의 자녀(지역대학 외국인 학생은 군에 거주지를 등록한 자) 대상\r\n- 성적장학생, 특기장학생, 복지장학생 등 분야별 선발",
+    "target": "○ 공고일 이전부터 계속하여 홍성군에 1년 이상 주민등록을 둔  학생 또는 군민의 자녀    ※ 지역대학 외국인 학생은 홍성군에 거주지를 등록한 자",
+    "deadline": "공고에 따른 접수 기간 내(매년 상반기)",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "충청남도 홍성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100630&bnefType=all&svcId=460000000168",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
-      "max": 120
+      "min": 1,
+      "max": 50
     },
     "region": "충남",
-    "sigungu": "청양군",
+    "sigungu": "홍성군",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "101~200%",
-        "200% 초과"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -6983,110 +7068,6 @@ window.BENEFITS = [
     },
     "region": "경북",
     "sigungu": "고령군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "459000000152",
-    "name": "청년취업수당",
-    "summary": "면접수당, 성공수당, 근속수당 지급",
-    "support": "○ 사업대상 : 청양군에 거주하고 청양군 소재 기업체의 면접을 보거나 취업한 만18세~45세 청년\r\n○ 사업내용 : 면접수당, 성공수당, 근속수당\r\n - 면접수당 :  공식적인 채용공고를 통한 면접 응시자\r\n  ㆍ지원금액 : 면접 1회 100,000원(최대 3회, 300,000원)\r\n - 성공수당 : 면접수당을 지급받은 자중 사업장에 3개월 초과 근무자\r\n  ㆍ지원금액 : 1,000,000원(1인당 1회 한정)\r\n - 근속수당 : 성공수당을 지급받은 자 중 6개월 초과 ~ 12개월 이하 재직자\r\n  ㆍ지원금액 : 월 100,000원 최대 12개월(1회 최대 600,000원)\r\n○ 지원방식 : 현금,청양사랑상품권",
-    "target": "○ 청양군에 거주하고 청양군 소재 기업체의 면접을 보거나 취업한 만18세~45세 청년\r\n - 면접수당 : 공식적인 채용공고(청양군일자리정보센터,청양군일자리정보망,고용24)를 통한 면접 응시자\r\n - 성공수당 : 면접수당을 지급받은 자중 사업장에 3개월 초과 근무자\r\n - 근속수당 : 성공수당을 지급받은 자 중 6개월 초과 ~ 12개월 이하 재직자",
-    "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "충청남도 청양군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2101301&bnefType=all&svcId=459000000152",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 45
-    },
-    "region": "충남",
-    "sigungu": "청양군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "523000000154",
-    "name": "청년농업인 경영개선 지원",
-    "summary": "청년농업인에게 생산·유통·제조시설, 가공 설비 등 자립기반 시설 구축 및 장비 지원",
-    "support": "청년농업인에게 생산·유통·제조시설, 가공 설비 등 자립기반 시설 구축 및 장비 지원",
-    "target": "○ 전년도 예천군농업인대학, 청년농업인 대상 교육과정을 수료한 자 중 지역사회 내 선진영농기술을 실천하고 모범적인 활동으로 향후 농업 CEO로 발전 가능성이 큰 청년농업인",
-    "deadline": "농업기술센터 사업공고 후 사업접수 기간안에 신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "경상북도 예천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003885&bnefType=all&svcId=523000000154",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 34
-    },
-    "region": "경북",
-    "sigungu": "예천군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "460000000168",
-    "name": "홍성사랑장학회 장학생 선발 및 장학금 지원",
-    "summary": "홍성사랑장학회 장학생 선발 및 장학금 지원",
-    "support": "○  홍성사랑장학회 장학생 선발 및 장학금 지원\r\n\r\n- 공고일 기준 군에 1년 이상 주민등록을 둔 학생 또는 군민의 자녀(지역대학 외국인 학생은 군에 거주지를 등록한 자) 대상\r\n- 성적장학생, 특기장학생, 복지장학생 등 분야별 선발",
-    "target": "○ 공고일 이전부터 계속하여 홍성군에 1년 이상 주민등록을 둔  학생 또는 군민의 자녀    ※ 지역대학 외국인 학생은 홍성군에 거주지를 등록한 자",
-    "deadline": "공고에 따른 접수 기간 내(매년 상반기)",
-    "method": "방문신청",
-    "agency": "충청남도 홍성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100630&bnefType=all&svcId=460000000168",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 1,
-      "max": 50
-    },
-    "region": "충남",
-    "sigungu": "홍성군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "538000000651",
-    "name": "양산 청년 희망 하이패스 서비스",
-    "summary": "고립은둔 청년에 단계별 지원을 통한 조기개입, 예방정책 강화, 사회관계망 형성",
-    "support": "○ 활력제공: 심리정서 및 자기이해 기반 활력 제공\r\n○ 사회관계망 형성: 소통으로 사회 관계망 형성 등 일상속 안전망 강화\r\n○ 일자리 제공: 구직단념청년, 직장생활 초기적응 등 지원 강화\r\n○ 문화 향유: 정서취약 청년 대상 문화.협업프로그램을 통한 사회관계 형서",
-    "target": "○  고립.은둔 청년(19세~39세)",
-    "deadline": "2024. 5. ~",
-    "method": "방문신청",
-    "agency": "경상남도 양산시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128320&bnefType=all&svcId=538000000651",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 39
-    },
-    "region": "경남",
-    "sigungu": "양산시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -7126,28 +7107,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "538000000652",
-    "name": "양산시 청년 면접정장 대여",
-    "summary": "관내 청년구직자 대상 면접정장 무료대여(연3회 한도)",
-    "support": "관내 청년구직자 대상 면접정장 무료대여(연3회 한도)",
-    "target": "양산시에 주소를 둔 만 고등학교 졸업예정자~39세 이하 취업면접예정자",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "경상남도 양산시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128322&bnefType=all&svcId=538000000652",
+    "id": "523000000154",
+    "name": "청년농업인 경영개선 지원",
+    "summary": "청년농업인에게 생산·유통·제조시설, 가공 설비 등 자립기반 시설 구축 및 장비 지원",
+    "support": "청년농업인에게 생산·유통·제조시설, 가공 설비 등 자립기반 시설 구축 및 장비 지원",
+    "target": "○ 전년도 예천군농업인대학, 청년농업인 대상 교육과정을 수료한 자 중 지역사회 내 선진영농기술을 실천하고 모범적인 활동으로 향후 농업 CEO로 발전 가능성이 큰 청년농업인",
+    "deadline": "농업기술센터 사업공고 후 사업접수 기간안에 신청",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "경상북도 예천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003885&bnefType=all&svcId=523000000154",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 39
+      "min": 19,
+      "max": 34
     },
-    "region": "경남",
-    "sigungu": "양산시",
+    "region": "경북",
+    "sigungu": "예천군",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -7178,28 +7159,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "541000000153",
-    "name": "전입현역병 휴가비",
-    "summary": "휴가비 1년 1회 20만원(휴가일 기준)",
-    "support": "휴가비 1년 1회 20만원(휴가일 기준)",
-    "target": "전입일을 기준으로 2년 이전부터 다른 시․군․구에 주민등록을 하고 있다가 군내에 전입신고를 한 현역병(전환복무 포함)\r\n※ 간부 군인, 전입정착금 지원대상자는 제외",
-    "deadline": "상시신청",
+    "id": "538000000651",
+    "name": "양산 청년 희망 하이패스 서비스",
+    "summary": "고립은둔 청년에 단계별 지원을 통한 조기개입, 예방정책 강화, 사회관계망 형성",
+    "support": "○ 활력제공: 심리정서 및 자기이해 기반 활력 제공\r\n○ 사회관계망 형성: 소통으로 사회 관계망 형성 등 일상속 안전망 강화\r\n○ 일자리 제공: 구직단념청년, 직장생활 초기적응 등 지원 강화\r\n○ 문화 향유: 정서취약 청년 대상 문화.협업프로그램을 통한 사회관계 형서",
+    "target": "○  고립.은둔 청년(19세~39세)",
+    "deadline": "2024. 5. ~",
     "method": "방문신청",
-    "agency": "경상남도 창녕군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104340&bnefType=all&svcId=541000000153",
+    "agency": "경상남도 양산시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128320&bnefType=all&svcId=538000000651",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 31
+      "min": 19,
+      "max": 39
     },
     "region": "경남",
-    "sigungu": "창녕군",
+    "sigungu": "양산시",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -7233,28 +7214,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "543000000103",
-    "name": "전입 대학생 지원",
-    "summary": "전입대학생 기숙사 입주 지원",
-    "support": "○ 전입 대학생 지원\r\n - 기숙사 입주 : 기숙사비 지원 연 60만원(학기별 30만원)\r\n - 지원기준 : 군에 전입신고를 하고 군내에 소재하는 대학에 재학하는 학생으로 3개월 이상 경과한 대학생(외국유학생 포함)",
-    "target": "○ 전입 대학생 지원 : 군에  전입신고를 하고 3개월 이상 경과한 대학생",
+    "id": "538000000652",
+    "name": "양산시 청년 면접정장 대여",
+    "summary": "관내 청년구직자 대상 면접정장 무료대여(연3회 한도)",
+    "support": "관내 청년구직자 대상 면접정장 무료대여(연3회 한도)",
+    "target": "양산시에 주소를 둔 만 고등학교 졸업예정자~39세 이하 취업면접예정자",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상남도 남해군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000860&bnefType=all&svcId=543000000103",
+    "method": "기타 온라인신청",
+    "agency": "경상남도 양산시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128322&bnefType=all&svcId=538000000652",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 6,
-      "max": 34
+      "min": 18,
+      "max": 39
     },
     "region": "경남",
-    "sigungu": "남해군",
+    "sigungu": "양산시",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -7288,28 +7269,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "545000000107",
-    "name": "2자녀이상 세대 대학생 지원",
-    "summary": "2자녀 이상 세대의 대학생에게 학년별 1회 지원금 지급",
-    "support": "○ 대학교 재학생 1인 학년별 1회 30만원 지원\r\n - 학생 1인당 최대 4회 지원\r\n※ 신청일로부터 다음달 말일 전후 지급",
-    "target": "○ 부모(부모가 없는 경우 자녀 1명이상)가 신청일 현재 관내에 6개월이상 주민등록을 둔 2자녀이상 세대의 만30세이하 미혼인 대학교 재학생",
+    "id": "541000000153",
+    "name": "전입현역병 휴가비",
+    "summary": "휴가비 1년 1회 20만원(휴가일 기준)",
+    "support": "휴가비 1년 1회 20만원(휴가일 기준)",
+    "target": "전입일을 기준으로 2년 이전부터 다른 시․군․구에 주민등록을 하고 있다가 군내에 전입신고를 한 현역병(전환복무 포함)\r\n※ 간부 군인, 전입정착금 지원대상자는 제외",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경상남도 산청군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001136&bnefType=all&svcId=545000000107",
+    "method": "방문신청",
+    "agency": "경상남도 창녕군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104340&bnefType=all&svcId=541000000153",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 30
+      "max": 31
     },
     "region": "경남",
-    "sigungu": "산청군",
+    "sigungu": "창녕군",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -7336,6 +7317,110 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "543000000103",
+    "name": "전입 대학생 지원",
+    "summary": "전입대학생 기숙사 입주 지원",
+    "support": "○ 전입 대학생 지원\r\n - 기숙사 입주 : 기숙사비 지원 연 60만원(학기별 30만원)\r\n - 지원기준 : 군에 전입신고를 하고 군내에 소재하는 대학에 재학하는 학생으로 3개월 이상 경과한 대학생(외국유학생 포함)",
+    "target": "○ 전입 대학생 지원 : 군에  전입신고를 하고 3개월 이상 경과한 대학생",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상남도 남해군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000860&bnefType=all&svcId=543000000103",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 6,
+      "max": 34
+    },
+    "region": "경남",
+    "sigungu": "남해군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "476000000161",
+    "name": "결혼이주여성 한국예절 및 생활요리교육",
+    "summary": "결혼이민자를 대상으로 한국예절 및 생활요리 교육 실시",
+    "support": "ㅇ 사업목적 : 결혼이주여성을 대상으로 한국예절과 생활요리 교육을 실시하여 결혼이민자들의 안정적인 조기정착과 가족생활을 지원\r\nㅇ 사업내용 : 한국예절  및 생활요리교육",
+    "target": "ㅇ 결혼이주여성(신규대상자 우선)",
+    "deadline": "1월~11월 중 프로그램 운영시",
+    "method": "방문신청||직접입력",
+    "agency": "전북특별자치도 임실군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=804094&bnefType=all&svcId=476000000161",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "전북",
+    "sigungu": "임실군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "545000000107",
+    "name": "2자녀이상 세대 대학생 지원",
+    "summary": "2자녀 이상 세대의 대학생에게 학년별 1회 지원금 지급",
+    "support": "○ 대학교 재학생 1인 학년별 1회 30만원 지원\r\n - 학생 1인당 최대 4회 지원\r\n※ 신청일로부터 다음달 말일 전후 지급",
+    "target": "○ 부모(부모가 없는 경우 자녀 1명이상)가 신청일 현재 관내에 6개월이상 주민등록을 둔 2자녀이상 세대의 만30세이하 미혼인 대학교 재학생",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경상남도 산청군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001136&bnefType=all&svcId=545000000107",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 30
+    },
+    "region": "경남",
+    "sigungu": "산청군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "477000000110",
+    "name": "출산장려금 지원",
+    "summary": "출산한 주민에게 출산축하금 및 양육비 지원",
+    "support": "○ 서비스지원금액\r\n - 축하금(일시금) / 양육비 / 특별출산장려금\r\n  ㆍ첫째아 : 60만원 / 240만원(20만원 x 12개월)\r\n  ㆍ둘째아 : 60만원 / 400만원(20만원 x 20개월)\r\n  ㆍ셋째아 : 100만원 / 600만원(20만원 x 30개월) / 300만원(100만원 x 3분기)\r\n  ㆍ넷째아 이상 : 100만원 / 9,00만원(30만원 x 30개월)/ 5,00만원(1,00만원 x 5분기)",
+    "target": "○ 순창군 관내에 주민등록(법인주소지)을 두고 실제 거주하고 있는 자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "전북특별자치도 순창군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002268&bnefType=all&svcId=477000000110",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "전북",
+    "sigungu": "순창군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
     ],
     "specialTarget": []
   },
@@ -7372,28 +7457,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "476000000161",
-    "name": "결혼이주여성 한국예절 및 생활요리교육",
-    "summary": "결혼이민자를 대상으로 한국예절 및 생활요리 교육 실시",
-    "support": "ㅇ 사업목적 : 결혼이주여성을 대상으로 한국예절과 생활요리 교육을 실시하여 결혼이민자들의 안정적인 조기정착과 가족생활을 지원\r\nㅇ 사업내용 : 한국예절  및 생활요리교육",
-    "target": "ㅇ 결혼이주여성(신규대상자 우선)",
-    "deadline": "1월~11월 중 프로그램 운영시",
-    "method": "방문신청||직접입력",
-    "agency": "전북특별자치도 임실군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=804094&bnefType=all&svcId=476000000161",
+    "id": "477000000118",
+    "name": "청년창업지원",
+    "summary": "청년 창업인에게 사업화 자금 지원",
+    "support": "○ 청년창업 사업화 자금 지원\r\n - 사업장 인테리어, 기계 및 장비구축비용 지원\r\n - 1개소당 총사업비 50% 범위 내에서 최고 2,000만원까지 지원(부가가치세 제외)",
+    "target": "○  18세이상~49세이하 예비창업자\r\n○ 신청일 기준 순창군에 주민등록을 두고  거주하는 자(신청 당시 사업자등록증, 고용보험 가입이력 등 없어야 함)\r\n  ※ 위 조건을 모두 충족하면서 지원 제외대상에 속하지 않는 자",
+    "deadline": "연1회",
+    "method": "방문신청",
+    "agency": "전북특별자치도 순창군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002678&bnefType=all&svcId=477000000118",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 49
     },
     "region": "전북",
-    "sigungu": "임실군",
+    "sigungu": "순창군",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -7424,28 +7509,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "477000000110",
-    "name": "출산장려금 지원",
-    "summary": "출산한 주민에게 출산축하금 및 양육비 지원",
-    "support": "○ 서비스지원금액\r\n - 축하금(일시금) / 양육비 / 특별출산장려금\r\n  ㆍ첫째아 : 60만원 / 240만원(20만원 x 12개월)\r\n  ㆍ둘째아 : 60만원 / 400만원(20만원 x 20개월)\r\n  ㆍ셋째아 : 100만원 / 600만원(20만원 x 30개월) / 300만원(100만원 x 3분기)\r\n  ㆍ넷째아 이상 : 100만원 / 9,00만원(30만원 x 30개월)/ 5,00만원(1,00만원 x 5분기)",
-    "target": "○ 순창군 관내에 주민등록(법인주소지)을 두고 실제 거주하고 있는 자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전북특별자치도 순창군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002268&bnefType=all&svcId=477000000110",
+    "id": "478000000103",
+    "name": "차상위계층 국민건강보험료 지원",
+    "summary": "차상위계층 노인에게 건강보험료 지원",
+    "support": "○ 65세 이상 노인 중 차상위계층 건강보험료 지원",
+    "target": "○ 65세 이상 노인 중 차상위계층 선정자",
+    "deadline": "접수기관 별 상이",
+    "method": "신청불필요",
+    "agency": "전북특별자치도 고창군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000515&bnefType=all&svcId=478000000103",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
+      "min": 65,
+      "max": 120
     },
     "region": "전북",
-    "sigungu": "순창군",
+    "sigungu": "고창군",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -7476,28 +7564,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "477000000118",
-    "name": "청년창업지원",
-    "summary": "청년 창업인에게 사업화 자금 지원",
-    "support": "○ 청년창업 사업화 자금 지원\r\n - 사업장 인테리어, 기계 및 장비구축비용 지원\r\n - 1개소당 총사업비 50% 범위 내에서 최고 2,000만원까지 지원(부가가치세 제외)",
-    "target": "○  18세이상~49세이하 예비창업자\r\n○ 신청일 기준 순창군에 주민등록을 두고  거주하는 자(신청 당시 사업자등록증, 고용보험 가입이력 등 없어야 함)\r\n  ※ 위 조건을 모두 충족하면서 지원 제외대상에 속하지 않는 자",
-    "deadline": "연1회",
+    "id": "479000000105",
+    "name": "치매 조기검진 및 치매치료관리비 본인부담금 지원",
+    "summary": "기준중위소득 초과자를 대상으로 치매검사비 및 치매치료관리비 군비 지원",
+    "support": "○ 국가에서 지원하는 치매검사비 및 치료비 소득기준 초과자에게 본인부담금 전부 또는 일부를 지자체에서 지원하는 서비스\r\n○ 초과기준\r\n    - 치매 조기검진비 : 기준중위소득 120% 초과자 지원\r\n    - 치매치료관리비 : 기준중위소득 140% 초과자 지원",
+    "target": "○ 기준 중위소득 초과자로 국비지원 제외자 중 치매조기검진(120% 초과) 및 치매치료관리비(140% 초과) 신청자",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "전북특별자치도 순창군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002678&bnefType=all&svcId=477000000118",
+    "agency": "전북특별자치도 부안군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002576&bnefType=all&svcId=479000000105",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 49
+      "min": 60,
+      "max": 120
     },
     "region": "전북",
-    "sigungu": "순창군",
+    "sigungu": "부안군",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "101~200%",
+        "200% 초과"
+      ],
+      "partial": true
     },
     "categories": [
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -7529,22 +7621,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "478000000103",
-    "name": "차상위계층 국민건강보험료 지원",
-    "summary": "차상위계층 노인에게 건강보험료 지원",
-    "support": "○ 65세 이상 노인 중 차상위계층 건강보험료 지원",
-    "target": "○ 65세 이상 노인 중 차상위계층 선정자",
-    "deadline": "접수기관 별 상이",
+    "id": "480000000102",
+    "name": "차상위계층 국민건강보험료 등 지원",
+    "summary": "만 65세 이상 차상위계층 국민건강보험료 및 장기요양보험료 지원",
+    "support": "○ 만 65세 이상 차상위계층 대상 보건복지부 기준 최저보험료 이하 세대 건강보험료 및 장기요양보험료 지원",
+    "target": "○ 만65세이상 차상위계층(소득인정액이 기준중위소득 50%이하인자)",
+    "deadline": "개인 신청절차 없음",
     "method": "신청불필요",
-    "agency": "전북특별자치도 고창군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000515&bnefType=all&svcId=478000000103",
+    "agency": "전남광주통합특별시 목포시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002991&bnefType=all&svcId=480000000102",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "전북",
-    "sigungu": "고창군",
+    "region": "전남광주통합특별시",
+    "sigungu": "목포시",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -7585,117 +7677,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "479000000105",
-    "name": "치매 조기검진 및 치매치료관리비 본인부담금 지원",
-    "summary": "기준중위소득 초과자를 대상으로 치매검사비 및 치매치료관리비 군비 지원",
-    "support": "○ 국가에서 지원하는 치매검사비 및 치료비 소득기준 초과자에게 본인부담금 전부 또는 일부를 지자체에서 지원하는 서비스\r\n○ 초과기준\r\n    - 치매 조기검진비 : 기준중위소득 120% 초과자 지원\r\n    - 치매치료관리비 : 기준중위소득 140% 초과자 지원",
-    "target": "○ 기준 중위소득 초과자로 국비지원 제외자 중 치매조기검진(120% 초과) 및 치매치료관리비(140% 초과) 신청자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전북특별자치도 부안군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002576&bnefType=all&svcId=479000000105",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
-      "max": 120
-    },
-    "region": "전북",
-    "sigungu": "부안군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "101~200%",
-        "200% 초과"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "558000000302",
-    "name": "청년 면접용 정장 대여비 지원",
-    "summary": "지정된 정장 대여업체를 통해 3박 4일간 면접용 정장 무료 대여",
-    "support": "지원내용 : 구직청년이 계룡시에 신청서를 제출 후 검토, 승인 후 접수증 교부, 지정된 정장 대여업체를 통해 3박 4일간 면접용 정장 무료 대여",
-    "target": "18세~39세 계룡시 거주 청년 구직자 중 취업 면접이 확정된 자\r\n(신청일 현재 미취업 상태인 자 또는 주 근무시간 30시간 미만인 근로자 또는 기간의 정함이 있는 근로계약을 체결후 근무 중인 자)",
-    "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "충청남도 계룡시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127902&bnefType=all&svcId=558000000302",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 39
-    },
-    "region": "충남",
-    "sigungu": "계룡시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "480000000102",
-    "name": "차상위계층 국민건강보험료 등 지원",
-    "summary": "만 65세 이상 차상위계층 국민건강보험료 및 장기요양보험료 지원",
-    "support": "○ 만 65세 이상 차상위계층 대상 보건복지부 기준 최저보험료 이하 세대 건강보험료 및 장기요양보험료 지원",
-    "target": "○ 만65세이상 차상위계층(소득인정액이 기준중위소득 50%이하인자)",
-    "deadline": "개인 신청절차 없음",
-    "method": "신청불필요",
-    "agency": "전남광주통합특별시 목포시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002991&bnefType=all&svcId=480000000102",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "목포시",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "559000000437",
-    "name": "양주시 청년 면접정장대여 사업 (청년옷장)",
-    "summary": "19세~39세로 채용 면접 예정인 양주시 거주 청년 / 면접정장대여",
-    "support": "이용안내\r\n[운영시간]\r\n평일 09:00 ~ 18:00 (토·공휴일 휴관)\r\n\r\n신청자격\r\n19세~39세로 채용 면접 예정인 양주시 거주 청년\r\n(양주소재 대학생 및 고3 취업준비생 중 채용면접 예정자 신청가능 - 신청 시 추가전달사항에 ‘학교명’ 작성)\r\n\r\n \r\n대여기준\r\n1인 1세트 기준(단품대여가능/잔여 개수에 한함)\r\n\r\n대여횟수\r\n연간 총 10회(3박4일/회)\r\n\r\n대여품목\r\n남자-자켓, 바지, 셔츠, 구두, 벨트, 넥타이\r\n여자-자켓, 스커트, 바지, 블라우스, 구두",
-    "target": "신청자격\r\n19세~39세로 채용 면접 예정인 양주시 거주 청년\r\n\r\n(양주소재 대학생 및 고3 취업준비생 중 채용면접 예정자 신청가능 - 신청 시 추가전달사항에 ‘학교명’ 작성)",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "경기도 양주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167630&bnefType=all&svcId=559000000437",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 39
-    },
-    "region": "경기",
-    "sigungu": "양주시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "480000000105",
     "name": "대학생 학자금 대출이자 지원",
     "summary": "대학생에게 학자금 대출 본인 부담 이자 지원",
@@ -7722,28 +7703,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "560000000133",
-    "name": "포천시 입영지원금",
-    "summary": "「병역법」에 따른 현역병, 사회복무요원으로 입영하는 시민에게 입영지원금을 지급",
-    "support": "「병역법」에 따른 현역병, 사회복무요원으로 입영하는 시민에게 입영지원금을 지급함으로써 포천시민의 자부심을 고취하고, 시민 복리증진에 이바지하며 병역의무 이행 을 격려하고자 함.\r\n\r\n ○ 지원근거 : 포천시 입영지원금 지급 조례\r\n ○ 지원대상 : 신청일 기준 포천시에 주민등록을 두고 거주하고 있는「병역법」에 따라 입영하는 현역병, 사회복무요원\r\n                        (단, 포천시에 주민등록을 둔 기간이 합산하여 1년 이상이어야 함)\r\n ○ 지원내용 : 포천사랑상품권(카드형) 100,000원(본인 명의 휴대폰에 경기지역화폐 App설치 및 회원가입, 휴대폰 번호 기재 필수)",
-    "target": "○ 지원대상 : 신청일 기준 포천시에 주민등록을 두고 거주하고 있는「병역법」에 따라 입영하는 현역병, 사회복무요원\r\n                      (단, 포천시에 주민등록을 둔 기간이 합산하여 1년 이상이어야 함)",
+    "id": "558000000302",
+    "name": "청년 면접용 정장 대여비 지원",
+    "summary": "지정된 정장 대여업체를 통해 3박 4일간 면접용 정장 무료 대여",
+    "support": "지원내용 : 구직청년이 계룡시에 신청서를 제출 후 검토, 승인 후 접수증 교부, 지정된 정장 대여업체를 통해 3박 4일간 면접용 정장 무료 대여",
+    "target": "18세~39세 계룡시 거주 청년 구직자 중 취업 면접이 확정된 자\r\n(신청일 현재 미취업 상태인 자 또는 주 근무시간 30시간 미만인 근로자 또는 기간의 정함이 있는 근로계약을 체결후 근무 중인 자)",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경기도 포천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810342&bnefType=all&svcId=560000000133",
+    "method": "방문신청||직접입력",
+    "agency": "충청남도 계룡시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127902&bnefType=all&svcId=558000000302",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 37
+      "min": 18,
+      "max": 39
     },
-    "region": "경기",
-    "sigungu": "포천시",
+    "region": "충남",
+    "sigungu": "계룡시",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -7777,22 +7758,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "567000000758",
-    "name": "청년 면접수당 지원사업",
-    "summary": "미취업 청년으로 취업면접 참여자",
-    "support": "1회 5만원(1인 연간 최대 2회 10만원)",
-    "target": "신청일 현재 창원시에 거주하고 있는 19세~39세 이하 미취업 청년으로 취업면접 참여자",
+    "id": "559000000437",
+    "name": "양주시 청년 면접정장대여 사업 (청년옷장)",
+    "summary": "19세~39세로 채용 면접 예정인 양주시 거주 청년 / 면접정장대여",
+    "support": "이용안내\r\n[운영시간]\r\n평일 09:00 ~ 18:00 (토·공휴일 휴관)\r\n\r\n신청자격\r\n19세~39세로 채용 면접 예정인 양주시 거주 청년\r\n(양주소재 대학생 및 고3 취업준비생 중 채용면접 예정자 신청가능 - 신청 시 추가전달사항에 ‘학교명’ 작성)\r\n\r\n \r\n대여기준\r\n1인 1세트 기준(단품대여가능/잔여 개수에 한함)\r\n\r\n대여횟수\r\n연간 총 10회(3박4일/회)\r\n\r\n대여품목\r\n남자-자켓, 바지, 셔츠, 구두, 벨트, 넥타이\r\n여자-자켓, 스커트, 바지, 블라우스, 구두",
+    "target": "신청자격\r\n19세~39세로 채용 면접 예정인 양주시 거주 청년\r\n\r\n(양주소재 대학생 및 고3 취업준비생 중 채용면접 예정자 신청가능 - 신청 시 추가전달사항에 ‘학교명’ 작성)",
     "deadline": "상시신청",
     "method": "기타 온라인신청",
-    "agency": "경상남도 창원시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128446&bnefType=all&svcId=567000000758",
+    "agency": "경기도 양주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167630&bnefType=all&svcId=559000000437",
     "checkedOn": "확인 필요",
     "age": {
       "min": 19,
       "max": 39
     },
-    "region": "경남",
-    "sigungu": "창원시",
+    "region": "경기",
+    "sigungu": "양주시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -7835,22 +7816,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "568000000338",
-    "name": "나래옷장(청년 정장 무상 대여)",
-    "summary": "청년정장 무료 대여 사업 '나래옷장'",
-    "support": "○ 정장을 무상으로 대여함으로써 청년 복지 증진 및 경제적 부담을 줄이고 구직 활동 지원\r\n\r\n○ 청년타운 나래옷장\r\n   - 청년정장 무료 대여\r\n\r\n○ 지원대상: 19세~39세 청년으로 신청일 기준 당진시 거주자 및 당진소재 재학생, 재직자, 고등학교 3학년 대여 가능\r\n    \r\n○ 신청방법: 온라인(https://www.dangjin.go.kr/narae.do) 및 전화신청\r\n\r\n○ 구비서류: 신분증 지참, 신청자격증명서류",
-    "target": "○ 신청일 기준 당진시 거주자 및 당진소재 재학생, 재직자\r\n○ 고등학교 3학년 대여 가능",
+    "id": "560000000133",
+    "name": "포천시 입영지원금",
+    "summary": "「병역법」에 따른 현역병, 사회복무요원으로 입영하는 시민에게 입영지원금을 지급",
+    "support": "「병역법」에 따른 현역병, 사회복무요원으로 입영하는 시민에게 입영지원금을 지급함으로써 포천시민의 자부심을 고취하고, 시민 복리증진에 이바지하며 병역의무 이행 을 격려하고자 함.\r\n\r\n ○ 지원근거 : 포천시 입영지원금 지급 조례\r\n ○ 지원대상 : 신청일 기준 포천시에 주민등록을 두고 거주하고 있는「병역법」에 따라 입영하는 현역병, 사회복무요원\r\n                        (단, 포천시에 주민등록을 둔 기간이 합산하여 1년 이상이어야 함)\r\n ○ 지원내용 : 포천사랑상품권(카드형) 100,000원(본인 명의 휴대폰에 경기지역화폐 App설치 및 회원가입, 휴대폰 번호 기재 필수)",
+    "target": "○ 지원대상 : 신청일 기준 포천시에 주민등록을 두고 거주하고 있는「병역법」에 따라 입영하는 현역병, 사회복무요원\r\n                      (단, 포천시에 주민등록을 둔 기간이 합산하여 1년 이상이어야 함)",
     "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "충청남도 당진시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128012&bnefType=all&svcId=568000000338",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경기도 포천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810342&bnefType=all&svcId=560000000133",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 39
+      "min": 19,
+      "max": 37
     },
-    "region": "충남",
-    "sigungu": "당진시",
+    "region": "경기",
+    "sigungu": "포천시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -7887,6 +7868,110 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "567000000758",
+    "name": "청년 면접수당 지원사업",
+    "summary": "미취업 청년으로 취업면접 참여자",
+    "support": "1회 5만원(1인 연간 최대 2회 10만원)",
+    "target": "신청일 현재 창원시에 거주하고 있는 19세~39세 이하 미취업 청년으로 취업면접 참여자",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "경상남도 창원시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128446&bnefType=all&svcId=567000000758",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 39
+    },
+    "region": "경남",
+    "sigungu": "창원시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "484000000109",
+    "name": "홀로사는 노인 안부살피기",
+    "summary": "노인맞춤돌봄서비스 대상자 중에서 건강음료 지원을 통해 안부 확인",
+    "support": "○ 지원대상 : 330명(65세 이상 노인맞춤돌봄대상자 중 건강지원(건강음료를 통한 안부확인이 필요한 자)\r\n\r\n○ 지원내용 : 건강음료(요구르트 등) 지원\r\n - 요구르트(주4회), 요거트(주1회)\r\n\r\n○ 지원형태 : 생활지원사를 통한 가정방문 시 주 1회 전달",
+    "target": "○ 65세 이상 노인맞춤돌봄서비스 대상자 중 건강지원(건강음료)을 통한 안부확인 필요한 자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 광양시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002814&bnefType=all&svcId=484000000109",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "광양시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "568000000338",
+    "name": "나래옷장(청년 정장 무상 대여)",
+    "summary": "청년정장 무료 대여 사업 '나래옷장'",
+    "support": "○ 정장을 무상으로 대여함으로써 청년 복지 증진 및 경제적 부담을 줄이고 구직 활동 지원\r\n\r\n○ 청년타운 나래옷장\r\n   - 청년정장 무료 대여\r\n\r\n○ 지원대상: 19세~39세 청년으로 신청일 기준 당진시 거주자 및 당진소재 재학생, 재직자, 고등학교 3학년 대여 가능\r\n    \r\n○ 신청방법: 온라인(https://www.dangjin.go.kr/narae.do) 및 전화신청\r\n\r\n○ 구비서류: 신분증 지참, 신청자격증명서류",
+    "target": "○ 신청일 기준 당진시 거주자 및 당진소재 재학생, 재직자\r\n○ 고등학교 3학년 대여 가능",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "충청남도 당진시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128012&bnefType=all&svcId=568000000338",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 39
+    },
+    "region": "충남",
+    "sigungu": "당진시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "484000000401",
+    "name": "청년 행정인턴 체험 프로그램 제공",
+    "summary": "4주간 행정인턴 근무 기회 제공(하계, 동계 각 1회 운영)",
+    "support": "○ 행정인턴 체험 프로그램 제공\r\n - 시청, 읍·면·동사무소, 도서관 등 관내 기관에서 4주간 행정인턴 근무 기회 제공(하계, 동계 각 1회 운영)\r\n\r\n○ 선발방식\r\n- 전자공개추첨",
+    "target": "○ 광양시에 주민등록 되어있으며, 근로 및 사업을 하고 있지 않은 18~45세 청년\r\n - 기존에 행정인턴 근무경험이 있는자, 광양시청 및 예하 센터·사업소에서 기간제근로자로 근무한 이력이 있는 자는 신청 불가",
+    "deadline": "매년 6월, 12월",
+    "method": "직접입력",
+    "agency": "전남광주통합특별시 광양시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2172816&bnefType=all&svcId=484000000401",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 45
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "광양시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "568000000343",
     "name": "취 ·창업 지원 사업",
     "summary": "당진시 청년 창업 활성화 지원",
@@ -7914,22 +7999,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "484000000109",
-    "name": "홀로사는 노인 안부살피기",
-    "summary": "노인맞춤돌봄서비스 대상자 중에서 건강음료 지원을 통해 안부 확인",
-    "support": "○ 지원대상 : 330명(65세 이상 노인맞춤돌봄대상자 중 건강지원(건강음료를 통한 안부확인이 필요한 자)\r\n\r\n○ 지원내용 : 건강음료(요구르트 등) 지원\r\n - 요구르트(주4회), 요거트(주1회)\r\n\r\n○ 지원형태 : 생활지원사를 통한 가정방문 시 주 1회 전달",
-    "target": "○ 65세 이상 노인맞춤돌봄서비스 대상자 중 건강지원(건강음료)을 통한 안부확인 필요한 자",
+    "id": "485000000105",
+    "name": "치매 검사비 본인부담금 지원",
+    "summary": "관내 거주 군민에게 치매검사비 본인부담비용 지원",
+    "support": "○ 치매검사비 본인부담비용 지원\r\n    - 대    상 : 협약병원에서 검사가 필요한 자로 담양군 주민등록자 \r\n                 (국비) 기준 중위소득 120% 이하\r\n                 (군비) 기준 중위소득 120% 초과\r\n    - 지원범위 : 진단검사 15만원 / 감별검사 8만원 상한(병원급)\r\n                ※ 급여항목의 본인부담 비용 \r\n   - 연령기준 : 만 60세 이상(초로기 환자도 선정 가능)\r\n     ※ 진단 검사는 만60세 미만일 경우 비급여 적용, 검사비 지원 불가  \r\n* 제외 대상: 보훈의료대상자(국가보훈부 의료지원), 장애인의료비지원 대상자(협약병원 직접 신청) \r\n   - 신청 시기 : 상시\r\n○ 신청방법 : 방문 신청\r\n  - 치매안심센터 방문\r\n   \r\n ○ 검사비 지원 절차\t* 모든 서류는 공문 통해 송부\r\n   - 대상자의 주민등록주소지 관할 치매안심센터에서 검사비 지원\r\n   - 협약병원이 비용청구한 날로부터 30일 이내에 비용지급",
+    "target": "○ (담양군 관내거주 기준 60세이상) 선별검사 결과 인지기능 저하가 의심되는 자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "전남광주통합특별시 광양시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002814&bnefType=all&svcId=484000000109",
+    "agency": "전남광주통합특별시 담양군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001193&bnefType=all&svcId=485000000105",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "전남광주통합특별시",
-    "sigungu": "광양시",
+    "sigungu": "담양군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -7972,22 +8057,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "484000000401",
-    "name": "청년 행정인턴 체험 프로그램 제공",
-    "summary": "4주간 행정인턴 근무 기회 제공(하계, 동계 각 1회 운영)",
-    "support": "○ 행정인턴 체험 프로그램 제공\r\n - 시청, 읍·면·동사무소, 도서관 등 관내 기관에서 4주간 행정인턴 근무 기회 제공(하계, 동계 각 1회 운영)\r\n\r\n○ 선발방식\r\n- 전자공개추첨",
-    "target": "○ 광양시에 주민등록 되어있으며, 근로 및 사업을 하고 있지 않은 18~45세 청년\r\n - 기존에 행정인턴 근무경험이 있는자, 광양시청 및 예하 센터·사업소에서 기간제근로자로 근무한 이력이 있는 자는 신청 불가",
-    "deadline": "매년 6월, 12월",
-    "method": "직접입력",
-    "agency": "전남광주통합특별시 광양시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2172816&bnefType=all&svcId=484000000401",
+    "id": "486000000139",
+    "name": "곡성군 청년창업 지원",
+    "summary": "청년창업 지원금 최대 2,000만원 지원",
+    "support": "청년창업 지원금 최대 2,000만원 지원",
+    "target": "사업신청일 기준 만 19세 이상 49세 이하 청년으로 곡성군에 주소를 둔 예비창업자",
+    "deadline": "매년 1분기",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 곡성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106001&bnefType=all&svcId=486000000139",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 45
+      "min": 19,
+      "max": 49
     },
     "region": "전남광주통합특별시",
-    "sigungu": "광양시",
+    "sigungu": "곡성군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -8024,110 +8109,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "485000000105",
-    "name": "치매 검사비 본인부담금 지원",
-    "summary": "관내 거주 군민에게 치매검사비 본인부담비용 지원",
-    "support": "○ 치매검사비 본인부담비용 지원\r\n    - 대    상 : 협약병원에서 검사가 필요한 자로 담양군 주민등록자 \r\n                 (국비) 기준 중위소득 120% 이하\r\n                 (군비) 기준 중위소득 120% 초과\r\n    - 지원범위 : 진단검사 15만원 / 감별검사 8만원 상한(병원급)\r\n                ※ 급여항목의 본인부담 비용 \r\n   - 연령기준 : 만 60세 이상(초로기 환자도 선정 가능)\r\n     ※ 진단 검사는 만60세 미만일 경우 비급여 적용, 검사비 지원 불가  \r\n* 제외 대상: 보훈의료대상자(국가보훈부 의료지원), 장애인의료비지원 대상자(협약병원 직접 신청) \r\n   - 신청 시기 : 상시\r\n○ 신청방법 : 방문 신청\r\n  - 치매안심센터 방문\r\n   \r\n ○ 검사비 지원 절차\t* 모든 서류는 공문 통해 송부\r\n   - 대상자의 주민등록주소지 관할 치매안심센터에서 검사비 지원\r\n   - 협약병원이 비용청구한 날로부터 30일 이내에 비용지급",
-    "target": "○ (담양군 관내거주 기준 60세이상) 선별검사 결과 인지기능 저하가 의심되는 자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 담양군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001193&bnefType=all&svcId=485000000105",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "담양군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "571000000202",
-    "name": "젊은 농부 육성",
-    "summary": "젊은 농업인 인재 양성을 위한 교육 및 포럼 실시",
-    "support": "- 사업기간 : 연중\r\n- 대 상 : 청주시 만 39세 이하 청년농업인 / 농업 및 농관련 분야에서 선도적으로 사업을 운영하는 농업경영체\r\n- 규 모 : 2개 사업(청년농업인 인재 양성 교육 / 파머 리더스 포럼)\r\n- 사업내용 : 청년농업인이 희망하는 교육 실시(마케팅, AI관련 교육 등) /  포럼 위원간 사례발표 및 세미나 등",
-    "target": "청주시 만 39세 이하 청년농업인, 농업관련 선도경영체",
-    "deadline": "2026.02.01~2026.12.31",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "충청북도 청주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2166944&bnefType=all&svcId=571000000202",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 39
-    },
-    "region": "충북",
-    "sigungu": "청주시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "486000000139",
-    "name": "곡성군 청년창업 지원",
-    "summary": "청년창업 지원금 최대 2,000만원 지원",
-    "support": "청년창업 지원금 최대 2,000만원 지원",
-    "target": "사업신청일 기준 만 19세 이상 49세 이하 청년으로 곡성군에 주소를 둔 예비창업자",
-    "deadline": "매년 1분기",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 곡성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106001&bnefType=all&svcId=486000000139",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 49
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "곡성군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "571000000217",
-    "name": "청주시립예술단 공연 대학생 할인",
-    "summary": "청주시립예술단 공연 대학생 할인",
-    "support": "사업기간 : 연중\r\n지원대상 : 청주시 거주 또는 소재 대학생\r\n사업내용\r\n - 청주 예술의 전당에서 열리는 청주시립예술단 공연 및 예술의전당 기획공연의 입장료를 청주시 거주 또는 소재 대학생을 대상으로 50% 할인\r\n - 티켓 발부 시 대학생(학생증 소지자)에 대하여 할인 적용 : 학생증 등 관련서류 제출",
-    "target": "청주시 거주 또는 소재 대학생",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "충청북도 청주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2166959&bnefType=all&svcId=571000000217",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 35
-    },
-    "region": "충북",
-    "sigungu": "청주시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "문화"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "487000000116",
     "name": "참전명예수당",
     "summary": "참전유공자에게 참전명예수당 지원",
@@ -8154,28 +8135,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "O00051300015",
-    "name": "시흥시인재양성재단 장학생 선발 안내",
-    "summary": "학생 또는 법정 보호자 시흥시 1년 이상 연속 거주자 중 전형별 선발요건 충족 자",
-    "support": "＃ 공통자격: 학생 또는 법정보호자(부 또는 모) 주민등록이 시흥시에 1년 이상 연속적으로 거주하는 자 \r\n\r\n■ 일반 장학생(상반기)\r\n ㅇ 사업내용 : 거주기간, 소득 중심의 복지성 장학사업\r\n   - 거주기간, 소득심사, 취약계층, 다자녀 등 \r\n ㅇ 신청대상 : 초‧중‧고등학생, 대학생\r\n\r\n■ 지역상생 장학생(상반기)\r\n ㅇ 사업내용 : 시흥시 소상공인‧산업단지 입주기업 재직자 자녀 대상 장학사업\r\n   - 운영(재직)기간, 거주기간, 성적 우수자(고2~대학생)\r\n ㅇ 신청대상 : 초‧중‧고등학생, 대학생\r\n\r\n■ 예체능 장학생(상반기)\r\n ㅇ 사업내용 : 시‧도‧전국 단위 공신력 있는 대회에서 3위 이내 수상실적 보유자\r\n   - 거주기간, 수상실적 심사\r\n ㅇ 신청대상 : 초‧중‧고등학생, 대학생\r\n\r\n■ 추천 장학생(상반기)\r\n ㅇ 사업내용 : 시흥시 이주배경‧학교밖청소년 중 공신력 있는 기관(공공기관, 비영리법인 등) 추천 받은 자 \r\n   - 거주기간, 생활정도 심사\r\n ㅇ 신청대상 : 초‧중‧고등학생, 대학생, 학교밖청소년\r\n\r\n■ 기능인재 장학생(하반기)\r\n ㅇ 사업내용 : 관내 특성화 고등학교 재학생 중 지방, 전국기능경기대회 입상자\r\n   - 거주기간, 수상실적 심사\r\n ㅇ 신청대상 : 고등학생",
-    "target": "＃ 공통자격: 학생 또는 법정보호자(부 또는 모) 주민등록이 시흥시에 1년 이상 연속적으로 거주하는 자 \r\n\r\n■ 일반 장학생(상반기)\r\n ㅇ 사업내용 : 거주기간, 소득 중심의 복지성 장학사업\r\n   - 거주기간, 소득심사, 취약계층, 다자녀 등 \r\n ㅇ 신청대상 : 초‧중‧고등학생, 대학생\r\n\r\n■ 지역상생 장학생(상반기)\r\n ㅇ 사업내용 : 시흥시 소상공인‧산업단지 입주기업 재직자 자녀 대상 장학사업\r\n   - 운영(재직)기간, 거주기간, 성적 우수자(고2~대학생)\r\n ㅇ 신청대상 : 초‧중‧고등학생, 대학생\r\n\r\n■ 예체능 장학생(상반기)\r\n ㅇ 사업내용 : 시‧도‧전국 단위 공신력 있는 대회에서 3위 이내 수상실적 보유자\r\n   - 거주기간, 수상실적 심사\r\n ㅇ 신청대상 : 초‧중‧고등학생, 대학생\r\n\r\n■ 추천 장학생(상반기)\r\n ㅇ 사업내용 : 시흥시 이주배경‧학교밖청소년 중 공신력 있는 기관(공공기관, 비영리법인 등) 추천 받은 자 \r\n   - 거주기간, 생활정도 심사\r\n ㅇ 신청대상 : 초‧중‧고등학생, 대학생, 학교밖청소년\r\n\r\n■ 추천 장학생(하반기)\r\n ㅇ 사업내용 : 관내 특성화 고등학교 재학생 중 지방, 전국기능경기대회 입상자\r\n   - 거주기간, 수상실적 심사\r\n ㅇ 신청대상 : 고등학생",
-    "deadline": "접수기관 별 상이",
-    "method": "직접입력",
-    "agency": "재단법인시흥시인재양성재단",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2171016&bnefType=all&svcId=O00051300015",
+    "id": "571000000217",
+    "name": "청주시립예술단 공연 대학생 할인",
+    "summary": "청주시립예술단 공연 대학생 할인",
+    "support": "사업기간 : 연중\r\n지원대상 : 청주시 거주 또는 소재 대학생\r\n사업내용\r\n - 청주 예술의 전당에서 열리는 청주시립예술단 공연 및 예술의전당 기획공연의 입장료를 청주시 거주 또는 소재 대학생을 대상으로 50% 할인\r\n - 티켓 발부 시 대학생(학생증 소지자)에 대하여 할인 적용 : 학생증 등 관련서류 제출",
+    "target": "청주시 거주 또는 소재 대학생",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "충청북도 청주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2166959&bnefType=all&svcId=571000000217",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 7,
+      "min": 18,
       "max": 35
     },
-    "region": "경기",
-    "sigungu": "시흥시",
+    "region": "충북",
+    "sigungu": "청주시",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "문화"
     ],
     "specialTarget": []
   },
@@ -8766,58 +8747,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "508000000705",
-    "name": "구미시 청년근로자 결혼장려금 지원",
-    "summary": "30~45세 근로자, 자영업자, 공무원, 단시간 아르바이트생 등 100만원 카드형 구미사랑",
-    "support": "30~45세 근로자, 자영업자, 공무원, 단시간 아르바이트생 등 100만원 카드형 구미사랑 지급(충전)\r\n(1차 50만원, 2차 50만원)",
-    "target": "<아래 요건을 모두 만족하는 자>\r\n- 대상 : 구미시 거주하는 30~45세(부부 모두 45세 이하만 가능)\r\n- 2025. 1. 1. 이후 혼인신고를 한자\r\n- 혼인신고자 중 1명 이상이 신청일 6개월 전부터 지급시까지 계속하여 주민등록상 구미시 거주자\r\n* 부부 중 1명만 주민등록상 구미시 거주인 경우 50만원 지급\r\n- 혼인신고자가 신처일 전 6개월 간 48일 이상 근로 또는 90일 이상 개인사업을 유지한 자\r\n* 생애 최초 1회에 한하여 지급",
-    "deadline": "2026.01.01~2026.12.31",
-    "method": "방문신청",
-    "agency": "경상북도 구미시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2137716&bnefType=all&svcId=508000000705",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 30,
-      "max": 45
-    },
-    "region": "경북",
-    "sigungu": "구미시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "508000000685",
-    "name": "노인교실(노인대학)운영",
-    "summary": "노인교실(노인대학) 3개소 운영",
-    "support": "□ 노인교실(노인대학) 운영(3개소)\r\n\r\n  ○ 구미노인교실\r\n    - 기      간 : 2026. 3월 ~ 11월말(변동가능)\r\n    - 내      용 : 매주 다른주제로 강의 진행(명사 특강, 건강, 인문학 등)\r\n    - 장      소 :구미시 산책길 51 노인종합복지관 2층\r\n    - 문 의 처 : 054)452-4570 \r\n\r\n○ 선산노인교실\r\n    - 기      간 : 2026. 3월 ~ 11월말(변동가능)\r\n    - 내      용 : 웃음치료, 치매예방교실, 체조교실\r\n    - 장      소 : 선산읍교회 내 선산노인대학(구미시 선산읍 선산중앙로 47)\r\n    - 문 의 처 : 054)480-1900\r\n\r\n○ 개나리실버대학\r\n    - 기      간 : 2026. 3월 ~ 11월말(변동가능)\r\n    - 내      용 : 숲체원 활동, 효도밥상, 외부행사 등\r\n    - 장      소 : 기쁜소식구미교회(구미시 지산17길 13)\r\n    - 문 의 처 : 054)480-5473",
-    "target": "만 65세이상 노인",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "경상북도 구미시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810116&bnefType=all&svcId=508000000685",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "경북",
-    "sigungu": "구미시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "문화"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "509000000103",
     "name": "(재)영주시인재육성장학회 장학금",
     "summary": "초ㆍ중ㆍ고등학생 및 대학생 등에게 장학금 지급",
@@ -8844,48 +8773,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "321000000125",
-    "name": "요보호여성 지원",
-    "summary": "일본군 위안부 피해자에게 생활비 지원",
-    "support": "○ 관내 거주하는 일본군위안부피해자 생활비 지원",
-    "target": "○ 일본군 위안부 피해자 생활비 지원",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "서울특별시 서초구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005659&bnefType=all&svcId=321000000125",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 80,
-      "max": 120
-    },
-    "region": "서울",
-    "sigungu": "서초구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "509000000104",
-    "name": "귀농인 이사비용 지원",
-    "summary": "귀농인에게 이사비용 지원",
-    "support": "○ 65세 이하로서 영주시를 제외한 농어촌 외의 지역에서 농업 이외의 직종에 종사하며 1년 이상 거주한 자로 영주시 농촌지역으로 가족(부부이상)과 함께 전입한지 1년 이내이며 실제 농업에 종사하는 세대주(세대주가 신청)에게 1세대당 최대 100만원 이내의 이사비용 지원",
-    "target": "○ 65세 이하로서 영주시를 제외한 농어촌 외의 지역에서 농업 이외의 직종에 종사하며 1년 이상 거주한 자로 영주시 농촌지역으로 가족(부부이상)과 함께 전입한지 1년 이내이며 실제 농업에 종사하는 세대주(세대주가 신청)\r\n    * 65세 이하 : 1960. 1. 1. 이후 출생자(세대주 기준)\r\n    * 전입일 기준 농촌 외 지역에서 농업경영체를 등록한 지2년이 경과한 경우 지원 제외",
+    "id": "508000000678",
+    "name": "복지관 이용편의 증진 지원(셔틀버스 운영, 경로식당 운영)",
+    "summary": "복지관 회원 중 만 65세 이상 어르신에게 급식비 지원 등",
+    "support": "○ 복지관 회원 셔틀버스 이용\r\n\r\n○ 복지관 회원 중 만 65세 이상 어르신 2,000원 급식비 지원",
+    "target": "○  노인종합복지관 회원\r\n -  셔틀버스 복지관 회원, \r\n - 급식비지원  \r\n    * 만65세 이상\r\n    * 기초수급자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상북도 영주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002014&bnefType=all&svcId=509000000104",
+    "agency": "경상북도 구미시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005643&bnefType=all&svcId=508000000678",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "영주시",
+    "sigungu": "구미시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -8922,22 +8825,126 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "350000000114",
-    "name": "효행지원금",
-    "summary": "70세 이상 부모 등 부양 3대 이상 5년 이상 제물포구 거주 세대 효행지원금 지급",
-    "support": "○ 70세 이상의 부모 등을 부양하고 있는 직계존속과 직계비속을 포함한 3대 이상이 \r\n     지급 기준일 현재 5년 이상 계속하여 제물포구에 주민등록을 두고 함께 실거주하는 세대에게 추석 7일 이전 50만원 지급 (연1회)",
-    "target": "○ 만70세 이상 부모 등을 부양하고 있는 직계존속과 직계비속을 포함한 3대 이상이 제물포구에 주민등록되어 5년 이상 함께 실거주하는 세대",
-    "deadline": "상시신청",
+    "id": "508000000685",
+    "name": "노인교실(노인대학)운영",
+    "summary": "노인교실(노인대학) 3개소 운영",
+    "support": "□ 노인교실(노인대학) 운영(3개소)\r\n\r\n  ○ 구미노인교실\r\n    - 기      간 : 2026. 3월 ~ 11월말(변동가능)\r\n    - 내      용 : 매주 다른주제로 강의 진행(명사 특강, 건강, 인문학 등)\r\n    - 장      소 :구미시 산책길 51 노인종합복지관 2층\r\n    - 문 의 처 : 054)452-4570 \r\n\r\n○ 선산노인교실\r\n    - 기      간 : 2026. 3월 ~ 11월말(변동가능)\r\n    - 내      용 : 웃음치료, 치매예방교실, 체조교실\r\n    - 장      소 : 선산읍교회 내 선산노인대학(구미시 선산읍 선산중앙로 47)\r\n    - 문 의 처 : 054)480-1900\r\n\r\n○ 개나리실버대학\r\n    - 기      간 : 2026. 3월 ~ 11월말(변동가능)\r\n    - 내      용 : 숲체원 활동, 효도밥상, 외부행사 등\r\n    - 장      소 : 기쁜소식구미교회(구미시 지산17길 13)\r\n    - 문 의 처 : 054)480-5473",
+    "target": "만 65세이상 노인",
+    "deadline": "접수기관 별 상이",
     "method": "방문신청",
-    "agency": "인천광역시 제물포구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004885&bnefType=all&svcId=350000000114",
+    "agency": "경상북도 구미시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810116&bnefType=all&svcId=508000000685",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 70,
+      "min": 65,
       "max": 120
     },
-    "region": "인천",
-    "sigungu": "제물포구",
+    "region": "경북",
+    "sigungu": "구미시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "문화"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "514000000113",
+    "name": "군위군 산모신생아 건강관리 본인부담금 지원",
+    "summary": "산모신생아 건강관리 서비스 이용 시 발생하는 본인부담금 지원",
+    "support": "○ 산모신생아 건강관리 서비스 이용 시 발생하는 본인부담금 지원\r\n   - 서비스 이용기간 15일까지 본인부담금의 90%까지 지원",
+    "target": "○ 신청일 기준 주민등록 주소지가 군위군인 산모",
+    "deadline": "서비스 종료후 3개월 이내 신청",
+    "method": "방문신청",
+    "agency": "대구광역시 군위군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003175&bnefType=all&svcId=514000000113",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "대구",
+    "sigungu": "군위군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "509000000104",
+    "name": "귀농인 이사비용 지원",
+    "summary": "귀농인에게 이사비용 지원",
+    "support": "○ 65세 이하로서 영주시를 제외한 농어촌 외의 지역에서 농업 이외의 직종에 종사하며 1년 이상 거주한 자로 영주시 농촌지역으로 가족(부부이상)과 함께 전입한지 1년 이내이며 실제 농업에 종사하는 세대주(세대주가 신청)에게 1세대당 최대 100만원 이내의 이사비용 지원",
+    "target": "○ 65세 이하로서 영주시를 제외한 농어촌 외의 지역에서 농업 이외의 직종에 종사하며 1년 이상 거주한 자로 영주시 농촌지역으로 가족(부부이상)과 함께 전입한지 1년 이내이며 실제 농업에 종사하는 세대주(세대주가 신청)\r\n    * 65세 이하 : 1960. 1. 1. 이후 출생자(세대주 기준)\r\n    * 전입일 기준 농촌 외 지역에서 농업경영체를 등록한 지2년이 경과한 경우 지원 제외",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상북도 영주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002014&bnefType=all&svcId=509000000104",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "경북",
+    "sigungu": "영주시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "514000000122",
+    "name": "출산양육비 지원",
+    "summary": "출생아에게 양육지원금 및 초·중·고 입학생에게 입학금 지원",
+    "support": "○ 출생양육지원금 및 입학생, 중3 재학생 지원금",
+    "target": "○ 출생 또는 입양 일 기준 군위군 주민등록을 두고 자녀를 양육하는 부 또는모, 신청일 현재 군에 주민등록을 두고 함께 거주하면서 관내 중학교 ,중3재학생 고등학교, 초등학생 입학생",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "대구광역시 군위군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006188&bnefType=all&svcId=514000000122",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "대구",
+    "sigungu": "군위군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "321000000125",
+    "name": "요보호여성 지원",
+    "summary": "일본군 위안부 피해자에게 생활비 지원",
+    "support": "○ 관내 거주하는 일본군위안부피해자 생활비 지원",
+    "target": "○ 일본군 위안부 피해자 생활비 지원",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "서울특별시 서초구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005659&bnefType=all&svcId=321000000125",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 80,
+      "max": 120
+    },
+    "region": "서울",
+    "sigungu": "서초구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -8978,22 +8985,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "514000000113",
-    "name": "군위군 산모신생아 건강관리 본인부담금 지원",
-    "summary": "산모신생아 건강관리 서비스 이용 시 발생하는 본인부담금 지원",
-    "support": "○ 산모신생아 건강관리 서비스 이용 시 발생하는 본인부담금 지원\r\n   - 서비스 이용기간 15일까지 본인부담금의 90%까지 지원",
-    "target": "○ 신청일 기준 주민등록 주소지가 군위군인 산모",
-    "deadline": "서비스 종료후 3개월 이내 신청",
+    "id": "515000000169",
+    "name": "의성군 신혼부부 주거비용 지원(인구늘리기 시책)",
+    "summary": "전세자금 대출금 이자 또는 월세 자금 지원",
+    "support": "전세자금 대출금 이자 또는 월세 자금 지원\r\n - 가구당 월 최대 10만원 지원\r\n - 최대 24개월 지원",
+    "target": "부부 중 한명 이상이 혼인신고일 기준 1년 이전부터 의성군에 주민등록상 거주하였으며,\r\n혼인신고일 이후 부부가 함께 의성군 내 동일 주소지에 6개월 이상 거주하고 있는 혼인신고 2년 내 49세 이하 무주택 신혼부부",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "대구광역시 군위군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003175&bnefType=all&svcId=514000000113",
+    "agency": "경상북도 의성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128386&bnefType=all&svcId=515000000169",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
+      "min": 0,
+      "max": 49
     },
-    "region": "대구",
-    "sigungu": "군위군",
+    "region": "경북",
+    "sigungu": "의성군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -9004,22 +9011,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "360000000105",
-    "name": "효드림수당",
-    "summary": "효도가구에 효드림수당 지원",
-    "support": "○ 효도자에게 격월로 5만원 수당 지급",
-    "target": "○ 광주 서구에서 80세이상 효도대상자를 모시는 3대(효도대상자-효도자-자녀)가 주민등록상 같은 주소에 2년 이상 거주한 가구",
+    "id": "350000000114",
+    "name": "효행지원금",
+    "summary": "70세 이상 부모 등 부양 3대 이상 5년 이상 제물포구 거주 세대 효행지원금 지급",
+    "support": "○ 70세 이상의 부모 등을 부양하고 있는 직계존속과 직계비속을 포함한 3대 이상이 \r\n     지급 기준일 현재 5년 이상 계속하여 제물포구에 주민등록을 두고 함께 실거주하는 세대에게 추석 7일 이전 50만원 지급 (연1회)",
+    "target": "○ 만70세 이상 부모 등을 부양하고 있는 직계존속과 직계비속을 포함한 3대 이상이 제물포구에 주민등록되어 5년 이상 함께 실거주하는 세대",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "전남광주통합특별시 서구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001568&bnefType=all&svcId=360000000105",
+    "method": "방문신청",
+    "agency": "인천광역시 제물포구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004885&bnefType=all&svcId=350000000114",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 80,
+      "min": 70,
       "max": 120
     },
-    "region": "전남광주통합특별시",
-    "sigungu": "서구",
+    "region": "인천",
+    "sigungu": "제물포구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -9056,87 +9063,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "514000000122",
-    "name": "출산양육비 지원",
-    "summary": "출생아에게 양육지원금 및 초·중·고 입학생에게 입학금 지원",
-    "support": "○ 출생양육지원금 및 입학생, 중3 재학생 지원금",
-    "target": "○ 출생 또는 입양 일 기준 군위군 주민등록을 두고 자녀를 양육하는 부 또는모, 신청일 현재 군에 주민등록을 두고 함께 거주하면서 관내 중학교 ,중3재학생 고등학교, 초등학생 입학생",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "대구광역시 군위군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006188&bnefType=all&svcId=514000000122",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 44
-    },
-    "region": "대구",
-    "sigungu": "군위군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "364000000101",
-    "name": "홀로사는 노인 생일상 차려드리기",
-    "summary": "홀로 사시는 노인에게 생일상 및 필요물품 제공",
-    "support": "○ 가족없이 홀로 사는 노인에게 생일상 제공 및 필요물품 지원",
-    "target": "○ 부양의무자가 없는 만70세 이상 맞춤형급여 수급권자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "대전광역시 동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000360&bnefType=all&svcId=364000000101",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 70,
-      "max": 120
-    },
-    "region": "대전",
-    "sigungu": "동구",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "515000000102",
-    "name": "사망한 참전유공자 배우자 복지수당",
-    "summary": "사망한 참전유공자의 배우자에게 복지수당 지급",
-    "support": "○ 월 10만원 수당 매월 지급\r\n\r\n○ 관련 조례 : 의성군 참전유공자 지원 조례",
-    "target": "○ 지급일 기준 의성군에 주소를 둔 사망한 6.25전쟁 및 월남전 참전유공자의 배우자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상북도 의성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000977&bnefType=all&svcId=515000000102",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
-      "max": 120
-    },
-    "region": "경북",
-    "sigungu": "의성군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "516000000115",
     "name": "귀농인 지원",
     "summary": "귀농인에게 영농정착금, 주택신축수리비 , 농지구입 세제지원, 농지구입 이자지원 등 지원",
@@ -9163,22 +9089,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "423000000471",
-    "name": "어르신 공경봉양수당",
-    "summary": "만 80세 이상 어르신 봉양자에게 공경봉양수당 지급",
-    "support": "○ 만 80세 이상 어르신을 사실상 봉양하는 만20세 이상의 세대주 또는 가족대표 1명에게 공경봉양수당 지급\r\n -  어르신 1인 봉양자 : 월 20,000원\r\n -  어르신  2인 이상 봉양자 : 1인당 월 10,000원 추가",
-    "target": "○ 만 80세 이상 어르신을 모시고 생활하는 봉양자",
+    "id": "360000000105",
+    "name": "효드림수당",
+    "summary": "효도가구에 효드림수당 지원",
+    "support": "○ 효도자에게 격월로 5만원 수당 지급",
+    "target": "○ 광주 서구에서 80세이상 효도대상자를 모시는 3대(효도대상자-효도자-자녀)가 주민등록상 같은 주소에 2년 이상 거주한 가구",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "강원특별자치도 속초시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001837&bnefType=all&svcId=423000000471",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "전남광주통합특별시 서구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001568&bnefType=all&svcId=360000000105",
     "checkedOn": "확인 필요",
     "age": {
       "min": 80,
       "max": 120
     },
-    "region": "강원",
-    "sigungu": "속초시",
+    "region": "전남광주통합특별시",
+    "sigungu": "서구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -9244,25 +9170,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "525000000109",
-    "name": "효행장려 지원",
-    "summary": "4대 이상 가정에 효행장려금 지원",
-    "support": "○ 지원대상 및 내용\r\n - 80세 이상 지계존비속 4대가 함께 거주할 경우\r\n - 세대당 설, 추석 각 50만원 지원",
-    "target": "○ 효행수당의 지급대상자)는 만80세 이상의 직계존속과 직계비속을 포함한 4대가 지급 기준일 현재 3년 이상 계속 울진군에 주민등록 되어 함께 실거주하는 세대",
+    "id": "364000000101",
+    "name": "홀로사는 노인 생일상 차려드리기",
+    "summary": "홀로 사시는 노인에게 생일상 및 필요물품 제공",
+    "support": "○ 가족없이 홀로 사는 노인에게 생일상 제공 및 필요물품 지원",
+    "target": "○ 부양의무자가 없는 만70세 이상 맞춤형급여 수급권자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상북도 울진군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002234&bnefType=all&svcId=525000000109",
+    "agency": "대전광역시 동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000360&bnefType=all&svcId=364000000101",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 80,
+      "min": 70,
       "max": 120
     },
-    "region": "경북",
-    "sigungu": "울진군",
+    "region": "대전",
+    "sigungu": "동구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -9322,29 +9251,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "533000000124",
-    "name": "노인 목욕비 및 이·미용비 지원",
-    "summary": "통영시에 주소를 둔 만 70세 이상 기초연금 수급자에게 노인 목욕비 및 이미용비 지원",
-    "support": "○ 노인 목욕비 및 이미용비 지원\r\n - 지원기준 : 바우처카드 / 1년 / 1인 \r\n - 지원방법 : 반기별로 바우처카드 3만원 자동충전 및 지원 \r\n - 지원대상 : 만 70세 기초연금 수급자\r\n - 사업내용 : 사업 참여 업소에 대상자가 이용할 시 바우처카드 금액 차감",
-    "target": "○ 통영시에 주소를 둔 만 70세 이상 기초연금 수급자",
+    "id": "423000000471",
+    "name": "어르신 공경봉양수당",
+    "summary": "만 80세 이상 어르신 봉양자에게 공경봉양수당 지급",
+    "support": "○ 만 80세 이상 어르신을 사실상 봉양하는 만20세 이상의 세대주 또는 가족대표 1명에게 공경봉양수당 지급\r\n -  어르신 1인 봉양자 : 월 20,000원\r\n -  어르신  2인 이상 봉양자 : 1인당 월 10,000원 추가",
+    "target": "○ 만 80세 이상 어르신을 모시고 생활하는 봉양자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상남도 통영시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005546&bnefType=all&svcId=533000000124",
+    "agency": "강원특별자치도 속초시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001837&bnefType=all&svcId=423000000471",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 70,
+      "min": 80,
       "max": 120
     },
-    "region": "경남",
-    "sigungu": "통영시",
+    "region": "강원",
+    "sigungu": "속초시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -9404,29 +9329,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "539000000105",
-    "name": "노인 이·미용비 및 목욕비 지원",
-    "summary": "70세 이상 관내 거주자에게 이미용 및 목욕 쿠폰 지급",
-    "support": "○ 만 70세 이상 관내 거주자를 대상으로 보건복지 향상을 위한 이미용 및 목욕 쿠폰 지급\r\n\r\n○ 지원액 : 연 6만원 상당 쿠폰지급(1회 3만원/반기별)\r\n\r\n○ 사용방법\r\n - 이용권에 정한 기한까지 사용(발급된 당해 연도)\r\n - 의령군 관내 협약된 이미용업소 이용",
-    "target": "○ 의령군 관내 주민등록을 두고 거주하는 70세이상 거주자",
-    "deadline": "반기별 1회 지급(신청불필요)",
-    "method": "신청불필요",
-    "agency": "경상남도 의령군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001161&bnefType=all&svcId=539000000105",
+    "id": "525000000109",
+    "name": "효행장려 지원",
+    "summary": "4대 이상 가정에 효행장려금 지원",
+    "support": "○ 지원대상 및 내용\r\n - 80세 이상 지계존비속 4대가 함께 거주할 경우\r\n - 세대당 설, 추석 각 50만원 지원",
+    "target": "○ 효행수당의 지급대상자)는 만80세 이상의 직계존속과 직계비속을 포함한 4대가 지급 기준일 현재 3년 이상 계속 울진군에 주민등록 되어 함께 실거주하는 세대",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상북도 울진군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002234&bnefType=all&svcId=525000000109",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 70,
+      "min": 80,
       "max": 120
     },
-    "region": "경남",
-    "sigungu": "의령군",
+    "region": "경북",
+    "sigungu": "울진군",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -9486,25 +9407,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "567000000120",
-    "name": "일제하 일본군 위안부피해자 지원",
-    "summary": "일제하 일본군 '위안부' 피해자를 위한 지원",
-    "support": "○ 일제하 일본군 '위안부' 피해자 지원\r\n  - 생활보조비 월 700,000원\r\n  - 위문금 연 3회/회당 150,000원 * 설, 추석, 어버이날\r\n  - 조의금 500,000원(사망 시)\r\n  - 장제비 1,000,000원(사망 시)",
-    "target": "○ 일제하 일본군 '위안부' 피해자 중 생존자로 「위안부피해자법」에 따라 생활안정지원대상자로 등록 및 결정된 사람",
+    "id": "533000000124",
+    "name": "노인 목욕비 및 이·미용비 지원",
+    "summary": "통영시에 주소를 둔 만 70세 이상 기초연금 수급자에게 노인 목욕비 및 이미용비 지원",
+    "support": "○ 노인 목욕비 및 이미용비 지원\r\n - 지원기준 : 바우처카드 / 1년 / 1인 \r\n - 지원방법 : 반기별로 바우처카드 3만원 자동충전 및 지원 \r\n - 지원대상 : 만 70세 기초연금 수급자\r\n - 사업내용 : 사업 참여 업소에 대상자가 이용할 시 바우처카드 금액 차감",
+    "target": "○ 통영시에 주소를 둔 만 70세 이상 기초연금 수급자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상남도 창원시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005026&bnefType=all&svcId=567000000120",
+    "agency": "경상남도 통영시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005546&bnefType=all&svcId=533000000124",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 80,
+      "min": 70,
       "max": 120
     },
     "region": "경남",
-    "sigungu": "창원시",
+    "sigungu": "통영시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -9570,26 +9495,27 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "305000000110",
-    "name": "국민기초생활보장수급자 케이블 TV 수신료 지원",
-    "summary": "만 70세 이상 생계, 의료수급자에게 케이블TV 수신료 100% 지원",
-    "support": "○ 국민기초 생계,의료급여 수급자 중 만 70세이상 가구원이 포함된 세대에게 케이블TV수신료 100% 지원\r\n\r\n ※ 예산소진 시 서비스 종료",
-    "target": "○ 생계, 의료수급자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "서울특별시 동대문구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004264&bnefType=all&svcId=305000000110",
+    "id": "539000000105",
+    "name": "노인 이·미용비 및 목욕비 지원",
+    "summary": "70세 이상 관내 거주자에게 이미용 및 목욕 쿠폰 지급",
+    "support": "○ 만 70세 이상 관내 거주자를 대상으로 보건복지 향상을 위한 이미용 및 목욕 쿠폰 지급\r\n\r\n○ 지원액 : 연 6만원 상당 쿠폰지급(1회 3만원/반기별)\r\n\r\n○ 사용방법\r\n - 이용권에 정한 기한까지 사용(발급된 당해 연도)\r\n - 의령군 관내 협약된 이미용업소 이용",
+    "target": "○ 의령군 관내 주민등록을 두고 거주하는 70세이상 거주자",
+    "deadline": "반기별 1회 지급(신청불필요)",
+    "method": "신청불필요",
+    "agency": "경상남도 의령군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001161&bnefType=all&svcId=539000000105",
     "checkedOn": "확인 필요",
     "age": {
       "min": 70,
       "max": 120
     },
-    "region": "서울",
-    "sigungu": "동대문구",
+    "region": "경남",
+    "sigungu": "의령군",
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%"
+        "0~50%",
+        "51~75%"
       ],
       "partial": true
     },
@@ -9654,22 +9580,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "313000000145",
-    "name": "장수축하물품 지원",
-    "summary": "장수축하물품 지원",
-    "support": "○ 장수축하물품 지원\r\n  \r\n  - 지급 내용: 1회 , 50만 원 상당 아래의 물품 중 택 1    \r\n    · 한우, 전기밥솥, 공기청정기, 건강식품, 이불세트, 청소기 중 택 1\r\n    · 어르신이 희망하는 노인복지용품  ※ 장수 축하 목적에 맞지 않은 물품 제외",
-    "target": "○ 관내 3년 연속 거주하면서 100세 도래한 어르신",
-    "deadline": "100세가 되는 달부터 1년까지",
+    "id": "567000000120",
+    "name": "일제하 일본군 위안부피해자 지원",
+    "summary": "일제하 일본군 '위안부' 피해자를 위한 지원",
+    "support": "○ 일제하 일본군 '위안부' 피해자 지원\r\n  - 생활보조비 월 700,000원\r\n  - 위문금 연 3회/회당 150,000원 * 설, 추석, 어버이날\r\n  - 조의금 500,000원(사망 시)\r\n  - 장제비 1,000,000원(사망 시)",
+    "target": "○ 일제하 일본군 '위안부' 피해자 중 생존자로 「위안부피해자법」에 따라 생활안정지원대상자로 등록 및 결정된 사람",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "서울특별시 마포구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148622&bnefType=all&svcId=313000000145",
+    "agency": "경상남도 창원시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005026&bnefType=all&svcId=567000000120",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 100,
-      "max": 100
+      "min": 80,
+      "max": 120
     },
-    "region": "서울",
-    "sigungu": "마포구",
+    "region": "경남",
+    "sigungu": "창원시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -9732,25 +9658,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "320000000315",
-    "name": "100세 어르신 장수축하물품 지급",
-    "summary": "관악구 1년 이상 주민등록을 두고 거주하는 100세 어르신 장수축하물품 지급",
-    "support": "○ 사업대상:  관내 1년 이상 주민등록을 두고 거주하는 100세 어르신\r\n  ○ 지원기준: 생일 기준 주민등록상 관악구에 1년 이상 연속 거주\r\n  ○ 사업내용: 50만원 이하 물품 지급(1회)\r\n  ○ 지급물품: 공기청정기, 제습기, 이불세트 중 택 1\r\n  ○ 지급기준: 주민등록상 100세가 되는 날",
-    "target": "○ 사업대상:  관내 1년 이상 주민등록을 두고 거주하는 100세 어르신\r\n  ○ 지원기준: 생일 기준 주민등록상 관악구에 1년 이상 연속 거주\r\n  ○ 사업내용: 50만원 이하 물품 지급(1회)\r\n  ○ 지급물품: 공기청정기, 제습기, 이불세트 중 택 1\r\n  ○ 지급기준: 주민등록상 100세가 되는 날",
+    "id": "305000000110",
+    "name": "국민기초생활보장수급자 케이블 TV 수신료 지원",
+    "summary": "만 70세 이상 생계, 의료수급자에게 케이블TV 수신료 100% 지원",
+    "support": "○ 국민기초 생계,의료급여 수급자 중 만 70세이상 가구원이 포함된 세대에게 케이블TV수신료 100% 지원\r\n\r\n ※ 예산소진 시 서비스 종료",
+    "target": "○ 생계, 의료수급자",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "서울특별시 관악구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2181916&bnefType=all&svcId=320000000315",
+    "method": "방문신청",
+    "agency": "서울특별시 동대문구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004264&bnefType=all&svcId=305000000110",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 100,
+      "min": 70,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "관악구",
+    "sigungu": "동대문구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -9813,28 +9742,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "327000000103",
-    "name": "저소득 독거노인 지원",
-    "summary": "저소득 독거어르신 대상 생신상 지원",
-    "support": "○ 소외된 저소득 독거어르신 생신(팔순)상 지원",
-    "target": "○ 저소득 독거 어르신(팔순 도래자)",
-    "deadline": "신청불필요",
-    "method": "신청불필요",
-    "agency": "부산광역시 동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001453&bnefType=all&svcId=327000000103",
+    "id": "313000000145",
+    "name": "장수축하물품 지원",
+    "summary": "장수축하물품 지원",
+    "support": "○ 장수축하물품 지원\r\n  \r\n  - 지급 내용: 1회 , 50만 원 상당 아래의 물품 중 택 1    \r\n    · 한우, 전기밥솥, 공기청정기, 건강식품, 이불세트, 청소기 중 택 1\r\n    · 어르신이 희망하는 노인복지용품  ※ 장수 축하 목적에 맞지 않은 물품 제외",
+    "target": "○ 관내 3년 연속 거주하면서 100세 도래한 어르신",
+    "deadline": "100세가 되는 달부터 1년까지",
+    "method": "방문신청",
+    "agency": "서울특별시 마포구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148622&bnefType=all&svcId=313000000145",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 78,
-      "max": 80
+      "min": 100,
+      "max": 100
     },
-    "region": "부산",
-    "sigungu": "동구",
+    "region": "서울",
+    "sigungu": "마포구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -9900,6 +9826,165 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "320000000315",
+    "name": "100세 어르신 장수축하물품 지급",
+    "summary": "관악구 1년 이상 주민등록을 두고 거주하는 100세 어르신 장수축하물품 지급",
+    "support": "○ 사업대상:  관내 1년 이상 주민등록을 두고 거주하는 100세 어르신\r\n  ○ 지원기준: 생일 기준 주민등록상 관악구에 1년 이상 연속 거주\r\n  ○ 사업내용: 50만원 이하 물품 지급(1회)\r\n  ○ 지급물품: 공기청정기, 제습기, 이불세트 중 택 1\r\n  ○ 지급기준: 주민등록상 100세가 되는 날",
+    "target": "○ 사업대상:  관내 1년 이상 주민등록을 두고 거주하는 100세 어르신\r\n  ○ 지원기준: 생일 기준 주민등록상 관악구에 1년 이상 연속 거주\r\n  ○ 사업내용: 50만원 이하 물품 지급(1회)\r\n  ○ 지급물품: 공기청정기, 제습기, 이불세트 중 택 1\r\n  ○ 지급기준: 주민등록상 100세가 되는 날",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "서울특별시 관악구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2181916&bnefType=all&svcId=320000000315",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 100,
+      "max": 120
+    },
+    "region": "서울",
+    "sigungu": "관악구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "548000000114",
+    "name": "치매치료관리비 지원",
+    "summary": "치매치료관리비 신청자에게 치매약제비 본인부담금 지급",
+    "support": "○ 지원내역\r\n - 기준 중위소득 140% 이하\r\n  ‧ 치매치료관리비 보험급여분 중 본인부담금(치매약제비 본인부담금+약 처방 당일의 진료비 본인부담금)\r\n  ‧ 비급여항목은 제외\r\n\r\n - 기준 중위소득 140% 초과\r\n  ‧ 치매치료관리비 보험급여분 중 본인부담금(치매약제비 본인부담금)\r\n  ‧ 비급여항목은 제외\r\n\r\n○ 지원금액\r\n - 월 3만원 상한 내 실비 지원",
+    "target": "○ 해당 지역 주민(주민등록 기준) 중 보건소(치매안심센터)에 치매환자로 등록된 자로서 치매치료관리비 지원을 받고자 하는 자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상남도 합천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001959&bnefType=all&svcId=548000000114",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 60,
+      "max": 120
+    },
+    "region": "경남",
+    "sigungu": "합천군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "570000000116",
+    "name": "여주시 다자녀 가정 입학축하금 지원",
+    "summary": "다자녀 가정에 초중고 입학축하금 지원",
+    "support": "2자녀 이상 가정의 초·중·고 입학 자녀 1인당 입학축하금 지원",
+    "target": "○ 입학일 현재 시에 주민등록을 두고, 초중고에 입학하는 자녀와 함께 실제 시에 거주하는 다자녀 가정의 부 또는 모(신청 익월 15일 경 지급)",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경기도 여주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003308&bnefType=all&svcId=570000000116",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 6,
+      "max": 40
+    },
+    "region": "경기",
+    "sigungu": "여주시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "327000000103",
+    "name": "저소득 독거노인 지원",
+    "summary": "저소득 독거어르신 대상 생신상 지원",
+    "support": "○ 소외된 저소득 독거어르신 생신(팔순)상 지원",
+    "target": "○ 저소득 독거 어르신(팔순 도래자)",
+    "deadline": "신청불필요",
+    "method": "신청불필요",
+    "agency": "부산광역시 동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001453&bnefType=all&svcId=327000000103",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 78,
+      "max": 80
+    },
+    "region": "부산",
+    "sigungu": "동구",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "553000000128",
+    "name": "화성시 무상교통",
+    "summary": "6~23세 및 65세 이상 화성시민의 관내 통행 목적의 시내, 마을버스 요금 지원",
+    "support": "○ 지원내용: 관내 통행을 목적으로 이용한 시내, 마을버스 요금 지원(승차 및 하차가 관내 정류장에서 이루어진 경우)\r\n○ 지원방법: 매월 25일, 전월 사용한 교통비를 회원가입 시 등록한 본인 명의 계좌로 입금\r\n○ 지원금액(연간 한도액)\r\n   - (6~12세) 525,600원\r\n   - (13~18세) 1,090,800원\r\n   - (19세~23세) 1,566,000원 \r\n   - (65세 이상) 1,566,000원\r\n\r\n※ 대중교통 이용 불가능 장애인: 별도 교통수단인 市 이동지원서비스의 기본요금 지원\r\n※ 좌석,광역, 시외, 공항버스 및 GTX 지원 불가\r\n※ 중앙부처 및 타 지방자치단체 등 타 공공기관에서 교통비를 지원 받은 경우, 중복지원 불가",
+    "target": "○ 6~23세 및 65세 이상 화성시민",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "경기도 화성시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808088&bnefType=all&svcId=553000000128",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "경기",
+    "sigungu": "화성시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "문화"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "571000000116",
+    "name": "셋째 자녀 이상 양육지원금 지원",
+    "summary": "셋째아 이상 출생아를 위해 양육지원금 지급",
+    "support": "○ 청주시 출생아 중 셋째아 이상 월 15만원씩 60개월 양육지원금 지급(2022.12.31. 이전 출생아까지 지원)\r\n○ 2023.1.1. 이후 출생아 출산육아수당으로 통합지원",
+    "target": "○ 출생신고로 청주시에 주민등록이 된 신생아의 부 또는 모가 신생아 출생일 기준으로 시에 주민등록상 주소를 둔 경우\r\n\r\n○ 신생아가 출생 후 12개월 이내 입양되어 입양일 기준 이상 시에 주민등록상 주소를 둔 부 또는 모와 주민등록을 같이 하는 경우\r\n\r\n○ 청주시에 전입하는 60개월 이하 셋째 이상의 대상자는 전입 신고한 달부터 60개월이 도래하는 달까지 지원 (2022.12.31. 이전 출생아까지 지원)\r\n     ※ 2023.1.1. 이후 출생아 출산육아수당으로 통합지원",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청북도 청주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003525&bnefType=all&svcId=571000000116",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "충북",
+    "sigungu": "청주시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "338000000429",
     "name": "저소득노인 건강효도비 지원",
     "summary": "저소득 노인 건강효도비 10만원  매년 1회（노인의날） 지원",
@@ -9929,25 +10014,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "548000000114",
-    "name": "치매치료관리비 지원",
-    "summary": "치매치료관리비 신청자에게 치매약제비 본인부담금 지급",
-    "support": "○ 지원내역\r\n - 기준 중위소득 140% 이하\r\n  ‧ 치매치료관리비 보험급여분 중 본인부담금(치매약제비 본인부담금+약 처방 당일의 진료비 본인부담금)\r\n  ‧ 비급여항목은 제외\r\n\r\n - 기준 중위소득 140% 초과\r\n  ‧ 치매치료관리비 보험급여분 중 본인부담금(치매약제비 본인부담금)\r\n  ‧ 비급여항목은 제외\r\n\r\n○ 지원금액\r\n - 월 3만원 상한 내 실비 지원",
-    "target": "○ 해당 지역 주민(주민등록 기준) 중 보건소(치매안심센터)에 치매환자로 등록된 자로서 치매치료관리비 지원을 받고자 하는 자",
+    "id": "557000000105",
+    "name": "경로식당 무료급식 지원",
+    "summary": "만 65세 이상 저소득 노인에게 무료급식 지원",
+    "support": "만 65세 이상 저소득 노인에게 무료급식 지원",
+    "target": "○ 만65세 이상 저소득 노인",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상남도 합천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001959&bnefType=all&svcId=548000000114",
+    "method": "직접입력",
+    "agency": "충청북도 증평군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003464&bnefType=all&svcId=557000000105",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
-    "region": "경남",
-    "sigungu": "합천군",
+    "region": "충북",
+    "sigungu": "증평군",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -10007,32 +10095,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "553000000128",
-    "name": "화성시 무상교통",
-    "summary": "6~23세 및 65세 이상 화성시민의 관내 통행 목적의 시내, 마을버스 요금 지원",
-    "support": "○ 지원내용: 관내 통행을 목적으로 이용한 시내, 마을버스 요금 지원(승차 및 하차가 관내 정류장에서 이루어진 경우)\r\n○ 지원방법: 매월 25일, 전월 사용한 교통비를 회원가입 시 등록한 본인 명의 계좌로 입금\r\n○ 지원금액(연간 한도액)\r\n   - (6~12세) 525,600원\r\n   - (13~18세) 1,090,800원\r\n   - (19세~23세) 1,566,000원 \r\n   - (65세 이상) 1,566,000원\r\n\r\n※ 대중교통 이용 불가능 장애인: 별도 교통수단인 市 이동지원서비스의 기본요금 지원\r\n※ 좌석,광역, 시외, 공항버스 및 GTX 지원 불가\r\n※ 중앙부처 및 타 지방자치단체 등 타 공공기관에서 교통비를 지원 받은 경우, 중복지원 불가",
-    "target": "○ 6~23세 및 65세 이상 화성시민",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "경기도 화성시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808088&bnefType=all&svcId=553000000128",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "경기",
-    "sigungu": "화성시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "문화"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "310000000101",
     "name": "아동복지시설 만기퇴소 청소년 자립정착금 지원",
     "summary": "시설 및 가정위탁 보호종료아동 지원",
@@ -10049,6 +10111,32 @@ window.BENEFITS = [
     },
     "region": "서울",
     "sigungu": "노원구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "475000000194",
+    "name": "장수형 청년창업농 영농정착 지원",
+    "summary": "만 45세 이상 만 50세 미만,  독립경영3년이하(예정자포함) 영농정착지원금 지급",
+    "support": "○만 45세 이상 만 50세 미만,  독립경영 3년이하(독립경영예정자 포함)  청년농업인 영농정착 지원금 지급",
+    "target": "○ 만 45 이상 ~ 만 50세 미만  독립경영 3년이하 농업인",
+    "deadline": "매년 연초",
+    "method": "방문신청",
+    "agency": "전북특별자치도 장수군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000321&bnefType=all&svcId=475000000194",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 40,
+      "max": 50
+    },
+    "region": "전북",
+    "sigungu": "장수군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -10085,35 +10173,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "557000000105",
-    "name": "경로식당 무료급식 지원",
-    "summary": "만 65세 이상 저소득 노인에게 무료급식 지원",
-    "support": "만 65세 이상 저소득 노인에게 무료급식 지원",
-    "target": "○ 만65세 이상 저소득 노인",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "충청북도 증평군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003464&bnefType=all&svcId=557000000105",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "충북",
-    "sigungu": "증평군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "318000000431",
     "name": "청년 중개보수 감면 사업",
     "summary": "청년 부동산 중개보수 지원",
@@ -10136,6 +10195,32 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "300000000158",
+    "name": "노인 구강보건사업",
+    "summary": "노인 구강 진료(검진, 불소도포 및 스케일링 포함)",
+    "support": "○ 구강검진(파노라마 촬영)\r\n○ 예방진료(스케일링 및 불소도포)\r\n○ 노인 구강보건교육(단체 및 개별)",
+    "target": "종로구 관내 65세 이상",
+    "deadline": "상시신청",
+    "method": "방문신청||직접입력",
+    "agency": "서울특별시 종로구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100804&bnefType=all&svcId=300000000158",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "서울",
+    "sigungu": "종로구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
     ],
     "specialTarget": []
   },
@@ -10192,25 +10277,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "475000000194",
-    "name": "장수형 청년창업농 영농정착 지원",
-    "summary": "만 45세 이상 만 50세 미만,  독립경영3년이하(예정자포함) 영농정착지원금 지급",
-    "support": "○만 45세 이상 만 50세 미만,  독립경영 3년이하(독립경영예정자 포함)  청년농업인 영농정착 지원금 지급",
-    "target": "○ 만 45 이상 ~ 만 50세 미만  독립경영 3년이하 농업인",
-    "deadline": "매년 연초",
+    "id": "302000000101",
+    "name": "저소득 어르신 건강음료 서비스 제공",
+    "summary": "만 65세 이상 홀몸어르신에게 건강음료 제공",
+    "support": "○ 건강음료 주 3회 제공",
+    "target": "○ 생계 의료 수급자중 만 65세이상 홀몸 어르신(용산구 주민)",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "전북특별자치도 장수군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000321&bnefType=all&svcId=475000000194",
+    "agency": "서울특별시 용산구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000042&bnefType=all&svcId=302000000101",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 40,
-      "max": 50
+      "min": 65,
+      "max": 120
     },
-    "region": "전북",
-    "sigungu": "장수군",
+    "region": "서울",
+    "sigungu": "용산구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -10270,28 +10358,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "300000000158",
-    "name": "노인 구강보건사업",
-    "summary": "노인 구강 진료(검진, 불소도포 및 스케일링 포함)",
-    "support": "○ 구강검진(파노라마 촬영)\r\n○ 예방진료(스케일링 및 불소도포)\r\n○ 노인 구강보건교육(단체 및 개별)",
-    "target": "종로구 관내 65세 이상",
+    "id": "303000000314",
+    "name": "65세 이상 대상포진 예방접종 지원",
+    "summary": "대상포진 예방접종 지원",
+    "support": "○ 65세 이상 성동구민 대상포진 예방접종 지원\r\n   - 성동구에 주민등록을 두고 거주하는 65세 이상 어르신 중 과거 대상포진 미접종자\r\n    ※ 생백신, 사백신 미접종자 지원 원칙",
+    "target": "- 성동구에 주민등록을 두고 거주하는 65세 이상 어르신 중 과거 대상포진 미접종자\r\n  ※ 생백신은 1회 접종 원칙으로 과거 대상포진 접종력이 있는 대상자는 접종 불필요",
     "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "서울특별시 종로구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100804&bnefType=all&svcId=300000000158",
+    "method": "신청불필요",
+    "agency": "서울특별시 성동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123405&bnefType=all&svcId=303000000314",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "종로구",
+    "sigungu": "성동구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -10354,22 +10442,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "302000000101",
-    "name": "저소득 어르신 건강음료 서비스 제공",
-    "summary": "만 65세 이상 홀몸어르신에게 건강음료 제공",
-    "support": "○ 건강음료 주 3회 제공",
-    "target": "○ 생계 의료 수급자중 만 65세이상 홀몸 어르신(용산구 주민)",
+    "id": "304000000113",
+    "name": "저소득 어르신 낙상예방 및 안전물품 지원",
+    "summary": "수급자, 차상위계층 등 저소득 어르신을 대상으로 낙상예방 안전용품 지원",
+    "support": "낙상방지를 위한 욕실안전매트, 안전손잡이 등 낙상예방 안전물품 지원",
+    "target": "기초수급자, 차상위계층, 기초연금 등 만65세 이상 저소득 어르신가구",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "서울특별시 용산구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000042&bnefType=all&svcId=302000000101",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "서울특별시 광진구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004266&bnefType=all&svcId=304000000113",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "용산구",
+    "sigungu": "광진구",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -10438,28 +10526,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "303000000314",
-    "name": "65세 이상 대상포진 예방접종 지원",
-    "summary": "대상포진 예방접종 지원",
-    "support": "○ 65세 이상 성동구민 대상포진 예방접종 지원\r\n   - 성동구에 주민등록을 두고 거주하는 65세 이상 어르신 중 과거 대상포진 미접종자\r\n    ※ 생백신, 사백신 미접종자 지원 원칙",
-    "target": "- 성동구에 주민등록을 두고 거주하는 65세 이상 어르신 중 과거 대상포진 미접종자\r\n  ※ 생백신은 1회 접종 원칙으로 과거 대상포진 접종력이 있는 대상자는 접종 불필요",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "서울특별시 성동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123405&bnefType=all&svcId=303000000314",
+    "id": "306000000223",
+    "name": "망우역사문화공원 천체관측 프로그램 안내",
+    "summary": "초등학생 이상의 자녀와 부모님(회당 40명)에게 천체관측프로그램 제공",
+    "support": "초등학생 이상의 자녀와 부모님(회당 40명)에게 천체관측프로그램 제공\r\n   - 당일 관측 대상 및 우주에 대한 이론 교육 및 질의응답\r\n   - 레이저 포인터를 이용한 별자리 육안 관측\r\n   - 천체 망원경 사용법 교육 및 망원경을 이용하여 달과 행성 등 관측\r\n\r\n3월 ~ 9월 매월 둘째, 넷째 주 진행",
+    "target": "초등학생 이상의 자녀와 부모님(회당 40명)",
+    "deadline": "매월 27일 접수(주말, 공휴일일 경우 다음 평일 접수)",
+    "method": "기타 온라인신청",
+    "agency": "서울특별시 중랑구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2152930&bnefType=all&svcId=306000000223",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 8,
+      "max": 60
     },
     "region": "서울",
-    "sigungu": "성동구",
+    "sigungu": "중랑구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육",
+      "문화"
     ],
     "specialTarget": []
   },
@@ -10496,54 +10585,51 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "401000000485",
-    "name": "시흥시 구직 청년 면접정장 대여사업「면접 흥하시흥」 운영",
-    "summary": "시흥시 청년들에게 면접정장 무료대여 서비스 제공",
-    "support": "1. 신청개요\r\n  ○ 신청기간 : 2026년 2월 중 ~ 12. 31.(예산 소진 시까지)\r\n  ○ 신청자격 : 신청일 현재 주민등록 상 시흥시에 거주 중인 19~39세 청년 구직자\r\n                       [관내 고등학교 졸업생, 관내 대학교 재(휴)학생 및 졸업생 포함)] \r\n                   \r\n  ○ 신청방법 : 온라인 신청 \r\n  ○ 제출서류  \r\n     - 시흥시 거주 청년 : 신청서(온라인 작성), 개인정보동의서(온라인 작성), 주민등록초본(신청일로부터 30일 이내 발급서류에 한함), 면접증빙서류(회사명, 면접일시와 장소, 담당자 연락처가 기재된 면접일정 알림 문자, 이메일 캡처본, 수험표 사본 등) 업로드\r\n     - 관내 소재 고등학교, 대학교 졸업생 및 재(휴)학생 : 신청서(온라인작성), 개인정보동의서(온라인작성), 졸업증명서 및 재(휴)학증명서(신청일로부터 30일이내 발급서류에 한함) 및 면접증빙서류(회사명, 면접일시와 장소, 담당자 연락처 기재된 면접일정 알림 문자 혹은 이메일 캡처본, 수험표 사본 등) 업로드\r\n\r\n 2. 서비스 이용절차\r\n  ○ 서비스 이용 신청\r\n     - 일자리지원사업 통합접수시스템 접속 후(https://apply.jobaba.net) 본인인증 및 신청서 작성, 개인정보 동의 후 제출서류 업로드\r\n  ○ 신청 승인(시흥시 청년청소년과 청년창업팀)\r\n     - 자격요건 확인 후 승인 통보 \r\n  ○ 업체방문 및 정장 대여·반납\r\n     - 이용자 업체 방문 예약\r\n     - 대여업체 방문대여(신분증 지참) : 첫 대여 시 방문 필수(치수 측정 등)\r\n     - 대여기간(4박5일) 내 반납 : 방문 또는 택배 \r\n        ※ 반납 택배비만 무료(대여 시 택배비는 자부담)\r\n\r\n3. 대여품목 등\r\n  ○ 대여물품(면접정장)\r\n     - 남자 : 재킷, 바지, 셔츠, 구두, 넥타이, 벨트 등\r\n     - 여자 : 재킷, 스커트(바지), 블라우스, 구두 등\r\n  ○ 기간/횟수: 4박5일, 1인 연 3회 한정",
-    "target": "신청일 현재 주민등록 상 시흥시에 거주 중인 19~39세 청년 구직자 [관내 고등학교 졸업생, 관내 대학교 재(휴)학생 및 졸업생 포함]",
-    "deadline": "2026년 2월 중(정확한 시기 미정) ~ 12월 / (예산 소진 시 사업 종료)",
+    "id": "402000000147",
+    "name": "청년 학자금대출 장기연체자 신용회복 지원",
+    "summary": "청년 학자금대출 장기연체자 신용회복을 지원합니다.",
+    "support": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\r\n  ❍ 사업기간: 2026년 상반기 예정\r\n  ❍ 추진방법: 공개모집\r\n  ❍ 사업내용 : 장기연체자 신용회복 지원, 장기연체자 학자금 상환 지원\r\n\r\n□ 장기연체자 신용회복 지원\r\n - 지원액: 채무액 범위 내 최대 100만원\r\n - 주요내용: 신용도판단정보를 해제하기 위한 분활상환약정 체결 시 필요한 초입금 및 원리금 지원으로 신용회복 기회 제공\r\n - 추진방법: 시에서 원리금 일부 지원, 한국장학재단은 신용도판단정보 등록 해제 및 대상자와 분할상환약정(지연배상금 전액 감면) 체결\r\n                     ※ 한국장학재단에 소요금액 교부[개인계좌로 지급되지 않음] \r\n- 예산액: 15,000천원(이차보전금)",
+    "target": "□ 장기연체자 신용회복 지원\r\n  - 군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년\r\n  - 학자금대출 장기연체로 신용도판단정보가 등록된 자 ※신용도판단정보 등록여부 확인 한국장학재단 ☎1599-2250\r\n  ※ 장기연체채권 보유여부 등은 한국장학재단에서 별도심사",
+    "deadline": "2026년 상반기 예정",
     "method": "기타 온라인신청",
-    "agency": "경기도 시흥시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128449&bnefType=all&svcId=401000000485",
+    "agency": "경기도 군포시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170519&bnefType=all&svcId=402000000147",
     "checkedOn": "확인 필요",
     "age": {
       "min": 19,
       "max": 39
     },
     "region": "경기",
-    "sigungu": "시흥시",
+    "sigungu": "군포시",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "일자리"
+      "교육"
     ],
     "specialTarget": []
   },
   {
-    "id": "304000000113",
-    "name": "저소득 어르신 낙상예방 및 안전물품 지원",
-    "summary": "수급자, 차상위계층 등 저소득 어르신을 대상으로 낙상예방 안전용품 지원",
-    "support": "낙상방지를 위한 욕실안전매트, 안전손잡이 등 낙상예방 안전물품 지원",
-    "target": "기초수급자, 차상위계층, 기초연금 등 만65세 이상 저소득 어르신가구",
+    "id": "307000000102",
+    "name": "미혼 한부모 자녀 의료비 지원",
+    "summary": "관내 5세이하의 자녀를 둔 미혼 한부모 및 그자녀의 의료비 지원",
+    "support": "○  5세이하의 자녀를 둔 미혼 한부모 및 그자녀의 의료비 지원\r\n - 한 가정당 연 100만원 한도",
+    "target": "○  관내 5세이하의 자녀를 둔 미혼한부모 및 그자녀",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "서울특별시 광진구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004266&bnefType=all&svcId=304000000113",
+    "method": "정부24온라인신청||방문신청||직접입력",
+    "agency": "서울특별시 성북구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000639&bnefType=all&svcId=307000000102",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 18,
+      "max": 44
     },
     "region": "서울",
-    "sigungu": "광진구",
+    "sigungu": "성북구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -10603,29 +10689,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "306000000223",
-    "name": "망우역사문화공원 천체관측 프로그램 안내",
-    "summary": "초등학생 이상의 자녀와 부모님(회당 40명)에게 천체관측프로그램 제공",
-    "support": "초등학생 이상의 자녀와 부모님(회당 40명)에게 천체관측프로그램 제공\r\n   - 당일 관측 대상 및 우주에 대한 이론 교육 및 질의응답\r\n   - 레이저 포인터를 이용한 별자리 육안 관측\r\n   - 천체 망원경 사용법 교육 및 망원경을 이용하여 달과 행성 등 관측\r\n\r\n3월 ~ 9월 매월 둘째, 넷째 주 진행",
-    "target": "초등학생 이상의 자녀와 부모님(회당 40명)",
-    "deadline": "매월 27일 접수(주말, 공휴일일 경우 다음 평일 접수)",
-    "method": "기타 온라인신청",
-    "agency": "서울특별시 중랑구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2152930&bnefType=all&svcId=306000000223",
+    "id": "307000000200",
+    "name": "성북구 평생학습센터 수강료 감면(경로우대자)",
+    "summary": "성북구 평생학습센터 이용시 경로우대자 수강료 감면(20%)",
+    "support": "성북구 평생학습센터 이용 시 「노인복지법」에 의한 경로우대자에게 수강료의 20%를 감면하는 서비스입니다.",
+    "target": "「노인복지법」에 의한 경로우대자",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "서울특별시 성북구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169679&bnefType=all&svcId=307000000200",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 8,
-      "max": 60
+      "min": 65,
+      "max": 120
     },
     "region": "서울",
-    "sigungu": "중랑구",
+    "sigungu": "성북구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육",
-      "문화"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -10682,25 +10767,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "307000000102",
-    "name": "미혼 한부모 자녀 의료비 지원",
-    "summary": "관내 5세이하의 자녀를 둔 미혼 한부모 및 그자녀의 의료비 지원",
-    "support": "○  5세이하의 자녀를 둔 미혼 한부모 및 그자녀의 의료비 지원\r\n - 한 가정당 연 100만원 한도",
-    "target": "○  관내 5세이하의 자녀를 둔 미혼한부모 및 그자녀",
+    "id": "308000000125",
+    "name": "찾아가는 맞춤형 주거환경 개선 지원",
+    "summary": "주거취약 홀몸어르신에게 환경 개선 등 서비스 지원",
+    "support": "○ 지역 내 주거취약계층 어르신의 생활환경 개선 및 지원\r\n - 정리정돈, 인식개선교육, 가정 내 시설물 교체 및  개보수 등\r\n\r\n○ 맞춤형 정리정돈 서비스 지원",
+    "target": "○ 강북구 내 주거취약 홀몸어르신",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청||직접입력",
-    "agency": "서울특별시 성북구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000639&bnefType=all&svcId=307000000102",
+    "method": "방문신청",
+    "agency": "서울특별시 강북구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004362&bnefType=all&svcId=308000000125",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
+      "min": 65,
+      "max": 120
     },
     "region": "서울",
-    "sigungu": "성북구",
+    "sigungu": "강북구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -10763,28 +10851,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "307000000200",
-    "name": "성북구 평생학습센터 수강료 감면(경로우대자)",
-    "summary": "성북구 평생학습센터 이용시 경로우대자 수강료 감면(20%)",
-    "support": "성북구 평생학습센터 이용 시 「노인복지법」에 의한 경로우대자에게 수강료의 20%를 감면하는 서비스입니다.",
-    "target": "「노인복지법」에 의한 경로우대자",
-    "deadline": "접수기관 별 상이",
+    "id": "309000000130",
+    "name": "무의탁·독거노인 지원",
+    "summary": "수급자 어르신 등을 대상으로 위생용품, 요구르트 지원",
+    "support": "○ 치매, 요실금 등의 질환이 있는 취약계층 어르신들에게 위생용품 지원\r\n\r\n○ 독거어르신 가정에 매일 요쿠르트 배달 및 안부확인",
+    "target": "○ 만65세 이상 기초생활수급자, 차상위\r\n\r\n○ 만65세 이상 기초생활수급자, 독거어르신",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "서울특별시 성북구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169679&bnefType=all&svcId=307000000200",
+    "agency": "서울특별시 도봉구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002449&bnefType=all&svcId=309000000130",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "성북구",
+    "sigungu": "도봉구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -10841,28 +10932,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "308000000125",
-    "name": "찾아가는 맞춤형 주거환경 개선 지원",
-    "summary": "주거취약 홀몸어르신에게 환경 개선 등 서비스 지원",
-    "support": "○ 지역 내 주거취약계층 어르신의 생활환경 개선 및 지원\r\n - 정리정돈, 인식개선교육, 가정 내 시설물 교체 및  개보수 등\r\n\r\n○ 맞춤형 정리정돈 서비스 지원",
-    "target": "○ 강북구 내 주거취약 홀몸어르신",
+    "id": "311000000110",
+    "name": "참전유공자 사망위로금 지급",
+    "summary": "참전유공자 사망 시 유족에게 사망위로금 지급",
+    "support": "○ 은평구에 주민등록을 두었으며 사망한 지 1년 이내인 6·25 및 월남전 참전유공자의 유족에게 20만원 현금지급(1회)",
+    "target": "○ 은평구에 주민등록을 두었으며 사망한 지 1년 이내인 6·25 및 월남전 참전유공자의 배우자 또는 직계비속",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "서울특별시 강북구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004362&bnefType=all&svcId=308000000125",
+    "agency": "서울특별시 은평구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001481&bnefType=all&svcId=311000000110",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "강북구",
+    "sigungu": "은평구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -10926,28 +11014,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "309000000130",
-    "name": "무의탁·독거노인 지원",
-    "summary": "수급자 어르신 등을 대상으로 위생용품, 요구르트 지원",
-    "support": "○ 치매, 요실금 등의 질환이 있는 취약계층 어르신들에게 위생용품 지원\r\n\r\n○ 독거어르신 가정에 매일 요쿠르트 배달 및 안부확인",
-    "target": "○ 만65세 이상 기초생활수급자, 차상위\r\n\r\n○ 만65세 이상 기초생활수급자, 독거어르신",
+    "id": "312000000318",
+    "name": "(서대문구)난임부부 지원(시술 후 원외약제비 청구)",
+    "summary": "난임시술관련 약제비 지원",
+    "support": "★서대문구민만 가능★\r\n난임시술과 직접적 관련 있는 원외약처방 약제비 지원\r\n※ 약제비 영수증 상, 본인부담금에 한해 90% 지원\r\n* 비급여 약물은 순수 프로게스테론 호르몬제만 예외 지원 가능합니다. (아래 예시 참고)\r\n- 프로게스테론 질정 및 주사\r\n- 타이유 프로게스테론 주사\r\n- 슈게스트 프로게스테론 주사\r\n- 제니퍼 프로게스테론 주사\r\n- 루티너스 질정\r\n- 유트로게스탄 질정\r\n- 예나트론 질정\r\n- 크리논 겔\r\n- 사이클로제스트\r\n- 프롤루텍스주 등\r\n※ 해당 회차의 정부지원금액 한도 내에서 지급 가능\r\n※ 의료기관의 시술비 청구금액 확인 후 지급(개인지급까지 다소 시간 소요됨)\r\n\r\n★처리완료 문자 발송 후 입금까지 최소 2달 소요됨★\r\n- 접수 시 처리완료 문자가 바로 발송됩니다.\r\n- 실제 입금은 시술기관에서 시술비 청구를 완료한 후 지급되므로 2달 정도 소요되니 참고 바랍니다.",
+    "target": "난임부부 시술비 지원사업 대상자 중 해당지원회차의 정부지원금 잔액이 남은 자(서대문구민만 가능)",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "서울특별시 도봉구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002449&bnefType=all&svcId=309000000130",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "서울특별시 서대문구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122103&bnefType=all&svcId=312000000318",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
-      "max": 120
+      "min": 18,
+      "max": 48
     },
     "region": "서울",
-    "sigungu": "도봉구",
+    "sigungu": "서대문구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -11007,22 +11092,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "311000000110",
-    "name": "참전유공자 사망위로금 지급",
-    "summary": "참전유공자 사망 시 유족에게 사망위로금 지급",
-    "support": "○ 은평구에 주민등록을 두었으며 사망한 지 1년 이내인 6·25 및 월남전 참전유공자의 유족에게 20만원 현금지급(1회)",
-    "target": "○ 은평구에 주민등록을 두었으며 사망한 지 1년 이내인 6·25 및 월남전 참전유공자의 배우자 또는 직계비속",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "서울특별시 은평구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001481&bnefType=all&svcId=311000000110",
+    "id": "314000000102",
+    "name": "노인 성인용 보행기 지원",
+    "summary": "장기요양 등급외 판정을 받은 저소득 어르신에게 보행기 지원",
+    "support": "○ 성인용 보행기 : 1인 1대 현물",
+    "target": "○ 노인장기요양등급 외 자 및 보행불편 저소득노인",
+    "deadline": "접수기관 별 상이",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "서울특별시 양천구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000592&bnefType=all&svcId=314000000102",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "은평구",
+    "sigungu": "양천구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -11085,22 +11170,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "312000000318",
-    "name": "(서대문구)난임부부 지원(시술 후 원외약제비 청구)",
+    "id": "315000000288",
+    "name": "(강서구)난임부부 지원(시술 후 원외약제비 청구)",
     "summary": "난임시술관련 약제비 지원",
-    "support": "★서대문구민만 가능★\r\n난임시술과 직접적 관련 있는 원외약처방 약제비 지원\r\n※ 약제비 영수증 상, 본인부담금에 한해 90% 지원\r\n* 비급여 약물은 순수 프로게스테론 호르몬제만 예외 지원 가능합니다. (아래 예시 참고)\r\n- 프로게스테론 질정 및 주사\r\n- 타이유 프로게스테론 주사\r\n- 슈게스트 프로게스테론 주사\r\n- 제니퍼 프로게스테론 주사\r\n- 루티너스 질정\r\n- 유트로게스탄 질정\r\n- 예나트론 질정\r\n- 크리논 겔\r\n- 사이클로제스트\r\n- 프롤루텍스주 등\r\n※ 해당 회차의 정부지원금액 한도 내에서 지급 가능\r\n※ 의료기관의 시술비 청구금액 확인 후 지급(개인지급까지 다소 시간 소요됨)\r\n\r\n★처리완료 문자 발송 후 입금까지 최소 2달 소요됨★\r\n- 접수 시 처리완료 문자가 바로 발송됩니다.\r\n- 실제 입금은 시술기관에서 시술비 청구를 완료한 후 지급되므로 2달 정도 소요되니 참고 바랍니다.",
-    "target": "난임부부 시술비 지원사업 대상자 중 해당지원회차의 정부지원금 잔액이 남은 자(서대문구민만 가능)",
+    "support": "난임시술과 직접적 관련 있는 원외약처방 약제비 지원 \r\n※ 일부 본인부담금, 전액본인부담금 및 비급여 약제비 지원(지원비율 상이함) \r\n※ 해당 회차의 정부지원금액 한도 내에서 지급 가능 \r\n※ 의료기관 시술비 청구 후 개인지급(개인지급까지 다소 시간 소요됨)",
+    "target": "난임부부 시술비 지원사업 대상자 중 해당지원회차의 정부지원금 잔액이 남은 자",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "서울특별시 서대문구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122103&bnefType=all&svcId=312000000318",
+    "method": "방문신청||직접입력",
+    "agency": "서울특별시 강서구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169516&bnefType=all&svcId=315000000288",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 48
+      "max": 49
     },
     "region": "서울",
-    "sigungu": "서대문구",
+    "sigungu": "강서구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -11163,28 +11248,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "314000000102",
-    "name": "노인 성인용 보행기 지원",
-    "summary": "장기요양 등급외 판정을 받은 저소득 어르신에게 보행기 지원",
-    "support": "○ 성인용 보행기 : 1인 1대 현물",
-    "target": "○ 노인장기요양등급 외 자 및 보행불편 저소득노인",
-    "deadline": "접수기관 별 상이",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "서울특별시 양천구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000592&bnefType=all&svcId=314000000102",
+    "id": "318000000420",
+    "name": "중장년 어르신 국가자격시험 응시료 지원",
+    "summary": "국가기술, 국가전문, 국가공인민간자격 등 900여종 응시료 지원",
+    "support": "당해연도 응시한 국가기술, 국가전문, 국가공인민간자격 등 900여종 응시료 지원\r\n  - 응시료의 90% 지원(1인당 연간 최대 10만원)",
+    "target": "연령: 40세 이상\r\n거주기간: 신청일 기준 영등포구에 1개월 이상 주민등록을 하고 있는 자\r\n근로이력: 신청일 현재 미취업자 및 사업자등록 사실이 없는 자\r\n응시기준: 당해연도 실시한 시험에 응시한 자",
+    "deadline": "매년 1월 1일 ~ 12월 10일",
+    "method": "기타 온라인신청||방문신청||직접입력",
+    "agency": "서울특별시 영등포구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 40,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "양천구",
+    "sigungu": "영등포구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -11241,22 +11326,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "315000000288",
-    "name": "(강서구)난임부부 지원(시술 후 원외약제비 청구)",
-    "summary": "난임시술관련 약제비 지원",
-    "support": "난임시술과 직접적 관련 있는 원외약처방 약제비 지원 \r\n※ 일부 본인부담금, 전액본인부담금 및 비급여 약제비 지원(지원비율 상이함) \r\n※ 해당 회차의 정부지원금액 한도 내에서 지급 가능 \r\n※ 의료기관 시술비 청구 후 개인지급(개인지급까지 다소 시간 소요됨)",
-    "target": "난임부부 시술비 지원사업 대상자 중 해당지원회차의 정부지원금 잔액이 남은 자",
+    "id": "319000000162",
+    "name": "동작구 산모신생아 건강관리 본인부담금 지원",
+    "summary": "산모신생아 건강관리 지원서비스 본인부담금 90% 지원",
+    "support": "지원대상: 신생아 출생일을 기준으로 6개월 전부터 신청일까지 계속하여  동작구 거주하는 신생아의 부 또는 모, 동작구 출생신고\r\n지원내용: 산모신생아 건강관리지원 본인부담금 지원\r\n지원방법: 산모신생아 서비스 종료 후 보건소에 환급 신청 -> 지원여부 결정 -> 개별 지급계좌에 본인부담금 현금 지원\r\n ※서울형 산후조리경비 바우처 사용 시 본인부담금 차액 지원",
+    "target": "지원 대상: 신생아 출생일 전·후 6개월 연속하여 신청일까지  계속하여 동작구에 주민등록상 주소를 두고 실제 거주하고 있는 신생아의 부 또는 모\r\n                *동작구 출생신고\r\n신청 기한: 서비스 종료후 12개월이내 신청",
     "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "서울특별시 강서구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169516&bnefType=all&svcId=315000000288",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "서울특별시 동작구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2120919&bnefType=all&svcId=319000000162",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 49
+      "max": 48
     },
     "region": "서울",
-    "sigungu": "강서구",
+    "sigungu": "동작구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -11328,28 +11413,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "318000000420",
-    "name": "중장년 어르신 국가자격시험 응시료 지원",
-    "summary": "국가기술, 국가전문, 국가공인민간자격 등 900여종 응시료 지원",
-    "support": "당해연도 응시한 국가기술, 국가전문, 국가공인민간자격 등 900여종 응시료 지원\r\n  - 응시료의 90% 지원(1인당 연간 최대 10만원)",
-    "target": "연령: 40세 이상\r\n거주기간: 신청일 기준 영등포구에 1개월 이상 주민등록을 하고 있는 자\r\n근로이력: 신청일 현재 미취업자 및 사업자등록 사실이 없는 자\r\n응시기준: 당해연도 실시한 시험에 응시한 자",
-    "deadline": "매년 1월 1일 ~ 12월 10일",
-    "method": "기타 온라인신청||방문신청||직접입력",
-    "agency": "서울특별시 영등포구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167652&bnefType=all&svcId=318000000420",
+    "id": "322000000115",
+    "name": "저소득 노인가구 국민건강보험료 지원",
+    "summary": "저소득 노인가구에 건강보험료 지원",
+    "support": "○ 건강보험료 지원",
+    "target": "○ 국민건강보험법에 따른 보험료 부과금액이 보건복지부장관이 고시한 지역가입자의 월별 보험료액의 하한액(2026년 기준 22,809원) 이하인 65세 이상 강남구 거주 노인 가구",
+    "deadline": "건강보험공단에서 대상자 조사 후 어르신복지과로 지원 명단 제출",
+    "method": "신청불필요",
+    "agency": "서울특별시 강남구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004825&bnefType=all&svcId=322000000115",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 40,
+      "min": 65,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "영등포구",
+    "sigungu": "강남구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -11406,25 +11494,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "319000000162",
-    "name": "동작구 산모신생아 건강관리 본인부담금 지원",
-    "summary": "산모신생아 건강관리 지원서비스 본인부담금 90% 지원",
-    "support": "지원대상: 신생아 출생일을 기준으로 6개월 전부터 신청일까지 계속하여  동작구 거주하는 신생아의 부 또는 모, 동작구 출생신고\r\n지원내용: 산모신생아 건강관리지원 본인부담금 지원\r\n지원방법: 산모신생아 서비스 종료 후 보건소에 환급 신청 -> 지원여부 결정 -> 개별 지급계좌에 본인부담금 현금 지원\r\n ※서울형 산후조리경비 바우처 사용 시 본인부담금 차액 지원",
-    "target": "지원 대상: 신생아 출생일 전·후 6개월 연속하여 신청일까지  계속하여 동작구에 주민등록상 주소를 두고 실제 거주하고 있는 신생아의 부 또는 모\r\n                *동작구 출생신고\r\n신청 기한: 서비스 종료후 12개월이내 신청",
+    "id": "323000000116",
+    "name": "저소득 국민건강보험료 및 장기요양보험료 지원",
+    "summary": "저소득 노인 및 조손가정 등에게 건강보험료 및 장기요양보험료 지원",
+    "support": "○ 저소득주민에게 건강보혐료 및 장기요양보험료 지원",
+    "target": "○ 국민건강보험공단 송파지역가입자로서 건강보험료가 보건복지부 고시에 따른 지역가입자 월 보험료 하한액 이하인 세대\r\n - 만 65세 이상 노인세대: 독거노인, 노인부부세대 중 1인 만65세 이하 포함 \r\n - 조손가정 : 만 65세 이상 조부모와 18세 미만의 아동(단, 대학에 재학하는 경우 22세 미만)   \r\n - 만성질환자 또는 희귀난치성 질환자가 있는 세대         \r\n - 그 밖에 보험료 지원이 필요하다고 구청장이 인정한 세대",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "서울특별시 동작구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2120919&bnefType=all&svcId=319000000162",
+    "method": "신청불필요",
+    "agency": "서울특별시 송파구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005923&bnefType=all&svcId=323000000116",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 48
+      "min": 65,
+      "max": 120
     },
     "region": "서울",
-    "sigungu": "동작구",
+    "sigungu": "송파구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -11484,28 +11575,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "322000000115",
-    "name": "저소득 노인가구 국민건강보험료 지원",
-    "summary": "저소득 노인가구에 건강보험료 지원",
-    "support": "○ 건강보험료 지원",
-    "target": "○ 국민건강보험법에 따른 보험료 부과금액이 보건복지부장관이 고시한 지역가입자의 월별 보험료액의 하한액(2026년 기준 22,809원) 이하인 65세 이상 강남구 거주 노인 가구",
-    "deadline": "건강보험공단에서 대상자 조사 후 어르신복지과로 지원 명단 제출",
-    "method": "신청불필요",
-    "agency": "서울특별시 강남구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004825&bnefType=all&svcId=322000000115",
+    "id": "324000000104",
+    "name": "반려식물 보급",
+    "summary": "노인맞춤돌봄서비스 대상 구민 반려식물 보급 및 원예치유프로그램 진행, 전시회 개최 등",
+    "support": "○ 노인맞춤돌봄서비스 대상 구민 반려식물 보급 및 원예치유 프로그램 운영, 전시회 개최 등",
+    "target": "○ 노인맞춤돌봄서비스 지원 대상 구민",
+    "deadline": "접수기관 별 상이",
+    "method": "직접입력",
+    "agency": "서울특별시 강동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001533&bnefType=all&svcId=324000000104",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "강남구",
+    "sigungu": "강동구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -11569,28 +11657,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "323000000116",
-    "name": "저소득 국민건강보험료 및 장기요양보험료 지원",
-    "summary": "저소득 노인 및 조손가정 등에게 건강보험료 및 장기요양보험료 지원",
-    "support": "○ 저소득주민에게 건강보혐료 및 장기요양보험료 지원",
-    "target": "○ 국민건강보험공단 송파지역가입자로서 건강보험료가 보건복지부 고시에 따른 지역가입자 월 보험료 하한액 이하인 세대\r\n - 만 65세 이상 노인세대: 독거노인, 노인부부세대 중 1인 만65세 이하 포함 \r\n - 조손가정 : 만 65세 이상 조부모와 18세 미만의 아동(단, 대학에 재학하는 경우 22세 미만)   \r\n - 만성질환자 또는 희귀난치성 질환자가 있는 세대         \r\n - 그 밖에 보험료 지원이 필요하다고 구청장이 인정한 세대",
+    "id": "325000000108",
+    "name": "참전유공자 사망위로금 지급",
+    "summary": "참전유공자의 유족에게 사망위로금 지급",
+    "support": "사망일 기준 부산시 중구 거주 65세 이상 참전유공자 사망 시, 사망한 참전유공자의 유족에게 사망위로금 20만원 지급(1회)",
+    "target": "[부산광역시 중구 참전유공자 지원에 관한 조례]에 따른, 사망일 기준 65세 이상이면서 부산광역시 중구에 주민등록을 둔 참전유공자의 유족(선순위자 1명)",
     "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "서울특별시 송파구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005923&bnefType=all&svcId=323000000116",
+    "method": "방문신청",
+    "agency": "부산광역시 중구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006459&bnefType=all&svcId=325000000108",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "서울",
-    "sigungu": "송파구",
+    "region": "부산",
+    "sigungu": "중구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -11653,25 +11738,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "325000000108",
-    "name": "참전유공자 사망위로금 지급",
-    "summary": "참전유공자의 유족에게 사망위로금 지급",
-    "support": "사망일 기준 부산시 중구 거주 65세 이상 참전유공자 사망 시, 사망한 참전유공자의 유족에게 사망위로금 20만원 지급(1회)",
-    "target": "[부산광역시 중구 참전유공자 지원에 관한 조례]에 따른, 사망일 기준 65세 이상이면서 부산광역시 중구에 주민등록을 둔 참전유공자의 유족(선순위자 1명)",
+    "id": "328000000104",
+    "name": "저소득 노인세대 국민건강보험료 지원",
+    "summary": "저소득 노인세대에게 건강보험료 지원",
+    "support": "○ 저소득 노인세대 건강보험료 지원\r\n\r\n▷ 지원대상 : 보험료 지원대상은 국민건강보험 부산광역시 영도구 지역 가입자로서 보험료 부과금액이 보건복지부장관이 정한 최저보험료 이하인 노인세대로 한다.\r\n▷ 보험료 지원방법 \r\n① 국민건강보험공단(이하 “공단”이라 한다)에서는 제3조에 따른 대상자를 매월 보험료 납기일 5일전까지 별지 제1호서식으로 부산광역시 영도구청장(이하 \"구청장\"이라 한다)에게 신청하여야 하며, 대상자의 변동이 있을 경우에는 구청장에게 통보\r\n②구청장은 공단에서 통보받은 보험료 지원 대상자 관련 자료를 심사하여 급여대상자를 결정한다. (단, 구청장은 조사 결과 보험료를 스스로 납부할 능력이 있다고 판단되는 경우에는 지원대상에서 제외 할 수 있다.)",
+    "target": "○ 보건복지부장관이 정한 최저보험료 이하의 저소득 만 65세이상 노인세대",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "부산광역시 중구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006459&bnefType=all&svcId=325000000108",
+    "method": "신청불필요",
+    "agency": "부산광역시 영도구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003322&bnefType=all&svcId=328000000104",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "중구",
+    "sigungu": "영도구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -11731,28 +11819,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "328000000104",
-    "name": "저소득 노인세대 국민건강보험료 지원",
-    "summary": "저소득 노인세대에게 건강보험료 지원",
-    "support": "○ 저소득 노인세대 건강보험료 지원\r\n\r\n▷ 지원대상 : 보험료 지원대상은 국민건강보험 부산광역시 영도구 지역 가입자로서 보험료 부과금액이 보건복지부장관이 정한 최저보험료 이하인 노인세대로 한다.\r\n▷ 보험료 지원방법 \r\n① 국민건강보험공단(이하 “공단”이라 한다)에서는 제3조에 따른 대상자를 매월 보험료 납기일 5일전까지 별지 제1호서식으로 부산광역시 영도구청장(이하 \"구청장\"이라 한다)에게 신청하여야 하며, 대상자의 변동이 있을 경우에는 구청장에게 통보\r\n②구청장은 공단에서 통보받은 보험료 지원 대상자 관련 자료를 심사하여 급여대상자를 결정한다. (단, 구청장은 조사 결과 보험료를 스스로 납부할 능력이 있다고 판단되는 경우에는 지원대상에서 제외 할 수 있다.)",
-    "target": "○ 보건복지부장관이 정한 최저보험료 이하의 저소득 만 65세이상 노인세대",
-    "deadline": "상시신청",
+    "id": "329000000104",
+    "name": "참전유공자명예수당 지원",
+    "summary": "참전유공자 명예수당 지원",
+    "support": "○ 참전유공자 명예수당 : 부산진구 거주 중인 65세 이상의 참전 유공자에게 월 18만원 지원(시비 13만원, 구비 5만원)",
+    "target": "○ 참전유공자 명예수당 : 부산진구 거주 중인 65세이상의 참전유공자",
+    "deadline": "시 명단 통보로 신청",
     "method": "신청불필요",
-    "agency": "부산광역시 영도구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003322&bnefType=all&svcId=328000000104",
+    "agency": "부산광역시 부산진구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001541&bnefType=all&svcId=329000000104",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "영도구",
+    "sigungu": "부산진구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -11812,25 +11897,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "329000000104",
-    "name": "참전유공자명예수당 지원",
-    "summary": "참전유공자 명예수당 지원",
-    "support": "○ 참전유공자 명예수당 : 부산진구 거주 중인 65세 이상의 참전 유공자에게 월 18만원 지원(시비 13만원, 구비 5만원)",
-    "target": "○ 참전유공자 명예수당 : 부산진구 거주 중인 65세이상의 참전유공자",
-    "deadline": "시 명단 통보로 신청",
+    "id": "333000000374",
+    "name": "해운대구 저소득 노인세대 국민건강보험료 지원",
+    "summary": "저소득 노인세대에게 국민건강보험료 전액 지원",
+    "support": "○ 건강보험료 월 부과금액이 보건복지부 장관이 정하여 고시하는 최저보험료 이하인 저소득 노인세대의 월 건강보험료 전액 지원",
+    "target": "○ 세대 월 건강보험료 부과액이 22,800원 이하(장기요양보험료 2,640원 포함)",
+    "deadline": "신청불필요",
     "method": "신청불필요",
-    "agency": "부산광역시 부산진구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001541&bnefType=all&svcId=329000000104",
+    "agency": "부산광역시 해운대구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005194&bnefType=all&svcId=333000000374",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "부산진구",
+    "sigungu": "해운대구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -11890,28 +11978,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "333000000374",
-    "name": "해운대구 저소득 노인세대 국민건강보험료 지원",
-    "summary": "저소득 노인세대에게 국민건강보험료 전액 지원",
-    "support": "○ 건강보험료 월 부과금액이 보건복지부 장관이 정하여 고시하는 최저보험료 이하인 저소득 노인세대의 월 건강보험료 전액 지원",
-    "target": "○ 세대 월 건강보험료 부과액이 22,800원 이하(장기요양보험료 2,640원 포함)",
-    "deadline": "신청불필요",
-    "method": "신청불필요",
-    "agency": "부산광역시 해운대구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005194&bnefType=all&svcId=333000000374",
+    "id": "337000000118",
+    "name": "참전유공자 사망위로금 지급",
+    "summary": "사망한 참전유공자의 유족에게 사망위로금 지급",
+    "support": "○ 연제구 거주 65세 이상의 참전유공자가 사망시 유족에게 사망위로금 20만원 지급\r\n - 단 매월 구청에서 지급되는 참전명예수당 수령자에 한함",
+    "target": "○ 연제구 거주  65세 이상 사망한 참전유공자 유족(선순위 유족)\r\n  - 연제구 참전명예수당 지원 대상자에 한함\r\n  - 사망일로부터 1년 이내 신청자에 한함",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "부산광역시 연제구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002526&bnefType=all&svcId=337000000118",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "해운대구",
+    "sigungu": "연제구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -11971,22 +12056,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "337000000118",
-    "name": "참전유공자 사망위로금 지급",
-    "summary": "사망한 참전유공자의 유족에게 사망위로금 지급",
-    "support": "○ 연제구 거주 65세 이상의 참전유공자가 사망시 유족에게 사망위로금 20만원 지급\r\n - 단 매월 구청에서 지급되는 참전명예수당 수령자에 한함",
-    "target": "○ 연제구 거주  65세 이상 사망한 참전유공자 유족(선순위 유족)\r\n  - 연제구 참전명예수당 지원 대상자에 한함\r\n  - 사망일로부터 1년 이내 신청자에 한함",
+    "id": "339000000102",
+    "name": "출산축하금 지원",
+    "summary": "모든 자녀의 출생을 축하하기 위한 출산축하금 지원",
+    "support": "사상구 출산축하금 (출생일로부터 1년이내 신청 가능)\r\n○ 출산축하금  첫째 20만원\r\n○ 출산축하금  둘째 50만원\r\n○ 출산축하금  셋째 이후 100만원",
+    "target": "○ 사상구에 부모 1인과 함께 거주(주민등록)하는 출생아",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "부산광역시 연제구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002526&bnefType=all&svcId=337000000118",
+    "agency": "부산광역시 사상구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001636&bnefType=all&svcId=339000000102",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
-      "max": 120
+      "min": 18,
+      "max": 44
     },
     "region": "부산",
-    "sigungu": "연제구",
+    "sigungu": "사상구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -12049,22 +12134,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "339000000102",
-    "name": "출산축하금 지원",
-    "summary": "모든 자녀의 출생을 축하하기 위한 출산축하금 지원",
-    "support": "사상구 출산축하금 (출생일로부터 1년이내 신청 가능)\r\n○ 출산축하금  첫째 20만원\r\n○ 출산축하금  둘째 50만원\r\n○ 출산축하금  셋째 이후 100만원",
-    "target": "○ 사상구에 부모 1인과 함께 거주(주민등록)하는 출생아",
-    "deadline": "상시신청",
+    "id": "340000000116",
+    "name": "벼 육묘 지원",
+    "summary": "벼 재배 고령농가에 벼 육묘 구입비 일부 지원",
+    "support": "○ 관내 고령농가 벼 육묘 구입비 일부 지원",
+    "target": "○ 관내 거주하면서 벼 생산하는 만60세 이상 농업인",
+    "deadline": "매년 2월중",
     "method": "방문신청",
-    "agency": "부산광역시 사상구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001636&bnefType=all&svcId=339000000102",
+    "agency": "부산광역시 기장군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003707&bnefType=all&svcId=340000000116",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
+      "min": 60,
+      "max": 120
     },
     "region": "부산",
-    "sigungu": "사상구",
+    "sigungu": "기장군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -12127,25 +12212,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "340000000116",
-    "name": "벼 육묘 지원",
-    "summary": "벼 재배 고령농가에 벼 육묘 구입비 일부 지원",
-    "support": "○ 관내 고령농가 벼 육묘 구입비 일부 지원",
-    "target": "○ 관내 거주하면서 벼 생산하는 만60세 이상 농업인",
-    "deadline": "매년 2월중",
-    "method": "방문신청",
-    "agency": "부산광역시 기장군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003707&bnefType=all&svcId=340000000116",
+    "id": "343000000103",
+    "name": "저소득 노인생활 지원",
+    "summary": "만 65세 이상 독거노인을 대상으로 요구르트 배달 및 안부확인",
+    "support": "○ 만 65세 이상 홀로 어르신(기초생활수급자, 차상위계층 등)에게 주2~3회 요구르트 배달원이 방문하여 대상자에게 직접 전달 및 안부확인",
+    "target": "○ 만65세이상 독거노인(기초생활수급자, 차상위계층 등)",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "대구광역시 서구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000661&bnefType=all&svcId=343000000103",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
-    "region": "부산",
-    "sigungu": "기장군",
+    "region": "대구",
+    "sigungu": "서구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -12211,28 +12299,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "343000000103",
-    "name": "저소득 노인생활 지원",
-    "summary": "만 65세 이상 독거노인을 대상으로 요구르트 배달 및 안부확인",
-    "support": "○ 만 65세 이상 홀로 어르신(기초생활수급자, 차상위계층 등)에게 주2~3회 요구르트 배달원이 방문하여 대상자에게 직접 전달 및 안부확인",
-    "target": "○ 만65세이상 독거노인(기초생활수급자, 차상위계층 등)",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "대구광역시 서구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000661&bnefType=all&svcId=343000000103",
+    "id": "344000000121",
+    "name": "신혼부부 주택자금 대출이자 지원사업",
+    "summary": "대구광역시 남구에 거주중인 신혼부부에게 주택자금(구입·전세) 대출이자를 지원",
+    "support": "○ 신청일 기준 대출잔액(1억 한도)의 3% 이내 대출이자 지원\r\n  - 연 최대 300만원(월 25만원 한도)\r\n  - 최대 3년간 지원(단, 지원중단 및 환수사유에 해당하지 않는 경우)",
+    "target": "대구광역시 남구에 거주 목적으로 금융권에서 주택자금 대출 받은 신혼부부",
+    "deadline": "매월 1일~15일 / 이자청구월(5, 11월) 제외",
+    "method": "기타 온라인신청",
+    "agency": "대구광역시 남구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2193524&bnefType=all&svcId=344000000121",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 20,
+      "max": 60
     },
     "region": "대구",
-    "sigungu": "서구",
+    "sigungu": "남구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -12946,25 +13031,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "383000000155",
-    "name": "예비부모 건강검진 지원(동안구)",
-    "summary": "임신 계획중인 예비부모에게 무료건강검진 실시",
-    "support": "○ 예비부모 및 결혼예정 커플에게 건강검진 및 엽산제를 제공하여 질병예방 및 조기발견으로 건강한 가정 만들기 지원\r\n○ 검사항목 : B형간염, 간기능 7종, 빈혈, 혈액형, 혈당, 신장기능, 매독, 에이즈, 풍진항체(여성만), 흉부X선(남성만)\r\n○ 검사결과 확인 방법\r\n     -1주일 후 안양시 보건소 홈페이지에서 확인 또는 신분증 지참 후 보건소 내소\r\n       방법 : 안양시보건소-민원안내(온라인민원발급)-통합검사결과 조회 =>이름, 주민등록번호 입력 후 공동인증서로 본인 확인",
-    "target": "안양시 거주 결혼예정 커플 및 첫 아기를 준비하는 예비부모에게 건강검진을 실시하고 엽산제 지원",
-    "deadline": "상시신청",
-    "method": "방문신청",
+    "id": "383000000112",
+    "name": "신혼부부 주택매입 및 전세자금 대출이자 지원",
+    "summary": "신혼부부에게 주택매입자금 및 주택전세자금 대출이자 지원",
+    "support": "○  주택매입 및 전세자금 대출이자 잔액의 1% 지원, 최대 100만원(연 1회)\r\n      - 신혼부부 해당 기간 내 최대 2회 지원",
+    "target": "○ 아래 조건을 모두 충족하는 신혼부부\r\n ▸ 부부 모두 안양시에 주민등록 되어 있는 세대\r\n ▸ 부부 합산 연소득 8천만원 이하이며, 금융권 대출 세대\r\n ▸(주택매입) 안양시 1주택 소유, (전세자금) 세대구성원 전원 무주택\r\n ▸7년 이내 혼인신고를 완료한 부부 중 연소자가 만49세 이하",
+    "deadline": "공고문 내 신청 기간 참고",
+    "method": "기타 온라인신청",
     "agency": "경기도 안양시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803497&bnefType=all&svcId=383000000155",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001404&bnefType=all&svcId=383000000112",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 49
     },
     "region": "경기",
     "sigungu": "안양시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -14943,22 +15034,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "508000000678",
-    "name": "복지관 이용편의 증진 지원(셔틀버스 운영, 경로식당 운영)",
-    "summary": "복지관 회원 중 만 65세 이상 어르신에게 급식비 지원 등",
-    "support": "○ 복지관 회원 셔틀버스 이용\r\n\r\n○ 복지관 회원 중 만 65세 이상 어르신 2,000원 급식비 지원",
-    "target": "○  노인종합복지관 회원\r\n -  셔틀버스 복지관 회원, \r\n - 급식비지원  \r\n    * 만65세 이상\r\n    * 기초수급자",
+    "id": "513000000354",
+    "name": "참전명예수당 지원",
+    "summary": "경산시에 주소를 둔 참전유공자에 참전유공자 지원",
+    "support": "○ 참전명예수당 : 경산시에 주소를 둔 참전유공자\r\n  - 6.25참전유공자 : 월 25만원(도 10, 시 20)\r\n  - 월남전참전자 : 월 25만원(도 10, 시 20)",
+    "target": "경산시에 주소를 둔 참전유공자",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상북도 구미시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005643&bnefType=all&svcId=508000000678",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경상북도 경산시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114803&bnefType=all&svcId=513000000354",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 50,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "구미시",
+    "sigungu": "경산시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -14995,22 +15086,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "513000000354",
-    "name": "참전명예수당 지원",
-    "summary": "경산시에 주소를 둔 참전유공자에 참전유공자 지원",
-    "support": "○ 참전명예수당 : 경산시에 주소를 둔 참전유공자\r\n  - 6.25참전유공자 : 월 25만원(도 10, 시 20)\r\n  - 월남전참전자 : 월 25만원(도 10, 시 20)",
-    "target": "경산시에 주소를 둔 참전유공자",
+    "id": "518000000118",
+    "name": "참전유공자명예수당",
+    "summary": "참전유공자에게  참전명예수당 지급",
+    "support": "○ 65세 이상 관내 거주 참전유공자에게 참전명예수당 지급\r\n (6.25참전유공자 20만원, 월남참전 등 그외 참전유공자 16만원)",
+    "target": "○ 65세 이상 영덕군 거주 참전유공자",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경상북도 경산시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114803&bnefType=all&svcId=513000000354",
+    "method": "방문신청",
+    "agency": "경상북도 영덕군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005988&bnefType=all&svcId=518000000118",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 50,
+      "min": 65,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "경산시",
+    "sigungu": "영덕군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -15073,22 +15164,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "518000000118",
-    "name": "참전유공자명예수당",
-    "summary": "참전유공자에게  참전명예수당 지급",
-    "support": "○ 65세 이상 관내 거주 참전유공자에게 참전명예수당 지급\r\n (6.25참전유공자 20만원, 월남참전 등 그외 참전유공자 16만원)",
-    "target": "○ 65세 이상 영덕군 거주 참전유공자",
+    "id": "519000000136",
+    "name": "참전유공자 명예수당 지급",
+    "summary": "○ 청도군 참전유공자 지원에 관한 조례에 따라 예산에 범위 안에서 참전명예수당 지급",
+    "support": "○ 청도군 참전유공자 지원에 관한 조례에 따라 예산에 범위 안에서 참전명예수당 지급",
+    "target": "○ 참전유공자 예우 및 단체설립에 관한 법률 제2조에 해당하면서 청도군에 주소를 둔 참전유공자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상북도 영덕군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005988&bnefType=all&svcId=518000000118",
+    "agency": "경상북도 청도군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114311&bnefType=all&svcId=519000000136",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "영덕군",
+    "sigungu": "청도군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -15155,22 +15246,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "519000000136",
-    "name": "참전유공자 명예수당 지급",
-    "summary": "○ 청도군 참전유공자 지원에 관한 조례에 따라 예산에 범위 안에서 참전명예수당 지급",
-    "support": "○ 청도군 참전유공자 지원에 관한 조례에 따라 예산에 범위 안에서 참전명예수당 지급",
-    "target": "○ 참전유공자 예우 및 단체설립에 관한 법률 제2조에 해당하면서 청도군에 주소를 둔 참전유공자",
+    "id": "521000000108",
+    "name": "참전유공자사망위로금지원",
+    "summary": "참전유공자가 사망 시 그 유족에게 사망위로금 지급",
+    "support": "○ 참전유공자의 사망시 사망위로금을 지원하여 참전유공자에 대한 예우 및 위로금 지원",
+    "target": "○ 현재 성주군에 주민등록을 두고 거주하고 있는 만65세 이상의 참전유공자\r\n○ 사망일로 부터 1년이내 지급",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상북도 청도군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114311&bnefType=all&svcId=519000000136",
+    "agency": "경상북도 성주군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001379&bnefType=all&svcId=521000000108",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "청도군",
+    "sigungu": "성주군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -15242,22 +15333,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "521000000108",
-    "name": "참전유공자사망위로금지원",
-    "summary": "참전유공자가 사망 시 그 유족에게 사망위로금 지급",
-    "support": "○ 참전유공자의 사망시 사망위로금을 지원하여 참전유공자에 대한 예우 및 위로금 지원",
-    "target": "○ 현재 성주군에 주민등록을 두고 거주하고 있는 만65세 이상의 참전유공자\r\n○ 사망일로 부터 1년이내 지급",
+    "id": "523000000136",
+    "name": "사망 참전유공자 배우자 복지수당 지급",
+    "summary": "참전유공자가 사망 시 그 배우자에게 복지수당 지급",
+    "support": "○ 지원대상자 : 신청일 현재 예천군에 주소를 둔「참전유공자 예우 및 단체설립에 관한 법률」 제5조에 따른 참전유공자가 사망한 경우 그 사망한 참전유공자의 배우자\r\n ※ 신청한 날이 속하는 달부터 지급\r\n\r\n○ 지원금액 : 월 7만원, 분기별 지급",
+    "target": "○ 신청일 현재 예천군에 주소를 둔「참전유공자 예우 및 단체설립에 관한 법률」제5조에 따른 참전유공자가 사망한 경우 그 사망한 참전유공자의 배우자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상북도 성주군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001379&bnefType=all&svcId=521000000108",
+    "agency": "경상북도 예천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001889&bnefType=all&svcId=523000000136",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "성주군",
+    "sigungu": "예천군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -15320,22 +15411,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "523000000136",
-    "name": "사망 참전유공자 배우자 복지수당 지급",
-    "summary": "참전유공자가 사망 시 그 배우자에게 복지수당 지급",
-    "support": "○ 지원대상자 : 신청일 현재 예천군에 주소를 둔「참전유공자 예우 및 단체설립에 관한 법률」 제5조에 따른 참전유공자가 사망한 경우 그 사망한 참전유공자의 배우자\r\n ※ 신청한 날이 속하는 달부터 지급\r\n\r\n○ 지원금액 : 월 7만원, 분기별 지급",
-    "target": "○ 신청일 현재 예천군에 주소를 둔「참전유공자 예우 및 단체설립에 관한 법률」제5조에 따른 참전유공자가 사망한 경우 그 사망한 참전유공자의 배우자",
+    "id": "525000000104",
+    "name": "참전유공자 사망위로금 지급",
+    "summary": "○ 지원내용 : 참전유공자 사망시 사망위로금 30만원을 유족에게 지급",
+    "support": "○ 지원내용 : 참전유공자 사망시 사망위로금 30만원을 유족에게 지급",
+    "target": "○ 지원내용 : 참전유공자 사망시 사망위로금 30만원을 유족에게 지급",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상북도 예천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001889&bnefType=all&svcId=523000000136",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경상북도 울진군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001196&bnefType=all&svcId=525000000104",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "예천군",
+    "sigungu": "울진군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -15404,22 +15495,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "525000000104",
-    "name": "참전유공자 사망위로금 지급",
-    "summary": "○ 지원내용 : 참전유공자 사망시 사망위로금 30만원을 유족에게 지급",
-    "support": "○ 지원내용 : 참전유공자 사망시 사망위로금 30만원을 유족에게 지급",
-    "target": "○ 지원내용 : 참전유공자 사망시 사망위로금 30만원을 유족에게 지급",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경상북도 울진군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001196&bnefType=all&svcId=525000000104",
+    "id": "539000000107",
+    "name": "심뇌혈관질환 합병증 조기검사 지원",
+    "summary": "고혈압, 당뇨병 등 질환자에게 합병증 조기검진비, 11종 검사 등 지원",
+    "support": "○ PHIS에 등록된 고혈압, 당뇨병, 이상지질혈증 질환자의 심뇌혈관질환 합병증 조기 검진비 지원\r\n\r\n○ 경동맥초음파, 동맥경화도 등 11종 검사 지원",
+    "target": "○ 의령군에 주소를 가지고 있는 PHIS에 등록된 고혈압, 당뇨병, 이상지질혈증 질환자",
+    "deadline": "선착순 250명(상반기 모집시작)",
+    "method": "방문신청||직접입력",
+    "agency": "경상남도 의령군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001163&bnefType=all&svcId=539000000107",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 40,
       "max": 120
     },
-    "region": "경북",
-    "sigungu": "울진군",
+    "region": "경남",
+    "sigungu": "의령군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -15485,61 +15576,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "539000000107",
-    "name": "심뇌혈관질환 합병증 조기검사 지원",
-    "summary": "고혈압, 당뇨병 등 질환자에게 합병증 조기검진비, 11종 검사 등 지원",
-    "support": "○ PHIS에 등록된 고혈압, 당뇨병, 이상지질혈증 질환자의 심뇌혈관질환 합병증 조기 검진비 지원\r\n\r\n○ 경동맥초음파, 동맥경화도 등 11종 검사 지원",
-    "target": "○ 의령군에 주소를 가지고 있는 PHIS에 등록된 고혈압, 당뇨병, 이상지질혈증 질환자",
-    "deadline": "선착순 250명(상반기 모집시작)",
-    "method": "방문신청||직접입력",
-    "agency": "경상남도 의령군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001163&bnefType=all&svcId=539000000107",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 40,
-      "max": 120
-    },
-    "region": "경남",
-    "sigungu": "의령군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "314000000112",
-    "name": "저소득층 국민건강보험료 지원",
-    "summary": "저소득노인 세대에 국민건강보험료 지원",
-    "support": "○ 매월 보험료 부과금액이 보건복지부가 고시한 최저보험료 이하인 독거노인 및 노부부세대의 건강보험료 지원",
-    "target": "○ 매월 보험료 부과금액이 보건복지부가 고시한 최저보험료 이하인 독거노인 및 노부부세대",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "서울특별시 양천구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001750&bnefType=all&svcId=314000000112",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "서울",
-    "sigungu": "양천구",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "567000000123",
     "name": "무주택 신혼부부 전세자금 대출이자 지원",
     "summary": "○ 기준중위소득 180%이하 무주택 신혼부부 전세자금 대출이자 지원",
@@ -15597,25 +15633,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "315000000290",
-    "name": "한의약 치매 건강증진서비스",
-    "summary": "만 60세 치매 위험군을 대상으로 한의약적 치매 예방 및 건강증진 서비스 제공",
-    "support": "선정검사를 통한 치매 위험군 선별\r\n사전 사후 인지기능평가 실시\r\n지정한의원을 통한 총명 침 및 한약 처방(한약은 혈액검사 결과에 따라 처방 가능 여부 확인)",
-    "target": "만 60세 이상 주민등록상 강서구민",
-    "deadline": "매년 5 ~ 6월(변경 가능)",
-    "method": "방문신청||직접입력",
-    "agency": "서울특별시 강서구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169522&bnefType=all&svcId=315000000290",
+    "id": "314000000112",
+    "name": "저소득층 국민건강보험료 지원",
+    "summary": "저소득노인 세대에 국민건강보험료 지원",
+    "support": "○ 매월 보험료 부과금액이 보건복지부가 고시한 최저보험료 이하인 독거노인 및 노부부세대의 건강보험료 지원",
+    "target": "○ 매월 보험료 부과금액이 보건복지부가 고시한 최저보험료 이하인 독거노인 및 노부부세대",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "서울특별시 양천구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001750&bnefType=all&svcId=314000000112",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "강서구",
+    "sigungu": "양천구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -15645,35 +15684,6 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "366000000110",
-    "name": "대전 서구 고등학생 장학금(저소득)",
-    "summary": "저소득층 고등학생에게 장학금 지급",
-    "support": "○ 국민기초생활보장법상 수급자 중 생계, 의료, 주거, 교육급여대상자 및 차상위 계층의 자녀 장학금 지급\r\n - 고등학생 100만원",
-    "target": "○ 공고일 기준 1년 성적이 상위 6등급 이상이고, 국민건강보험료 납부액 기준으로 선발",
-    "deadline": "매년 10~11월 중",
-    "method": "직접입력",
-    "agency": "대전광역시 서구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006336&bnefType=all&svcId=366000000110",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 16,
-      "max": 39
-    },
-    "region": "대전",
-    "sigungu": "서구",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "교육"
     ],
     "specialTarget": []
   },
@@ -15730,34 +15740,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "383000000135",
-    "name": "대학생 행정체험연수",
-    "summary": "대학생 행정체험연수 운영",
-    "support": "-대학생들에게 공직체험 및 다양한 사회경험의 기회를 제공하고자 행정체험연수를 운영\r\n\r\n-기간: 연중 2회(대학생 동·하계 방학 기간 중)",
-    "target": "공고일 기준 1년 이상 안양시에 주민등록이 되어 있으며 국내 소재 대학에 재학 중인 대학생 \r\n\r\n※ 휴학생은 불가하나, 제대군인(보충역복무자 포함)은 전역일로부터 도래하는 첫 연수기간까지 재학생으로 보아 지원 가능\r\n※ 제외대상: 최근1년 이내 참여자(우선선발자 포함), 대학원생, 평생교육원생",
-    "deadline": "연 2회(상반기 5~6월중, 하반기 11~12월중)",
+    "id": "366000000110",
+    "name": "대전 서구 고등학생 장학금(저소득)",
+    "summary": "저소득층 고등학생에게 장학금 지급",
+    "support": "○ 국민기초생활보장법상 수급자 중 생계, 의료, 주거, 교육급여대상자 및 차상위 계층의 자녀 장학금 지급\r\n - 고등학생 100만원",
+    "target": "○ 공고일 기준 1년 성적이 상위 6등급 이상이고, 국민건강보험료 납부액 기준으로 선발",
+    "deadline": "매년 10~11월 중",
     "method": "직접입력",
-    "agency": "경기도 안양시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803389&bnefType=all&svcId=383000000135",
+    "agency": "대전광역시 서구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006336&bnefType=all&svcId=366000000110",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 30
+      "min": 16,
+      "max": 39
     },
-    "region": "경기",
-    "sigungu": "안양시",
+    "region": "대전",
+    "sigungu": "서구",
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
+        "0~50%"
       ],
       "partial": true
     },
     "categories": [
-      "일자리"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -15822,28 +15829,34 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "390000000429",
-    "name": "광명시 입영지원금 지급",
-    "summary": "입영(소집)하는 광명시민에게 1인 10만원을 지역화폐 형태로 지급",
-    "support": "○ 지급 대상\r\n - 현역병, 보충역, 대체역, 상근예비역 또는 승선근무예비역으로 입영(소집)하는 광명시민\r\n  ※ 입영(소집)일 기준 광명시에 1년 이상 주민등록을 두고 거주한 자에 한함\r\n  ※ 최초 1회에 한하여 신청 가능(중복신청 불가)\r\n\r\n○ 신청 기간 : 입영(소집)통지서 수령일로부터 입영(소집)일 전까지\r\n  ※ 부득이한 경우로 상기 기한 내 신청하지 못한 경우, 입영(소집)일로부터 3개월까지 신청 가능\r\n\r\n○ 지급 내용\r\n - 1인 100,000원 지급(광명사랑화폐)\r\n - 지급일로부터 3년 이내 사용 가능",
-    "target": "○ 대상\r\n - 현역병, 보충역, 대체역, 상근예비역 또는 승선근무예비역으로 입영(소집)하는 광명시민\r\n  ※ 입영(소집)일 기준 광명시에 1년 이상 주민등록을 두고 거주한 자에 한함\r\n  ※ 최초 1회에 한하여 신청 가능(중복신청 불가)",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경기도 광명시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2120302&bnefType=all&svcId=390000000429",
+    "id": "383000000135",
+    "name": "대학생 행정체험연수",
+    "summary": "대학생 행정체험연수 운영",
+    "support": "-대학생들에게 공직체험 및 다양한 사회경험의 기회를 제공하고자 행정체험연수를 운영\r\n\r\n-기간: 연중 2회(대학생 동·하계 방학 기간 중)",
+    "target": "공고일 기준 1년 이상 안양시에 주민등록이 되어 있으며 국내 소재 대학에 재학 중인 대학생 \r\n\r\n※ 휴학생은 불가하나, 제대군인(보충역복무자 포함)은 전역일로부터 도래하는 첫 연수기간까지 재학생으로 보아 지원 가능\r\n※ 제외대상: 최근1년 이내 참여자(우선선발자 포함), 대학원생, 평생교육원생",
+    "deadline": "연 2회(상반기 5~6월중, 하반기 11~12월중)",
+    "method": "직접입력",
+    "agency": "경기도 안양시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803389&bnefType=all&svcId=383000000135",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 32
+      "min": 19,
+      "max": 30
     },
     "region": "경기",
-    "sigungu": "광명시",
+    "sigungu": "안양시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -15874,22 +15887,48 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "319000000181",
-    "name": "동작구 효도 주사",
-    "summary": "70세 이상 구민과 60세 이상 기초생활수급자에게 대상포진 생바이러스백신 1회 무료접종",
-    "support": "사업대상 : 70세 이상 동작구민, 60세 이상 기초생활수급자\r\n지원내용 : 대상포진 생바이러스백신 1회 무료 접종\r\n접종장소 : 동작구 내 대상포진 예방접종 위탁의료기관",
-    "target": "70세 이상 동작구민\r\n60세 이상 기초생활수급자\r\n\r\n※ 접종일 현재 동작구에 주민등록을 두고 1년 이상 거주한 분\r\n※ 단, 과거 대상포진 예방접종력이 있는 자 및 접종 금기자는 제외",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "서울특별시 동작구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167316&bnefType=all&svcId=319000000181",
+    "id": "315000000290",
+    "name": "한의약 치매 건강증진서비스",
+    "summary": "만 60세 치매 위험군을 대상으로 한의약적 치매 예방 및 건강증진 서비스 제공",
+    "support": "선정검사를 통한 치매 위험군 선별\r\n사전 사후 인지기능평가 실시\r\n지정한의원을 통한 총명 침 및 한약 처방(한약은 혈액검사 결과에 따라 처방 가능 여부 확인)",
+    "target": "만 60세 이상 주민등록상 강서구민",
+    "deadline": "매년 5 ~ 6월(변경 가능)",
+    "method": "방문신청||직접입력",
+    "agency": "서울특별시 강서구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169522&bnefType=all&svcId=315000000290",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "동작구",
+    "sigungu": "강서구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "390000000429",
+    "name": "광명시 입영지원금 지급",
+    "summary": "입영(소집)하는 광명시민에게 1인 10만원을 지역화폐 형태로 지급",
+    "support": "○ 지급 대상\r\n - 현역병, 보충역, 대체역, 상근예비역 또는 승선근무예비역으로 입영(소집)하는 광명시민\r\n  ※ 입영(소집)일 기준 광명시에 1년 이상 주민등록을 두고 거주한 자에 한함\r\n  ※ 최초 1회에 한하여 신청 가능(중복신청 불가)\r\n\r\n○ 신청 기간 : 입영(소집)통지서 수령일로부터 입영(소집)일 전까지\r\n  ※ 부득이한 경우로 상기 기한 내 신청하지 못한 경우, 입영(소집)일로부터 3개월까지 신청 가능\r\n\r\n○ 지급 내용\r\n - 1인 100,000원 지급(광명사랑화폐)\r\n - 지급일로부터 3년 이내 사용 가능",
+    "target": "○ 대상\r\n - 현역병, 보충역, 대체역, 상근예비역 또는 승선근무예비역으로 입영(소집)하는 광명시민\r\n  ※ 입영(소집)일 기준 광명시에 1년 이상 주민등록을 두고 거주한 자에 한함\r\n  ※ 최초 1회에 한하여 신청 가능(중복신청 불가)",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경기도 광명시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2120302&bnefType=all&svcId=390000000429",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 32
+    },
+    "region": "경기",
+    "sigungu": "광명시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -15926,6 +15965,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "319000000181",
+    "name": "동작구 효도 주사",
+    "summary": "70세 이상 구민과 60세 이상 기초생활수급자에게 대상포진 생바이러스백신 1회 무료접종",
+    "support": "사업대상 : 70세 이상 동작구민, 60세 이상 기초생활수급자\r\n지원내용 : 대상포진 생바이러스백신 1회 무료 접종\r\n접종장소 : 동작구 내 대상포진 예방접종 위탁의료기관",
+    "target": "70세 이상 동작구민\r\n60세 이상 기초생활수급자\r\n\r\n※ 접종일 현재 동작구에 주민등록을 두고 1년 이상 거주한 분\r\n※ 단, 과거 대상포진 예방접종력이 있는 자 및 접종 금기자는 제외",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "서울특별시 동작구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167316&bnefType=all&svcId=319000000181",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 60,
+      "max": 120
+    },
+    "region": "서울",
+    "sigungu": "동작구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "439000000875",
     "name": "청년 입영지원금 지원",
     "summary": "입영지원금 10만원 지원\r\n- 충주사랑상품권카드 충전\r\n- 생애 1회 지원",
@@ -15942,6 +16007,113 @@ window.BENEFITS = [
     },
     "region": "충북",
     "sigungu": "충주시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "440000000120",
+    "name": "장수 수당 및 축하물품 지원",
+    "summary": "어르신에게 장수수당 및 장수 축하물품 지원",
+    "support": "○ 장수수당 : 1년 이상 제천시에 주민등록을 두고 있는 1931년 12월 31일 이전 출생자에게 월 3만원씩 분기별로 지원\r\n\r\n○ 장수 축하물품지원 : 제천시에 1년이상 주민등록을 둔 만 100세 이상 노인에게 생일이 속한 달에 20만원 상당의 축하물품지원",
+    "target": "○ 장수수당 : 1년이상 제천시에 주민등록을 두고 있는 1931년 12월 31일 이전 출생자\r\n\r\n○ 장수 축하물품지원 : 제천시에 1년이상 주민등록을 둔 만100세이상 노인",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청북도 제천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003814&bnefType=all&svcId=440000000120",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 90,
+      "max": 120
+    },
+    "region": "충북",
+    "sigungu": "제천시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "324000000109",
+    "name": "노인 성인용 보행기 지원",
+    "summary": "장기요양 등급외 판정을 받은 저소득 어르신에게 보행기 지원",
+    "support": "○ 노인장기요양급여 사각지대 어르신의 보행불편 해소 및 편의 증진을 위해 예산 범위내에서 노인 성인용 보행기 지원",
+    "target": "○ 장기요양등급 외 A, B 판정자 중 기초생활수급자, 차상위계층 기초생활수급자, \r\n\r\n○ 그 밖에 노인장기요양보험법에 따라 장기요양인정 신청을 하지 않았으나, 신체활동이 불편하여 성인용 보행기가 필요하다고 인정하는 어르신",
+    "deadline": "상반기:2~3월    /        하반기:8~9월",
+    "method": "방문신청",
+    "agency": "서울특별시 강동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003353&bnefType=all&svcId=324000000109",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "서울",
+    "sigungu": "강동구",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "443000000121",
+    "name": "고령 및 영세농 농작업비 지원",
+    "summary": "고령 및 영세농에게 농작업비 지원",
+    "support": "○ 지원대상 : 옥천군에 거주하며 신청일 기준 70세 이상이면서 농가당 경작면적이 0.1ha이상~0.7ha이하 실경작자\r\n\r\n○ 지원내용 : 50원/㎡당 경운정지비 지원",
+    "target": "○ 옥천군에 거주하며 신청일 기준  70세 이상이면서 농가당 경작하는 면적이 0.1이상~0.7ha이하 실경작자",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "충청북도 옥천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004820&bnefType=all&svcId=443000000121",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 70,
+      "max": 120
+    },
+    "region": "충북",
+    "sigungu": "옥천군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "457000000159",
+    "name": "부여군 군복무 청년 상해보험 안내",
+    "summary": "부여군에 주소지를 둔 현역 군복무 청년 상해 보험",
+    "support": "< 부여군 군복무 청년 상해보험 안내 >\r\n\r\nㅇ 보장기간 : 2026. 10. 16. ~ 2027. 10. 15.(1년)\r\n\r\nㅇ 피보험자 : 부여군에 주소지를 둔 군복무 청년\r\n\r\nㅇ 문  의 \r\n    - 농협손해보험(주) / 1644-9666\r\n    - 부여군청 안전총괄과 / 041-830-2321\r\n\r\n ㅇ 보장내용 및 보장금액(가입된 다른 보험과 관계 없이 중복 보장)\r\n\r\n    - 상해사망 : 군복무 중 상해로 사망한 경우 / 3,000만원\r\n\r\n    - 상해후유장해 : 군복무 중 상해로 후유장해가 발생한 경우(3~100%) / 3,000만원 한도\r\n\r\n    - 질병사망 : 군복무 중 질병으로 사망한 경우 / 3,000만원\r\n\r\n    - 질병후유장해(80%) : 군복무 중 질병으로 80% 이상의 후유장해가 발생한 경우 / 3,000만원\r\n\r\n    - 상해/질병입원(일당) : 보험기간 내의 상해 및 질병으로 인한 1일 이상 입원 시(180일 한도) / 3만원\r\n\r\n    - 골절진단금(회당) : 보험기간 내의 사고로 인한 골절진단 시 / 30만원\r\n\r\n    - 화상진단금(회당) : 보험기간 내의 사로고 인한 화상진단 시 / 30만원",
+    "target": "부여군에 주소지를 둔 현역 군복무 청년",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청남도 부여군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128526&bnefType=all&svcId=457000000159",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 39
+    },
+    "region": "충남",
+    "sigungu": "부여군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -15981,100 +16153,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "440000000120",
-    "name": "장수 수당 및 축하물품 지원",
-    "summary": "어르신에게 장수수당 및 장수 축하물품 지원",
-    "support": "○ 장수수당 : 1년 이상 제천시에 주민등록을 두고 있는 1931년 12월 31일 이전 출생자에게 월 3만원씩 분기별로 지원\r\n\r\n○ 장수 축하물품지원 : 제천시에 1년이상 주민등록을 둔 만 100세 이상 노인에게 생일이 속한 달에 20만원 상당의 축하물품지원",
-    "target": "○ 장수수당 : 1년이상 제천시에 주민등록을 두고 있는 1931년 12월 31일 이전 출생자\r\n\r\n○ 장수 축하물품지원 : 제천시에 1년이상 주민등록을 둔 만100세이상 노인",
+    "id": "450000000146",
+    "name": "고령운전자 운전면허 반납 지원",
+    "summary": "고령운전자(만 70세 이상) 운전면허 반납 시 교통비 지원 : 10만원/1회",
+    "support": "고령운전자 운전면허 자진반납 지원\r\n- 접수처 : 공주시청 교통과, 읍면동 행정복지센터\r\n- 대    상 : 만 70세 이상 공주시 관내 거주자(정상상태 운전면허 보유)\r\n- 내    용 : 운전면허 자진 반납 시 최초 1회 10만원 인센티브 지급",
+    "target": "만 70세 이상 공주시 관내 거주자 (정상상태 운전면허 보유) 중 자진하여 운전면허를 반납하는 어르신",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "충청북도 제천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003814&bnefType=all&svcId=440000000120",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 90,
-      "max": 120
-    },
-    "region": "충북",
-    "sigungu": "제천시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "457000000159",
-    "name": "부여군 군복무 청년 상해보험 안내",
-    "summary": "부여군에 주소지를 둔 현역 군복무 청년 상해 보험",
-    "support": "< 부여군 군복무 청년 상해보험 안내 >\r\n\r\nㅇ 보장기간 : 2026. 10. 16. ~ 2027. 10. 15.(1년)\r\n\r\nㅇ 피보험자 : 부여군에 주소지를 둔 군복무 청년\r\n\r\nㅇ 문  의 \r\n    - 농협손해보험(주) / 1644-9666\r\n    - 부여군청 안전총괄과 / 041-830-2321\r\n\r\n ㅇ 보장내용 및 보장금액(가입된 다른 보험과 관계 없이 중복 보장)\r\n\r\n    - 상해사망 : 군복무 중 상해로 사망한 경우 / 3,000만원\r\n\r\n    - 상해후유장해 : 군복무 중 상해로 후유장해가 발생한 경우(3~100%) / 3,000만원 한도\r\n\r\n    - 질병사망 : 군복무 중 질병으로 사망한 경우 / 3,000만원\r\n\r\n    - 질병후유장해(80%) : 군복무 중 질병으로 80% 이상의 후유장해가 발생한 경우 / 3,000만원\r\n\r\n    - 상해/질병입원(일당) : 보험기간 내의 상해 및 질병으로 인한 1일 이상 입원 시(180일 한도) / 3만원\r\n\r\n    - 골절진단금(회당) : 보험기간 내의 사고로 인한 골절진단 시 / 30만원\r\n\r\n    - 화상진단금(회당) : 보험기간 내의 사로고 인한 화상진단 시 / 30만원",
-    "target": "부여군에 주소지를 둔 현역 군복무 청년",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청남도 부여군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128526&bnefType=all&svcId=457000000159",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 39
-    },
-    "region": "충남",
-    "sigungu": "부여군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "327000000109",
-    "name": "인공지능(AI) 감성케어 돌봄서비스",
-    "summary": "취약계층 독거노인을 위한 AI스피커 돌봄서비스 지원",
-    "support": "○ 취약계층 독거노인 대상 AI스피커를 이용한 대상자 말벗서비스 생활편의(음악힐링 등), 긴급 구호 서비스 지원",
-    "target": "○ 65세이상 취약계층 독거노인",
-    "deadline": "별도안내",
-    "method": "방문신청",
-    "agency": "부산광역시 동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004024&bnefType=all&svcId=327000000109",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "부산",
-    "sigungu": "동구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "443000000121",
-    "name": "고령 및 영세농 농작업비 지원",
-    "summary": "고령 및 영세농에게 농작업비 지원",
-    "support": "○ 지원대상 : 옥천군에 거주하며 신청일 기준 70세 이상이면서 농가당 경작면적이 0.1ha이상~0.7ha이하 실경작자\r\n\r\n○ 지원내용 : 50원/㎡당 경운정지비 지원",
-    "target": "○ 옥천군에 거주하며 신청일 기준  70세 이상이면서 농가당 경작하는 면적이 0.1이상~0.7ha이하 실경작자",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "충청북도 옥천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004820&bnefType=all&svcId=443000000121",
+    "agency": "충청남도 공주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110155&bnefType=all&svcId=450000000146",
     "checkedOn": "확인 필요",
     "age": {
       "min": 70,
       "max": 120
     },
-    "region": "충북",
-    "sigungu": "옥천군",
+    "region": "충남",
+    "sigungu": "공주시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16111,103 +16205,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "329000000112",
-    "name": "보훈명예수당 지원",
-    "summary": "매월 25일 대상자 수당 지급",
-    "support": "보훈명예수당 지급(시비)\r\n근거: 부산광역시 보훈문화 기본조례\r\n\r\n부산진구 거주 65세 이상 아래에 해당하는 국가보훈대상자\r\n   ▹ 전몰‧순직군경 유족 (선순위자 1명)\r\n   ▹ 특수임무유공자 본인 (공로자, 부상자)\r\n   ▹ 4·19혁명 공로자, 부상자, 유족 (선순위자 1명)\r\n   ▹ 국내고엽 본인(비참전 고엽제후유증·후유의증환자)",
-    "target": "부산진구에 거주하는 만 65세 이상의 다음에 해당하는 국가보훈대상자\r\n     ▹ 전몰‧순직군경 유족 (선순위자 1명)\r\n     ▹ 특수임무유공자 본인 (공로자, 부상자)\r\n     ▹ 4·19혁명 공로자, 부상자, 유족 (선순위자 1명)\r\n     ▹ 국내고엽 본인(비참전 고엽제후유증·후유의증환자)",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "부산광역시 부산진구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113702&bnefType=all&svcId=329000000112",
+    "id": "327000000109",
+    "name": "인공지능(AI) 감성케어 돌봄서비스",
+    "summary": "취약계층 독거노인을 위한 AI스피커 돌봄서비스 지원",
+    "support": "○ 취약계층 독거노인 대상 AI스피커를 이용한 대상자 말벗서비스 생활편의(음악힐링 등), 긴급 구호 서비스 지원",
+    "target": "○ 65세이상 취약계층 독거노인",
+    "deadline": "별도안내",
+    "method": "방문신청",
+    "agency": "부산광역시 동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004024&bnefType=all&svcId=327000000109",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "부산진구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "450000000146",
-    "name": "고령운전자 운전면허 반납 지원",
-    "summary": "고령운전자(만 70세 이상) 운전면허 반납 시 교통비 지원 : 10만원/1회",
-    "support": "고령운전자 운전면허 자진반납 지원\r\n- 접수처 : 공주시청 교통과, 읍면동 행정복지센터\r\n- 대    상 : 만 70세 이상 공주시 관내 거주자(정상상태 운전면허 보유)\r\n- 내    용 : 운전면허 자진 반납 시 최초 1회 10만원 인센티브 지급",
-    "target": "만 70세 이상 공주시 관내 거주자 (정상상태 운전면허 보유) 중 자진하여 운전면허를 반납하는 어르신",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청남도 공주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110155&bnefType=all&svcId=450000000146",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 70,
-      "max": 120
-    },
-    "region": "충남",
-    "sigungu": "공주시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "333000000376",
-    "name": "해운대구 무의탁 노인세대 지원",
-    "summary": "저소득층 독거노인에게 명절 위로금 및 경로의 달 격려금 지원",
-    "support": "○ 무의탁 독거노인세대 명절위로금\r\n - 대상 : 기초생활수급자(생계,의료) 무의탁 독거노인\r\n - 지원 : 명절 위로금 5만원\r\n\r\n○ 저소득층 독거노인 명절 위로금\r\n - 대상 : 65세 이상 차상위, 저소득층 독거노인\r\n - 지원 : 명절 위로금 2만원\r\n\r\n○ 경로의달 무의탁 노인세대 격려\r\n - 대상 : 차상위,저소득층 무의탁 독거노인세대\r\n - 지원 :  위로금 2만원",
-    "target": "○ 무의탁 독거노인세대 명절위로금\r\n- 기초생활수급자무의탁 독거노인\r\n\r\n○ 저소득층 독거노인 명절위로금\r\n- 65세이상 차상위계층, 저소득 독거노인\r\n\r\n○ 경로의 달 무의탁 노인세대 격려\r\n- 65세이상 차상위계층, 저소득 무의탁 독거노인",
-    "deadline": "신청불필요",
-    "method": "신청불필요",
-    "agency": "부산광역시 해운대구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006345&bnefType=all&svcId=333000000376",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "부산",
-    "sigungu": "해운대구",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "338000000101",
-    "name": "예비부부 및 신혼부부 무료 건강검진",
-    "summary": "예비부부 및 신혼부부에게 임신준비를 위한 무료 건강검진 지원",
-    "support": "○ 임신을 준비하는 관내 예비부부 및 신혼부부에게 혈액검사, 소변검사 및 x-ray검사 무료 지원",
-    "target": "○ 주민등록상 관내 예비부부 및 신혼부부",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "부산광역시 수영구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000106&bnefType=all&svcId=338000000101",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 44
-    },
-    "region": "부산",
-    "sigungu": "수영구",
+    "sigungu": "동구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16244,22 +16257,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "343000000113",
-    "name": "예비부부(부모) 무료 건강검진 지원",
-    "summary": "예비부부 등에게 무료 건강검진 및 엽산제 지원",
-    "support": "○ 무료 건강검진(10종) 실시 및 엽산제 지원(여성)\r\n B형간염, 에이즈, 매독, 혈액형, 혈색소, 간기능2종, 소변검사, 풍진(여성), 흉부 X-ray",
-    "target": "○ 관내 예비부부(부모)",
+    "id": "329000000112",
+    "name": "보훈명예수당 지원",
+    "summary": "매월 25일 대상자 수당 지급",
+    "support": "보훈명예수당 지급(시비)\r\n근거: 부산광역시 보훈문화 기본조례\r\n\r\n부산진구 거주 65세 이상 아래에 해당하는 국가보훈대상자\r\n   ▹ 전몰‧순직군경 유족 (선순위자 1명)\r\n   ▹ 특수임무유공자 본인 (공로자, 부상자)\r\n   ▹ 4·19혁명 공로자, 부상자, 유족 (선순위자 1명)\r\n   ▹ 국내고엽 본인(비참전 고엽제후유증·후유의증환자)",
+    "target": "부산진구에 거주하는 만 65세 이상의 다음에 해당하는 국가보훈대상자\r\n     ▹ 전몰‧순직군경 유족 (선순위자 1명)\r\n     ▹ 특수임무유공자 본인 (공로자, 부상자)\r\n     ▹ 4·19혁명 공로자, 부상자, 유족 (선순위자 1명)\r\n     ▹ 국내고엽 본인(비참전 고엽제후유증·후유의증환자)",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "대구광역시 서구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003444&bnefType=all&svcId=343000000113",
+    "method": "신청불필요",
+    "agency": "부산광역시 부산진구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113702&bnefType=all&svcId=329000000112",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
+      "min": 65,
+      "max": 120
     },
-    "region": "대구",
-    "sigungu": "서구",
+    "region": "부산",
+    "sigungu": "부산진구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16270,22 +16283,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "351050000119",
-    "name": "미추홀구 65세 이상 어르신 대상포진 예방접종 지원",
-    "summary": "미추홀구에 1년 이상 주민등록을 두고 거주하는 65세 이상자 대상포진 예방접종 지원",
-    "support": "미추홀구 65세 이상 어르신 대상포진 예방접종 지원 사업\r\n- 지원대상: 미추홀구에 1년 이상 주민등록을 두고 거주하는 65세 이상 지역주민\r\n                   (단, 대상포진 예방접종력이 있는 자 제외)\r\n- 지원내용: 대상포진 무료 예방접종 1회\r\n- 접종기간: 연중\r\n- 접종장소: 미추홀구 관내 대상포진 예방접종 업무 위탁의료기관(보건소 홈페이지 참조)\r\n- 준비물: 주민등록표초본(발행 1개월 이내), 신분증",
-    "target": "미추홀구 65세 이상 어르신 대상포진 예방접종 지원\r\n- 지원대상: 미추홀구에 1년 이상 주민등록을 두고 거주하는 65세 이상 지역주민\r\n                   (단, 대상포진 예방접종력이 있는 자 제외)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "인천광역시 미추홀구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100902&bnefType=all&svcId=351050000119",
+    "id": "333000000381",
+    "name": "해운대구 출산지원금 지원",
+    "summary": "(첫째아)50만원, (둘째이후)100만원/신청서 접수 다음달 10일 1회 지급",
+    "support": "<해운대구 출산지원금>\r\n\r\n1. 지급대상\r\n-부산광역시 해운대구에 출생신고(주민등록)한 모든 출생아\r\n-부 또는 모와 자녀가 모두 자녀 출생신고일에 현재 해운대구 동일한 주민등록지에 등재 및 거주하여야함\r\n(첫째자녀 지원금은 2026. 1. 1.이후 출생아부터 지원)\r\n(출산지원금 신청 후 출산지원금 지급 전 타시도로 전출할 경우 지급대상 아님)\r\n\r\n2. 신청시기: 아동 출생일로부터 6개월 이내 신청(부득이한 사유가 있는 경우에는 아동출생일로부터 1년 이내 신청가능) \r\n\r\n3. 지급금액\r\n-(첫째아) 50만원\r\n-(둘째아 이후) 100만원\r\n\r\n4. 지급일: 신청서 접수 다음달 10일 지급\r\n\r\n5. 지급방법: 보호자(신청인) 계좌이체",
+    "target": "-부산광역시 해운대구에 출생신고(주민등록)한 모든 출생아\r\n-부 또는 모와 자녀가 모두 자녀 출생신고일에 현재 해운대구 동일한 주민등록지에 등재 및 거주하여야함\r\n(첫째자녀 지원금은 2026. 1. 1.이후 출생아부터 지원)\r\n(출산지원금 신청 후 출산지원금 지급 전 타시도로 전출할 경우 지급대상 아님)",
+    "deadline": "출생일로부터 6개월이내 신청(단, 부득이한 사유가 있는 경우에는 1년이내 신청가능)",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "부산광역시 해운대구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104458&bnefType=all&svcId=333000000381",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 18,
+      "max": 44
     },
-    "region": "인천",
-    "sigungu": "미추홀구",
+    "region": "부산",
+    "sigungu": "해운대구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16322,22 +16335,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "352000000121",
-    "name": "[2026년 마감][연수구] 한의약 난임치료 지원사업",
-    "summary": "한의약 난임치료 대상자 3개월간 한약재 치료(1인당 150만원 범위)",
-    "support": "○ 한의약 난임 치료 지원 : 3개월간 한방 난임 치료 지원(1인 150만원 한도)+3개월 사후관리\r\n○ 선정방법 : 한의약 난임 치료 선정기준에 따른 선정\r\n○ 치료기관 : 한의약 난임치료 지정한의원  54개소\r\n○ 주의사항 : 치료(한약복용)기간 동안 병원 난임시술 금지(지자체 지원 중복불가)",
-    "target": "○ 관내 난임진단을 받은 부부",
+    "id": "338000000101",
+    "name": "예비부부 및 신혼부부 무료 건강검진",
+    "summary": "예비부부 및 신혼부부에게 임신준비를 위한 무료 건강검진 지원",
+    "support": "○ 임신을 준비하는 관내 예비부부 및 신혼부부에게 혈액검사, 소변검사 및 x-ray검사 무료 지원",
+    "target": "○ 주민등록상 관내 예비부부 및 신혼부부",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "인천광역시 연수구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2119606&bnefType=all&svcId=352000000121",
+    "method": "방문신청",
+    "agency": "부산광역시 수영구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000106&bnefType=all&svcId=338000000101",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 48
+      "max": 44
     },
-    "region": "인천",
-    "sigungu": "연수구",
+    "region": "부산",
+    "sigungu": "수영구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16348,22 +16361,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "358000000104",
-    "name": "실버보행기 지원운영 지원",
-    "summary": "거동이 불편한 저소득 노인에게 보행기 지원",
-    "support": "○ 실버보행기 지원",
-    "target": "○ 거동이 불편한 저소득 노인으로 1년 이상 실제로 거주한 노인",
+    "id": "343000000113",
+    "name": "예비부부(부모) 무료 건강검진 지원",
+    "summary": "예비부부 등에게 무료 건강검진 및 엽산제 지원",
+    "support": "○ 무료 건강검진(10종) 실시 및 엽산제 지원(여성)\r\n B형간염, 에이즈, 매독, 혈액형, 혈색소, 간기능2종, 소변검사, 풍진(여성), 흉부 X-ray",
+    "target": "○ 관내 예비부부(부모)",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "인천광역시 옹진군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000597&bnefType=all&svcId=358000000104",
+    "agency": "대구광역시 서구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003444&bnefType=all&svcId=343000000113",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 18,
+      "max": 44
     },
-    "region": "인천",
-    "sigungu": "옹진군",
+    "region": "대구",
+    "sigungu": "서구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16404,22 +16417,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "368000000108",
-    "name": "참전유공자 사망위로금 지원",
-    "summary": "참전유공자의 유가족에게 사망위로금 지급",
-    "support": "○ 사망일 기준 주소지가 대덕구인 사망한 참전유공자의 유가족에게 20만원 1회 지원",
-    "target": "○ 사망일 기준 주소지가 대덕구인 사망한 참전유공자의 유가족",
+    "id": "351050000119",
+    "name": "미추홀구 65세 이상 어르신 대상포진 예방접종 지원",
+    "summary": "미추홀구에 1년 이상 주민등록을 두고 거주하는 65세 이상자 대상포진 예방접종 지원",
+    "support": "미추홀구 65세 이상 어르신 대상포진 예방접종 지원 사업\r\n- 지원대상: 미추홀구에 1년 이상 주민등록을 두고 거주하는 65세 이상 지역주민\r\n                   (단, 대상포진 예방접종력이 있는 자 제외)\r\n- 지원내용: 대상포진 무료 예방접종 1회\r\n- 접종기간: 연중\r\n- 접종장소: 미추홀구 관내 대상포진 예방접종 업무 위탁의료기관(보건소 홈페이지 참조)\r\n- 준비물: 주민등록표초본(발행 1개월 이내), 신분증",
+    "target": "미추홀구 65세 이상 어르신 대상포진 예방접종 지원\r\n- 지원대상: 미추홀구에 1년 이상 주민등록을 두고 거주하는 65세 이상 지역주민\r\n                   (단, 대상포진 예방접종력이 있는 자 제외)",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "대전광역시 대덕구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005089&bnefType=all&svcId=368000000108",
+    "agency": "인천광역시 미추홀구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100902&bnefType=all&svcId=351050000119",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
-    "region": "대전",
-    "sigungu": "대덕구",
+    "region": "인천",
+    "sigungu": "미추홀구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16430,22 +16443,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "373000000123",
-    "name": "사랑이음 결혼식 지원",
-    "summary": "예비부부에게 예식장소 무료대관, 웨딩패키지 등 지원",
-    "support": "○ 예식장소 무료대관(울주군 관광지, 비상업적 공공기관) \r\n\r\n○ 웨딩패키지(예식장 꾸밈, 예복, 헤어·메이크업 등) 지원",
-    "target": "○ 울주군 거주 예비부부 6쌍\r\n - 신청일 기준으로 예비부부 중 1명 이상 울주군에 주민등록을 두고 실제 거주 중이며, 결혼식 후 3개월 이내 혼인 신고 예정인 경우\r\n - 단, 국제결혼은 혼인신고 이후에도 신청 가능",
+    "id": "352000000121",
+    "name": "[2026년 마감][연수구] 한의약 난임치료 지원사업",
+    "summary": "한의약 난임치료 대상자 3개월간 한약재 치료(1인당 150만원 범위)",
+    "support": "○ 한의약 난임 치료 지원 : 3개월간 한방 난임 치료 지원(1인 150만원 한도)+3개월 사후관리\r\n○ 선정방법 : 한의약 난임 치료 선정기준에 따른 선정\r\n○ 치료기관 : 한의약 난임치료 지정한의원  54개소\r\n○ 주의사항 : 치료(한약복용)기간 동안 병원 난임시술 금지(지자체 지원 중복불가)",
+    "target": "○ 관내 난임진단을 받은 부부",
     "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "울산광역시 울주군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003761&bnefType=all&svcId=373000000123",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "인천광역시 연수구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2119606&bnefType=all&svcId=352000000121",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 48
     },
-    "region": "울산",
-    "sigungu": "울주군",
+    "region": "인천",
+    "sigungu": "연수구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16482,22 +16495,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "374000000556",
-    "name": "수원시 난임부부 원외처방 약제비 지원(장안구)",
-    "summary": "난임 시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
-    "support": "난임 시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
-    "target": "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 정부지원금 잔액이 남은 자",
+    "id": "358000000104",
+    "name": "실버보행기 지원운영 지원",
+    "summary": "거동이 불편한 저소득 노인에게 보행기 지원",
+    "support": "○ 실버보행기 지원",
+    "target": "○ 거동이 불편한 저소득 노인으로 1년 이상 실제로 거주한 노인",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경기도 수원시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2125401&bnefType=all&svcId=374000000556",
+    "method": "방문신청",
+    "agency": "인천광역시 옹진군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000597&bnefType=all&svcId=358000000104",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 48
+      "min": 65,
+      "max": 120
     },
-    "region": "경기",
-    "sigungu": "수원시",
+    "region": "인천",
+    "sigungu": "옹진군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16508,22 +16521,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "382000000144",
-    "name": "독립유공자 수당 지원",
-    "summary": "독립유공자 및 유족에게 독립유공자수당 지원",
-    "support": "○ 독립유공자 및 유족에게 월 1회 10만원 지원",
-    "target": "의정부시 주민등록된 독립유공자 및 독립유공자 유족",
+    "id": "373000000123",
+    "name": "사랑이음 결혼식 지원",
+    "summary": "예비부부에게 예식장소 무료대관, 웨딩패키지 등 지원",
+    "support": "○ 예식장소 무료대관(울주군 관광지, 비상업적 공공기관) \r\n\r\n○ 웨딩패키지(예식장 꾸밈, 예복, 헤어·메이크업 등) 지원",
+    "target": "○ 울주군 거주 예비부부 6쌍\r\n - 신청일 기준으로 예비부부 중 1명 이상 울주군에 주민등록을 두고 실제 거주 중이며, 결혼식 후 3개월 이내 혼인 신고 예정인 경우\r\n - 단, 국제결혼은 혼인신고 이후에도 신청 가능",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경기도 의정부시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006566&bnefType=all&svcId=382000000144",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "울산광역시 울주군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003761&bnefType=all&svcId=373000000123",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
-      "max": 120
+      "min": 18,
+      "max": 44
     },
-    "region": "경기",
-    "sigungu": "의정부시",
+    "region": "울산",
+    "sigungu": "울주군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16560,22 +16573,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "391000000104",
-    "name": "사망 참전유공자의 배우자 복지수당",
-    "summary": "사망한 참전유공자의 배우자에게 복지수당 지원",
-    "support": "○ 사망 참전유공자의 배우자에게 월 5만원 지원",
-    "target": "○ 사망 참전유공자의 배우자",
+    "id": "368000000108",
+    "name": "참전유공자 사망위로금 지원",
+    "summary": "참전유공자의 유가족에게 사망위로금 지급",
+    "support": "○ 사망일 기준 주소지가 대덕구인 사망한 참전유공자의 유가족에게 20만원 1회 지원",
+    "target": "○ 사망일 기준 주소지가 대덕구인 사망한 참전유공자의 유가족",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경기도 평택시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000174&bnefType=all&svcId=391000000104",
+    "agency": "대전광역시 대덕구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005089&bnefType=all&svcId=368000000108",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
-    "region": "경기",
-    "sigungu": "평택시",
+    "region": "대전",
+    "sigungu": "대덕구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16586,22 +16599,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "397000000114",
-    "name": "신혼부부 주택전세자금 대출이자 지원",
-    "summary": "무주택 신혼부부에게 주택전세자금 대출이자 지원",
-    "support": "○ 관내 무주택 신혼부부의 주거비 부담 완화를 위한 대출이자지원",
-    "target": "○ 관내 무주택 신혼부부",
+    "id": "374000000556",
+    "name": "수원시 난임부부 원외처방 약제비 지원(장안구)",
+    "summary": "난임 시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
+    "support": "난임 시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
+    "target": "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 정부지원금 잔액이 남은 자",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경기도 과천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002119&bnefType=all&svcId=397000000114",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경기도 수원시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2125401&bnefType=all&svcId=374000000556",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 48
     },
     "region": "경기",
-    "sigungu": "과천시",
+    "sigungu": "수원시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16642,28 +16655,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "393000000108",
-    "name": "노인 목욕 및 이·미용 바우처 사업 지원",
-    "summary": "만  65세 이상 국민기초생활수급자에게 목욕 및 이미용 지원",
-    "support": "○ 지원대상 : 만 65세 이상 국민기초생활수급자\r\n\r\n○ 지원내용 : 연간 총 18매 이용권 지급(목욕권 : 10매, 이미용권 : 8매)\r\n\r\n○ 협약 업소에서 대상자 무료로 이용",
-    "target": "○ 만 65세 이상 국민기초생활수급자",
-    "deadline": "신청 불필요",
-    "method": "신청불필요",
-    "agency": "경기도 안산시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001262&bnefType=all&svcId=393000000108",
+    "id": "382000000144",
+    "name": "독립유공자 수당 지원",
+    "summary": "독립유공자 및 유족에게 독립유공자수당 지원",
+    "support": "○ 독립유공자 및 유족에게 월 1회 10만원 지원",
+    "target": "의정부시 주민등록된 독립유공자 및 독립유공자 유족",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경기도 의정부시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006566&bnefType=all&svcId=382000000144",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "안산시",
+    "sigungu": "의정부시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -16671,22 +16681,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "398000000123",
-    "name": "구리시 입영지원금 지원",
-    "summary": "병역의무 이행 격려와 지역경제 활성화 위해 현역병 및 사회복무요원 입영자에게 지급",
-    "support": "1. 신청기간 : 상시(서류상 입영(소집)일 3개월 전부터 신청 가능)\r\n  ※ 입영(소집)하기 전에 신청(부득이한 사유로 미신청시 복무 중 신청 가능)\r\n  ※ 전역일 이후 신청 불가\r\n2. 신청대상 : 입영(소집)하는 현역병 및 사회복무요원\r\n  - 지급기준일 현재 구리시에 1년 이상 주민등록을 두고 계속하여 거주한 사람\r\n  - 지급기준일 현재 구리시에 1개월 이상 주민등록을 두고 계속하여 거주하고, 통산 5년 이상 주민등록을 두었던 사람\r\n    ※ 지급기준일 : 지급 신청일을 말하되, 부득이한 사유로 복무 중 신청할 경우 입영일을 말함\r\n3. 신청방법 : 방문신청(거주지 관할 동 행정복지센터) 또는 온라인(정부24) 신청\r\n    ※ 온라인(정부24) 신청은 입영(소집)자 본인만 신청 가능\r\n    ※ 구리사랑카드 미소지자는 신청 후 주소지로 발송되는 구리사랑카드(공카드)를 경기지역화폐 어플에 등록하여야 사용 가능(입영자 본인 명의로 등록)\r\n4. 지급액/형식 : 입영자 1인당 1회 20만원/지역화폐(구리사랑카드)\r\n5. 구비서류\r\n  1) 온라인(정부24) 신청 시\r\n    - 입영(소집)통지서 또는 병적증명서 등의 입영일자 확인 가능 서류\r\n  2) 방문(관할 동 행정복지센터) 신청 시\r\n    - 입영(예정)자 본인 신분증 사본(대리 신청 시 대리인 신분증 포함)\r\n    - 입영(소집)통지서 또는 병적증명서 등의 입영일자 확인 가능 서류\r\n    - 신청서(신청 위임 및 개인정보제공 동의 포함)\r\n    - 주민등록초본(구리시 거주기간 확인 가능하도록 제출)\r\n    - 주민등록등본 또는 가족관계증명서(대리 신청* 시 제출)\r\n      *대리 신청의 범위 : 배우자, 직계존비속, 직계존비속의 배우자, 배우자의 직계존비속에 한함\r\n\r\n문의: 각 동 행정복지센터 또는 구리시 안전총괄과",
-    "target": "2021.1.4. 부터 입영(소집) 하는 현역병 및 사회복무요원\r\n(입영일 기준 구리시에 1년 이상 계속해서 주민등록이 되어 있는 입영(예정)자 또는 입영일 기준 구리시에 1개월 이상 계속해서 주민등록이 되어 있으며 통산 5년 이상 구리시에 주민등록을 두었던 입영(예정)자)\r\n※ 입영(소집) 하기 전에 신청 (부득이한 사유로 미신청시 복무중 신청 가능)\r\n※ 전역일 이후 신청 불가",
+    "id": "391000000550",
+    "name": "평택시 난임부부 약제비 지원(평택보건소)",
+    "summary": "난임 시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
+    "support": "○ 지원대상 \r\n  - 주민등록등본상 관할 보건소에서 난임부부 시술비 지원 결정을 받은자 중 시술과 직접적 관련이 있는 원외약 처방을 받은 경우\r\n   -시술 후 정부지원금 지원 잔액이 남은 경우에 한함\r\n\r\n○  지원내용 : 난임부부 시술 약제비 지원\r\n - 시술과 직접적 관련이 있는 원외약 처방을 받은 경우 구비서류 제출시 원외약 처방 약제비에 대하여 정부지원금 한도 내에서 지급\r\n - 약제비 지원금액과 시술 의료기관에  지급한 금액의 합산액이  정부지원금 상한액을 초과하지 못함\r\n\r\n○  지원절차 : 시술 종료 후 1개월 이내 관할 보건소로 신청\r\n\r\n○  지급절차 : 의료기관의 시술비 청구금액 확인 후 지급되므로 개인이 신청한 금액과 차이가 날 수 있으며 지급에 다소 시간이 소요됨",
+    "target": "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 정부 지원금 잔액이 남은 자\r\n(주민등록등본상 관할 보건소에서 난임부부 시술비 지원 신청 및 지원결정을 받은 자)",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경기도 구리시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=804301&bnefType=all&svcId=398000000123",
+    "method": "정부24온라인신청||방문신청||직접입력",
+    "agency": "경기도 평택시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163231&bnefType=all&svcId=391000000550",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 40
+      "min": 18,
+      "max": 49
     },
     "region": "경기",
-    "sigungu": "구리시",
+    "sigungu": "평택시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16723,25 +16733,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "394000000108",
-    "name": "다-이음 케어",
-    "summary": "65세 이상 사회 경제적 취약계층에  의료비지원 등  보건복지 연계 지원",
-    "support": "65세 이상 사회 경제적 취약계층에  의료비지원 등  보건복지 연계 지원",
-    "target": "○ 65세 이상 취약계층( 독거노인)",
-    "deadline": "상시신청",
+    "id": "393000000108",
+    "name": "노인 목욕 및 이·미용 바우처 사업 지원",
+    "summary": "만  65세 이상 국민기초생활수급자에게 목욕 및 이미용 지원",
+    "support": "○ 지원대상 : 만 65세 이상 국민기초생활수급자\r\n\r\n○ 지원내용 : 연간 총 18매 이용권 지급(목욕권 : 10매, 이미용권 : 8매)\r\n\r\n○ 협약 업소에서 대상자 무료로 이용",
+    "target": "○ 만 65세 이상 국민기초생활수급자",
+    "deadline": "신청 불필요",
     "method": "신청불필요",
-    "agency": "경기도 고양시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001098&bnefType=all&svcId=394000000108",
+    "agency": "경기도 안산시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001262&bnefType=all&svcId=393000000108",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "고양시",
+    "sigungu": "안산시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -16749,22 +16762,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "405000000685",
-    "name": "용인시 난임부부 시술비 약제비 지원(처인구)",
-    "summary": "난임시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
-    "support": "난임시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
-    "target": "난임부부 시술비 지원사업 대상자 중 해당지원회차의 정부지원금액 잔액이 남은 자(주소지 처인구만 해당)",
+    "id": "397000000114",
+    "name": "신혼부부 주택전세자금 대출이자 지원",
+    "summary": "무주택 신혼부부에게 주택전세자금 대출이자 지원",
+    "support": "○ 관내 무주택 신혼부부의 주거비 부담 완화를 위한 대출이자지원",
+    "target": "○ 관내 무주택 신혼부부",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청||직접입력",
-    "agency": "경기도 용인시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2121109&bnefType=all&svcId=405000000685",
+    "method": "방문신청",
+    "agency": "경기도 과천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002119&bnefType=all&svcId=397000000114",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 48
+      "max": 44
     },
     "region": "경기",
-    "sigungu": "용인시",
+    "sigungu": "과천시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16791,6 +16804,110 @@ window.BENEFITS = [
     },
     "region": "전남광주통합특별시",
     "sigungu": "보성군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "394000000108",
+    "name": "다-이음 케어",
+    "summary": "65세 이상 사회 경제적 취약계층에  의료비지원 등  보건복지 연계 지원",
+    "support": "65세 이상 사회 경제적 취약계층에  의료비지원 등  보건복지 연계 지원",
+    "target": "○ 65세 이상 취약계층( 독거노인)",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "경기도 고양시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001098&bnefType=all&svcId=394000000108",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "경기",
+    "sigungu": "고양시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "398000000123",
+    "name": "구리시 입영지원금 지원",
+    "summary": "병역의무 이행 격려와 지역경제 활성화 위해 현역병 및 사회복무요원 입영자에게 지급",
+    "support": "1. 신청기간 : 상시(서류상 입영(소집)일 3개월 전부터 신청 가능)\r\n  ※ 입영(소집)하기 전에 신청(부득이한 사유로 미신청시 복무 중 신청 가능)\r\n  ※ 전역일 이후 신청 불가\r\n2. 신청대상 : 입영(소집)하는 현역병 및 사회복무요원\r\n  - 지급기준일 현재 구리시에 1년 이상 주민등록을 두고 계속하여 거주한 사람\r\n  - 지급기준일 현재 구리시에 1개월 이상 주민등록을 두고 계속하여 거주하고, 통산 5년 이상 주민등록을 두었던 사람\r\n    ※ 지급기준일 : 지급 신청일을 말하되, 부득이한 사유로 복무 중 신청할 경우 입영일을 말함\r\n3. 신청방법 : 방문신청(거주지 관할 동 행정복지센터) 또는 온라인(정부24) 신청\r\n    ※ 온라인(정부24) 신청은 입영(소집)자 본인만 신청 가능\r\n    ※ 구리사랑카드 미소지자는 신청 후 주소지로 발송되는 구리사랑카드(공카드)를 경기지역화폐 어플에 등록하여야 사용 가능(입영자 본인 명의로 등록)\r\n4. 지급액/형식 : 입영자 1인당 1회 20만원/지역화폐(구리사랑카드)\r\n5. 구비서류\r\n  1) 온라인(정부24) 신청 시\r\n    - 입영(소집)통지서 또는 병적증명서 등의 입영일자 확인 가능 서류\r\n  2) 방문(관할 동 행정복지센터) 신청 시\r\n    - 입영(예정)자 본인 신분증 사본(대리 신청 시 대리인 신분증 포함)\r\n    - 입영(소집)통지서 또는 병적증명서 등의 입영일자 확인 가능 서류\r\n    - 신청서(신청 위임 및 개인정보제공 동의 포함)\r\n    - 주민등록초본(구리시 거주기간 확인 가능하도록 제출)\r\n    - 주민등록등본 또는 가족관계증명서(대리 신청* 시 제출)\r\n      *대리 신청의 범위 : 배우자, 직계존비속, 직계존비속의 배우자, 배우자의 직계존비속에 한함\r\n\r\n문의: 각 동 행정복지센터 또는 구리시 안전총괄과",
+    "target": "2021.1.4. 부터 입영(소집) 하는 현역병 및 사회복무요원\r\n(입영일 기준 구리시에 1년 이상 계속해서 주민등록이 되어 있는 입영(예정)자 또는 입영일 기준 구리시에 1개월 이상 계속해서 주민등록이 되어 있으며 통산 5년 이상 구리시에 주민등록을 두었던 입영(예정)자)\r\n※ 입영(소집) 하기 전에 신청 (부득이한 사유로 미신청시 복무중 신청 가능)\r\n※ 전역일 이후 신청 불가",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경기도 구리시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=804301&bnefType=all&svcId=398000000123",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 40
+    },
+    "region": "경기",
+    "sigungu": "구리시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "499000000104",
+    "name": "고령운전자 운전면허 자진반납 인센티브 지원",
+    "summary": "운전면허증을 자진반납한 고령자에게 상품권 지원",
+    "support": "○ 고령자 운전면허증 자진반납 인센티브 지원\r\n - 완도사랑상품권 20만원 1회",
+    "target": "○ 주민등록상 완도군에 주소를 둔 70세이상 고령자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 완도군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000177&bnefType=all&svcId=499000000104",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 70,
+      "max": 120
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "완도군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "405000000685",
+    "name": "용인시 난임부부 시술비 약제비 지원(처인구)",
+    "summary": "난임시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
+    "support": "난임시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
+    "target": "난임부부 시술비 지원사업 대상자 중 해당지원회차의 정부지원금액 잔액이 남은 자(주소지 처인구만 해당)",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청||직접입력",
+    "agency": "경기도 용인시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2121109&bnefType=all&svcId=405000000685",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 48
+    },
+    "region": "경기",
+    "sigungu": "용인시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16831,48 +16948,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "422000000124",
-    "name": "출산양육비 지원",
-    "summary": "영유아의 부모에게 양육비 지원",
-    "support": "○지원조건: 태백시 거주기간 1년이상 부 또는 모 \r\n○지원내용: 출산 가정(영아 입양가정 포함)의 부 · 모에게 양육비 지원\r\n - 첫째아 50만원(1회), 둘째아 100만원(1회), 셋째아 이상 360만원(12회 분할)",
-    "target": "○ 출산일 현재 관내에 주민등록을 두고 1년 전부터 거주하고 있는 영유아의 부·모 (영아 입양가정 및 미혼 부 · 모 포함)",
+    "id": "509000000114",
+    "name": "사망한 참전유공자의 배우자 복지수당",
+    "summary": "사망한 참전유공자의 배우자에게 복지수당 지원",
+    "support": "○ 사망한 참전유공자의 배우자에게 매월 8만원 복지수당 지원",
+    "target": "○ 사망한 참전유공자의 배우자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "강원특별자치도 태백시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005118&bnefType=all&svcId=422000000124",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 44
-    },
-    "region": "강원",
-    "sigungu": "태백시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "499000000104",
-    "name": "고령운전자 운전면허 자진반납 인센티브 지원",
-    "summary": "운전면허증을 자진반납한 고령자에게 상품권 지원",
-    "support": "○ 고령자 운전면허증 자진반납 인센티브 지원\r\n - 완도사랑상품권 20만원 1회",
-    "target": "○ 주민등록상 완도군에 주소를 둔 70세이상 고령자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 완도군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000177&bnefType=all&svcId=499000000104",
+    "agency": "경상북도 영주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004171&bnefType=all&svcId=509000000114",
     "checkedOn": "확인 필요",
     "age": {
       "min": 70,
       "max": 120
     },
-    "region": "전남광주통합특별시",
-    "sigungu": "완도군",
+    "region": "경북",
+    "sigungu": "영주시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16915,22 +17006,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "447000000157",
-    "name": "음성군 난임부부 약제비 지원(시술 후 원외 약제비 신청)",
-    "summary": "난임부부시술비 지원 대상자 시술과 직접적 관련 있는 원외약처방 약제비에 대하여 정부지원",
-    "support": "시술 종료 후 지원금 남은 경우, 지원금액 한도 내에서 시술과 직접적 관련 있는 원외약처방 일부 약제 지원",
-    "target": "난임부부 시술비 지원사업 대상자 중 해당지원회차의 지원금 잔액이 남은자",
+    "id": "422000000124",
+    "name": "출산양육비 지원",
+    "summary": "영유아의 부모에게 양육비 지원",
+    "support": "○지원조건: 태백시 거주기간 1년이상 부 또는 모 \r\n○지원내용: 출산 가정(영아 입양가정 포함)의 부 · 모에게 양육비 지원\r\n - 첫째아 50만원(1회), 둘째아 100만원(1회), 셋째아 이상 360만원(12회 분할)",
+    "target": "○ 출산일 현재 관내에 주민등록을 두고 1년 전부터 거주하고 있는 영유아의 부·모 (영아 입양가정 및 미혼 부 · 모 포함)",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "충청북도 음성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191228&bnefType=all&svcId=447000000157",
+    "method": "방문신청",
+    "agency": "강원특별자치도 태백시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005118&bnefType=all&svcId=422000000124",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 49
+      "max": 44
     },
-    "region": "충북",
-    "sigungu": "음성군",
+    "region": "강원",
+    "sigungu": "태백시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16941,22 +17032,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "509000000114",
-    "name": "사망한 참전유공자의 배우자 복지수당",
-    "summary": "사망한 참전유공자의 배우자에게 복지수당 지원",
-    "support": "○ 사망한 참전유공자의 배우자에게 매월 8만원 복지수당 지원",
-    "target": "○ 사망한 참전유공자의 배우자",
+    "id": "569000000330",
+    "name": "사회활동장려금 지원",
+    "summary": "85세 이상(1937. 12. 31. 이전 출생) 어르신에게 사회활동장려금 지급",
+    "support": "○ 2022.12.31.이전부터 계속하여 세종특별자치시에 주민등록을 두고 거주하는 1937.12.31.이전 출생하신 어르신에게 매월 5만원 지급",
+    "target": "○ 2022.12.31.이전부터 계속하여 세종시에 주민등록을 두고 거주하고 있는 1937.12.31.이전 출생하신 어르신",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상북도 영주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004171&bnefType=all&svcId=509000000114",
+    "agency": "세종특별자치시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000667&bnefType=all&svcId=569000000330",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 70,
+      "min": 85,
       "max": 120
     },
-    "region": "경북",
-    "sigungu": "영주시",
+    "region": "세종",
+    "sigungu": "세종",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -16996,48 +17087,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "451000000132",
-    "name": "정관, 난관 복원 시술비 지원",
-    "summary": "주민을 대상으로 정관, 난관 복원 시술비 지원",
-    "support": "○ 출산을 원하는 영구 피임 시술자에게 복원시술비 지원\r\n - 의료보험 적용 본인부담금 1인 최대 100만원",
-    "target": "○ 관내에 주민등록(법인주소지)을 두고 실제 거주하고 있는 영구피임시술자(정관, 난관)",
+    "id": "447000000157",
+    "name": "음성군 난임부부 약제비 지원(시술 후 원외 약제비 신청)",
+    "summary": "난임부부시술비 지원 대상자 시술과 직접적 관련 있는 원외약처방 약제비에 대하여 정부지원",
+    "support": "시술 종료 후 지원금 남은 경우, 지원금액 한도 내에서 시술과 직접적 관련 있는 원외약처방 일부 약제 지원",
+    "target": "난임부부 시술비 지원사업 대상자 중 해당지원회차의 지원금 잔액이 남은자",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청남도 보령시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003431&bnefType=all&svcId=451000000132",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "충청북도 음성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191228&bnefType=all&svcId=447000000157",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 49
     },
-    "region": "충남",
-    "sigungu": "보령시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "569000000330",
-    "name": "사회활동장려금 지원",
-    "summary": "85세 이상(1937. 12. 31. 이전 출생) 어르신에게 사회활동장려금 지급",
-    "support": "○ 2022.12.31.이전부터 계속하여 세종특별자치시에 주민등록을 두고 거주하는 1937.12.31.이전 출생하신 어르신에게 매월 5만원 지급",
-    "target": "○ 2022.12.31.이전부터 계속하여 세종시에 주민등록을 두고 거주하고 있는 1937.12.31.이전 출생하신 어르신",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "세종특별자치시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000667&bnefType=all&svcId=569000000330",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 85,
-      "max": 120
-    },
-    "region": "세종",
-    "sigungu": "세종",
+    "region": "충북",
+    "sigungu": "음성군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -17064,32 +17129,6 @@ window.BENEFITS = [
     },
     "region": "강원",
     "sigungu": "강릉시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "453000000201",
-    "name": "출산지원서비스",
-    "summary": "신생아 출산지원금 및 출산용품 지급",
-    "support": "○ 지원대상\r\n - 관내 주민등록상 신생아를 출생신고 한 가정\r\n - 출산일을 기준으로 시 관내에 (첫째, 둘째) 1개월, (셋째 이후) 1년 전부터 주민등록을 두고 실제 거주하고 있는 신생아의 보호자(부 또는 모)\r\n\r\n○ 지원내용 : 첫째 50만원, 둘째 100만원, 셋째 500만원, 넷째이상 1,000만원\r\n - 셋째아 이상 : 지원금의 1/2 지급, 12개월 후 잔여분 지급",
-    "target": "○ 출생일 기준 부 또는 모가 서산시 관내 주민등록을 두고 첫째, 둘째는 1개월 이상, 셋째이상은 1년이상 거주한 자\r\n    - 재혼가정의 경우 친권, 양육권, 동일 주소(1년 전부터 등록) 중 하나에 해당하는 경우 양육자녀로 인정하여 부 또는 모의 재혼 전의 자녀수를 인정\r\n    ※ 거주 기간에서 출산일은 불산입",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청남도 서산시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006006&bnefType=all&svcId=453000000201",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 44
-    },
-    "region": "충남",
-    "sigungu": "서산시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -17129,6 +17168,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "451000000132",
+    "name": "정관, 난관 복원 시술비 지원",
+    "summary": "주민을 대상으로 정관, 난관 복원 시술비 지원",
+    "support": "○ 출산을 원하는 영구 피임 시술자에게 복원시술비 지원\r\n - 의료보험 적용 본인부담금 1인 최대 100만원",
+    "target": "○ 관내에 주민등록(법인주소지)을 두고 실제 거주하고 있는 영구피임시술자(정관, 난관)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청남도 보령시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003431&bnefType=all&svcId=451000000132",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "충남",
+    "sigungu": "보령시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "426000000123",
     "name": "노인 의치보철 지원",
     "summary": "65세 이상 수급자 등에게 노인의치보철 시술비, 사후관리비 지원",
@@ -17151,32 +17216,6 @@ window.BENEFITS = [
         "0~50%"
       ],
       "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "455000000125",
-    "name": "지역사회 청년쉐어하우스 운영",
-    "summary": "청년에게 저렴한 월세의 주거공간인 쉐어하우스 11개소 제공(월세의 60% 지원)",
-    "support": "청년에게 저렴한 월세의 주거공간인 쉐어하우스 11개소 제공(월세의 60% 지원)",
-    "target": "금산군에 거주 또는 직장을 두거나, 활동 및 생활하고자 하는 18 ~ 45세 무주택 청년",
-    "deadline": "공고시 신청",
-    "method": "방문신청",
-    "agency": "충청남도 금산군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128346&bnefType=all&svcId=455000000125",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 45
-    },
-    "region": "충남",
-    "sigungu": "금산군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -17213,6 +17252,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "453000000201",
+    "name": "출산지원서비스",
+    "summary": "신생아 출산지원금 및 출산용품 지급",
+    "support": "○ 지원대상\r\n - 관내 주민등록상 신생아를 출생신고 한 가정\r\n - 출산일을 기준으로 시 관내에 (첫째, 둘째) 1개월, (셋째 이후) 1년 전부터 주민등록을 두고 실제 거주하고 있는 신생아의 보호자(부 또는 모)\r\n\r\n○ 지원내용 : 첫째 50만원, 둘째 100만원, 셋째 500만원, 넷째이상 1,000만원\r\n - 셋째아 이상 : 지원금의 1/2 지급, 12개월 후 잔여분 지급",
+    "target": "○ 출생일 기준 부 또는 모가 서산시 관내 주민등록을 두고 첫째, 둘째는 1개월 이상, 셋째이상은 1년이상 거주한 자\r\n    - 재혼가정의 경우 친권, 양육권, 동일 주소(1년 전부터 등록) 중 하나에 해당하는 경우 양육자녀로 인정하여 부 또는 모의 재혼 전의 자녀수를 인정\r\n    ※ 거주 기간에서 출산일은 불산입",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청남도 서산시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006006&bnefType=all&svcId=453000000201",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "충남",
+    "sigungu": "서산시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "430000000148",
     "name": "결식이 우려되는 저소득층 거동불편 노인 도시락 제공",
     "summary": "결식우려가 있는 노인에게 식사배달 제공",
@@ -17229,6 +17294,116 @@ window.BENEFITS = [
     },
     "region": "강원",
     "sigungu": "철원군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "431000000116",
+    "name": "어르신 목욕비 지원",
+    "summary": "65세 이상 노인에게 목욕비 지원",
+    "support": "○ 목욕비 지원 : 바우처카드 1개월 4,000원 지급(12회 지급/분기별)",
+    "target": "○ 화천군에 주민등록을 두고 거주 중인 65세 이상 노인",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "강원특별자치도 화천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005090&bnefType=all&svcId=431000000116",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "강원",
+    "sigungu": "화천군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "455000000125",
+    "name": "지역사회 청년쉐어하우스 운영",
+    "summary": "청년에게 저렴한 월세의 주거공간인 쉐어하우스 11개소 제공(월세의 60% 지원)",
+    "support": "청년에게 저렴한 월세의 주거공간인 쉐어하우스 11개소 제공(월세의 60% 지원)",
+    "target": "금산군에 거주 또는 직장을 두거나, 활동 및 생활하고자 하는 18 ~ 45세 무주택 청년",
+    "deadline": "공고시 신청",
+    "method": "방문신청",
+    "agency": "충청남도 금산군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128346&bnefType=all&svcId=455000000125",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 45
+    },
+    "region": "충남",
+    "sigungu": "금산군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "432000000241",
+    "name": "재가노인 식사배달",
+    "summary": "도움이 필요한 저소득 어르신에 대한 반찬 배달 지원",
+    "support": "○ 저소득 독거노인 / 노인부부 가구에 대한 반찬 또는 부식 지원",
+    "target": "○ 저소득 독거노인 또는 노인부부 등",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "강원특별자치도 양구군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003795&bnefType=all&svcId=432000000241",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "강원",
+    "sigungu": "양구군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "435000000145",
+    "name": "경로식당 무료급식 지원",
+    "summary": "기초생활수급 및 차상위 어르신에게 무료급식 제공",
+    "support": "○ 주 5회 경로식당 무료급식(노인복지관)",
+    "target": "○ 양양군내 기초생활수급 및 차상위 어르신",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "강원특별자치도 양양군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004032&bnefType=all&svcId=435000000145",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "강원",
+    "sigungu": "양양군",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -17274,25 +17449,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "431000000116",
-    "name": "어르신 목욕비 지원",
-    "summary": "65세 이상 노인에게 목욕비 지원",
-    "support": "○ 목욕비 지원 : 바우처카드 1개월 4,000원 지급(12회 지급/분기별)",
-    "target": "○ 화천군에 주민등록을 두고 거주 중인 65세 이상 노인",
-    "deadline": "상시신청",
+    "id": "444000000110",
+    "name": "노인 보청기 구입비 지원",
+    "summary": "65세 이상 수급자 어르신에게  난청으로 일상생활에 불편을 겪는 보청기 구입비 지원",
+    "support": "○ 난청으로 불편을 겪는 어르신에게 보청기 구입비 지원",
+    "target": "○ 기초연금수급자 및 기초수급자로서 관내1년이상 주소지거주, 65세이상",
+    "deadline": "상반기 중 별도 공지",
     "method": "방문신청",
-    "agency": "강원특별자치도 화천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005090&bnefType=all&svcId=431000000116",
+    "agency": "충청북도 영동군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003332&bnefType=all&svcId=444000000110",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "강원",
-    "sigungu": "화천군",
+    "region": "충북",
+    "sigungu": "영동군",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -17300,22 +17479,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "432000000241",
-    "name": "재가노인 식사배달",
-    "summary": "도움이 필요한 저소득 어르신에 대한 반찬 배달 지원",
-    "support": "○ 저소득 독거노인 / 노인부부 가구에 대한 반찬 또는 부식 지원",
-    "target": "○ 저소득 독거노인 또는 노인부부 등",
+    "id": "445000000109",
+    "name": "저소득 재가노인 식사배달",
+    "summary": "식사가 어려운 저소득 재가노인에게 주 1회 밑반찬 배달 지원",
+    "support": "○ 거동이 불편하여 경로식당을 이용하기 어려운 저소득 재가결식노인에게 밑반찬을 배달하여 노인건강증진에 기여\r\n\r\n○ 주 1회 밑반찬 배달\r\n\r\n○ 수행기관 : 진천군 노인복지관, 진천지역자활센터, 생거진천노인복지센터, 초평나눔의 집",
+    "target": "○ 거동이 불편하여 식사준비가 어려운 저소득 재가노인",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "강원특별자치도 양구군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003795&bnefType=all&svcId=432000000241",
+    "method": "방문신청",
+    "agency": "충청북도 진천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003496&bnefType=all&svcId=445000000109",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "강원",
-    "sigungu": "양구군",
+    "region": "충북",
+    "sigungu": "진천군",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -17355,119 +17534,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "435000000145",
-    "name": "경로식당 무료급식 지원",
-    "summary": "기초생활수급 및 차상위 어르신에게 무료급식 제공",
-    "support": "○ 주 5회 경로식당 무료급식(노인복지관)",
-    "target": "○ 양양군내 기초생활수급 및 차상위 어르신",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "강원특별자치도 양양군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004032&bnefType=all&svcId=435000000145",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "강원",
-    "sigungu": "양양군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "444000000129",
-    "name": "저소득 재가노인 식사배달 지원",
-    "summary": "수급자 및 차상위계층 등 식사 해결이 어려운 어르신에게 주 매주1회 밑반찬 배달 지원",
-    "support": "○ 기초수급자 및 차상위계층 등 식사해결이 어려운 재가 어르신에게 매주1회 밑반찬 배달 지원",
-    "target": "○ 기초수급자 및 차상위 계층 식사 해결이 어려운 어르신",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "충청북도 영동군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005615&bnefType=all&svcId=444000000129",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
-      "max": 120
-    },
-    "region": "충북",
-    "sigungu": "영동군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "462000000359",
-    "name": "전입지원금",
-    "summary": "태안군으로 전입한 청년들에게 이사비 지원",
-    "support": "태안군으로 전입한 청년들에게 이사비 지원\r\n- 이사비 + 부동산 중개보수비까지 생애 1회, 최대 40만원 한도 내 실비지원",
-    "target": "○ 공고년 기준 18세~45세 청년가구\r\n○ '24.1.1.이후 태안군으로 전입 후 1개월 이상 경과한 청년 세대주\r\n○ 기준중위소득 150%이하(1인가가 3,343,000원 이하)\r\n○ 세대주(신청인) 및 세대원 전원 무주택자\r\n○ 임차보증금 5천만원 이하이고 월세 60만원 이하",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청남도 태안군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128913&bnefType=all&svcId=462000000359",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 45
-    },
-    "region": "충남",
-    "sigungu": "태안군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "445000000109",
-    "name": "저소득 재가노인 식사배달",
-    "summary": "식사가 어려운 저소득 재가노인에게 주 1회 밑반찬 배달 지원",
-    "support": "○ 거동이 불편하여 경로식당을 이용하기 어려운 저소득 재가결식노인에게 밑반찬을 배달하여 노인건강증진에 기여\r\n\r\n○ 주 1회 밑반찬 배달\r\n\r\n○ 수행기관 : 진천군 노인복지관, 진천지역자활센터, 생거진천노인복지센터, 초평나눔의 집",
-    "target": "○ 거동이 불편하여 식사준비가 어려운 저소득 재가노인",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청북도 진천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003496&bnefType=all&svcId=445000000109",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "충북",
-    "sigungu": "진천군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "446000000123",
     "name": "노인 위생용품 지원",
     "summary": "노인성 질환을 앓고 있는 노인에게 위생용품 지원",
@@ -17494,22 +17560,52 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "470000000124",
-    "name": "결혼이민자 정착을 위한 운전면허 지원",
-    "summary": "운전면허를 취득한 결혼이민자에게 실기교육비 70% 지원",
-    "support": "○ 남원시 관내 주소를 둔 결혼이민자 중 운전면허 필기 합격 취득자에게 실기교육비용 70%를 지원\r\n - 1인당 50만원 지원",
-    "target": "○ 남원시 관내 주소를 둔 결혼이민자 중 운전면허 필기 합격 취득자",
+    "id": "470000000132",
+    "name": "치매치료관리비 지원(국민건강보험공단 예탁)",
+    "summary": "소득수준에 상관없이 신청자에 한하여 월 3만원 한도 내에서 치매 약제비 본인부담금을 지원",
+    "support": "● 지원 대상(4가지 요건 충족자)\r\n○ (연령기준) 만 60세 이상인 자(초로기 치매 환자도 선정가능)\r\n○ (진단기준) 의료기관에서 치매로 진단을 받은 치매환자\r\n○ (소득기준) -기준 중위소득 140% 이하인 경우(국비 지원)\r\n                        -기준 중위소득 140% 초과인 경우(시비 지원)\r\n○ (치료기준) 치매치료제 성분이 포함된 급여 치매약을 처방받은 경우\r\n- (치매치료제 성분) Donepezil, Galantamine, Rivastigmine, Memantine\r\n- 혈관성치매(F01)로 진단받은 환자는 치매치료제 성분 또는 아래 혈관성치매치료제 성분이 포함된 급여약을 처방받은 경우\r\n- (혈관성치매치료제 성분) Aspirin, Cilostazol, Clopidogrel, Ticlopidine, Triflusal, Warfarin\r\n- 혈관성치매의 Donepezil 처방은 비급여로 전환(2019년 7월)되어 지원 대상에서 제외",
+    "target": "● 지원 대상(4가지 요건 충족자)\r\n○ (연령기준) 만 60세 이상(초로기 치매환자도 지원 가능)\r\n○ (진단기준) 의료기관에서 치매로 진단을 받은 치매환자\r\n○ (치료기준) 치매치료제 성분이 포함된 약을 처방받은 경우\r\n○ (소득기준) -기준 중위소득 140% 이하인 경우(국비 지원)\r\n                        -기준 중위소득 140% 이상인 경우(시비 지원)",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "전북특별자치도 남원시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006000&bnefType=all&svcId=470000000124",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104405&bnefType=all&svcId=470000000132",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
+      "min": 60,
+      "max": 120
     },
     "region": "전북",
     "sigungu": "남원시",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "101~200%",
+        "200% 초과"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "462000000359",
+    "name": "전입지원금",
+    "summary": "태안군으로 전입한 청년들에게 이사비 지원",
+    "support": "태안군으로 전입한 청년들에게 이사비 지원\r\n- 이사비 + 부동산 중개보수비까지 생애 1회, 최대 40만원 한도 내 실비지원",
+    "target": "○ 공고년 기준 18세~45세 청년가구\r\n○ '24.1.1.이후 태안군으로 전입 후 1개월 이상 경과한 청년 세대주\r\n○ 기준중위소득 150%이하(1인가가 3,343,000원 이하)\r\n○ 세대주(신청인) 및 세대원 전원 무주택자\r\n○ 임차보증금 5천만원 이하이고 월세 60만원 이하",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청남도 태안군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128913&bnefType=all&svcId=462000000359",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 45
+    },
+    "region": "충남",
+    "sigungu": "태안군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -18266,18 +18362,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "515000000164",
-    "name": "625참전유공자 교통비지원",
-    "summary": "6.25참전유공자 택시이용권(의성사랑카드) 지원(월 5만)",
-    "support": "6.25참전유공자 택시이용권(의성사랑카드) 지원(월 5만)",
-    "target": "6.25참전유공자(본인)",
+    "id": "515000000102",
+    "name": "사망한 참전유공자 배우자 복지수당",
+    "summary": "사망한 참전유공자의 배우자에게 복지수당 지급",
+    "support": "○ 월 10만원 수당 매월 지급\r\n\r\n○ 관련 조례 : 의성군 참전유공자 지원 조례",
+    "target": "○ 지급일 기준 의성군에 주소를 둔 사망한 6.25전쟁 및 월남전 참전유공자의 배우자",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "경상북도 의성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803806&bnefType=all&svcId=515000000164",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000977&bnefType=all&svcId=515000000102",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "경북",
@@ -18621,25 +18717,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "393000000109",
-    "name": "방문건강관리서비스",
-    "summary": "기초생활수급자 등 건강위험군에게 방문건강관리서비스 지원",
-    "support": "○ 건강 취약계층에 방문간호사가 가정에 방문\r\n - 만성질환(고혈압, 당뇨) 관리 \r\n - 건강 문제 스크리닝, 건강관리서비스 제공\r\n - 보건소 내외 자원연계",
-    "target": "○ 기초생활수급자, 차상위, 65세 이상 만성질환 등을 가진 건강위험군",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경기도 안산시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001263&bnefType=all&svcId=393000000109",
+    "id": "324000000110",
+    "name": "명절맞이 위문물품 지원(양로시설)",
+    "summary": "양로시설 입소 어르신에게 명절맞이 위문물품 지원",
+    "support": "○ 양로시설 입소 어르신에게 명절맞이 위문물품 지원\r\n   - 70만원 / 연 2회",
+    "target": "○ 양로시설 입소어르신",
+    "deadline": "별도 신청절차 없음(설/추석 명절 지원)",
+    "method": "신청불필요",
+    "agency": "서울특별시 강동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004269&bnefType=all&svcId=324000000110",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "경기",
-    "sigungu": "안산시",
+    "region": "서울",
+    "sigungu": "강동구",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -18699,28 +18798,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "404000000103",
-    "name": "독거노인 건강음료비 지원",
-    "summary": "만 65세 이상 독거노인에게 건강음료지원",
-    "support": "○ 만 65세 이상 노인 중 고독사 고위험군 저소득 독거노인 건강음료지원",
-    "target": "○ 만 65세 이상 노인 중 고위험군 저소득 독거노인\r\n○ 유사·중복 서비스 대상 제외",
+    "id": "393000000109",
+    "name": "방문건강관리서비스",
+    "summary": "기초생활수급자 등 건강위험군에게 방문건강관리서비스 지원",
+    "support": "○ 건강 취약계층에 방문간호사가 가정에 방문\r\n - 만성질환(고혈압, 당뇨) 관리 \r\n - 건강 문제 스크리닝, 건강관리서비스 제공\r\n - 보건소 내외 자원연계",
+    "target": "○ 기초생활수급자, 차상위, 65세 이상 만성질환 등을 가진 건강위험군",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경기도 하남시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000491&bnefType=all&svcId=404000000103",
+    "agency": "경기도 안산시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001263&bnefType=all&svcId=393000000109",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "하남시",
+    "sigungu": "안산시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -18780,22 +18876,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "417000000131",
-    "name": "무료급식 대상자 특별식 지원",
-    "summary": "60세 이상 저소득 노인에게 명절 및 어버이날 식사 제공",
-    "support": "○ 명절(설, 추석) 및 어버이날에 떡국, 송편 등을 제공",
-    "target": "○ 경로식당 무료급식\r\n - 60세 이상 저소득(기초생활수급자 및 차상위계층) 노인\r\n\r\n○ 저소득 재가노인 식사배달\r\n - 60세 이상 노인(기초생활수급 노인 및 차상위계층)으로 거동이 불편하여 경로식당 이용이 어려워서 결식이 우려되는 노인",
+    "id": "404000000103",
+    "name": "독거노인 건강음료비 지원",
+    "summary": "만 65세 이상 독거노인에게 건강음료지원",
+    "support": "○ 만 65세 이상 노인 중 고독사 고위험군 저소득 독거노인 건강음료지원",
+    "target": "○ 만 65세 이상 노인 중 고위험군 저소득 독거노인\r\n○ 유사·중복 서비스 대상 제외",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경기도 양평군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005624&bnefType=all&svcId=417000000131",
+    "agency": "경기도 하남시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000491&bnefType=all&svcId=404000000103",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "양평군",
+    "sigungu": "하남시",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -18994,32 +19090,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "524000000193",
-    "name": "작지만 특별한 결혼식 지원",
-    "summary": "경북 내 공공예식장 등을 활용하여 작은결혼식을  한 경우 300만원 예식비용 지원",
-    "support": "작은결혼식을 실시한 부부에게 결혼식 비용 지원(최대 300만원)",
-    "target": "○ 지원대상: 결혼식일 기준 만 19세~39세인 신혼부부 중 1인 이상이 주민등록상 도내 6개월 이상 연속하여 거주, 정산서류 제출일까지 주소를 유지\r\n                      (신청자는 경북에 주소를 두어야 함)하고, 2026년도 기간 중에 해당 시군에서 혼인신고를 완료한 부부\r\n                      \r\n      * 작은결혼식 기준: 하객 수 100명 이하(양가 합산), 도내 공공예식장 등을 활용한 결혼식",
-    "deadline": "2026.02.01~2026.12.31",
-    "method": "방문신청",
-    "agency": "경상북도 봉화군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2172918&bnefType=all&svcId=524000000193",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 39
-    },
-    "region": "경북",
-    "sigungu": "봉화군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "558000000119",
     "name": "고령운전자 운전면허 자진반납 지원",
     "summary": "운전면허증을 자진반납하는 경우 인센티브(지역화폐 10만원) 지급",
@@ -19046,22 +19116,51 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "333000000381",
-    "name": "해운대구 출산지원금 지원",
-    "summary": "(첫째아)50만원, (둘째이후)100만원/신청서 접수 다음달 10일 1회 지급",
-    "support": "<해운대구 출산지원금>\r\n\r\n1. 지급대상\r\n-부산광역시 해운대구에 출생신고(주민등록)한 모든 출생아\r\n-부 또는 모와 자녀가 모두 자녀 출생신고일에 현재 해운대구 동일한 주민등록지에 등재 및 거주하여야함\r\n(첫째자녀 지원금은 2026. 1. 1.이후 출생아부터 지원)\r\n(출산지원금 신청 후 출산지원금 지급 전 타시도로 전출할 경우 지급대상 아님)\r\n\r\n2. 신청시기: 아동 출생일로부터 6개월 이내 신청(부득이한 사유가 있는 경우에는 아동출생일로부터 1년 이내 신청가능) \r\n\r\n3. 지급금액\r\n-(첫째아) 50만원\r\n-(둘째아 이후) 100만원\r\n\r\n4. 지급일: 신청서 접수 다음달 10일 지급\r\n\r\n5. 지급방법: 보호자(신청인) 계좌이체",
-    "target": "-부산광역시 해운대구에 출생신고(주민등록)한 모든 출생아\r\n-부 또는 모와 자녀가 모두 자녀 출생신고일에 현재 해운대구 동일한 주민등록지에 등재 및 거주하여야함\r\n(첫째자녀 지원금은 2026. 1. 1.이후 출생아부터 지원)\r\n(출산지원금 신청 후 출산지원금 지급 전 타시도로 전출할 경우 지급대상 아님)",
-    "deadline": "출생일로부터 6개월이내 신청(단, 부득이한 사유가 있는 경우에는 1년이내 신청가능)",
-    "method": "정부24온라인신청||방문신청",
+    "id": "333000000376",
+    "name": "해운대구 무의탁 노인세대 지원",
+    "summary": "저소득층 독거노인에게 명절 위로금 및 경로의 달 격려금 지원",
+    "support": "○ 무의탁 독거노인세대 명절위로금\r\n - 대상 : 기초생활수급자(생계,의료) 무의탁 독거노인\r\n - 지원 : 명절 위로금 5만원\r\n\r\n○ 저소득층 독거노인 명절 위로금\r\n - 대상 : 65세 이상 차상위, 저소득층 독거노인\r\n - 지원 : 명절 위로금 2만원\r\n\r\n○ 경로의달 무의탁 노인세대 격려\r\n - 대상 : 차상위,저소득층 무의탁 독거노인세대\r\n - 지원 :  위로금 2만원",
+    "target": "○ 무의탁 독거노인세대 명절위로금\r\n- 기초생활수급자무의탁 독거노인\r\n\r\n○ 저소득층 독거노인 명절위로금\r\n- 65세이상 차상위계층, 저소득 독거노인\r\n\r\n○ 경로의 달 무의탁 노인세대 격려\r\n- 65세이상 차상위계층, 저소득 무의탁 독거노인",
+    "deadline": "신청불필요",
+    "method": "신청불필요",
     "agency": "부산광역시 해운대구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104458&bnefType=all&svcId=333000000381",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006345&bnefType=all&svcId=333000000376",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
+      "min": 65,
+      "max": 120
     },
     "region": "부산",
     "sigungu": "해운대구",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "351050000129",
+    "name": "[미추홀구] 한의약 난임치료 지원",
+    "summary": "한의약 난임치료 대상자 3개월간 한약재 치료(1인당 150만원 범위내)",
+    "support": "○ 지원횟수 : 연1회(3개월간)\r\n○ 지원내용 : 난임치료 한약재 3개월간 지원(1인당 150만원 범위내), 치료 종료 후 3개월간 임신여부 확인\r\n○ 선정방법 : 한의약 난임 치료 선정기준(난임 검사결과, 여성 호르몬 수치 등)에 따른 선정\r\n○ 치료기관 : 한의약 난임치료 지정한의원  71개소\r\n※ 첩약복용기간동안(3개월)  난임부부 시술비 지원을 지원 불가(자비로 양방난임수술 시 지원 가능)",
+    "target": "○ 관내 난임진단을 받은 부부(사실혼도 신청 가능)",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "인천광역시 미추홀구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2179019&bnefType=all&svcId=351050000129",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 48
+    },
+    "region": "인천",
+    "sigungu": "미추홀구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -19104,25 +19203,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "422000000111",
-    "name": "방문건강관리 허약노인 영양제 제공",
-    "summary": "방문건강관리사업 대상 허약노인에게 영양제 제공",
-    "support": "방문건강관리사업 등록 대상자 중 허약 노인에게 영양제 제공",
-    "target": "○ 노인 대상 허약 기초측정표 기준 4~ 12점 측정자",
+    "id": "417000000131",
+    "name": "무료급식 대상자 특별식 지원",
+    "summary": "60세 이상 저소득 노인에게 명절 및 어버이날 식사 제공",
+    "support": "○ 명절(설, 추석) 및 어버이날에 떡국, 송편 등을 제공",
+    "target": "○ 경로식당 무료급식\r\n - 60세 이상 저소득(기초생활수급자 및 차상위계층) 노인\r\n\r\n○ 저소득 재가노인 식사배달\r\n - 60세 이상 노인(기초생활수급 노인 및 차상위계층)으로 거동이 불편하여 경로식당 이용이 어려워서 결식이 우려되는 노인",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "강원특별자치도 태백시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002000&bnefType=all&svcId=422000000111",
+    "agency": "경기도 양평군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005624&bnefType=all&svcId=417000000131",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
-    "region": "강원",
-    "sigungu": "태백시",
+    "region": "경기",
+    "sigungu": "양평군",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -19130,22 +19232,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "351050000129",
-    "name": "[미추홀구] 한의약 난임치료 지원",
-    "summary": "한의약 난임치료 대상자 3개월간 한약재 치료(1인당 150만원 범위내)",
-    "support": "○ 지원횟수 : 연1회(3개월간)\r\n○ 지원내용 : 난임치료 한약재 3개월간 지원(1인당 150만원 범위내), 치료 종료 후 3개월간 임신여부 확인\r\n○ 선정방법 : 한의약 난임 치료 선정기준(난임 검사결과, 여성 호르몬 수치 등)에 따른 선정\r\n○ 치료기관 : 한의약 난임치료 지정한의원  71개소\r\n※ 첩약복용기간동안(3개월)  난임부부 시술비 지원을 지원 불가(자비로 양방난임수술 시 지원 가능)",
-    "target": "○ 관내 난임진단을 받은 부부(사실혼도 신청 가능)",
+    "id": "358000000113",
+    "name": "귀농인 지원",
+    "summary": "귀농인에게 정착장려금, 이사비용 등 지원",
+    "support": "○ 사업대상 : 도시지역에서 농업전업으로 옹진군 전입하고 농업경영체에 등록된 세대주(만 20세 이상 65세 이하), 타직종 겸업불가\r\n\r\n○ 지원내용\r\n - 정착장려금 1,200만원(세대 4인이상), 720만원(세대 2인~3인), 480만원(세대 1인) \r\n - 이사비용 최대 100만원\r\n - 교육훈련비 최대 30만원\r\n - 농업기반사업비 최대 2,000만원\r\n - 주택수리비 최대 600만원\r\n - 농지임차비 최대 600만원",
+    "target": "○ 도시지역에서 농업전업으로 옹진군 전입하고 농업경영체에 등록된 세대주(만20세 이상 65세 이하)",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "인천광역시 미추홀구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2179019&bnefType=all&svcId=351050000129",
+    "method": "방문신청",
+    "agency": "인천광역시 옹진군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002983&bnefType=all&svcId=358000000113",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 48
+      "min": 20,
+      "max": 65
     },
     "region": "인천",
-    "sigungu": "미추홀구",
+    "sigungu": "옹진군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -19182,15 +19284,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "422000000114",
-    "name": "저소득 재가노인 식사배달",
-    "summary": "65세 이상 독거어르신에게 도시락 및 간편식 제공",
-    "support": "○ 65세 이상 독거어르신을 대상으로 도시락 지원\r\n - 평일 : 도시락 지원\r\n - 주말 : 간편식 제공",
-    "target": "○ 취약계층 65세 이상 독거어르신",
+    "id": "422000000111",
+    "name": "방문건강관리 허약노인 영양제 제공",
+    "summary": "방문건강관리사업 대상 허약노인에게 영양제 제공",
+    "support": "방문건강관리사업 등록 대상자 중 허약 노인에게 영양제 제공",
+    "target": "○ 노인 대상 허약 기초측정표 기준 4~ 12점 측정자",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "강원특별자치도 태백시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002003&bnefType=all&svcId=422000000114",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002000&bnefType=all&svcId=422000000111",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -19201,87 +19303,6 @@ window.BENEFITS = [
     "regionCheck": false,
     "income": {
       "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "358000000113",
-    "name": "귀농인 지원",
-    "summary": "귀농인에게 정착장려금, 이사비용 등 지원",
-    "support": "○ 사업대상 : 도시지역에서 농업전업으로 옹진군 전입하고 농업경영체에 등록된 세대주(만 20세 이상 65세 이하), 타직종 겸업불가\r\n\r\n○ 지원내용\r\n - 정착장려금 1,200만원(세대 4인이상), 720만원(세대 2인~3인), 480만원(세대 1인) \r\n - 이사비용 최대 100만원\r\n - 교육훈련비 최대 30만원\r\n - 농업기반사업비 최대 2,000만원\r\n - 주택수리비 최대 600만원\r\n - 농지임차비 최대 600만원",
-    "target": "○ 도시지역에서 농업전업으로 옹진군 전입하고 농업경영체에 등록된 세대주(만20세 이상 65세 이하)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "인천광역시 옹진군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002983&bnefType=all&svcId=358000000113",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 20,
-      "max": 65
-    },
-    "region": "인천",
-    "sigungu": "옹진군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "352000000122",
-    "name": "참전유공자수당 및 사망위로금 지원",
-    "summary": "65세 이상 연수구 거주 참전유공자 본인(25만원)/사망한참전유공자의 배우자(5만원)지원",
-    "support": "○ 65세 이상의 연수구에 거주하고있는 참전유공자 및 배우자에게 수당 지원\r\n※ 65세 이상 : (2026년 기준) 1961년생 생일이 속한 달부터 대상",
-    "target": "○ 65세이상의 연수구에 거주하고있는 참전유공자 및 사망한 참전유공자의 배우자\r\n※ 65세 이상 : (2026년 기준) 1961년생 생일이 속한 달부터 대상",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "인천광역시 연수구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2142117&bnefType=all&svcId=352000000122",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "인천",
-    "sigungu": "연수구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "427000000250",
-    "name": "저소득 주민 국민건강보험료 지원",
-    "summary": "저소득 주민에게 국민건강보험료 지원",
-    "support": "○ 영월군에 주소를 둔 국민건강보험공단 지역가입자로서 건강보험료 부과금액이 “최저보험료 이하”인 65세 이상 노인세대 건강보험료 지원",
-    "target": "○ 건강보험료 부과금액이 \"최저보험료 이하\"인 65세 이상 노인세대",
-    "deadline": "건강보험공단 매월 명단 추출 통보",
-    "method": "신청불필요",
-    "agency": "강원특별자치도 영월군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006254&bnefType=all&svcId=427000000250",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "강원",
-    "sigungu": "영월군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
     },
     "categories": [
       "혜택"
@@ -19321,22 +19342,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "358000000134",
-    "name": "노인 보청기 지원 사업",
-    "summary": "저소득 어르신을 대상으로 보청기 지원",
-    "support": "○ 지원목적 : 난청으로 불편을 겪는 저소득 어르신에게 보청기를 지원하여 환자 중심의 의료서비스 제공\r\n\r\n○지원대상 : 관내 65세 이상 기초생활수급자, 차상위계층, 기초연금수급자 중 옹진군 1년 이상 거주자\r\n\r\n○지원내용 : - 보청기 구입비 최대 999천원\r\n                      - 후기적합비용 최대 180천원",
-    "target": "○ 65세 이상 기초생활수급자\r\n○ 65세 이상 차상위계층\r\n○ 65세 이상 기초연금 수급자 \r\n\r\n* 단, 옹진군 거주 1년이상",
+    "id": "352000000122",
+    "name": "참전유공자수당 및 사망위로금 지원",
+    "summary": "65세 이상 연수구 거주 참전유공자 본인(25만원)/사망한참전유공자의 배우자(5만원)지원",
+    "support": "○ 65세 이상의 연수구에 거주하고있는 참전유공자 및 배우자에게 수당 지원\r\n※ 65세 이상 : (2026년 기준) 1961년생 생일이 속한 달부터 대상",
+    "target": "○ 65세이상의 연수구에 거주하고있는 참전유공자 및 사망한 참전유공자의 배우자\r\n※ 65세 이상 : (2026년 기준) 1961년생 생일이 속한 달부터 대상",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "인천광역시 옹진군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110122&bnefType=all&svcId=358000000134",
+    "agency": "인천광역시 연수구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2142117&bnefType=all&svcId=352000000122",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "인천",
-    "sigungu": "옹진군",
+    "sigungu": "연수구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -19347,28 +19368,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "430000000153",
-    "name": "저소득 노인가구 국민건강보험료 지원",
-    "summary": "월 건강보험료가 최저보험료인 65세 이상 저소득 노인가구인 건강보험료 지원",
-    "support": "○ 최저보험료 이하 65세 이상 독거노인 및 노인부부세대(저소득 노인가구)의 건강보험료 지원",
-    "target": "○ 최저보험료이하를 납부하고 있는 65세 이상 독거노인 및 노인부부세대",
-    "deadline": "신청불필요",
-    "method": "신청불필요",
-    "agency": "강원특별자치도 철원군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006067&bnefType=all&svcId=430000000153",
+    "id": "422000000114",
+    "name": "저소득 재가노인 식사배달",
+    "summary": "65세 이상 독거어르신에게 도시락 및 간편식 제공",
+    "support": "○ 65세 이상 독거어르신을 대상으로 도시락 지원\r\n - 평일 : 도시락 지원\r\n - 주말 : 간편식 제공",
+    "target": "○ 취약계층 65세 이상 독거어르신",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "강원특별자치도 태백시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002003&bnefType=all&svcId=422000000114",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "강원",
-    "sigungu": "철원군",
+    "sigungu": "태백시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -19402,103 +19420,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "373000000127",
-    "name": "고령농가 벼 육묘 지원",
-    "summary": "고령농가(만 60세 이상) 벼 육묘 구입비 일부 지원",
-    "support": "○ 지원대상 : 우리군에 주소를 두고 우리군 관내 농지에 벼 재배중인 만60세 이상(1965. 12. 31.이전 출생) 농업인 및 청년창업농\r\n  ┌ 농업인 : 사업시행일 현재 울주군 거주 벼 재배 농업인\r\n  └ 농  지 : 울주군, 울주군과 연접한 다른 시·군·구 중 연접한 읍·면·동내의 벼 재배 농지\r\n○ 지원기준 : 27상자/1,000㎡(최대한도량, 한도량 내 희망물량 선택가능)\r\n○ 지원금액 : 정액지원(3,300원/상자)\r\n○ 기준단가 : 4,800원/상자 \r\n  - 구입단가가 기준단가 이상일 경우 초과금액은 자부담\r\n  - 육묘 운반과 관련하여 반드시 육묘업체에 문의 및 협의필요",
-    "target": "○ 관내 만 60세 이상 벼 재배 농업인",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "울산광역시 울주군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005556&bnefType=all&svcId=373000000127",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
-      "max": 120
-    },
-    "region": "울산",
-    "sigungu": "울주군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "443000000104",
-    "name": "저소득 재가노인 밑반찬 지원",
-    "summary": "거동이 불편한 저소득 노인에게 밑반찬 지원 및 안부확인",
-    "support": "○ 거동이 불편한 저소득 노인의 결식예방을 위한 밑반찬 지원 및 안부확인 등 사회안전망 구축",
-    "target": "○ 거동불편한 60세이상 독거노인 중 기초생활수급자 및 차상위 가구",
+    "id": "358000000134",
+    "name": "노인 보청기 지원 사업",
+    "summary": "저소득 어르신을 대상으로 보청기 지원",
+    "support": "○ 지원목적 : 난청으로 불편을 겪는 저소득 어르신에게 보청기를 지원하여 환자 중심의 의료서비스 제공\r\n\r\n○지원대상 : 관내 65세 이상 기초생활수급자, 차상위계층, 기초연금수급자 중 옹진군 1년 이상 거주자\r\n\r\n○지원내용 : - 보청기 구입비 최대 999천원\r\n                      - 후기적합비용 최대 180천원",
+    "target": "○ 65세 이상 기초생활수급자\r\n○ 65세 이상 차상위계층\r\n○ 65세 이상 기초연금 수급자 \r\n\r\n* 단, 옹진군 거주 1년이상",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "충청북도 옥천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002377&bnefType=all&svcId=443000000104",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
-      "max": 120
-    },
-    "region": "충북",
-    "sigungu": "옥천군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "391000000550",
-    "name": "평택시 난임부부 약제비 지원(평택보건소)",
-    "summary": "난임 시술과 직접적 관련 있는 원외처방 약제비에 대해 정부지원금액 한도 내에서 지원",
-    "support": "○ 지원대상 \r\n  - 주민등록등본상 관할 보건소에서 난임부부 시술비 지원 결정을 받은자 중 시술과 직접적 관련이 있는 원외약 처방을 받은 경우\r\n   -시술 후 정부지원금 지원 잔액이 남은 경우에 한함\r\n\r\n○  지원내용 : 난임부부 시술 약제비 지원\r\n - 시술과 직접적 관련이 있는 원외약 처방을 받은 경우 구비서류 제출시 원외약 처방 약제비에 대하여 정부지원금 한도 내에서 지급\r\n - 약제비 지원금액과 시술 의료기관에  지급한 금액의 합산액이  정부지원금 상한액을 초과하지 못함\r\n\r\n○  지원절차 : 시술 종료 후 1개월 이내 관할 보건소로 신청\r\n\r\n○  지급절차 : 의료기관의 시술비 청구금액 확인 후 지급되므로 개인이 신청한 금액과 차이가 날 수 있으며 지급에 다소 시간이 소요됨",
-    "target": "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 정부 지원금 잔액이 남은 자\r\n(주민등록등본상 관할 보건소에서 난임부부 시술비 지원 신청 및 지원결정을 받은 자)",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청||직접입력",
-    "agency": "경기도 평택시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163231&bnefType=all&svcId=391000000550",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 49
-    },
-    "region": "경기",
-    "sigungu": "평택시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "390000000114",
-    "name": "고령운전자 운전면허 자진반납 지원",
-    "summary": "만 65세 이상 운전면허 반납자에게 지역화폐 지급",
-    "support": "○ 지원대상 : 광명시에 주소를 두고 운전면허를 반납하여 실효된 만 65세 이상의 사람\r\n - 경기도 조례공포일 2019년 3월 13일부터 자진반납 지원신청한 자\r\n\r\n○ 지원내용 : 광명지역화폐 10만원 지급  단, 실운전 사실 증빙 시 20만원 지급\r\n\r\n ※ 2026년 예산소진으로 2027년에 신청 가능",
-    "target": "○ 광명시에 주소를 두고 운전면허를 반납하여 실효된 만 65세 이상의 사람",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경기도 광명시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004278&bnefType=all&svcId=390000000114",
+    "agency": "인천광역시 옹진군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110122&bnefType=all&svcId=358000000134",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "경기",
-    "sigungu": "광명시",
+    "region": "인천",
+    "sigungu": "옹진군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -19509,22 +19446,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "443000000118",
-    "name": "저소득 어르신 무료식사 제공",
-    "summary": "○ 60세 이상 기초생활수급자 및 차상위계층에 무료식사 제공",
-    "support": "○ 저소득 어르신을 대상으로 무료식사 제공",
-    "target": "○ 60세이상 기초생활수급자 및 차상위",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청북도 옥천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004190&bnefType=all&svcId=443000000118",
+    "id": "427000000250",
+    "name": "저소득 주민 국민건강보험료 지원",
+    "summary": "저소득 주민에게 국민건강보험료 지원",
+    "support": "○ 영월군에 주소를 둔 국민건강보험공단 지역가입자로서 건강보험료 부과금액이 “최저보험료 이하”인 65세 이상 노인세대 건강보험료 지원",
+    "target": "○ 건강보험료 부과금액이 \"최저보험료 이하\"인 65세 이상 노인세대",
+    "deadline": "건강보험공단 매월 명단 추출 통보",
+    "method": "신청불필요",
+    "agency": "강원특별자치도 영월군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006254&bnefType=all&svcId=427000000250",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
-    "region": "충북",
-    "sigungu": "옥천군",
+    "region": "강원",
+    "sigungu": "영월군",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -19564,15 +19501,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "390000000432",
-    "name": "고혈압·당뇨병 진료비, 약제비 지원",
-    "summary": "관내 거주 고혈압·당뇨병 환자 진료비, 약제비 지원",
-    "support": "관내 거주 만65세 이상 고혈압·당뇨병 환자를 대상으로 (고혈압·당뇨병 등록 관리 사업 참여 의료기관, 약국을 통한) 진료비, 약제비 지원",
-    "target": "관내 거주 만 65세 이상 고혈압·당뇨병 환자",
+    "id": "390000000114",
+    "name": "고령운전자 운전면허 자진반납 지원",
+    "summary": "만 65세 이상 운전면허 반납자에게 지역화폐 지급",
+    "support": "○ 지원대상 : 광명시에 주소를 두고 운전면허를 반납하여 실효된 만 65세 이상의 사람\r\n - 경기도 조례공포일 2019년 3월 13일부터 자진반납 지원신청한 자\r\n\r\n○ 지원내용 : 광명지역화폐 10만원 지급  단, 실운전 사실 증빙 시 20만원 지급\r\n\r\n ※ 2026년 예산소진으로 2027년에 신청 가능",
+    "target": "○ 광명시에 주소를 두고 운전면허를 반납하여 실효된 만 65세 이상의 사람",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "경기도 광명시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2125704&bnefType=all&svcId=390000000432",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004278&bnefType=all&svcId=390000000114",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -19590,22 +19527,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "447000000107",
-    "name": "경로식당 무료급식 지원",
-    "summary": "소외된 65세 이상 노인을 대상으로 점심급식 무료 제공",
-    "support": "○ 소외된 65세 이상 어르신께 점심 무료급식 제공",
-    "target": "○ 음성군 거주 65세 이상 노인",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청북도 음성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002381&bnefType=all&svcId=447000000107",
+    "id": "430000000153",
+    "name": "저소득 노인가구 국민건강보험료 지원",
+    "summary": "월 건강보험료가 최저보험료인 65세 이상 저소득 노인가구인 건강보험료 지원",
+    "support": "○ 최저보험료 이하 65세 이상 독거노인 및 노인부부세대(저소득 노인가구)의 건강보험료 지원",
+    "target": "○ 최저보험료이하를 납부하고 있는 65세 이상 독거노인 및 노인부부세대",
+    "deadline": "신청불필요",
+    "method": "신청불필요",
+    "agency": "강원특별자치도 철원군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006067&bnefType=all&svcId=430000000153",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "충북",
-    "sigungu": "음성군",
+    "region": "강원",
+    "sigungu": "철원군",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -19645,22 +19582,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "397000000113",
-    "name": "노인생활안정 지원",
-    "summary": "관내 거주하는 노인을 대상으로 장수수당, 장수축하금 등 지원",
-    "support": "○ 장수수당 : 관내에서 6개월 이상 연속 거주하고 있는 만 80세 이상 장수 노인에 대해 신청한 달부터 월 3만원씩 지급 \r\n\r\n○ 장수축하금 : 관내에서 1년 이상 연속 거주하고 있는 만 90세 이상  장수 어르신에게 생애 1회 100만원을 현금으로 지급\r\n\r\n○ 저소득 노인 사회활동 장려금 : 3년 이상 관내에 계속 주소를 두고 거주하는 만75세 이상 기초생활보장수급자 및 차상위 대상자에게 매월 5만원을 지역화폐로 지급",
-    "target": "○ 장수수당 : 만 80세 이상 관내에서 6개월 이상 연속 거주하고 있는 장수 노인\r\n\r\n○ 장수축하금 : 관내에서 1년 이상 연속 거주하고 있는 만 90세 이상  장수 어르신\r\n\r\n○ 저소득 노인 사회활동 장려금 : 3년 이상 관내에 계속 주소를 두고 거주하는 만75세 이상 기초생활보장수급자 및 차상위 대상자",
+    "id": "390000000432",
+    "name": "고혈압·당뇨병 진료비, 약제비 지원",
+    "summary": "관내 거주 고혈압·당뇨병 환자 진료비, 약제비 지원",
+    "support": "관내 거주 만65세 이상 고혈압·당뇨병 환자를 대상으로 (고혈압·당뇨병 등록 관리 사업 참여 의료기관, 약국을 통한) 진료비, 약제비 지원",
+    "target": "관내 거주 만 65세 이상 고혈압·당뇨병 환자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경기도 과천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002118&bnefType=all&svcId=397000000113",
+    "agency": "경기도 광명시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2125704&bnefType=all&svcId=390000000432",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "과천시",
+    "sigungu": "광명시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -19671,22 +19608,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "447000000119",
-    "name": "취약노인 국민건강보험료 지원",
-    "summary": "저소득 노인세대에 건강보험료 지원",
-    "support": "1. 서비스정의: 65세 이상 취약노인을 대상으로 건강보험료 지원하는 서비스\r\n2. 지원내용: 음성군에 주소를 둔 건강보험 지역가입자로서 예산 범위 내에서 지원할 수 있는 최저보험료 이하 저소득 가구에게 건강보험료를 지원(국민건강보험공단에 지원금 지급)",
-    "target": "1. 지원대상: 저소득 가구의 건강보험료 및 장기요양보험료 지원대상은 음성군에 주소를 둔 국민건강보험공단 지역가입자로서 65세 이상 노인세대\r\n2. 제외대상: 다른 법률에 의해 지원을 받는 세대는 제외\r\n3. 유의사항: 그 외 사항은 [음성군 저소득 가구 건강보험료 및 장기요양보험료 지원 조례] 참고",
+    "id": "443000000104",
+    "name": "저소득 재가노인 밑반찬 지원",
+    "summary": "거동이 불편한 저소득 노인에게 밑반찬 지원 및 안부확인",
+    "support": "○ 거동이 불편한 저소득 노인의 결식예방을 위한 밑반찬 지원 및 안부확인 등 사회안전망 구축",
+    "target": "○ 거동불편한 60세이상 독거노인 중 기초생활수급자 및 차상위 가구",
     "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "충청북도 음성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005420&bnefType=all&svcId=447000000119",
+    "method": "방문신청",
+    "agency": "충청북도 옥천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002377&bnefType=all&svcId=443000000104",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "충북",
-    "sigungu": "음성군",
+    "sigungu": "옥천군",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -19726,29 +19663,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "408000000551",
-    "name": "치매 치료관리비 본인부담금 확대 지원",
-    "summary": "중위소득 140% 초과자에게 치매치료관리비 본인부담금 지원",
-    "support": "○ 치매환자의 치매약제비 본인부담금 또는 약 처방 당일의 진료비 본인부담금을 월 3만원 상한 내 실비 지원",
-    "target": "○ 기준 중위소득 140% 초과자(140%이하자는 지원예산 별도)",
+    "id": "391000000104",
+    "name": "사망 참전유공자의 배우자 복지수당",
+    "summary": "사망한 참전유공자의 배우자에게 복지수당 지원",
+    "support": "○ 사망 참전유공자의 배우자에게 월 5만원 지원",
+    "target": "○ 사망 참전유공자의 배우자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경기도 안성시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006555&bnefType=all&svcId=408000000551",
+    "agency": "경기도 평택시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000174&bnefType=all&svcId=391000000104",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "안성시",
+    "sigungu": "평택시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "101~200%",
-        "200% 초과"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -19756,27 +19689,26 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "470000000132",
-    "name": "치매치료관리비 지원(국민건강보험공단 예탁)",
-    "summary": "소득수준에 상관없이 신청자에 한하여 월 3만원 한도 내에서 치매 약제비 본인부담금을 지원",
-    "support": "● 지원 대상(4가지 요건 충족자)\r\n○ (연령기준) 만 60세 이상인 자(초로기 치매 환자도 선정가능)\r\n○ (진단기준) 의료기관에서 치매로 진단을 받은 치매환자\r\n○ (소득기준) -기준 중위소득 140% 이하인 경우(국비 지원)\r\n                        -기준 중위소득 140% 초과인 경우(시비 지원)\r\n○ (치료기준) 치매치료제 성분이 포함된 급여 치매약을 처방받은 경우\r\n- (치매치료제 성분) Donepezil, Galantamine, Rivastigmine, Memantine\r\n- 혈관성치매(F01)로 진단받은 환자는 치매치료제 성분 또는 아래 혈관성치매치료제 성분이 포함된 급여약을 처방받은 경우\r\n- (혈관성치매치료제 성분) Aspirin, Cilostazol, Clopidogrel, Ticlopidine, Triflusal, Warfarin\r\n- 혈관성치매의 Donepezil 처방은 비급여로 전환(2019년 7월)되어 지원 대상에서 제외",
-    "target": "● 지원 대상(4가지 요건 충족자)\r\n○ (연령기준) 만 60세 이상(초로기 치매환자도 지원 가능)\r\n○ (진단기준) 의료기관에서 치매로 진단을 받은 치매환자\r\n○ (치료기준) 치매치료제 성분이 포함된 약을 처방받은 경우\r\n○ (소득기준) -기준 중위소득 140% 이하인 경우(국비 지원)\r\n                        -기준 중위소득 140% 이상인 경우(시비 지원)",
+    "id": "443000000118",
+    "name": "저소득 어르신 무료식사 제공",
+    "summary": "○ 60세 이상 기초생활수급자 및 차상위계층에 무료식사 제공",
+    "support": "○ 저소득 어르신을 대상으로 무료식사 제공",
+    "target": "○ 60세이상 기초생활수급자 및 차상위",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "전북특별자치도 남원시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104405&bnefType=all&svcId=470000000132",
+    "agency": "충청북도 옥천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004190&bnefType=all&svcId=443000000118",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
-    "region": "전북",
-    "sigungu": "남원시",
+    "region": "충북",
+    "sigungu": "옥천군",
     "regionCheck": false,
     "income": {
       "brackets": [
-        "101~200%",
-        "200% 초과"
+        "0~50%"
       ],
       "partial": true
     },
@@ -19812,22 +19744,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "421000000640",
-    "name": "보훈가족 지원",
-    "summary": "독립유공자의 유족에게 연 3회 위문 지원, 연 1인당 100만원 의료비 지원",
-    "support": "○ 독립유공자 위문(3·1절, 보훈의달, 광복절)\r\n○ 독립유공자 의료비 지원 (연 1인 100만원, 배우자 포함 200만원)",
-    "target": "○ 동해시 거주 독립유공자 유족",
+    "id": "397000000113",
+    "name": "노인생활안정 지원",
+    "summary": "관내 거주하는 노인을 대상으로 장수수당, 장수축하금 등 지원",
+    "support": "○ 장수수당 : 관내에서 6개월 이상 연속 거주하고 있는 만 80세 이상 장수 노인에 대해 신청한 달부터 월 3만원씩 지급 \r\n\r\n○ 장수축하금 : 관내에서 1년 이상 연속 거주하고 있는 만 90세 이상  장수 어르신에게 생애 1회 100만원을 현금으로 지급\r\n\r\n○ 저소득 노인 사회활동 장려금 : 3년 이상 관내에 계속 주소를 두고 거주하는 만75세 이상 기초생활보장수급자 및 차상위 대상자에게 매월 5만원을 지역화폐로 지급",
+    "target": "○ 장수수당 : 만 80세 이상 관내에서 6개월 이상 연속 거주하고 있는 장수 노인\r\n\r\n○ 장수축하금 : 관내에서 1년 이상 연속 거주하고 있는 만 90세 이상  장수 어르신\r\n\r\n○ 저소득 노인 사회활동 장려금 : 3년 이상 관내에 계속 주소를 두고 거주하는 만75세 이상 기초생활보장수급자 및 차상위 대상자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "강원특별자치도 동해시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005449&bnefType=all&svcId=421000000640",
+    "agency": "경기도 과천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002118&bnefType=all&svcId=397000000113",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
-    "region": "강원",
-    "sigungu": "동해시",
+    "region": "경기",
+    "sigungu": "과천시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -19838,22 +19770,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "474100000030",
-    "name": "거동불편 저소득 재가노인 식사배달서비스",
-    "summary": "○ 국1/반찬5/과일및간식1, 총 7가지를 주 1회 배달",
-    "support": "○1식 5천원 상당의 반찬을 1일 1식, 월 30일, 년 12개월 지원",
-    "target": "○ 도시근로자 월평균소득 미만 가구중 거동이 불편하여 경로식당을 이용하지 못하여 결식 우려가 있는 60세 이상 노인\r\n○ 결식우려가 있는 저소득(기초수급자 및 차상위, 기타 저소득 독거인) 55~59세인 사람\r\n○ 기타 독거노인 등 시장.군수.구청장이 필요하다고 인정되는 자",
-    "deadline": "상시신청",
+    "id": "444000000129",
+    "name": "저소득 재가노인 식사배달 지원",
+    "summary": "수급자 및 차상위계층 등 식사 해결이 어려운 어르신에게 주 매주1회 밑반찬 배달 지원",
+    "support": "○ 기초수급자 및 차상위계층 등 식사해결이 어려운 재가 어르신에게 매주1회 밑반찬 배달 지원",
+    "target": "○ 기초수급자 및 차상위 계층 식사 해결이 어려운 어르신",
+    "deadline": "접수기관 별 상이",
     "method": "방문신청",
-    "agency": "전북특별자치도 무주군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170133&bnefType=all&svcId=474100000030",
+    "agency": "충청북도 영동군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005615&bnefType=all&svcId=444000000129",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 55,
+      "min": 60,
       "max": 120
     },
-    "region": "전북",
-    "sigungu": "무주군",
+    "region": "충북",
+    "sigungu": "영동군",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -19899,25 +19831,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "427000000247",
-    "name": "참전유공자 배우자수당",
-    "summary": "사망한 참전유공자의 배우자에게 배우자수당 지원",
-    "support": "○ 사망한 참전유공자의 배우자에게 월 200,000원 지원",
-    "target": "○ 6.25전쟁 및 월남전쟁에 참전하고 사망한 참전유공자의 배우자",
+    "id": "408000000551",
+    "name": "치매 치료관리비 본인부담금 확대 지원",
+    "summary": "중위소득 140% 초과자에게 치매치료관리비 본인부담금 지원",
+    "support": "○ 치매환자의 치매약제비 본인부담금 또는 약 처방 당일의 진료비 본인부담금을 월 3만원 상한 내 실비 지원",
+    "target": "○ 기준 중위소득 140% 초과자(140%이하자는 지원예산 별도)",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "강원특별자치도 영월군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006131&bnefType=all&svcId=427000000247",
+    "agency": "경기도 안성시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006555&bnefType=all&svcId=408000000551",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
-    "region": "강원",
-    "sigungu": "영월군",
+    "region": "경기",
+    "sigungu": "안성시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "101~200%",
+        "200% 초과"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -19925,25 +19861,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "476100000024",
-    "name": "노인 목욕비 지원",
-    "summary": "작은목욕탕을 이용하기 어려운 주민에게 목욕비 지원",
-    "support": "작은목욕탕을 이용하기 어려운 주민에게 목욕비(쿠폰) 연 13매 지원(1매당 5천원)\r\n(임실읍, 운암면(광석, 학암, 선거, 월면, 지천), 신평(창인, 대리), 성수, 관촌, 오수, 지사)",
-    "target": "임실군에 주민등록을 두고 거주하는 65세 이상 주민 중 작은목욕탕을 이용하기 어려운 분\r\n(임실읍, 운암(광석, 학암, 선거, 월면, 지천), 신평(창인, 대리), 성수, 관촌, 오수, 지사 대상)",
-    "deadline": "상반기, 하반기 1회 지급",
-    "method": "신청불필요",
-    "agency": "전북특별자치도 임실군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169640&bnefType=all&svcId=476100000024",
+    "id": "447000000107",
+    "name": "경로식당 무료급식 지원",
+    "summary": "소외된 65세 이상 노인을 대상으로 점심급식 무료 제공",
+    "support": "○ 소외된 65세 이상 어르신께 점심 무료급식 제공",
+    "target": "○ 음성군 거주 65세 이상 노인",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청북도 음성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002381&bnefType=all&svcId=447000000107",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "전북",
-    "sigungu": "임실군",
+    "region": "충북",
+    "sigungu": "음성군",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -19977,27 +19916,52 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "444000000110",
-    "name": "노인 보청기 구입비 지원",
-    "summary": "65세 이상 수급자 어르신에게  난청으로 일상생활에 불편을 겪는 보청기 구입비 지원",
-    "support": "○ 난청으로 불편을 겪는 어르신에게 보청기 구입비 지원",
-    "target": "○ 기초연금수급자 및 기초수급자로서 관내1년이상 주소지거주, 65세이상",
-    "deadline": "상반기 중 별도 공지",
+    "id": "421000000640",
+    "name": "보훈가족 지원",
+    "summary": "독립유공자의 유족에게 연 3회 위문 지원, 연 1인당 100만원 의료비 지원",
+    "support": "○ 독립유공자 위문(3·1절, 보훈의달, 광복절)\r\n○ 독립유공자 의료비 지원 (연 1인 100만원, 배우자 포함 200만원)",
+    "target": "○ 동해시 거주 독립유공자 유족",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "충청북도 영동군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003332&bnefType=all&svcId=444000000110",
+    "agency": "강원특별자치도 동해시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005449&bnefType=all&svcId=421000000640",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 60,
+      "max": 120
+    },
+    "region": "강원",
+    "sigungu": "동해시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "447000000119",
+    "name": "취약노인 국민건강보험료 지원",
+    "summary": "저소득 노인세대에 건강보험료 지원",
+    "support": "1. 서비스정의: 65세 이상 취약노인을 대상으로 건강보험료 지원하는 서비스\r\n2. 지원내용: 음성군에 주소를 둔 건강보험 지역가입자로서 예산 범위 내에서 지원할 수 있는 최저보험료 이하 저소득 가구에게 건강보험료를 지원(국민건강보험공단에 지원금 지급)",
+    "target": "1. 지원대상: 저소득 가구의 건강보험료 및 장기요양보험료 지원대상은 음성군에 주소를 둔 국민건강보험공단 지역가입자로서 65세 이상 노인세대\r\n2. 제외대상: 다른 법률에 의해 지원을 받는 세대는 제외\r\n3. 유의사항: 그 외 사항은 [음성군 저소득 가구 건강보험료 및 장기요양보험료 지원 조례] 참고",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "충청북도 음성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005420&bnefType=all&svcId=447000000119",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
     "region": "충북",
-    "sigungu": "영동군",
+    "sigungu": "음성군",
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%",
-        "51~75%"
+        "0~50%"
       ],
       "partial": true
     },
@@ -20007,25 +19971,80 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "489000000138",
-    "name": "홀몸 어르신 돌봄 로봇 보급 서비스",
-    "summary": "노인우울검사 결과 \"중증 우울\" 진단을 받은 어르신에게 스마트 돌봄 로봇 보급",
-    "support": "○ 어르신들의 치매예방과 우울감 해소 방안으로 정서케어 스마트 돌봄로봇 보급",
-    "target": "○ 노인 우울검사 결과 \"중증 우울\"에 해당하는 어르신 \r\n○ 외로움,우울감을 호소하는 관내 홀로사는 어르신",
-    "deadline": "별도 신청 없음(치매안심센터 및 맞춤돌봄 수행기관 추천)",
-    "method": "신청불필요",
-    "agency": "전남광주통합특별시 보성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006612&bnefType=all&svcId=489000000138",
+    "id": "470000000124",
+    "name": "결혼이민자 정착을 위한 운전면허 지원",
+    "summary": "운전면허를 취득한 결혼이민자에게 실기교육비 70% 지원",
+    "support": "○ 남원시 관내 주소를 둔 결혼이민자 중 운전면허 필기 합격 취득자에게 실기교육비용 70%를 지원\r\n - 1인당 50만원 지원",
+    "target": "○ 남원시 관내 주소를 둔 결혼이민자 중 운전면허 필기 합격 취득자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "전북특별자치도 남원시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006000&bnefType=all&svcId=470000000124",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 18,
+      "max": 44
     },
-    "region": "전남광주통합특별시",
-    "sigungu": "보성군",
+    "region": "전북",
+    "sigungu": "남원시",
     "regionCheck": false,
     "income": {
       "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "427000000247",
+    "name": "참전유공자 배우자수당",
+    "summary": "사망한 참전유공자의 배우자에게 배우자수당 지원",
+    "support": "○ 사망한 참전유공자의 배우자에게 월 200,000원 지원",
+    "target": "○ 6.25전쟁 및 월남전쟁에 참전하고 사망한 참전유공자의 배우자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "강원특별자치도 영월군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006131&bnefType=all&svcId=427000000247",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 60,
+      "max": 120
+    },
+    "region": "강원",
+    "sigungu": "영월군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "474100000030",
+    "name": "거동불편 저소득 재가노인 식사배달서비스",
+    "summary": "○ 국1/반찬5/과일및간식1, 총 7가지를 주 1회 배달",
+    "support": "○1식 5천원 상당의 반찬을 1일 1식, 월 30일, 년 12개월 지원",
+    "target": "○ 도시근로자 월평균소득 미만 가구중 거동이 불편하여 경로식당을 이용하지 못하여 결식 우려가 있는 60세 이상 노인\r\n○ 결식우려가 있는 저소득(기초수급자 및 차상위, 기타 저소득 독거인) 55~59세인 사람\r\n○ 기타 독거노인 등 시장.군수.구청장이 필요하다고 인정되는 자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "전북특별자치도 무주군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170133&bnefType=all&svcId=474100000030",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 55,
+      "max": 120
+    },
+    "region": "전북",
+    "sigungu": "무주군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -20088,28 +20107,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "506000000122",
-    "name": "노인 활동보조기 지원",
-    "summary": "65세 이상 거동불편 어르신에게 노인활동보조기 지원",
-    "support": "○ 관내 65세 이상 거동불편한 어르신에게 노인활동보조기(실버카) 1가구당 1회 지급",
-    "target": "○ 65세 이상 거동불편한 어르신으로 실버카가 필요한 자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상북도 김천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004496&bnefType=all&svcId=506000000122",
+    "id": "476100000024",
+    "name": "노인 목욕비 지원",
+    "summary": "작은목욕탕을 이용하기 어려운 주민에게 목욕비 지원",
+    "support": "작은목욕탕을 이용하기 어려운 주민에게 목욕비(쿠폰) 연 13매 지원(1매당 5천원)\r\n(임실읍, 운암면(광석, 학암, 선거, 월면, 지천), 신평(창인, 대리), 성수, 관촌, 오수, 지사)",
+    "target": "임실군에 주민등록을 두고 거주하는 65세 이상 주민 중 작은목욕탕을 이용하기 어려운 분\r\n(임실읍, 운암(광석, 학암, 선거, 월면, 지천), 신평(창인, 대리), 성수, 관촌, 오수, 지사 대상)",
+    "deadline": "상반기, 하반기 1회 지급",
+    "method": "신청불필요",
+    "agency": "전북특별자치도 임실군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169640&bnefType=all&svcId=476100000024",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "경북",
-    "sigungu": "김천시",
+    "region": "전북",
+    "sigungu": "임실군",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -20173,28 +20189,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "541000000114",
-    "name": "노인 무료급식 제공",
-    "summary": "만 65세 이상 저소득 노인에게 도시락 및 밑반찬 제공",
-    "support": "○ 만 65세 이상 저소득 노인(기초생활수급자, 차상위계층 등)에게 도시락 및 밑반찬 제공",
-    "target": "만65세 이상 저소득 노인(기초생활수급자, 차상위계층 등)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상남도 창녕군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006366&bnefType=all&svcId=541000000114",
+    "id": "489000000138",
+    "name": "홀몸 어르신 돌봄 로봇 보급 서비스",
+    "summary": "노인우울검사 결과 \"중증 우울\" 진단을 받은 어르신에게 스마트 돌봄 로봇 보급",
+    "support": "○ 어르신들의 치매예방과 우울감 해소 방안으로 정서케어 스마트 돌봄로봇 보급",
+    "target": "○ 노인 우울검사 결과 \"중증 우울\"에 해당하는 어르신 \r\n○ 외로움,우울감을 호소하는 관내 홀로사는 어르신",
+    "deadline": "별도 신청 없음(치매안심센터 및 맞춤돌봄 수행기관 추천)",
+    "method": "신청불필요",
+    "agency": "전남광주통합특별시 보성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006612&bnefType=all&svcId=489000000138",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "경남",
-    "sigungu": "창녕군",
+    "region": "전남광주통합특별시",
+    "sigungu": "보성군",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -20254,22 +20267,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "475000000216",
-    "name": "거동불편 재가노인 식사배달",
-    "summary": "결식 우려가 있는 65세 이상 저소득노인에게 도시락 및 반찬 제공",
-    "support": "○ 저소득노인에게 도시락 및 반찬 등 제공(360일)",
-    "target": "○ 식사를 거를 우려가 있는 65세 이상 저소득 노인(수급자, 차상위계층, 저소득 독거노인 등)",
+    "id": "506000000122",
+    "name": "노인 활동보조기 지원",
+    "summary": "65세 이상 거동불편 어르신에게 노인활동보조기 지원",
+    "support": "○ 관내 65세 이상 거동불편한 어르신에게 노인활동보조기(실버카) 1가구당 1회 지급",
+    "target": "○ 65세 이상 거동불편한 어르신으로 실버카가 필요한 자",
     "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "전북특별자치도 장수군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003744&bnefType=all&svcId=475000000216",
+    "method": "방문신청",
+    "agency": "경상북도 김천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004496&bnefType=all&svcId=506000000122",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "전북",
-    "sigungu": "장수군",
+    "region": "경북",
+    "sigungu": "김천시",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -20302,6 +20315,64 @@ window.BENEFITS = [
     "regionCheck": false,
     "income": {
       "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "475000000216",
+    "name": "거동불편 재가노인 식사배달",
+    "summary": "결식 우려가 있는 65세 이상 저소득노인에게 도시락 및 반찬 제공",
+    "support": "○ 저소득노인에게 도시락 및 반찬 등 제공(360일)",
+    "target": "○ 식사를 거를 우려가 있는 65세 이상 저소득 노인(수급자, 차상위계층, 저소득 독거노인 등)",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "전북특별자치도 장수군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003744&bnefType=all&svcId=475000000216",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "전북",
+    "sigungu": "장수군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "541000000114",
+    "name": "노인 무료급식 제공",
+    "summary": "만 65세 이상 저소득 노인에게 도시락 및 밑반찬 제공",
+    "support": "○ 만 65세 이상 저소득 노인(기초생활수급자, 차상위계층 등)에게 도시락 및 밑반찬 제공",
+    "target": "만65세 이상 저소득 노인(기초생활수급자, 차상위계층 등)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상남도 창녕군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006366&bnefType=all&svcId=541000000114",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "경남",
+    "sigungu": "창녕군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -20391,6 +20462,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "490000000291",
+    "name": "화순군 군복무 청년 상해보험 가입 지원",
+    "summary": "군복무 중 사망, 상해, 질병, 후유장해 등 발생시 치료 등을 위한 보험금 지급",
+    "support": "군복무 중 사망, 상해, 질병, 후유장해 등 발생시 치료 등을 위한 보험금 지급\r\n\r\n- 상해사망(군복무중 상해로 사망한 경우) : 5천만원\r\n- 상해후유장해(군복무중 상해로 후유장해가 발생한 경우(3~100%)) : 5천만원\r\n- 질병사망(군복무중 질병으로 사망한 경우) : 5천만원\r\n- 질병후유장해(80% / 군복무중 질병으로 80% 이상의 후유장해가 발생한 경우) : 5천만원\r\n- 상해입원(일당 /군복무중 질병으로 80% 이상의 후유장해가 발생한 경우) : 5만원\r\n- 질병입원(일당 / 군복무중 질병으로 1일 이상 입원한 경우(180일 한도)) : 5만원\r\n- 외상 후 스트레스 장애(군복무중 외상 후 스트레스 장애가 발생한 경우) : 1백만원\r\n- 특정 상해성 뇌손상 진단비(군복무중 특정 상해성 뇌손상 장애가 발생한 경우) : 1백만원\r\n- 외상성절단 진단비(군복무중 신체 부위 중 외상성절단을 한 경우) : 1백만원\r\n- 뇌졸중진단비(군복무중 뇌졸중 진단시(최초 1회한)) : 3백만원\r\n- 급성심근경색진단비(군복무중 급성심근경색 진단시(최초 1회한)) : 3백만원\r\n- 골절진단비(회당 / 군복무중 사고로 인한 골절진단시) : 30만원\r\n- 화상진단비(회당 / 군복무중 사고로 인한 화상진단시) : 30만원\r\n- 수술비(군복무중 상해 / 질병으로 약관에서 정한 수술시(1회한)) : 10만원\r\n- 강력·폭력범죄상해비용(군복무중 상해와 폭행 등 약관에서 정한 피해가 발생하여 1개월초과 의사의 치료를 요하는 신체상해를 입었을경우) : 3백만원",
+    "target": "화순군에 주민등록을 두고 군복무 중인 청년\r\n - (연령)「화순군 청년기본 조례」에 따른 청년(18세~49세)\r\n - (군별) 육군, 해군, 공군, 해병대, 상근예비역, 의무경찰(경찰청 및 해양경찰청 소속), 의무소방원 등 ※ 직업군인, 경찰공무원, 소방공무원, 보충역 등은 제외\r\n - (복무) 훈련소(신교대) 입소를 위해 병영 내에 도착한 시점부터 전역 명령일까지 적용(휴가·외출 등 기간 포함)\r\n\r\n※ 별도 가입절차 없이 입대시 자동가입, 전역시 자동해지 / 보험기간 중 전입자 자동 가입, 전출자 자동 해지",
+    "deadline": "2026.05.01~2027.04.30",
+    "method": "직접입력",
+    "agency": "전남광주통합특별시 화순군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164738&bnefType=all&svcId=490000000291",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 49
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "화순군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "485000000115",
     "name": "저소득 노인 백내장수술 지원",
     "summary": "60세 이상 저소득 노인에게 백내장수술비 지원",
@@ -20436,32 +20533,6 @@ window.BENEFITS = [
     },
     "region": "전남광주통합특별시",
     "sigungu": "곡성군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "490000000291",
-    "name": "화순군 군복무 청년 상해보험 가입 지원",
-    "summary": "군복무 중 사망, 상해, 질병, 후유장해 등 발생시 치료 등을 위한 보험금 지급",
-    "support": "군복무 중 사망, 상해, 질병, 후유장해 등 발생시 치료 등을 위한 보험금 지급\r\n\r\n- 상해사망(군복무중 상해로 사망한 경우) : 5천만원\r\n- 상해후유장해(군복무중 상해로 후유장해가 발생한 경우(3~100%)) : 5천만원\r\n- 질병사망(군복무중 질병으로 사망한 경우) : 5천만원\r\n- 질병후유장해(80% / 군복무중 질병으로 80% 이상의 후유장해가 발생한 경우) : 5천만원\r\n- 상해입원(일당 /군복무중 질병으로 80% 이상의 후유장해가 발생한 경우) : 5만원\r\n- 질병입원(일당 / 군복무중 질병으로 1일 이상 입원한 경우(180일 한도)) : 5만원\r\n- 외상 후 스트레스 장애(군복무중 외상 후 스트레스 장애가 발생한 경우) : 1백만원\r\n- 특정 상해성 뇌손상 진단비(군복무중 특정 상해성 뇌손상 장애가 발생한 경우) : 1백만원\r\n- 외상성절단 진단비(군복무중 신체 부위 중 외상성절단을 한 경우) : 1백만원\r\n- 뇌졸중진단비(군복무중 뇌졸중 진단시(최초 1회한)) : 3백만원\r\n- 급성심근경색진단비(군복무중 급성심근경색 진단시(최초 1회한)) : 3백만원\r\n- 골절진단비(회당 / 군복무중 사고로 인한 골절진단시) : 30만원\r\n- 화상진단비(회당 / 군복무중 사고로 인한 화상진단시) : 30만원\r\n- 수술비(군복무중 상해 / 질병으로 약관에서 정한 수술시(1회한)) : 10만원\r\n- 강력·폭력범죄상해비용(군복무중 상해와 폭행 등 약관에서 정한 피해가 발생하여 1개월초과 의사의 치료를 요하는 신체상해를 입었을경우) : 3백만원",
-    "target": "화순군에 주민등록을 두고 군복무 중인 청년\r\n - (연령)「화순군 청년기본 조례」에 따른 청년(18세~49세)\r\n - (군별) 육군, 해군, 공군, 해병대, 상근예비역, 의무경찰(경찰청 및 해양경찰청 소속), 의무소방원 등 ※ 직업군인, 경찰공무원, 소방공무원, 보충역 등은 제외\r\n - (복무) 훈련소(신교대) 입소를 위해 병영 내에 도착한 시점부터 전역 명령일까지 적용(휴가·외출 등 기간 포함)\r\n\r\n※ 별도 가입절차 없이 입대시 자동가입, 전역시 자동해지 / 보험기간 중 전입자 자동 가입, 전출자 자동 해지",
-    "deadline": "2026.05.01~2027.04.30",
-    "method": "직접입력",
-    "agency": "전남광주통합특별시 화순군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164738&bnefType=all&svcId=490000000291",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 49
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "화순군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -20628,26 +20699,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "506000000102",
-    "name": "독거노인 전기안전 점검",
-    "summary": "수급자, 차상위 계층의 독거노인가구에 전기시설 점검 및 교육 지원",
-    "support": "○ 사업내용 : 저소득 독거노인 가구의 전기재해를 사전에 예방하여 노후생활 안정 도모\r\n\r\n○ 점검대상 : 기초생활수급자, 차상위 계층의 독거노인 70가구\r\n\r\n○ 점검방법 : 한국전기안전공사 용역 시행\r\n\r\n○ 점검내용 : 전기시설 점검, 수리 및 전기 안전 교육",
-    "target": "○ 기초생활수급자, 차상위 계층의 독거노인",
+    "id": "506000000141",
+    "name": "김천시 난자 냉동 시술비 지원",
+    "summary": "난자 채취를 위한 사전 검사비 및 시술 비용의 50% 지원(최대 200만원 한도)",
+    "support": "난자 채취를 위한 사전 검사비 및 시술 비용의 50% 지원(최대 200만원 한도)",
+    "target": "○ 시술일 기준 6개월 이상 김천시에 주민등록 주소를 두고 있는 여성으로 난소기능검사(AMH) 수치가 1.5ng/mL 이하인 자\r\n○ 기준 중위소득 180% 이하인 자",
     "deadline": "상시신청",
-    "method": "방문신청",
+    "method": "정부24온라인신청||방문신청",
     "agency": "경상북도 김천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000569&bnefType=all&svcId=506000000102",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2144617&bnefType=all&svcId=506000000141",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 18,
+      "max": 49
     },
     "region": "경북",
     "sigungu": "김천시",
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%"
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
       ],
       "partial": true
     },
@@ -20657,19 +20731,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "515000000169",
-    "name": "의성군 신혼부부 주거비용 지원(인구늘리기 시책)",
-    "summary": "전세자금 대출금 이자 또는 월세 자금 지원",
-    "support": "전세자금 대출금 이자 또는 월세 자금 지원\r\n - 가구당 월 최대 10만원 지원\r\n - 최대 24개월 지원",
-    "target": "부부 중 한명 이상이 혼인신고일 기준 1년 이전부터 의성군에 주민등록상 거주하였으며,\r\n혼인신고일 이후 부부가 함께 의성군 내 동일 주소지에 6개월 이상 거주하고 있는 혼인신고 2년 내 49세 이하 무주택 신혼부부",
+    "id": "515000000164",
+    "name": "625참전유공자 교통비지원",
+    "summary": "6.25참전유공자 택시이용권(의성사랑카드) 지원(월 5만)",
+    "support": "6.25참전유공자 택시이용권(의성사랑카드) 지원(월 5만)",
+    "target": "6.25참전유공자(본인)",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "경상북도 의성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128386&bnefType=all&svcId=515000000169",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803806&bnefType=all&svcId=515000000164",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
-      "max": 49
+      "min": 65,
+      "max": 120
     },
     "region": "경북",
     "sigungu": "의성군",
@@ -20722,6 +20796,32 @@ window.BENEFITS = [
     "age": {
       "min": 20,
       "max": 65
+    },
+    "region": "경북",
+    "sigungu": "봉화군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "524000000148",
+    "name": "결혼 예식 장려금 지원",
+    "summary": "관내에서 예식한 군민에게 결혼예식 장려금 지급(100만원)",
+    "support": "○ 관내에서 예식한 군민에게 결혼예식 장려금지급\r\n\r\n  - 지원대상: 결혼식일 현재 봉화군에 주민등록상 주소를 두고 관내 결혼예식이 가능한 장소에 결혼식을 치른 사람(혼주 포함)\r\n\r\n  - 지원금액: 예식비용에 따라 차등지급(1,000천원 이하)",
+    "target": "결혼예식일 현재 봉화군에 주민등록상 주소를 두고 군 관내에서 결혼예식을 하는 자 (혼주 포함)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상북도 봉화군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003963&bnefType=all&svcId=524000000148",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
     },
     "region": "경북",
     "sigungu": "봉화군",
@@ -20931,28 +21031,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "570000000121",
-    "name": "노인생활시설 수급자 및 환경개선비 지원",
-    "summary": "노인요양시설(우리노인전문요양원)에 입소한 기초생활수급자에게 지원금 지급",
-    "support": "○ 관내 노인요양시설(우리노인전문요양원) 입소자 중 기초생활수급자에 대하여 생일축하금, 명절위로비 등 연간 52만원 지급",
-    "target": "○ 노인요양시설(우리노인전문요양원)에 입소한 기초생활수급자",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "경기도 여주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004852&bnefType=all&svcId=570000000121",
+    "id": "330000000115",
+    "name": "명륜동 장학회(장학금 지원사업)",
+    "summary": "관내 거주 학생 중 장래가 촉망되는 장학생을 선발하여, 지역교육 발전과 우수인재 양성",
+    "support": "○ 장학생 선발기준(변경 가능)\r\n   - 성적, 건강보험료 납부 금액(부모 합산), 다자녀여부 등을 고려하여 장학회 이사회 심의를 거침\r\n\r\n○ 장학생 선정조건\r\n   - 최초 공고일기준 명륜동에 1년 이상 주민등록이 되어 있으며, 사실상 거주하고 있는 대학생\r\n       ※ 제외 : 휴학생 및 국외 학생, 대학원생, 대학원 입학 예정자",
+    "target": "○ 지원대상 선발기준\r\n  - 최초 공고일 기준 명륜동에 1년 이상 주민등록이 되어 있으며, 사실상 거주하고 있는 대학생\r\n    ※ 제외 : 휴학생 및 국외 학생, 대학원생, 대학원 입학 예정자\r\n  - 성적, 가구원수와 소득을 고려한 건강보험료 납부 금액(부, 모), 다자녀 여부 등을 고려하여 장학회 이사회 심의를 거침",
+    "deadline": "연초(변동가능)",
+    "method": "방문신청",
+    "agency": "부산광역시 동래구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803590&bnefType=all&svcId=330000000115",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 0,
       "max": 120
     },
-    "region": "경기",
-    "sigungu": "여주시",
+    "region": "부산",
+    "sigungu": "동래구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -21009,28 +21109,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "330000000115",
-    "name": "명륜동 장학회(장학금 지원사업)",
-    "summary": "관내 거주 학생 중 장래가 촉망되는 장학생을 선발하여, 지역교육 발전과 우수인재 양성",
-    "support": "○ 장학생 선발기준(변경 가능)\r\n   - 성적, 건강보험료 납부 금액(부모 합산), 다자녀여부 등을 고려하여 장학회 이사회 심의를 거침\r\n\r\n○ 장학생 선정조건\r\n   - 최초 공고일기준 명륜동에 1년 이상 주민등록이 되어 있으며, 사실상 거주하고 있는 대학생\r\n       ※ 제외 : 휴학생 및 국외 학생, 대학원생, 대학원 입학 예정자",
-    "target": "○ 지원대상 선발기준\r\n  - 최초 공고일 기준 명륜동에 1년 이상 주민등록이 되어 있으며, 사실상 거주하고 있는 대학생\r\n    ※ 제외 : 휴학생 및 국외 학생, 대학원생, 대학원 입학 예정자\r\n  - 성적, 가구원수와 소득을 고려한 건강보험료 납부 금액(부, 모), 다자녀 여부 등을 고려하여 장학회 이사회 심의를 거침",
-    "deadline": "연초(변동가능)",
+    "id": "336000000199",
+    "name": "농업인 종합건강 검진비 지원",
+    "summary": "지역농협에 가입되어 있는 관내 조합원에게 종합건강검진비 지원",
+    "support": "○ 관내 지역농협 조합원인 농업인에게 1인 30만원 한도로 종합건강검진비 지원",
+    "target": "○ 지역농협 가입되어 있는 관내 조합원",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "부산광역시 동래구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803590&bnefType=all&svcId=330000000115",
+    "agency": "부산광역시 강서구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001252&bnefType=all&svcId=336000000199",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 18,
       "max": 120
     },
     "region": "부산",
-    "sigungu": "동래구",
+    "sigungu": "서구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -21087,22 +21187,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "336000000199",
-    "name": "농업인 종합건강 검진비 지원",
-    "summary": "지역농협에 가입되어 있는 관내 조합원에게 종합건강검진비 지원",
-    "support": "○ 관내 지역농협 조합원인 농업인에게 1인 30만원 한도로 종합건강검진비 지원",
-    "target": "○ 지역농협 가입되어 있는 관내 조합원",
+    "id": "357000000113",
+    "name": "효행수당",
+    "summary": "강화군 1년이상 거주 만 85세 이상 부모를 부양하고 있는 3세대 동거가족에 효행수당 지원",
+    "support": "○ 강화군에서 1년 이상 3세대 이상의 가족이 만 85세 넘는 어르신을 실제 부양하며 함께 생활 거주하는 가구에 월 10만원의 수당을 지급",
+    "target": "1. 만 85세 이상의 부모 등을 부양하는 사람\r\n   2. 3대 이상의 직계존ㆍ비속 세대\r\n   3. 3대 이상이 함께 1년 이상 강화군에 계속하여 주민등록된 사람\r\n   4. 해당 주소지에 실제 거주하는 사실이 확인된 사람\r\n\r\n    ☞ 강화군에서 1년 이상 3세대 이상의 가족이 만 85세 넘는 어르신을 실제 부양하며 함께 생활 거주하는 가구에 월 10만원의 수당을 지급",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "부산광역시 강서구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001252&bnefType=all&svcId=336000000199",
+    "agency": "인천광역시 강화군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004421&bnefType=all&svcId=357000000113",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
       "max": 120
     },
-    "region": "부산",
-    "sigungu": "서구",
+    "region": "인천",
+    "sigungu": "강화군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -21168,28 +21268,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "357000000113",
-    "name": "효행수당",
-    "summary": "강화군 1년이상 거주 만 85세 이상 부모를 부양하고 있는 3세대 동거가족에 효행수당 지원",
-    "support": "○ 강화군에서 1년 이상 3세대 이상의 가족이 만 85세 넘는 어르신을 실제 부양하며 함께 생활 거주하는 가구에 월 10만원의 수당을 지급",
-    "target": "1. 만 85세 이상의 부모 등을 부양하는 사람\r\n   2. 3대 이상의 직계존ㆍ비속 세대\r\n   3. 3대 이상이 함께 1년 이상 강화군에 계속하여 주민등록된 사람\r\n   4. 해당 주소지에 실제 거주하는 사실이 확인된 사람\r\n\r\n    ☞ 강화군에서 1년 이상 3세대 이상의 가족이 만 85세 넘는 어르신을 실제 부양하며 함께 생활 거주하는 가구에 월 10만원의 수당을 지급",
+    "id": "423000000476",
+    "name": "희망나눔 장학금 지원",
+    "summary": "기초생활수급자 등 저소득주민의 대학생에게 등록금 또는 생활비 지원",
+    "support": "○ 관내 거주하는 저소득주민 중 학업성적이 양호하며 타의 모범이 되는\r\n    대학교 신입생 및 재학생에게 본인이 부담한 등록금 또는 생활비를 \r\n    예산 범위 내에서 1인당 최대 100만원까지 지원하여 \r\n    학력신장과 균등한 교육기회를 제공",
+    "target": "○ 기초생활수급자,\r\n○ 가구의 총소득이 공공기관이 발표한 최저생계비에 미달되는 경우\r\n○ 경지면적 0.5ha 미만의 농지를 소유하고 농업에 종사하는 농가\r\n○ 소형어선(2톤 미만의 어선)을 소유하고 어업에 종사하는 어가\r\n○ 그 밖에 생활이 어렵다고 인정될 만한 가구",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "인천광역시 강화군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004421&bnefType=all&svcId=357000000113",
+    "agency": "강원특별자치도 속초시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002050&bnefType=all&svcId=423000000476",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 0,
       "max": 120
     },
-    "region": "인천",
-    "sigungu": "강화군",
+    "region": "강원",
+    "sigungu": "속초시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -21246,28 +21349,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "423000000476",
-    "name": "희망나눔 장학금 지원",
-    "summary": "기초생활수급자 등 저소득주민의 대학생에게 등록금 또는 생활비 지원",
-    "support": "○ 관내 거주하는 저소득주민 중 학업성적이 양호하며 타의 모범이 되는\r\n    대학교 신입생 및 재학생에게 본인이 부담한 등록금 또는 생활비를 \r\n    예산 범위 내에서 1인당 최대 100만원까지 지원하여 \r\n    학력신장과 균등한 교육기회를 제공",
-    "target": "○ 기초생활수급자,\r\n○ 가구의 총소득이 공공기관이 발표한 최저생계비에 미달되는 경우\r\n○ 경지면적 0.5ha 미만의 농지를 소유하고 농업에 종사하는 농가\r\n○ 소형어선(2톤 미만의 어선)을 소유하고 어업에 종사하는 어가\r\n○ 그 밖에 생활이 어렵다고 인정될 만한 가구",
-    "deadline": "상시신청",
+    "id": "425000000634",
+    "name": "홍천군 무궁화장학금",
+    "summary": "고등학생 및 대학생에게 무궁화장학금 지원",
+    "support": "○ 장학금지급\r\n- 우수학생장학금: 고등학생(연100만원), 대학생(연200만원), 성적향상학생(연70만원)\r\n- 예체기능 특기 장학금: 고등학생(연100만원), 대학생(연200만원)\r\n- 다자녀 주거비 장학금: 대학생(연160만원)\r\n- 생활비장학금: 대학생(연200만원)",
+    "target": "○ 장학생 선발공고일 현재 본인 또는 부모 중 1명 이상이 관내에 주소를 두고 최근 5년이상 연속하여 거주한 자\r\n○ 각 장학금 선발기준(고등학생, 대학 신입생, 대학 재학생, 예체기능 특기생)에 도달한 자",
+    "deadline": "※매년 변동 가능성 있음/상반기 무궁화장학금(우수학생, 다자녀, 예체기능, 생활비) 접수: 매년 2~3월 / 하반기 무궁화장학금(생활비) 장학금 접수: 매년 8~9월",
     "method": "방문신청",
-    "agency": "강원특별자치도 속초시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002050&bnefType=all&svcId=423000000476",
+    "agency": "강원특별자치도 홍천군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001853&bnefType=all&svcId=425000000634",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
       "max": 120
     },
     "region": "강원",
-    "sigungu": "속초시",
+    "sigungu": "홍천군",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "교육"
@@ -21327,28 +21427,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "425000000634",
-    "name": "홍천군 무궁화장학금",
-    "summary": "고등학생 및 대학생에게 무궁화장학금 지원",
-    "support": "○ 장학금지급\r\n- 우수학생장학금: 고등학생(연100만원), 대학생(연200만원), 성적향상학생(연70만원)\r\n- 예체기능 특기 장학금: 고등학생(연100만원), 대학생(연200만원)\r\n- 다자녀 주거비 장학금: 대학생(연160만원)\r\n- 생활비장학금: 대학생(연200만원)",
-    "target": "○ 장학생 선발공고일 현재 본인 또는 부모 중 1명 이상이 관내에 주소를 두고 최근 5년이상 연속하여 거주한 자\r\n○ 각 장학금 선발기준(고등학생, 대학 신입생, 대학 재학생, 예체기능 특기생)에 도달한 자",
-    "deadline": "※매년 변동 가능성 있음/상반기 무궁화장학금(우수학생, 다자녀, 예체기능, 생활비) 접수: 매년 2~3월 / 하반기 무궁화장학금(생활비) 장학금 접수: 매년 8~9월",
+    "id": "461000000115",
+    "name": "예산형 공공근로사업(공공근로)",
+    "summary": "취업취약계층에 한시적 일자리를 제공하여 지역현안사업 해결 지원",
+    "support": "○ 취업취약계층에서 한시적 일자리를 제공함으로써 고용 및 생계안정 도모\r\n\r\n○ 공익사업 추진으로 주민불편해소 및 지역현안사업 해결에 기여",
+    "target": "○ 만18세 이상 근로능력자, 가구소득 기준중위소득 70%이하 이면서 재산이 4억원 이하인 자",
+    "deadline": "상반기(1월~6월) : 전년도 11월~12월 신청, 하반기(7월~12월) : 당해년도 5~6월 신청",
     "method": "방문신청",
-    "agency": "강원특별자치도 홍천군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001853&bnefType=all&svcId=425000000634",
+    "agency": "충청남도 예산군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002671&bnefType=all&svcId=461000000115",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 18,
       "max": 120
     },
-    "region": "강원",
-    "sigungu": "홍천군",
+    "region": "충남",
+    "sigungu": "예산군",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
-      "교육"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -21406,52 +21510,48 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "461000000115",
-    "name": "예산형 공공근로사업(공공근로)",
-    "summary": "취업취약계층에 한시적 일자리를 제공하여 지역현안사업 해결 지원",
-    "support": "○ 취업취약계층에서 한시적 일자리를 제공함으로써 고용 및 생계안정 도모\r\n\r\n○ 공익사업 추진으로 주민불편해소 및 지역현안사업 해결에 기여",
-    "target": "○ 만18세 이상 근로능력자, 가구소득 기준중위소득 70%이하 이면서 재산이 4억원 이하인 자",
-    "deadline": "상반기(1월~6월) : 전년도 11월~12월 신청, 하반기(7월~12월) : 당해년도 5~6월 신청",
+    "id": "467100000004",
+    "name": "전입자 무료 건강검진",
+    "summary": "무료 건강검진 기회 제공으로 주민 스스로 건강 인식 및 자가 건강관리 능력 향상",
+    "support": "무료 건강검진 기회 제공으로 주민 스스로 건강 인식 및 자가 건강관리 능력 향상",
+    "target": "타지역에서 전입한 만 18세 이상 검진 희망자 (전입후 1년이내/1회)",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "충청남도 예산군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002671&bnefType=all&svcId=461000000115",
+    "agency": "전북특별자치도 군산시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128912&bnefType=all&svcId=467100000004",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
       "max": 120
     },
-    "region": "충남",
-    "sigungu": "예산군",
+    "region": "전북",
+    "sigungu": "군산시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
   {
-    "id": "322000000125",
-    "name": "아빠 육아휴직장려금 지원",
-    "summary": "휴직기간당 월 30만원, 최대 1년\r\n1개월 미만 기간은 일할계산(1일 지급액=1만원 기준)",
-    "support": "○ 아빠 육아휴직 장려금\r\n - 신청일 기준 1년 이상 계속하여 강남구에 주민등록이 되어있는 남성 육아휴직자(대상 자녀는 강남구에 주민등록이 된 경우)\r\n - 고용보험 가입자로 육아휴직급여 수급자(공무원, 교사 등 연금 수급자 제외)\r\n - 2026. 1. 1. 이후 육아 휴직을 시작한 자\r\n - 동일한 육아휴직기간으로 고용노동부 6+6 부모육아휴직제 지원 대상자 제외\r\n   * 특례기간 종료 후 지원 가능(특례기간 제외한 휴직기간 지원)\r\n - 지급일 : 신청일 익월 25일\r\n - 육아휴직급여지급결정통지서 매월 제출(일시 제출 가능) : 고용24 출력, 주소지 동주민센터로 제출",
-    "target": "○ 신청일 기준 1년 이상 계속하여 강남구에 주민등록이 되어있는 남성 육아휴직자(대상 자녀는 강남구에 주민등록이 된 경우)\r\n - 고용보험 가입자로 육아휴직급여 수급자(공무원, 교사 등 연금 수급자 제외)\r\n - 동일한 육아휴직기간으로 고용노동부 6+6 부모육아휴직제 지원 대상자 제외(특례기간 종료 후 지원 가능)",
-    "deadline": "2026.01.01~2026.12.31",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "서울특별시 강남구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163816&bnefType=all&svcId=322000000125",
+    "id": "324000000121",
+    "name": "강동야간학교 운영 지원",
+    "summary": "배움의 기회를 놓친 구민에게 기초학습권 보장과 평등한 배움의 기회 제공",
+    "support": "○ 운영목적: 배움의 기회를 놓친 구민에게 기초학습권 보장과 평등한 배움의 기회 제공하여, 지역공동체 강화에 기여할 수 있는 주민으로 성장\r\n○ 운영기간: 1년 (2025. 11. 24. ~ 2026. 11. 23.)\r\n○ 교육내용: 3개 과목(한글,한문,영어) 3개반\r\n○ 과목별 수업일정\r\n   - 한글기초: (월) 17:30~19:00 \r\n   - 생활한자: (월) 15:30~17:00\r\n   - 생활영어: (수) 15:00~16:30",
+    "target": "○ 문해교육 및 기초학습이 필요한 강동구민",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "서울특별시 강동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2102007&bnefType=all&svcId=324000000121",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 64
+      "min": 0,
+      "max": 120
     },
     "region": "서울",
-    "sigungu": "강남구",
+    "sigungu": "강동구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -21488,88 +21588,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "467100000004",
-    "name": "전입자 무료 건강검진",
-    "summary": "무료 건강검진 기회 제공으로 주민 스스로 건강 인식 및 자가 건강관리 능력 향상",
-    "support": "무료 건강검진 기회 제공으로 주민 스스로 건강 인식 및 자가 건강관리 능력 향상",
-    "target": "타지역에서 전입한 만 18세 이상 검진 희망자 (전입후 1년이내/1회)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전북특별자치도 군산시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128912&bnefType=all&svcId=467100000004",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "전북",
-    "sigungu": "군산시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "324000000103",
-    "name": "취약계층 예방접종 지원",
-    "summary": "취약계층에게 인플루엔자, 대상포진 무료예방접종 지원",
-    "support": "○ 취약계층에게 인플루엔자, 대상포진 무료예방접종 지원",
-    "target": "○ 취약계층에게 인플루엔자, 대상포진 무료예방접종 지원",
-    "deadline": "신청 불필요",
-    "method": "정부24온라인신청||신청불필요",
-    "agency": "서울특별시 강동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001532&bnefType=all&svcId=324000000103",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "서울",
-    "sigungu": "강동구",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "327000000111",
-    "name": "부산동구 고등학생 교복구입비 지원",
-    "summary": "고등학생에게 교복구입비 지원",
-    "support": "○ 교복구입비\r\n - 2026.3.1. 현재 부산광역시 동구에 주민등록을 두고, 교복을 입는 고등학교 입학생\r\n - 30만원 1회지급\r\n\r\n ※ e바구페이(지역화폐) 또는 계좌이체로 지원",
-    "target": "○ 2026년 3월 1일 현재 부산광역시 동구에 주민등록주소를 두고, 교복을입는 1.고등학교 입학생 2.부산시 외 소재 중학교 입학생 3.대안교육기관 등 학교이외 교육기관 입학생",
-    "deadline": "3월~11월",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "부산광역시 동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005802&bnefType=all&svcId=327000000111",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "부산",
-    "sigungu": "동구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "521000000118",
     "name": "결혼이민자 가정 고향방문 지원",
     "summary": "결혼이민자 가정 고향방문 지원",
@@ -21601,6 +21619,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "327000000111",
+    "name": "부산동구 고등학생 교복구입비 지원",
+    "summary": "고등학생에게 교복구입비 지원",
+    "support": "○ 교복구입비\r\n - 2026.3.1. 현재 부산광역시 동구에 주민등록을 두고, 교복을 입는 고등학교 입학생\r\n - 30만원 1회지급\r\n\r\n ※ e바구페이(지역화폐) 또는 계좌이체로 지원",
+    "target": "○ 2026년 3월 1일 현재 부산광역시 동구에 주민등록주소를 두고, 교복을입는 1.고등학교 입학생 2.부산시 외 소재 중학교 입학생 3.대안교육기관 등 학교이외 교육기관 입학생",
+    "deadline": "3월~11월",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "부산광역시 동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005802&bnefType=all&svcId=327000000111",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "부산",
+    "sigungu": "동구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "328000000116",
     "name": "영도구↔베트남 대학생 친선교류 및 연수 참가 지원",
     "summary": "베트남 진출 국내 기업체 방문 연수 및 베트남 관광자원 견학 등 연수 기회 제공",
@@ -21623,32 +21667,6 @@ window.BENEFITS = [
     },
     "categories": [
       "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "328000000122",
-    "name": "고장·노후 지하수계량기 교체지원사업",
-    "summary": "고장·노후 지하수 계량기 교체지원\r\n(시설별 최대 2개 지원)",
-    "support": "고장·노후 지하수 계량기 교체지원\r\n(200천원/개, 시설별 최대 2개 지원)",
-    "target": "지하수이용부담금 부과대상시설 중 고장·노후 지하수 계량기(신규 및 지하수이용부담금 체납 시설 등 제외)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "부산광역시 영도구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124401&bnefType=all&svcId=328000000122",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "부산",
-    "sigungu": "영도구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "문화"
     ],
     "specialTarget": []
   },
@@ -21679,6 +21697,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "328000000122",
+    "name": "고장·노후 지하수계량기 교체지원사업",
+    "summary": "고장·노후 지하수 계량기 교체지원\r\n(시설별 최대 2개 지원)",
+    "support": "고장·노후 지하수 계량기 교체지원\r\n(200천원/개, 시설별 최대 2개 지원)",
+    "target": "지하수이용부담금 부과대상시설 중 고장·노후 지하수 계량기(신규 및 지하수이용부담금 체납 시설 등 제외)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "부산광역시 영도구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124401&bnefType=all&svcId=328000000122",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "부산",
+    "sigungu": "영도구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "문화"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "330000000104",
     "name": "참전유공자 사망위로금 지원",
     "summary": "참전유공자 유족에게 사망위로금 지급",
@@ -21695,32 +21739,6 @@ window.BENEFITS = [
     },
     "region": "부산",
     "sigungu": "동래구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "335000000113",
-    "name": "금정구 구민안전보험",
-    "summary": "구민안전보험의 보장항목에 포함된 재난이나 그밖의 사고 등으로 피해가 발생한 경우 피해 보상",
-    "support": "재난이나 그 밖의 각종 사고로 사람의 생명 · 신체 등에 피해가 발생한 경우,\r\n구민안전 보험이 보장하는 항목에 한하여 그 피해를 보상하기 위해 자치단체가 제공하는 손해배상 보험",
-    "target": "금정구에 주민등록 되어있는 주민 모두",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "부산광역시 금정구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128727&bnefType=all&svcId=335000000113",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "부산",
-    "sigungu": "금정구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -21757,6 +21775,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "335000000113",
+    "name": "금정구 구민안전보험",
+    "summary": "구민안전보험의 보장항목에 포함된 재난이나 그밖의 사고 등으로 피해가 발생한 경우 피해 보상",
+    "support": "재난이나 그 밖의 각종 사고로 사람의 생명 · 신체 등에 피해가 발생한 경우,\r\n구민안전 보험이 보장하는 항목에 한하여 그 피해를 보상하기 위해 자치단체가 제공하는 손해배상 보험",
+    "target": "금정구에 주민등록 되어있는 주민 모두",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "부산광역시 금정구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128727&bnefType=all&svcId=335000000113",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "부산",
+    "sigungu": "금정구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "336000000198",
     "name": "영농폐자재 수거비 지원",
     "summary": "관내 거주, 경작 농업인에게 영농폐자재 수거비 일부 지원",
@@ -21779,32 +21823,6 @@ window.BENEFITS = [
     },
     "categories": [
       "문화"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "338000000108",
-    "name": "아빠 육아휴직 장려금 지원",
-    "summary": "남성근로자에게 육아휴직 장려금 지원",
-    "support": "○ 지원금액 : 월 최고 30만원(최대 1년간)     \r\n - 지원대상자의 월 통상임금을 넘지 않는 범위 내에서 장려금 지급",
-    "target": "○ 아래 요건을 모두 충족하는 2020.7.1. 이후 육아휴직을 신청한 남성근로자\r\n - 육아휴직자가 관내에 신청일 기준 1년 이상 계속하여 주민등록을 두고 있는 경우 \r\n - 육아휴직 대상 자녀가 신청일 기준 현재 관내에 주민등록이 된 경우 \r\n - 「고용보험법」제70조(육아휴직 급여)에 따른 지급요건을 충족한 경우\r\n -「고용보험법 시행령」제95조의3에 따른 육아휴직 급여의 특례자는 특례적용기간을 제외하고 지원",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "부산광역시 수영구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001500&bnefType=all&svcId=338000000108",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 64
-    },
-    "region": "부산",
-    "sigungu": "수영구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
     ],
     "specialTarget": []
   },
@@ -21838,6 +21856,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "338000000108",
+    "name": "아빠 육아휴직 장려금 지원",
+    "summary": "남성근로자에게 육아휴직 장려금 지원",
+    "support": "○ 지원금액 : 월 최고 30만원(최대 1년간)     \r\n - 지원대상자의 월 통상임금을 넘지 않는 범위 내에서 장려금 지급",
+    "target": "○ 아래 요건을 모두 충족하는 2020.7.1. 이후 육아휴직을 신청한 남성근로자\r\n - 육아휴직자가 관내에 신청일 기준 1년 이상 계속하여 주민등록을 두고 있는 경우 \r\n - 육아휴직 대상 자녀가 신청일 기준 현재 관내에 주민등록이 된 경우 \r\n - 「고용보험법」제70조(육아휴직 급여)에 따른 지급요건을 충족한 경우\r\n -「고용보험법 시행령」제95조의3에 따른 육아휴직 급여의 특례자는 특례적용기간을 제외하고 지원",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "부산광역시 수영구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001500&bnefType=all&svcId=338000000108",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 64
+    },
+    "region": "부산",
+    "sigungu": "수영구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "342000000103",
     "name": "희망급여 지원",
     "summary": "질병 및 사고, 생계곤란 세대에게 희망급여 지원",
@@ -21860,32 +21904,6 @@ window.BENEFITS = [
         "0~50%"
       ],
       "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "346000000102",
-    "name": "참전유공자 사망위로금 지원",
-    "summary": "참전유공자가 사망 시 유족에게 위로금 지원",
-    "support": "○ 참전유공자 사망시 유족 위로금 지원\r\n\r\n - 지원금액 : 30만원\r\n - 대상자 사망일로부터 1년 이내 신청",
-    "target": "○ 참전 유공자 유족(1순위 배우자, 2순위 자녀)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "대구광역시 수성구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000463&bnefType=all&svcId=346000000102",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "대구",
-    "sigungu": "수성구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -21924,6 +21942,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "346000000102",
+    "name": "참전유공자 사망위로금 지원",
+    "summary": "참전유공자가 사망 시 유족에게 위로금 지원",
+    "support": "○ 참전유공자 사망시 유족 위로금 지원\r\n\r\n - 지원금액 : 30만원\r\n - 대상자 사망일로부터 1년 이내 신청",
+    "target": "○ 참전 유공자 유족(1순위 배우자, 2순위 자녀)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "대구광역시 수성구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000463&bnefType=all&svcId=346000000102",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "대구",
+    "sigungu": "수성구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "354000000108",
     "name": "미니태양광 보급사업",
     "summary": "주택에 미니태양광 설비를 설치하는 비용 지원(구비 20%, 시비60~80%)",
@@ -21946,32 +21990,6 @@ window.BENEFITS = [
     },
     "categories": [
       "문화"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "355000000102",
-    "name": "아빠 육아휴직 장려금 지원",
-    "summary": "남성근로자에게 육아휴직 장려금 지원",
-    "support": "○ 매월 최대 50만원을 최대 6개월간 지원",
-    "target": "○ 아래의 요건 모두 충족\r\n - 장려금 신청일 기준 계양구에 1년 이상 주민등록\r\n - 육아휴직 대상아동과 동일세대 주민등록\r\n - 고용보험법 제 70조 규정에 의한 지급 요건 충족\r\n - 육아휴직 급여가 통상임금의 100분의 80에 해당될 경우 지급\r\n※ 「고용보험법 시행령」 제95조 및 제95조의3에 따라 육아휴직급여가 통상임금의 80%로 전환되는 7개월차부터 신청 가능",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "인천광역시 계양구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002872&bnefType=all&svcId=355000000102",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 64
-    },
-    "region": "인천",
-    "sigungu": "계양구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
     ],
     "specialTarget": []
   },
@@ -22002,28 +22020,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "361000000104",
-    "name": "저소득주민 자녀 장학금",
-    "summary": "저소득 가구의 고등학생에게 장학금 지급",
-    "support": "○ 남구에 거주하는 저소득(기준중위소득 50%이하 가구) 주민 자녀 중 학업성적이 우수하고 품행 등이 다른 학생의 귀감이 되는 고등학생으로 동장이 추천한 사람으로, 생활실태, 성적 등을 고려하여 지급",
-    "target": "○ 당해년도 기준중위소득 50%이하의 소득가구의 고등학교 재학 중인 자",
-    "deadline": "하반기",
+    "id": "355000000102",
+    "name": "아빠 육아휴직 장려금 지원",
+    "summary": "남성근로자에게 육아휴직 장려금 지원",
+    "support": "○ 매월 최대 50만원을 최대 6개월간 지원",
+    "target": "○ 아래의 요건 모두 충족\r\n - 장려금 신청일 기준 계양구에 1년 이상 주민등록\r\n - 육아휴직 대상아동과 동일세대 주민등록\r\n - 고용보험법 제 70조 규정에 의한 지급 요건 충족\r\n - 육아휴직 급여가 통상임금의 100분의 80에 해당될 경우 지급\r\n※ 「고용보험법 시행령」 제95조 및 제95조의3에 따라 육아휴직급여가 통상임금의 80%로 전환되는 7개월차부터 신청 가능",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "전남광주통합특별시 남구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001632&bnefType=all&svcId=361000000104",
+    "agency": "인천광역시 계양구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002872&bnefType=all&svcId=355000000102",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
-      "max": 120
+      "min": 19,
+      "max": 64
     },
-    "region": "전남광주통합특별시",
-    "sigungu": "남구",
+    "region": "인천",
+    "sigungu": "계양구",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "교육"
@@ -22086,6 +22101,35 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "361000000104",
+    "name": "저소득주민 자녀 장학금",
+    "summary": "저소득 가구의 고등학생에게 장학금 지급",
+    "support": "○ 남구에 거주하는 저소득(기준중위소득 50%이하 가구) 주민 자녀 중 학업성적이 우수하고 품행 등이 다른 학생의 귀감이 되는 고등학생으로 동장이 추천한 사람으로, 생활실태, 성적 등을 고려하여 지급",
+    "target": "○ 당해년도 기준중위소득 50%이하의 소득가구의 고등학교 재학 중인 자",
+    "deadline": "하반기",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 남구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001632&bnefType=all&svcId=361000000104",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "남구",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "362000000337",
     "name": "전남광주통합특별시 북구 아빠 육아휴직 장려금 지원",
     "summary": "북구에 거주하는 육아휴직을 신청한 남성노동자에게 월30만원씩 최대 3개월 장려금 지원",
@@ -22102,32 +22146,6 @@ window.BENEFITS = [
     },
     "region": "전남광주통합특별시",
     "sigungu": "북구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "364000000103",
-    "name": "세 자녀 이상 가정 지원",
-    "summary": "세 자녀 이상 가정에 온누리상품권 지원",
-    "support": "○ 신청일 기준으로 1년전부터 대전 동구에 계속 주민등록을 두고 실제 거주하고 있는 18세 이하 세 자녀 이상 가정의 부 또는 모에게 온누리상품권(지류 또는 디지털) 10만원 지원",
-    "target": "○ 신청일 기준으로 1년 전부터 대전 동구에 계속 주민등록을 두고 실제 거주하고 있는 18세 이하 세자녀 이상 가정의 부 또는 모",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "대전광역시 동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002425&bnefType=all&svcId=364000000103",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "대전",
-    "sigungu": "동구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -22164,6 +22182,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "364000000103",
+    "name": "세 자녀 이상 가정 지원",
+    "summary": "세 자녀 이상 가정에 온누리상품권 지원",
+    "support": "○ 신청일 기준으로 1년전부터 대전 동구에 계속 주민등록을 두고 실제 거주하고 있는 18세 이하 세 자녀 이상 가정의 부 또는 모에게 온누리상품권(지류 또는 디지털) 10만원 지원",
+    "target": "○ 신청일 기준으로 1년 전부터 대전 동구에 계속 주민등록을 두고 실제 거주하고 있는 18세 이하 세자녀 이상 가정의 부 또는 모",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "대전광역시 동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002425&bnefType=all&svcId=364000000103",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 120
+    },
+    "region": "대전",
+    "sigungu": "동구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "367000000121",
     "name": "저소득주민자녀 장학금 지원",
     "summary": "기초생활보수급자, 차상위계층의 성적 우수 고등학생에게 장학금지원",
@@ -22180,35 +22224,6 @@ window.BENEFITS = [
     },
     "region": "대전",
     "sigungu": "유성구",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "368000000104",
-    "name": "저소득주민자녀 장학금",
-    "summary": "학업성적이 우수한 저소득주민자녀 학생에게 장학금 지원",
-    "support": "○ 저소득주민자녀 장학금 지원\r\n - 저소득주민자녀 중·고등학생 10명, 1인당 60만원 지원",
-    "target": "○ 관내 거주하는 저소득주민자녀 중 학업성적이 우수한 학생\r\n - 대덕구 관내에 거주하는 저소득 주민자녀\r\n   (1순위) 국민기초생활보장법에 의한 \"\"수급자\"\" 및 \"\"차상위계층\"\"\r\n   (2순위) 초중고 교육비지원 수급가구\r\n   (3순위) 기준중위소득 80%이하 가구\r\n - 학업성적\r\n ㆍ중학생: 당해학년(직전 학기) 과목 전체 평균성적이 70점 이상인 자\r\n ㆍ고등학생 : 당해학년(직전 학기) 과목 전체 평균성적이 3등급 이상인 학생\"",
-    "deadline": "11월",
-    "method": "방문신청",
-    "agency": "대전광역시 대덕구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002308&bnefType=all&svcId=368000000104",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "대전",
-    "sigungu": "대덕구",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -22251,6 +22266,35 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "368000000104",
+    "name": "저소득주민자녀 장학금",
+    "summary": "학업성적이 우수한 저소득주민자녀 학생에게 장학금 지원",
+    "support": "○ 저소득주민자녀 장학금 지원\r\n - 저소득주민자녀 중·고등학생 10명, 1인당 60만원 지원",
+    "target": "○ 관내 거주하는 저소득주민자녀 중 학업성적이 우수한 학생\r\n - 대덕구 관내에 거주하는 저소득 주민자녀\r\n   (1순위) 국민기초생활보장법에 의한 \"\"수급자\"\" 및 \"\"차상위계층\"\"\r\n   (2순위) 초중고 교육비지원 수급가구\r\n   (3순위) 기준중위소득 80%이하 가구\r\n - 학업성적\r\n ㆍ중학생: 당해학년(직전 학기) 과목 전체 평균성적이 70점 이상인 자\r\n ㆍ고등학생 : 당해학년(직전 학기) 과목 전체 평균성적이 3등급 이상인 학생\"",
+    "deadline": "11월",
+    "method": "방문신청",
+    "agency": "대전광역시 대덕구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002308&bnefType=all&svcId=368000000104",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "대전",
+    "sigungu": "대덕구",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "369000000102",
     "name": "유료 예방접종(B형간염) 자체지원",
     "summary": "주민을 대상으로 B형간염 등 예방접종비용을 일부 지원함",
@@ -22267,6 +22311,32 @@ window.BENEFITS = [
     },
     "region": "울산",
     "sigungu": "중구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "362000000109",
+    "name": "소외계층 장례 지원",
+    "summary": "무연고, 저소득 주민이 사망 시 장례지원 서비스 제공",
+    "support": "○ 무연고, 저소득 주민을 위한 장례지원서비스\r\n\r\n○ 무연고자 : 가족이나 주소, 신분, 직업 등을 알 수 없어 신원이 불분명한 사람",
+    "target": "○ 저소득 사망자로 연고자가 없거나 알 수 없는 경우",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 북구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005519&bnefType=all&svcId=362000000109",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 120
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "북구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -22306,35 +22376,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "344000000108",
-    "name": "지역사회서비스투자사업",
-    "summary": "개별 맞춤형 사회서비스 지원",
-    "support": "○ 아동·청소년 심리지원 서비스\r\n\r\n○ 아동·청소년 바른자세교정 통합운동 서비스\r\n\r\n○ 초등 사회성, 인지향상 프로그램 \"나무늘보\"\r\n\r\n○ 시각장애인 안마서비스\r\n\r\n○ 노인 운동서비스“황금빛 뇌인생”\r\n\r\n○ 노인정서 치유서비스 \"마음건강 지킴이\"\r\n\r\n○ 노인 \"DHA주산 뇌운동\" 프로그램\r\n\r\n○ 부모`아동 상호관계 증진서비스\r\n\r\n○ 부모코칭프로그램 \"당당한 맘, 펀펀한 맘\"\r\n\r\n○ 가족관계회복 솔루션서비스\r\n\r\n○ 약물도박 중독가정 기능회복 토탈케어\r\n\r\n○ 정신건강증진 서비스\r\n\r\n○ 장애인 보조기기 렌탈서비스\r\n\r\n○ 청년신체건강 증진서비스(대구시 공모사엄)",
-    "target": "○ 지원 대상 : 기준 중위소득 120%~140% 이하(단, 지자체 및 서비스에 따라 상이) \r\n \r\n○ 연령 기준 : 서비스별 상이\r\n\r\n○ 소견서, 진단서, 평가서 등 서비스별 상이",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "대구광역시 남구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006401&bnefType=all&svcId=344000000108",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "대구",
-    "sigungu": "남구",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "101~200%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "392000000170",
     "name": "성인문해 교육 제공",
     "summary": "동두천시 관내 성인문해학습자들을 대상으로 기초문해, 생활문해 등 교육과정을 제공",
@@ -22357,6 +22398,35 @@ window.BENEFITS = [
     },
     "categories": [
       "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "364000000102",
+    "name": "명절(설, 추석) 어려운 이웃 위문",
+    "summary": "동 행정복지센터 추천에 의한 저소득세대에 명절 위문 상품권 전달",
+    "support": "설, 추석 명절에 기초생활보장수급자 중 동 행정복지센터 추천에 의한 세대별 2만원 상당 상품권 전달",
+    "target": "기초생활보장수급자 중 동 행정복지센터 추천에 의한 세대",
+    "deadline": "신청절차없음",
+    "method": "신청불필요",
+    "agency": "대전광역시 동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000371&bnefType=all&svcId=364000000102",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "대전",
+    "sigungu": "동구",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -22387,48 +22457,74 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "362000000109",
-    "name": "소외계층 장례 지원",
-    "summary": "무연고, 저소득 주민이 사망 시 장례지원 서비스 제공",
-    "support": "○ 무연고, 저소득 주민을 위한 장례지원서비스\r\n\r\n○ 무연고자 : 가족이나 주소, 신분, 직업 등을 알 수 없어 신원이 불분명한 사람",
-    "target": "○ 저소득 사망자로 연고자가 없거나 알 수 없는 경우",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 북구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005519&bnefType=all&svcId=362000000109",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "북구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "402000000138",
-    "name": "군포시 시민정보화교육 운영",
-    "summary": "군포시민 대상 AI·디지털 정보화교육 운영",
-    "support": "※ 2026년 3분기 군포시 AI·디지털 정보화교육 모집 안내 ※\r\n\r\n■ 모집기간 : 2026. 7. 20.(월) 10:00 ~ 7.24.(금) 18:00\r\n■ 신청방법 ※ [붙임3]의 정보화교육 유의사항을 필히 확인하여 수강신청\r\n ① 온라인접수 : 군포시청 홈페이지(https://gunpo.go.kr) 회원가입/로그인 후 신청 ※ 아래 [붙임4] 참조\r\n ☞ 분야별정보 > 교육 > 군포시정보교육센터 > 교육접수\r\n ② 방문접수 : 군포시 정보교육센터 방문하여 접수 (군포시 산본로324번길 8, 504호)\r\n  ※ 신분증 지참, 월-금 10:00-18:00 운영 (12:00-13:00 점심시간)\r\n ○ 선정방법 : 접수인원이 수강생 정원을 초과한 강의는 추첨으로 선발\r\n - 선정자 발표 : 7. 27.(월) 18시, 군포시 홈페이지 및 신청자 개별 문자 통보\r\n ※ 잔여좌석 발생 강의에 대하여 7. 28.(화) ~ 7. 29.(수) 추가모집 예정 (잔여좌석 없을 시 미실시)\r\n ※ 신청인원이 수강정원의 50% 미만일 시 폐강\r\n■ 신청대상 : 군포시민\r\n ※ 2026년 2기 시민정보화교육 수강생은 미수료(출석률 70% 미만)일 시 수강 불가\r\n■ 개설강좌 : 13개 강좌\r\n ※ 강의세부계획 및 유의사항은 [붙임2,3] 참조\r\n■ 교육일정 : 2026. 8. 3.(월) ~ 10. 1.(목) / 기간 중 7~8주 과정\r\n○ 주1회 수업 7~8차시, 주2회 수업 14~16차시\r\n○ 1인 1강좌 수강 원칙 (정원 미달강좌 포함)\r\n☎ 문의처: 군포시 정보교육센터(031-390-4049 / 0761)\r\n\r\n========================================================================\r\n\r\n□ 군포시민 대상 AI·디지털 정보화교육 운영\r\n ❍ 교육대상 : 군포시민 ※ 수강료 무료, 단 교재 및 재료비는 수강생 부담\r\n ❍ 교육장소 : 군포시정보교육센터 (산본로324번길 8, 동영센트럴타워 504호)\r\n ❍ 교육기간 : 2026년 1 ~ 12월, 연중 4기수 운영 (강좌당 6~8주 교육)\r\n    - 1기(2~4월), 2기(4~6월),3기(8~10월), 4기(10~12월)\r\n ❍ 프로그램 : 각 기수당 11~12개 프로그램 운영, 프로그램당 12~17명 수강\r\n    -  전산사무(한글 기초, 엑셀 기초 등)\r\n    -  인터넷(컴퓨터 기초, 실용인터넷 등)\r\n    -  스마트폰(스마트폰 기초)\r\n     - AI(챗지피티 등)\r\n    -  기타(3d 프린터 등)\r\n\r\n*세부내용은 일부 변경될 수 있습니다.",
-    "target": "군포시민",
-    "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "경기도 군포시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170144&bnefType=all&svcId=402000000138",
+    "id": "401000000112",
+    "name": "대안교육기관 등 신입생 교복비 지원",
+    "summary": "경기도, 타시도 소재 대안교육기관 및 타시도 소재 중고등학교 신입생(시흥시민) 교복비 지원",
+    "support": "○ 경기도 대안교육기관  및 타 시·도 중·고등학교 신입생 교복(학칙에 규정된 단체복)지원\r\n- 입학일 기준 시흥시에 주소를 둔 1학년 신입생\r\n- 2027년 기준 최대 40만원(신청기간: 2027. 3.~)\r\n- 학교 소재지 지자체, 교육청에서 지원을 받을 수 있는 경우 해당 기관 <교복/입학지원금 상한액의 차액> 내에서 지원하며\r\n 해당 교육청 지원 우선 신청 원칙,  해당 지원청 배제하고 경기도에 전액 신청 불가\r\n   (예시) 서울시 소재 학교 학생 : 입학지원금 상한액 30만원 → 차액 10만원 내에서 지원\r\n   (예시) 강원도 소재 학교 학생 : 교복지원금 상한액 33.6만원 → 차액 6.4만원내에서 지원\r\n   (예시) 강원도 일반고에서 28만원 받음 → 교복지원금 상한액 33.6만원을 제하여 최대 6.4만원 내 지원",
+    "target": "○ 경기도 대안교육기관  및 타 시·도 중·고등학교 신입생 교복(학칙에 규정된 단체복)지원\r\n- 입학일 기준 시흥시에 주소를 둔 1학년 신입생\r\n- 2027년 기준 최대 40만원 \r\n- 학교 소재지 지자체 교육청에서 지원을 받을 수 있는 경우 해당 지자체 교복·입학 <지원금 상한액의 차액> 내에서 지원하며\r\n 해당 교육청 지원 우선 신청 원칙,  해당 지원청 배제하고 경기도에 전액 신청 불가\r\n   (예시) 서울시 소재 학교 학생 : 입학지원금 상한액 30만원 → 차액 10만원 내에서 지원\r\n   (예시) 강원도 소재 학교 학생 : 교복지원금 상한액 33.6만원 → 차액 6.4만원내에서 지원\r\n   (예시) 강원도 일반고에서 28만원 받음 → 교복지원금 상한액 33.6만원을 제하여 최대 6.4만원 내 지원\r\n\r\n※ 해당연도 예산 소진 시, 지원 불가",
+    "deadline": "2027. 3. 4. ~ 12. 13.",
+    "method": "기타 온라인신청",
+    "agency": "경기도 시흥시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003801&bnefType=all&svcId=401000000112",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "군포시",
+    "sigungu": "시흥시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "370000000114",
+    "name": "(재)울산남구장학재단 장학금 지원",
+    "summary": "성적우수,  특기 등의 요건에 해당하는 학생에게 장학금(등록금) 지원",
+    "support": "○ 울산남구장학재단 장학생 선발 및 장학금 지원\r\n - 성적우수장학생: 성적 우수자에게 학자금 지급  ※ 등록금을 초과한 장학금 지원(이중수혜) 불가\r\n - 우듬지 인재 장학생: 수학, 과학, 음악, 미술, 체육 분야 인재 양성 재능계발비 지원\r\n - 소상공인 자녀, 희망(저소득) 자녀  장학생: 생활비 지원\r\n - 초등학생 해외 어학연수 장학생: 연수비 지원",
+    "target": "○ 국내 고등학교 또는 대학교 재학생\r\n\r\n○ 공통 신청자격(모두 충족해야함)\r\n - 신청일 현재 가족의 전부 또는 일부가 울산 남구에 1년 이상 거주\r\n - 초·중·고 중 한 개 학교를 울산 남구 소재 학교에 재학 중이거나 졸업한 학생\r\n\r\n○ 추가 자격\r\n - 장학생 선발 공고문 확인 필수",
+    "deadline": "공고시 신청시기 명기(2월, 9월경 공고)",
+    "method": "방문신청",
+    "agency": "울산광역시 남구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006352&bnefType=all&svcId=370000000114",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "울산",
+    "sigungu": "남구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "406000000543",
+    "name": "파주놀이구름 다회권 반환금 지급",
+    "summary": "파주놀이구름 운영 종료에 따른 다회권 잔여 횟수에 따라 반환금 지급",
+    "support": "○ 파주놀이구름 운영 종료에 따른 다회권(10회권) 잔여 횟수 반환금 지급\r\n  - 다회권 잔여 횟수(포인트) 1회당 12,000원 반환금 지급 (예: 잔여 5회 x 12,000원 = 60,000원)",
+    "target": "○파주놀이구름 다회권(10회권)을 소지한 사람 중 2027. 1. 1. 기준 유효기간(2년)이 지나지 않은 사람",
+    "deadline": "2026.12.30~2027.02.28",
+    "method": "정부24온라인신청||직접입력",
+    "agency": "경기도 파주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192520&bnefType=all&svcId=406000000543",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "경기",
+    "sigungu": "파주시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -22465,22 +22561,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "364000000102",
-    "name": "명절(설, 추석) 어려운 이웃 위문",
-    "summary": "동 행정복지센터 추천에 의한 저소득세대에 명절 위문 상품권 전달",
-    "support": "설, 추석 명절에 기초생활보장수급자 중 동 행정복지센터 추천에 의한 세대별 2만원 상당 상품권 전달",
-    "target": "기초생활보장수급자 중 동 행정복지센터 추천에 의한 세대",
-    "deadline": "신청절차없음",
-    "method": "신청불필요",
-    "agency": "대전광역시 동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000371&bnefType=all&svcId=364000000102",
+    "id": "370000000131",
+    "name": "행려자 지원 서비스",
+    "summary": "○ 행려자 상담을 통한 맞춤형 복지서비스 연계, 숙박비 및 귀향여비 지급",
+    "support": "○  행려자 발생 시 경찰서, 노숙인자활지원센터 등과의 연계 체계를 기반으로 신속한 보호 및 지원조치 추진\r\n○  귀향여비 지급, 임시숙박 지원 등 행려자 상황별 맞춤 대응을 통해 위기상황 해소",
+    "target": "행려자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "울산광역시 남구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2185416&bnefType=all&svcId=370000000131",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 19,
       "max": 120
     },
-    "region": "대전",
-    "sigungu": "동구",
+    "region": "울산",
+    "sigungu": "남구",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -22546,32 +22642,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "370000000114",
-    "name": "(재)울산남구장학재단 장학금 지원",
-    "summary": "성적우수,  특기 등의 요건에 해당하는 학생에게 장학금(등록금) 지원",
-    "support": "○ 울산남구장학재단 장학생 선발 및 장학금 지원\r\n - 성적우수장학생: 성적 우수자에게 학자금 지급  ※ 등록금을 초과한 장학금 지원(이중수혜) 불가\r\n - 우듬지 인재 장학생: 수학, 과학, 음악, 미술, 체육 분야 인재 양성 재능계발비 지원\r\n - 소상공인 자녀, 희망(저소득) 자녀  장학생: 생활비 지원\r\n - 초등학생 해외 어학연수 장학생: 연수비 지원",
-    "target": "○ 국내 고등학교 또는 대학교 재학생\r\n\r\n○ 공통 신청자격(모두 충족해야함)\r\n - 신청일 현재 가족의 전부 또는 일부가 울산 남구에 1년 이상 거주\r\n - 초·중·고 중 한 개 학교를 울산 남구 소재 학교에 재학 중이거나 졸업한 학생\r\n\r\n○ 추가 자격\r\n - 장학생 선발 공고문 확인 필수",
-    "deadline": "공고시 신청시기 명기(2월, 9월경 공고)",
-    "method": "방문신청",
-    "agency": "울산광역시 남구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006352&bnefType=all&svcId=370000000114",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "울산",
-    "sigungu": "남구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "421000000632",
     "name": "동해 시민 장학금 지급",
     "summary": "이사회 심의에 의해 선발된 시민의 자녀에게 장학금 지원",
@@ -22620,35 +22690,6 @@ window.BENEFITS = [
     },
     "categories": [
       "문화"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "370000000131",
-    "name": "행려자 지원 서비스",
-    "summary": "○ 행려자 상담을 통한 맞춤형 복지서비스 연계, 숙박비 및 귀향여비 지급",
-    "support": "○  행려자 발생 시 경찰서, 노숙인자활지원센터 등과의 연계 체계를 기반으로 신속한 보호 및 지원조치 추진\r\n○  귀향여비 지급, 임시숙박 지원 등 행려자 상황별 맞춤 대응을 통해 위기상황 해소",
-    "target": "행려자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "울산광역시 남구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2185416&bnefType=all&svcId=370000000131",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 120
-    },
-    "region": "울산",
-    "sigungu": "남구",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
     ],
     "specialTarget": []
   },
@@ -22861,32 +22902,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "482000000122",
-    "name": "석면피해 구제급여 지급",
-    "summary": "석면 피해자 및 유족에게 구제급여 지급",
-    "support": "○ 석면으로 건강피해를 입은 피해자(유족)에게 구제급여 지급",
-    "target": "○ 석면피해판정위원회에서 인정을 받은 석면건강피해자(또는 유족)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 순천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005920&bnefType=all&svcId=482000000122",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "순천시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "482000000149",
     "name": "2025년 임업기술전문교육",
     "summary": "귀산촌 지원정책 및 임업후계자 양성 교육",
@@ -22942,6 +22957,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "482000000122",
+    "name": "석면피해 구제급여 지급",
+    "summary": "석면 피해자 및 유족에게 구제급여 지급",
+    "support": "○ 석면으로 건강피해를 입은 피해자(유족)에게 구제급여 지급",
+    "target": "○ 석면피해판정위원회에서 인정을 받은 석면건강피해자(또는 유족)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 순천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005920&bnefType=all&svcId=482000000122",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 120
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "순천시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "496000000108",
     "name": "인재양성 장학금 지원",
     "summary": "함평군 출신 고등학생 및 대학생에게 인재양성 장학금 지원",
@@ -22961,35 +23002,6 @@ window.BENEFITS = [
     "regionCheck": false,
     "income": {
       "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "498000000120",
-    "name": "교육급여 수급자 수학여행 경비 지원",
-    "summary": "교육급여 수급 중인 초·중·고 학생에게 수학여행 경비 지원",
-    "support": "○ 교육급여 수급자 중 초.중.고 재학생 수학여행 경비 지원\r\n - 30만원 한도, 소풍·수련회·캠프·현장학습 제외",
-    "target": "○ 교육급여 수급자 중에서 초.중.고 재학생",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 장성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004894&bnefType=all&svcId=498000000120",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "장성군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
     },
     "categories": [
       "교육"
@@ -23019,6 +23031,35 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "498000000120",
+    "name": "교육급여 수급자 수학여행 경비 지원",
+    "summary": "교육급여 수급 중인 초·중·고 학생에게 수학여행 경비 지원",
+    "support": "○ 교육급여 수급자 중 초.중.고 재학생 수학여행 경비 지원\r\n - 30만원 한도, 소풍·수련회·캠프·현장학습 제외",
+    "target": "○ 교육급여 수급자 중에서 초.중.고 재학생",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 장성군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004894&bnefType=all&svcId=498000000120",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "장성군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "교육"
     ],
     "specialTarget": []
   },
@@ -23109,6 +23150,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "517000000114",
+    "name": "장학금 지급",
+    "summary": "고등학생 및 대학생에게 장학금 지원",
+    "support": "○ 장학금 지원사업\r\n\r\n○ 지역인재 육성지원사업",
+    "target": "○ 대학생 장학금(반값) :부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는  관내 초중고등학교를 졸업한 국내 대학교 정규학기 재학생\r\n○ 대학생 장학금(재학) : 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는 국내 대학교 정규학기 재학생\r\n○ 대학생 장학금(영양사랑) : 관내 고등학교를 졸업하고 국내 대학교에 입학한 신입생 중 대학생 장학금(반값)과 대학생 장학금(재학)에 해당하지 않는 학생\r\n○ 계속장학생 :  ~20년도 신입 장학생으로 선발된 학생 중 해당 정규 학기 재학 중이며 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는 학생\r\n○ 등록금장학생 : 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는 국내 대학교 정규학기 재학생\r\n○ 특별장학생 : 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는 관내 고등학교를 졸업하고 수능성적(국어,수학,영어) 3개 과목 중 1등급 1개, 2등급 2개 이상의 성적으로 국내 대학교에 입학한 신입생\r\n○ 고등학생 : 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는, 관내 고등학교 재학생(신입생 포함)으로 성적(신입생은 입학성적 또는 중학교 3학년 내신성적)이 재적학년의 100분의 20 이내에 해당하는 자\r\n   (단, 학교장이 추천하는 가정 형편 등이 어려운 학생은  성적에 관계없이 예외)\r\n○ 특기장학생 : 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는, 예체능 도 단위 대회 1위, 전국 단위 대회에서 3위 이상 입상자로 영양교육지원청 또는 해당 기관·단체·협회장의 추천을 받은 관내·외 중·고등학교 재학생 (단, 대회 및 입상의 적격 여부는 장학 심의회에서 심의한다.)  등.",
+    "deadline": "매년 3월 및 9월 장학생 선발 공고기간",
+    "method": "방문신청||직접입력",
+    "agency": "경상북도 영양군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006248&bnefType=all&svcId=517000000114",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "경북",
+    "sigungu": "영양군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "507000000773",
     "name": "지역주민 금연지원서비스 제공",
     "summary": "안동시민대상 금연지원서비스 제공",
@@ -23135,80 +23202,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "516000000102",
-    "name": "고품질 자두 생산기반 조성(자두GAP)",
-    "summary": "자두GAP 사업 농가 대상으로 기술 및 친환경 병해충 방제 자재 지원",
-    "support": "○ 청송자두 경쟁력 향상을 위한 기술 및 친환경 병해충 방제 자재 지원\r\n○ GAP인증 취득 및 교육지도",
-    "target": "○ 2022년 고품질 자두 생산기반조성 사업 대상농가\r\n\r\n○ 2023년 신규 희망농가(0.2ha 내외)",
-    "deadline": "2023-01-16~2023-02-10",
+    "id": "508000000671",
+    "name": "한부모가족 건강검진비 지원",
+    "summary": "저소득 한부모가족 세대주에게 건강검진 1회 지원",
+    "support": "○ 한부모가족 세대주에게 건강검진 비용을 지원합니다\r\n* 중위소득 65% 이하인 저소득층 한부모 및 조손가족 세대주 해당 \r\n○ 1회 지원, 1인당 30만원\r\n○ 50세대까지 지원",
+    "target": "○ 중위소득 65%이하인 한부모 및 조손가족의 세대주",
+    "deadline": "별도모집",
     "method": "방문신청",
-    "agency": "경상북도 청송군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000092&bnefType=all&svcId=516000000102",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "경북",
-    "sigungu": "청송군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "511000000125",
-    "name": "귀농귀촌인 주거임대료 지원사업",
-    "summary": "상주시 농촌지역으로 전입해 1년 이상 거주한 귀농귀촌인에게 가구원 수 별 주택 임차료 지원",
-    "support": "Ⅰ사업개요\r\n\r\n□ 추진목적\r\n   - 귀농ㆍ귀촌 희망자가 농촌지역의 주택 임대에 따른 정주경비를 줄이고 안정적으로 정착할 수 있도록 주거임대료 지원\r\n\r\n□ 근거법령\r\n   - 귀농어ㆍ귀촌 활성화 및 지원에 관한 법률 제15조 제2항\r\n   - 상주시 귀농ㆍ귀촌인 육성 및 지원 조례 제14조\r\n\r\n\r\nⅡ사업시행 주요내용\r\n\r\n□ 사업대상자\r\n   - 우리 시로 전입하기 직전 타 시ㆍ군 지역에서 1년이상 거주하다가 우리시 농촌지역으로 가족(부부 이상)과 함께 전입한 지 매년 1월 1일 기준 5년 이내인 세대주로서 농가주택을 1년이상 임대하여 거주하고 있는 자  \r\n   ＊ 농촌지역: 농업ㆍ농촌 및 식품산업기본법 제3조 준용\r\n   ＊ 부부 이상: 미혼, 이혼, 사별 등 불가피한 사정인 경우에는 예외로 함\r\n   ＊ 세대주와 세대원의 전입일이 상이한 경우, 오래된 쪽을 기준으로 함\r\n\r\n□ 지원내용 및 대상사업\r\n   - 지원내용\r\n    ㆍ사 업 량 : 18~45가구 정도\r\n    ㆍ지원규모 : 세대 당 1,200,000원~3,000,000원\r\n   지원기준\r\n    ㆍ1인 가구: 월100,000원, 총 1,200,000원\r\n    ㆍ2인 가구: 월150,000원, 총 1,800,000원\r\n    ㆍ3인 가구: 월200,000원, 총 2,400,000원\r\n    ㆍ4인 이상 가구: 월250,000원, 총 3,000,000원\r\n      ※ 상기 지원기준 금액을 초과하는 임대료는 자부담이며, 임대료가 지원기준 금액보다 낮을 경우 임대료 지원기준 범위내에서 지급\r\n\r\n   - 대상사업\r\n    ㆍ농촌지역의 농가주택에 대하여 1년 이상의 임대차계약을 체결하고 주민등록상 전입신고를 하여 실제 거주하고 있는 세대주 \r\n    ㆍ임대료 지원은 신청일 기준 전월까지의 임대기간에 대하여 지급하되, 1년 단위로 지급\r\n    ㆍ최고 3년까지 지원 가능하며, 2회차 이상 사업 신청시에서는 1년 이하의 기간에 대해서도 지급 가능\r\n    ㆍ임대 농가주택은 건축물관리대장에 등재된 농촌지역 주택에 한함\r\n\r\n   - 지원제외\r\n    ㆍ본인 및 배우자의 직계존비속 소유의 농가주택 임대시 지원 제외  \r\n    ㆍ농막, 가설건축물 등 임시 주거시설과 무허가 건축물 등은 지원 제외\r\n    ㆍ근린생활시설(상가 등)과 아파트ㆍ빌라ㆍ원룸 등의 공동주택 제외\r\n    ㆍ귀농귀촌인 주택수리비 지원사업과 중복 지원 제외\r\n    ㆍ귀농귀촌형 공공임대주택단지(공검면 양정리) 내 단독주택 및 창업오피스 지원 제외\r\n    ㆍ공부상 건축물 소유자가 아닌 자와 임대차계약을 체결한 경우 지원 불가. 단, 소유자가 사망한 경우, 그 배우자, 자녀 등 법정 상속인 중 1명이 타 법정상속인의 동의를 받아 임대차계약을 체결한 경우 지원 가능\r\n\r\n□ 사업추진 체계 및 절차\r\n   - 신청기간: 연중 수시 접수(사업량 소진시까지)\r\n   - 접 수 처: 주소지 관할 읍ㆍ면ㆍ동 행정복지센터\r\n   - 신청서류\r\n    ㆍ사업신청서[별지 제1호 서식]\r\n    ㆍ주택임대차계약서 사본 \r\n    ㆍ임대료 지급 증명서류(월세 지급내역 통장 사본 등)\r\n   - 사업추진절차\r\n     ① 사업신청(귀농ㆍ귀촌인)\r\n     ② 서류심사 및 현지 확인후 신청서 진달(읍ㆍ면ㆍ동)\r\n     ③ 지원사업 확정 및 통보(시)\r\n     ④ 보조금 교부신청(귀농ㆍ귀촌인)\r\n     ⑤ 보조금 지급\r\n\r\n □ 행정사항\r\n   - 읍ㆍ면ㆍ동장은 지원 자격, 실거주 여부, 주택임대기간 중 세대 구성원 수 등을 확인한(별지 제2호 서식) 후 신청서 제출\r\n   - 귀농인은 귀농ㆍ귀촌인 주거임대료 지원사업 외에 영농기술교육(농업기술센터와 협조), 귀농인 농업창업, 각종 농업관련 지원사업 등의 정보를 제공하여 조기 정착 유도\r\n   귀농ㆍ귀촌인에 대하여 수시 방문 상담을 통하여 고충사항과 애로사항 등을 파악하고 해결하는 등 적극적인 행정으로 탈농촌 방지",
-    "target": " 우리시로 전입하기 직전 타 시ㆍ군 지역에서 1년이상 거주하다가 우리시 농촌지역으로 가족(부부 이상)과 함께 전입한 지 기준일(2025.1.1.) 현재 5년 이내인 세대주로서 농가주택을 1년이상 임대하여 거주하고 있는 자  \r\n   ＊ 농촌지역: 농업ㆍ농촌 및 식품산업기본법 제3조 준용\r\n   ＊ 부부 이상: 미혼, 이혼, 사별 등 불가피한 사정인 경우에는 예외로 함\r\n   ＊ 세대주와 세대원의 전입일이 상이한 경우, 오래된 쪽을 기준으로 함",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상북도 상주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004038&bnefType=all&svcId=511000000125",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "경북",
-    "sigungu": "상주시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "517000000114",
-    "name": "장학금 지급",
-    "summary": "고등학생 및 대학생에게 장학금 지원",
-    "support": "○ 장학금 지원사업\r\n\r\n○ 지역인재 육성지원사업",
-    "target": "○ 대학생 장학금(반값) :부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는  관내 초중고등학교를 졸업한 국내 대학교 정규학기 재학생\r\n○ 대학생 장학금(재학) : 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는 국내 대학교 정규학기 재학생\r\n○ 대학생 장학금(영양사랑) : 관내 고등학교를 졸업하고 국내 대학교에 입학한 신입생 중 대학생 장학금(반값)과 대학생 장학금(재학)에 해당하지 않는 학생\r\n○ 계속장학생 :  ~20년도 신입 장학생으로 선발된 학생 중 해당 정규 학기 재학 중이며 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는 학생\r\n○ 등록금장학생 : 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는 국내 대학교 정규학기 재학생\r\n○ 특별장학생 : 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는 관내 고등학교를 졸업하고 수능성적(국어,수학,영어) 3개 과목 중 1등급 1개, 2등급 2개 이상의 성적으로 국내 대학교에 입학한 신입생\r\n○ 고등학생 : 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는, 관내 고등학교 재학생(신입생 포함)으로 성적(신입생은 입학성적 또는 중학교 3학년 내신성적)이 재적학년의 100분의 20 이내에 해당하는 자\r\n   (단, 학교장이 추천하는 가정 형편 등이 어려운 학생은  성적에 관계없이 예외)\r\n○ 특기장학생 : 부 또는 모(부모가 없는 경우 보호자)가  연속하여 1년 이상 영양군에 주소를 두고 있는, 예체능 도 단위 대회 1위, 전국 단위 대회에서 3위 이상 입상자로 영양교육지원청 또는 해당 기관·단체·협회장의 추천을 받은 관내·외 중·고등학교 재학생 (단, 대회 및 입상의 적격 여부는 장학 심의회에서 심의한다.)  등.",
-    "deadline": "매년 3월 및 9월 장학생 선발 공고기간",
-    "method": "방문신청||직접입력",
-    "agency": "경상북도 영양군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006248&bnefType=all&svcId=517000000114",
+    "agency": "경상북도 구미시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002096&bnefType=all&svcId=508000000671",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "영양군",
+    "sigungu": "구미시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -23242,31 +23261,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "522000000107",
-    "name": "저소득층자녀 장학금",
-    "summary": "학업성적이 우수한 저소득층 고등학생, 대학생에게 장학금 지급",
-    "support": "○ 자활기금의 이자수입금 범위내에서 지급\r\n\r\n○ 수급자 자녀 또는 차상위자 자녀 중 학업성적이 우수한 고등학생, 대학생에게 장학금 지급",
-    "target": "○ 수급자 자녀 또는 차상위자 자녀 중 고등학생, 대학생으로 입학 또는 직전학기 과목별 석차평균이 상위 40%이내에 해당하는 학생을 대상으로 지급하며, 신청인원이 많을 경우에는 성적순으로 선발",
+    "id": "511000000125",
+    "name": "귀농귀촌인 주거임대료 지원사업",
+    "summary": "상주시 농촌지역으로 전입해 1년 이상 거주한 귀농귀촌인에게 가구원 수 별 주택 임차료 지원",
+    "support": "Ⅰ사업개요\r\n\r\n□ 추진목적\r\n   - 귀농ㆍ귀촌 희망자가 농촌지역의 주택 임대에 따른 정주경비를 줄이고 안정적으로 정착할 수 있도록 주거임대료 지원\r\n\r\n□ 근거법령\r\n   - 귀농어ㆍ귀촌 활성화 및 지원에 관한 법률 제15조 제2항\r\n   - 상주시 귀농ㆍ귀촌인 육성 및 지원 조례 제14조\r\n\r\n\r\nⅡ사업시행 주요내용\r\n\r\n□ 사업대상자\r\n   - 우리 시로 전입하기 직전 타 시ㆍ군 지역에서 1년이상 거주하다가 우리시 농촌지역으로 가족(부부 이상)과 함께 전입한 지 매년 1월 1일 기준 5년 이내인 세대주로서 농가주택을 1년이상 임대하여 거주하고 있는 자  \r\n   ＊ 농촌지역: 농업ㆍ농촌 및 식품산업기본법 제3조 준용\r\n   ＊ 부부 이상: 미혼, 이혼, 사별 등 불가피한 사정인 경우에는 예외로 함\r\n   ＊ 세대주와 세대원의 전입일이 상이한 경우, 오래된 쪽을 기준으로 함\r\n\r\n□ 지원내용 및 대상사업\r\n   - 지원내용\r\n    ㆍ사 업 량 : 18~45가구 정도\r\n    ㆍ지원규모 : 세대 당 1,200,000원~3,000,000원\r\n   지원기준\r\n    ㆍ1인 가구: 월100,000원, 총 1,200,000원\r\n    ㆍ2인 가구: 월150,000원, 총 1,800,000원\r\n    ㆍ3인 가구: 월200,000원, 총 2,400,000원\r\n    ㆍ4인 이상 가구: 월250,000원, 총 3,000,000원\r\n      ※ 상기 지원기준 금액을 초과하는 임대료는 자부담이며, 임대료가 지원기준 금액보다 낮을 경우 임대료 지원기준 범위내에서 지급\r\n\r\n   - 대상사업\r\n    ㆍ농촌지역의 농가주택에 대하여 1년 이상의 임대차계약을 체결하고 주민등록상 전입신고를 하여 실제 거주하고 있는 세대주 \r\n    ㆍ임대료 지원은 신청일 기준 전월까지의 임대기간에 대하여 지급하되, 1년 단위로 지급\r\n    ㆍ최고 3년까지 지원 가능하며, 2회차 이상 사업 신청시에서는 1년 이하의 기간에 대해서도 지급 가능\r\n    ㆍ임대 농가주택은 건축물관리대장에 등재된 농촌지역 주택에 한함\r\n\r\n   - 지원제외\r\n    ㆍ본인 및 배우자의 직계존비속 소유의 농가주택 임대시 지원 제외  \r\n    ㆍ농막, 가설건축물 등 임시 주거시설과 무허가 건축물 등은 지원 제외\r\n    ㆍ근린생활시설(상가 등)과 아파트ㆍ빌라ㆍ원룸 등의 공동주택 제외\r\n    ㆍ귀농귀촌인 주택수리비 지원사업과 중복 지원 제외\r\n    ㆍ귀농귀촌형 공공임대주택단지(공검면 양정리) 내 단독주택 및 창업오피스 지원 제외\r\n    ㆍ공부상 건축물 소유자가 아닌 자와 임대차계약을 체결한 경우 지원 불가. 단, 소유자가 사망한 경우, 그 배우자, 자녀 등 법정 상속인 중 1명이 타 법정상속인의 동의를 받아 임대차계약을 체결한 경우 지원 가능\r\n\r\n□ 사업추진 체계 및 절차\r\n   - 신청기간: 연중 수시 접수(사업량 소진시까지)\r\n   - 접 수 처: 주소지 관할 읍ㆍ면ㆍ동 행정복지센터\r\n   - 신청서류\r\n    ㆍ사업신청서[별지 제1호 서식]\r\n    ㆍ주택임대차계약서 사본 \r\n    ㆍ임대료 지급 증명서류(월세 지급내역 통장 사본 등)\r\n   - 사업추진절차\r\n     ① 사업신청(귀농ㆍ귀촌인)\r\n     ② 서류심사 및 현지 확인후 신청서 진달(읍ㆍ면ㆍ동)\r\n     ③ 지원사업 확정 및 통보(시)\r\n     ④ 보조금 교부신청(귀농ㆍ귀촌인)\r\n     ⑤ 보조금 지급\r\n\r\n □ 행정사항\r\n   - 읍ㆍ면ㆍ동장은 지원 자격, 실거주 여부, 주택임대기간 중 세대 구성원 수 등을 확인한(별지 제2호 서식) 후 신청서 제출\r\n   - 귀농인은 귀농ㆍ귀촌인 주거임대료 지원사업 외에 영농기술교육(농업기술센터와 협조), 귀농인 농업창업, 각종 농업관련 지원사업 등의 정보를 제공하여 조기 정착 유도\r\n   귀농ㆍ귀촌인에 대하여 수시 방문 상담을 통하여 고충사항과 애로사항 등을 파악하고 해결하는 등 적극적인 행정으로 탈농촌 방지",
+    "target": " 우리시로 전입하기 직전 타 시ㆍ군 지역에서 1년이상 거주하다가 우리시 농촌지역으로 가족(부부 이상)과 함께 전입한 지 기준일(2025.1.1.) 현재 5년 이내인 세대주로서 농가주택을 1년이상 임대하여 거주하고 있는 자  \r\n   ＊ 농촌지역: 농업ㆍ농촌 및 식품산업기본법 제3조 준용\r\n   ＊ 부부 이상: 미혼, 이혼, 사별 등 불가피한 사정인 경우에는 예외로 함\r\n   ＊ 세대주와 세대원의 전입일이 상이한 경우, 오래된 쪽을 기준으로 함",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상북도 칠곡군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001923&bnefType=all&svcId=522000000107",
+    "agency": "경상북도 상주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004038&bnefType=all&svcId=511000000125",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 18,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "칠곡군",
+    "sigungu": "상주시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -23297,6 +23313,35 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "522000000107",
+    "name": "저소득층자녀 장학금",
+    "summary": "학업성적이 우수한 저소득층 고등학생, 대학생에게 장학금 지급",
+    "support": "○ 자활기금의 이자수입금 범위내에서 지급\r\n\r\n○ 수급자 자녀 또는 차상위자 자녀 중 학업성적이 우수한 고등학생, 대학생에게 장학금 지급",
+    "target": "○ 수급자 자녀 또는 차상위자 자녀 중 고등학생, 대학생으로 입학 또는 직전학기 과목별 석차평균이 상위 40%이내에 해당하는 학생을 대상으로 지급하며, 신청인원이 많을 경우에는 성적순으로 선발",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상북도 칠곡군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001923&bnefType=all&svcId=522000000107",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "경북",
+    "sigungu": "칠곡군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "523000000132",
     "name": "농촌 빈집 정비 지원",
     "summary": "1년 이상 방치된 농촌 주택 등을 대상으로 철거 비용 지원",
@@ -23319,32 +23364,6 @@ window.BENEFITS = [
     },
     "categories": [
       "문화"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "537000000200",
-    "name": "광역·기초정신건강복지센터 등 종사자 복지수당 지원",
-    "summary": "거제시정신건강복지센터 근무하는 종사자에게 인당 월100,000원의 복지수당을 지급",
-    "support": "○ 거제시정신건강복지센터 등 종사자 복지수당\r\n    - 기간제 근로자 1명*100,000원/월\r\n    - 공무직 근로자 1명*100,000원/월",
-    "target": "○ 거제시정신건강복지센터에 근무하는 종사자",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "경상남도 거제시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806037&bnefType=all&svcId=537000000200",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 64
-    },
-    "region": "경남",
-    "sigungu": "거제시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
     ],
     "specialTarget": []
   },
@@ -23375,32 +23394,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "540000000105",
-    "name": "중·고등학생 자립 장학금",
-    "summary": "경제사정이 곤란한 중·고등학생에게 자립 장학금 지원",
-    "support": "○ 경제적인 이유로 학업을 계속하기가 곤란하다고 인정되는 중·고등학생",
-    "target": "경제적인 이유로 학업을 계속하기가 곤란하다고 인정되는 초ㆍ중ㆍ고등학생\r\n※ 위 선발기준에 해당하는 자로서 경제 수준이 어려운 자 순으로 예산의 범위 내 선발. 단, 의료보험 납부액이 같을 경우 성적 우수자 순(전년도 의료보험 납부액 합계)",
-    "deadline": "1월,7월 신청",
-    "method": "방문신청",
-    "agency": "경상남도 함안군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000932&bnefType=all&svcId=540000000105",
+    "id": "537000000200",
+    "name": "광역·기초정신건강복지센터 등 종사자 복지수당 지원",
+    "summary": "거제시정신건강복지센터 근무하는 종사자에게 인당 월100,000원의 복지수당을 지급",
+    "support": "○ 거제시정신건강복지센터 등 종사자 복지수당\r\n    - 기간제 근로자 1명*100,000원/월\r\n    - 공무직 근로자 1명*100,000원/월",
+    "target": "○ 거제시정신건강복지센터에 근무하는 종사자",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "경상남도 거제시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806037&bnefType=all&svcId=537000000200",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
-      "max": 120
+      "min": 19,
+      "max": 64
     },
     "region": "경남",
-    "sigungu": "함안군",
+    "sigungu": "거제시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "교육"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -23457,6 +23472,36 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "540000000105",
+    "name": "중·고등학생 자립 장학금",
+    "summary": "경제사정이 곤란한 중·고등학생에게 자립 장학금 지원",
+    "support": "○ 경제적인 이유로 학업을 계속하기가 곤란하다고 인정되는 중·고등학생",
+    "target": "경제적인 이유로 학업을 계속하기가 곤란하다고 인정되는 초ㆍ중ㆍ고등학생\r\n※ 위 선발기준에 해당하는 자로서 경제 수준이 어려운 자 순으로 예산의 범위 내 선발. 단, 의료보험 납부액이 같을 경우 성적 우수자 순(전년도 의료보험 납부액 합계)",
+    "deadline": "1월,7월 신청",
+    "method": "방문신청",
+    "agency": "경상남도 함안군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000932&bnefType=all&svcId=540000000105",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "경남",
+    "sigungu": "함안군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "542000000105",
     "name": "한우 헬퍼 지원",
     "summary": "소 사육농가에 헬퍼(대체인력) 공급 지원",
@@ -23479,32 +23524,6 @@ window.BENEFITS = [
     },
     "categories": [
       "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "544000000148",
-    "name": "하동아카데미(평생학습) 교육 프로그램 수강신청 및 안내",
-    "summary": "하동군 평생학습 프로그램 등 다양한 분야의 교육 강좌 신청",
-    "support": "○ 하동아카데미\r\n - 하동군에서 개설한 평생학습교실, 기초문해교육, 인문, 문화예술 등 다양한 분야의 교육강좌 프로그램 통합 관리\r\n - 분야별, 지역별 교육 강좌 개설 현황 확인 및 연중 다양한 교육 진행",
-    "target": "하동군민",
-    "deadline": "교육강좌 별 신청시기 상이",
-    "method": "기타 온라인신청||직접입력",
-    "agency": "경상남도 하동군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2171330&bnefType=all&svcId=544000000148",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "경남",
-    "sigungu": "하동군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
     ],
     "specialTarget": []
   },
@@ -23534,6 +23553,32 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "544000000148",
+    "name": "하동아카데미(평생학습) 교육 프로그램 수강신청 및 안내",
+    "summary": "하동군 평생학습 프로그램 등 다양한 분야의 교육 강좌 신청",
+    "support": "○ 하동아카데미\r\n - 하동군에서 개설한 평생학습교실, 기초문해교육, 인문, 문화예술 등 다양한 분야의 교육강좌 프로그램 통합 관리\r\n - 분야별, 지역별 교육 강좌 개설 현황 확인 및 연중 다양한 교육 진행",
+    "target": "하동군민",
+    "deadline": "교육강좌 별 신청시기 상이",
+    "method": "기타 온라인신청||직접입력",
+    "agency": "경상남도 하동군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2171330&bnefType=all&svcId=544000000148",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "경남",
+    "sigungu": "하동군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
     ],
     "specialTarget": []
   },
@@ -23775,32 +23820,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "O00076200001",
-    "name": "수성미래교육재단 장학금",
-    "summary": "수성구 거주 재학생 및 청소년 대상으로 장학금 지원",
-    "support": "○ 진학 장학금\r\n - 지원대상 : 수능만점자 또는 만점자 부재시 전국 수능 차석자\r\n - 지원금액 : 2백만원 \r\n\r\n○ 성적우수 장학금 \r\n - 지원대상 : 대학생, 검정고시 합격 청소년\r\n - 지원금액 : 등록금 범위 내 200만원(검정고시 합격 청소년은 100만원)\r\n\r\n○ 모범 장학금\r\n - 지원대상 : 초·중·고등학생\r\n - 지원금액 : 50만원(초등학생), 70만원(중학생), 100만원(고등학생) \r\n\r\n○ 특기 장학금\r\n - 지원대상 : 초·중·고등학생\r\n - 지원금액 : 50만원(초등학생), 70만원(중학생), 100만원(고등학생) \r\n\r\n○ 희망 장학금\r\n - 지원대상 : 고등학생, 대학생\r\n - 지원금액 : 100만원(고등학생), 200만원(대학생)",
-    "target": "○ 대구시 소재 초·중·고 및 국내대학 재학생 또는 학교 밖 청소년\r\n\r\n ※ 공고일 기준 본인 또는 부모(친권자)가 수성구에 1년 이상 거주하고 있어야 함.",
-    "deadline": "장학금 종류에 따라 신청기간 상이하므로 홈페이지 참고 및 053-668-7312 전화 문의",
-    "method": "방문신청||직접입력",
-    "agency": "대구광역시 수성구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000264&bnefType=all&svcId=O00076200001",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "대구",
-    "sigungu": "수성구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "O00062700001",
     "name": "양산시인재육성장학재단 장학금",
     "summary": "관내 3년이상 거주자(부모, 학생) 대상으로 학교장 등의 추천을 받은 학생에게 장학금 지급",
@@ -23817,6 +23836,32 @@ window.BENEFITS = [
     },
     "region": "경남",
     "sigungu": "양산시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "O00076200001",
+    "name": "수성미래교육재단 장학금",
+    "summary": "수성구 거주 재학생 및 청소년 대상으로 장학금 지원",
+    "support": "○ 진학 장학금\r\n - 지원대상 : 수능만점자 또는 만점자 부재시 전국 수능 차석자\r\n - 지원금액 : 2백만원 \r\n\r\n○ 성적우수 장학금 \r\n - 지원대상 : 대학생, 검정고시 합격 청소년\r\n - 지원금액 : 등록금 범위 내 200만원(검정고시 합격 청소년은 100만원)\r\n\r\n○ 모범 장학금\r\n - 지원대상 : 초·중·고등학생\r\n - 지원금액 : 50만원(초등학생), 70만원(중학생), 100만원(고등학생) \r\n\r\n○ 특기 장학금\r\n - 지원대상 : 초·중·고등학생\r\n - 지원금액 : 50만원(초등학생), 70만원(중학생), 100만원(고등학생) \r\n\r\n○ 희망 장학금\r\n - 지원대상 : 고등학생, 대학생\r\n - 지원금액 : 100만원(고등학생), 200만원(대학생)",
+    "target": "○ 대구시 소재 초·중·고 및 국내대학 재학생 또는 학교 밖 청소년\r\n\r\n ※ 공고일 기준 본인 또는 부모(친권자)가 수성구에 1년 이상 거주하고 있어야 함.",
+    "deadline": "장학금 종류에 따라 신청기간 상이하므로 홈페이지 참고 및 053-668-7312 전화 문의",
+    "method": "방문신청||직접입력",
+    "agency": "대구광역시 수성구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000264&bnefType=all&svcId=O00076200001",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "대구",
+    "sigungu": "수성구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -24043,32 +24088,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "310000000377",
-    "name": "노원구민 자전거보험 가입",
-    "summary": "노원구 자전거 이용 활성화를 위하여 노원구민 대상으로 자전거 보험을 가입함.",
-    "support": "보장범위 및 내용\r\n- 자전거를 직접 운전(탑승) 중에 일어난 사고(동승자 포함)\r\n- 노원구민이 지역에 상관없이 운행 중인 자전거와 충돌하여 피해를 본 경우\r\n \r\n        구분                                   보장내용                          보장금액\r\n---------------------------------------------------------------------------------\r\n자전거사고 사망                  사망(15세 미만 가입 불가)             1,000만원\r\n자전거사고 후유장애              후유장애                                  1,000만원(한도)\r\n자전거사고 진단위로금           진단위로금(28일 이상)               진단 4주 이상 30만원, 진단 5주 이상 40만원\r\n                                                                                    진단 6주 이상 50만원, 진단 7주 이상 60만원\r\n                                                                                    진단 8주 이상 70만원\r\n자전거사고 입원위로금            \"달림이\"이용자 사고                   1만5천원 / 1일당 / 180일 한도\r\n\r\n* 다만, 피보험자나 보험수익자의 고의, 자해, 범죄행위 및 자전거를 경기용이나 경기를 위한 연습용 또는 시험용으로 운전하던 중 발생한 사고 등은 보험금 지급이 제한됩니다. \r\n\r\n* 피보험자는 청구사유가 발생했을 경우 피보험자 또는 법정상속인이 관련 증빙서류를 첨부하여 보험사에 청구(청구 서식은 보험사 소정양식 이용)\r\n- 보험청구 문의 : DB손해보험(주) 1899-7751, 2016.2.29. 이전 사고는 1588-0100 > 4번 > 0번\r\n- 기타 문의사항 : 노원구청 탄소중립도시과 ((02-2116-0629)",
-    "target": "노원구에 주민등록을 두고 거주하는 모든 주민, 노원구 공공자전거(달리미)를 이용하는 모든 주민",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "서울특별시 노원구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2188623&bnefType=all&svcId=310000000377",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "서울",
-    "sigungu": "노원구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "문화"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "308000000120",
     "name": "저소득 주민 국민건강보험료 지원",
     "summary": "저소득주민에게 건강보험료 지원",
@@ -24098,28 +24117,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "321000000102",
-    "name": "서초 아이돌보미·손주돌보미·119아이돌보미 지원",
-    "summary": "자녀 양육가정에 아이돌보미 파견 지원",
-    "support": "○ 3~23개월 이하 자녀를 둔 가정에 아이돌보미(한자녀(맞벌이) 이상가정) 파견\r\n○ 1~23개월 이하 손주를 둔 가정에 손주돌보미(부 또는 모, 조부모, 대상 아동 모두 서초구 거주) 활동수당 지원\r\n○ 3개월~12세 이하 자녀를 두고 긴급한 양육공백(질병 등)이 발생한 가정에 아이돌보미 파견",
-    "target": "○ 서초아이돌보미 : 서초구 거주하는 3~23개월 이하 자녀를 둔 가정(한자녀(맞벌이) 이상가정) \r\n○ 서초손주돌보미 : 부 또는 모, 조부모, 대상 아동 모두 서초구 거주하고 1~23개월 이하 손주를 둔 가정\r\n○ 서초119아이돌보미 : 서초구 거주하며 3~12개월 이하 자녀를 두고 긴급한 양육공백(질병 등)이 발생한 가정에",
+    "id": "310000000377",
+    "name": "노원구민 자전거보험 가입",
+    "summary": "노원구 자전거 이용 활성화를 위하여 노원구민 대상으로 자전거 보험을 가입함.",
+    "support": "보장범위 및 내용\r\n- 자전거를 직접 운전(탑승) 중에 일어난 사고(동승자 포함)\r\n- 노원구민이 지역에 상관없이 운행 중인 자전거와 충돌하여 피해를 본 경우\r\n \r\n        구분                                   보장내용                          보장금액\r\n---------------------------------------------------------------------------------\r\n자전거사고 사망                  사망(15세 미만 가입 불가)             1,000만원\r\n자전거사고 후유장애              후유장애                                  1,000만원(한도)\r\n자전거사고 진단위로금           진단위로금(28일 이상)               진단 4주 이상 30만원, 진단 5주 이상 40만원\r\n                                                                                    진단 6주 이상 50만원, 진단 7주 이상 60만원\r\n                                                                                    진단 8주 이상 70만원\r\n자전거사고 입원위로금            \"달림이\"이용자 사고                   1만5천원 / 1일당 / 180일 한도\r\n\r\n* 다만, 피보험자나 보험수익자의 고의, 자해, 범죄행위 및 자전거를 경기용이나 경기를 위한 연습용 또는 시험용으로 운전하던 중 발생한 사고 등은 보험금 지급이 제한됩니다. \r\n\r\n* 피보험자는 청구사유가 발생했을 경우 피보험자 또는 법정상속인이 관련 증빙서류를 첨부하여 보험사에 청구(청구 서식은 보험사 소정양식 이용)\r\n- 보험청구 문의 : DB손해보험(주) 1899-7751, 2016.2.29. 이전 사고는 1588-0100 > 4번 > 0번\r\n- 기타 문의사항 : 노원구청 탄소중립도시과 ((02-2116-0629)",
+    "target": "노원구에 주민등록을 두고 거주하는 모든 주민, 노원구 공공자전거(달리미)를 이용하는 모든 주민",
     "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "서울특별시 서초구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000146&bnefType=all&svcId=321000000102",
+    "method": "직접입력",
+    "agency": "서울특별시 노원구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2188623&bnefType=all&svcId=310000000377",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "서초구",
+    "sigungu": "노원구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "문화"
     ],
     "specialTarget": []
   },
@@ -24180,28 +24199,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "324000000115",
-    "name": "국가보훈대상자 보훈수당 및 위문금 지급",
-    "summary": "국가보훈대상자에게 정기적인 보훈수당 및 위문금 지급",
-    "support": "○ 수급자격 요건을 갖춘 강동구 거주 국가보훈대상자에게  정기적 보훈수당 및  명절 및 호국보훈의달  위문금 등 지급",
-    "target": "○ 강동구 거주 수급자격요건을 갖춘 국가보훈대상자",
+    "id": "321000000102",
+    "name": "서초 아이돌보미·손주돌보미·119아이돌보미 지원",
+    "summary": "자녀 양육가정에 아이돌보미 파견 지원",
+    "support": "○ 3~23개월 이하 자녀를 둔 가정에 아이돌보미(한자녀(맞벌이) 이상가정) 파견\r\n○ 1~23개월 이하 손주를 둔 가정에 손주돌보미(부 또는 모, 조부모, 대상 아동 모두 서초구 거주) 활동수당 지원\r\n○ 3개월~12세 이하 자녀를 두고 긴급한 양육공백(질병 등)이 발생한 가정에 아이돌보미 파견",
+    "target": "○ 서초아이돌보미 : 서초구 거주하는 3~23개월 이하 자녀를 둔 가정(한자녀(맞벌이) 이상가정) \r\n○ 서초손주돌보미 : 부 또는 모, 조부모, 대상 아동 모두 서초구 거주하고 1~23개월 이하 손주를 둔 가정\r\n○ 서초119아이돌보미 : 서초구 거주하며 3~12개월 이하 자녀를 두고 긴급한 양육공백(질병 등)이 발생한 가정에",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "서울특별시 강동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005708&bnefType=all&svcId=324000000115",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "서울특별시 서초구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000146&bnefType=all&svcId=321000000102",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
       "max": 120
     },
     "region": "서울",
-    "sigungu": "강동구",
+    "sigungu": "서초구",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -24258,6 +24277,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "328000000132",
+    "name": "어린이집 안전공제회 단체가입 지원",
+    "summary": "관내 전체 어린이집 및 영유아 보육교직원 전체 안전공제료 지원",
+    "support": "영유아‧보육교직원 등 안전사고 발생 시 생명‧신체 피해 보상",
+    "target": "관내 전체 어린이집 및 영유아, 보육교직원 전체",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "부산광역시 영도구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2126214&bnefType=all&svcId=328000000132",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "부산",
+    "sigungu": "영도구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "330000000107",
     "name": "야생동물 피해보상금 지급",
     "summary": "야생동물에게 피해를 입은 자에게 보상비 지급",
@@ -24280,32 +24325,6 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "330000000110",
-    "name": "수민동장학회 장학금",
-    "summary": "새로 올라가는 학년 기준 고1~고3, 대학생 1·2학년 학생에게 장학금 연 100만원 지급",
-    "support": "○ 중·고교 학생에게 장학금 연 100만원 지급\r\n- 추천주체(학교장)의 추천을 받아 수민장학회 심사를 거쳐 장학생 최종 선정",
-    "target": "○ 수민동에 거주하고 있는 고1~고3, 대학생 1·2학년 학생\r\n- 신청자 중 성적상위 30%, 수민동 거주기간, 가족상황(한부모, 다자녀 등)등의 선발기준에 따라 총점이 높은 학생에게 지급",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "부산광역시 동래구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803587&bnefType=all&svcId=330000000110",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "부산",
-    "sigungu": "동래구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
     ],
     "specialTarget": []
   },
@@ -24335,6 +24354,32 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "330000000110",
+    "name": "수민동장학회 장학금",
+    "summary": "새로 올라가는 학년 기준 고1~고3, 대학생 1·2학년 학생에게 장학금 연 100만원 지급",
+    "support": "○ 중·고교 학생에게 장학금 연 100만원 지급\r\n- 추천주체(학교장)의 추천을 받아 수민장학회 심사를 거쳐 장학생 최종 선정",
+    "target": "○ 수민동에 거주하고 있는 고1~고3, 대학생 1·2학년 학생\r\n- 신청자 중 성적상위 30%, 수민동 거주기간, 가족상황(한부모, 다자녀 등)등의 선발기준에 따라 총점이 높은 학생에게 지급",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "부산광역시 동래구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803587&bnefType=all&svcId=330000000110",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "부산",
+    "sigungu": "동래구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
     ],
     "specialTarget": []
   },
@@ -24384,32 +24429,6 @@ window.BENEFITS = [
     },
     "region": "부산",
     "sigungu": "북구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "337000000121",
-    "name": "무주택 다자녀가구 전세자금 대출이자 지원",
-    "summary": "무주택 다자녀가구에 전세자금 대출이자 지원",
-    "support": "○ 지  원  액 : 전세자금 대출잔액의 1.5%(최대 100만원)\r\n\r\n○ 지원횟수 : 연 1회, 최대 5년간 지원(당해 지원기준에 해당되는 경우)\r\n\r\n○ 지원대상 : 공고일 현재 아래 기준을 모두 충족한 자\r\n  1. 부모·자녀 연제구 주소 등재\r\n  2. 19세 미만인 자녀 1명 포함하여 둘 이상의 자녀를 같은 세대 내에서 양육하는 다자녀가구\r\n  3. 부모·자녀 무주택자로 주택,분양권,입주권 등 미소유\r\n  4. 공고일 이전 금융권 주택전세자금 대출 이용\r\n  5. 건강보험료 산정 기준표상 기준중위소득 180% 이하인 가구",
-    "target": "○ 공고일 현재 연제구에 거주하는 무주택 다자녀가구로  아래기준을 모두 충족하는 가구\r\n - 19세 미만 자녀 1명 포함하여 둘 이상의 자녀를 같은 세대 내에서 양육하는 다자녀 가구\r\n - 부모 ·자녀 무주택자\r\n - 공고일 이전 금융권 주택전세자금 대출이용\r\n - 건강보험료 산정 기준표상 기준중위소득 180% 이하인 가구",
-    "deadline": "상하반기 1회씩",
-    "method": "방문신청",
-    "agency": "부산광역시 연제구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004215&bnefType=all&svcId=337000000121",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "부산",
-    "sigungu": "연제구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -24475,6 +24494,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "337000000121",
+    "name": "무주택 다자녀가구 전세자금 대출이자 지원",
+    "summary": "무주택 다자녀가구에 전세자금 대출이자 지원",
+    "support": "○ 지  원  액 : 전세자금 대출잔액의 1.5%(최대 100만원)\r\n\r\n○ 지원횟수 : 연 1회, 최대 5년간 지원(당해 지원기준에 해당되는 경우)\r\n\r\n○ 지원대상 : 공고일 현재 아래 기준을 모두 충족한 자\r\n  1. 부모·자녀 연제구 주소 등재\r\n  2. 19세 미만인 자녀 1명 포함하여 둘 이상의 자녀를 같은 세대 내에서 양육하는 다자녀가구\r\n  3. 부모·자녀 무주택자로 주택,분양권,입주권 등 미소유\r\n  4. 공고일 이전 금융권 주택전세자금 대출 이용\r\n  5. 건강보험료 산정 기준표상 기준중위소득 180% 이하인 가구",
+    "target": "○ 공고일 현재 연제구에 거주하는 무주택 다자녀가구로  아래기준을 모두 충족하는 가구\r\n - 19세 미만 자녀 1명 포함하여 둘 이상의 자녀를 같은 세대 내에서 양육하는 다자녀 가구\r\n - 부모 ·자녀 무주택자\r\n - 공고일 이전 금융권 주택전세자금 대출이용\r\n - 건강보험료 산정 기준표상 기준중위소득 180% 이하인 가구",
+    "deadline": "상하반기 1회씩",
+    "method": "방문신청",
+    "agency": "부산광역시 연제구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004215&bnefType=all&svcId=337000000121",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "부산",
+    "sigungu": "연제구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "355000000106",
     "name": "국가보훈대상자 수당",
     "summary": "국가유공자에게 유족수당, 예우수당 등 지원",
@@ -24520,6 +24565,35 @@ window.BENEFITS = [
     "regionCheck": false,
     "income": {
       "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "344000000108",
+    "name": "지역사회서비스투자사업",
+    "summary": "개별 맞춤형 사회서비스 지원",
+    "support": "○ 아동·청소년 심리지원 서비스\r\n\r\n○ 아동·청소년 바른자세교정 통합운동 서비스\r\n\r\n○ 초등 사회성, 인지향상 프로그램 \"나무늘보\"\r\n\r\n○ 시각장애인 안마서비스\r\n\r\n○ 노인 운동서비스“황금빛 뇌인생”\r\n\r\n○ 노인정서 치유서비스 \"마음건강 지킴이\"\r\n\r\n○ 노인 \"DHA주산 뇌운동\" 프로그램\r\n\r\n○ 부모`아동 상호관계 증진서비스\r\n\r\n○ 부모코칭프로그램 \"당당한 맘, 펀펀한 맘\"\r\n\r\n○ 가족관계회복 솔루션서비스\r\n\r\n○ 약물도박 중독가정 기능회복 토탈케어\r\n\r\n○ 정신건강증진 서비스\r\n\r\n○ 장애인 보조기기 렌탈서비스\r\n\r\n○ 청년신체건강 증진서비스(대구시 공모사엄)",
+    "target": "○ 지원 대상 : 기준 중위소득 120%~140% 이하(단, 지자체 및 서비스에 따라 상이) \r\n \r\n○ 연령 기준 : 서비스별 상이\r\n\r\n○ 소견서, 진단서, 평가서 등 서비스별 상이",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "대구광역시 남구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006401&bnefType=all&svcId=344000000108",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "대구",
+    "sigungu": "남구",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -24686,6 +24760,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "386000000120",
+    "name": "농업인 농기계 종합보험 가입 지원",
+    "summary": "농업인 및 농업회사법인의 농기계종합보험, 농업인안전보험 가입비 지원",
+    "support": "○ 농기계종합보험 및 농업인안전보험 가입비 지원",
+    "target": "○ 농업인(농업경영체 등록) 및 농업회사법인",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경기도 부천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003866&bnefType=all&svcId=386000000120",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 120
+    },
+    "region": "경기",
+    "sigungu": "부천시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "372000000111",
     "name": "자활참여자 자활 지원",
     "summary": "자활참여자에게 자격증 취득 후 교육비 지원",
@@ -24715,54 +24815,34 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "386000000120",
-    "name": "농업인 농기계 종합보험 가입 지원",
-    "summary": "농업인 및 농업회사법인의 농기계종합보험, 농업인안전보험 가입비 지원",
-    "support": "○ 농기계종합보험 및 농업인안전보험 가입비 지원",
-    "target": "○ 농업인(농업경영체 등록) 및 농업회사법인",
-    "deadline": "상시신청",
+    "id": "401000000109",
+    "name": "신혼부부 전세대출금 이자 지원",
+    "summary": "신혼부부에게 주택전세자금 대출 잔액 일부 지원",
+    "support": "○ 지원대상 : 관내 1개월 이상 거주 중이며 기준중위소득 180% 이하인 혼인신고일 기준 7년 이내 신혼부부로 금융권에서 주택전세 자금을 대출 받은 무주택 가구\r\n\r\n○ 지원내용\r\n - 주택전세자금 대출 잔액의 1.5%(최대 70만원) 지원\r\n - 자녀 1인당 0.5% 가산 지원(최대 100만원)",
+    "target": "○ 가구건강보험료 본인부담금 합산액이 기준중위소득 180%이하, 전세 전환가액 2억 9천만원 이하인 임차주택",
+    "deadline": "모집 공고 시",
     "method": "방문신청",
-    "agency": "경기도 부천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003866&bnefType=all&svcId=386000000120",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "경기",
-    "sigungu": "부천시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "402000000156",
-    "name": "이동도서관 운영",
-    "summary": "공공도서관 접근이 어려운 지역의 시민들께 도서를 비치한 차량이 직접 찾아가 독서서비스 제공",
-    "support": "○ 운영기간 : 2월 ~ 12월\r\n*매년 1월은 도서정비 기간으로 이동도서관 관용버스를 운행하지 않습니다.\r\n*1월 첫째 주~둘째 주까지 관용승합차 운행으로 반납도서만 받습니다.\r\n○ 운영내용\r\n<도서대출 서비스> \r\n회원가입 후 이용 가능\r\n1인당 최대 10권 2주일 동안 대출 가능\r\n대출연장신청 : 반납예정일 하루 전 또는 반납예정일 당일 가능(1회 일주일 연장)\r\n이동도서관 버스 내부에 있는 도서만 대출가능\r\n[이동도서관-보존서고]의 책이 필요할 경우 방문일 전 미리 전화 ▶ 010-9132-4316\r\n[이동도서관-보존서고] 책 대출 방법 [클릭]\r\n\r\n<도서반납 서비스>\r\n이동도서관에서 대출한 도서는 버스와 관내 6개 공공도서관 및 8개 작은도서관에서 반납 가능\r\n타관도서 반납서비스: 관내 6개 공공도서관 및 8개 작은도서관에서 대출한 도서 반납 가능\r\n*작은도서관: 당정문화, 꿈드림, 노루목, 군포2동채움, 사랑아이엔지, 우리마을, 버드나무에 부는 바람, 영어가족\r\n\r\n○ 운영지역 및 요일별 일정표\r\n  - 군포시도서관 홈페이지에서 확인 (군포시도서관(https://www.gunpolib.go.kr) ▷도서관서비스 ▷ 이동도서관)",
-    "target": "군포시민",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경기도 군포시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2171317&bnefType=all&svcId=402000000156",
+    "agency": "경기도 시흥시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001436&bnefType=all&svcId=401000000109",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
       "max": 120
     },
     "region": "경기",
-    "sigungu": "군포시",
+    "sigungu": "시흥시",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -24981,6 +25061,36 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "472000000108",
+    "name": "어르신 경로통합이용권 지원",
+    "summary": "75세 이상 생계, 의료, 기초연금 수급자 대상자 경로통합이용권 지원",
+    "support": "75세 이상 생계, 의료, 기초연금 수급자 대상자 경로통합이용권 지원",
+    "target": "75세 이상 생계, 의료, 기초연금 수급자 대상자",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "전북특별자치도 완주군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000970&bnefType=all&svcId=472000000108",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 85
+    },
+    "region": "전북",
+    "sigungu": "완주군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "473000000127",
     "name": "귀농 정착 지원",
     "summary": "전입 귀농귀촌인을 위한 역량강화 교육 및 컨설팅 지원",
@@ -25033,29 +25143,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "472000000108",
-    "name": "어르신 경로통합이용권 지원",
-    "summary": "75세 이상 생계, 의료, 기초연금 수급자 대상자 경로통합이용권 지원",
-    "support": "75세 이상 생계, 의료, 기초연금 수급자 대상자 경로통합이용권 지원",
-    "target": "75세 이상 생계, 의료, 기초연금 수급자 대상자",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "전북특별자치도 완주군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000970&bnefType=all&svcId=472000000108",
+    "id": "482000000142",
+    "name": "귀농인 소형농기계 구입 지원",
+    "summary": "농업생산에 필요한 건조기, 운반기, 관리기 등 소형농기계 구입지원으로 귀농 정착 투자비용",
+    "support": "농기계 구입비의 50% 지원(최대 300만원)",
+    "target": "지원대상 \r\n- 1년이상 농촌외의 지역에서 거주 후 농촌지역으로 이주한 자로 전입일로부터 만 5년이 경과하지 않는 자중 농업경영체 등록 농가(경영주)\r\n- 농촌지역 전입일 이전에 농업경영체에 등록한 자는 그 기간이 2년 이하인 경우 신청 가능\r\n- 거주지와 경작지가 모두 순천시인 자 \r\n지원제외 대상\r\n-타 산업분야에 전업적 직업을 가진자(건강보험자격득실확인서 상 가입자 구분이 직장가입자인 자)\r\n-부부, 직계존비속 중복신청 불가 등",
+    "deadline": "예산 상황에 따라 년 2~3회 신청",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 순천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110250&bnefType=all&svcId=482000000142",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
-      "max": 85
+      "min": 19,
+      "max": 120
     },
-    "region": "전북",
-    "sigungu": "완주군",
+    "region": "전남광주통합특별시",
+    "sigungu": "순천시",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -25105,32 +25211,6 @@ window.BENEFITS = [
     },
     "region": "경북",
     "sigungu": "구미시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "482000000142",
-    "name": "귀농인 소형농기계 구입 지원",
-    "summary": "농업생산에 필요한 건조기, 운반기, 관리기 등 소형농기계 구입지원으로 귀농 정착 투자비용",
-    "support": "농기계 구입비의 50% 지원(최대 300만원)",
-    "target": "지원대상 \r\n- 1년이상 농촌외의 지역에서 거주 후 농촌지역으로 이주한 자로 전입일로부터 만 5년이 경과하지 않는 자중 농업경영체 등록 농가(경영주)\r\n- 농촌지역 전입일 이전에 농업경영체에 등록한 자는 그 기간이 2년 이하인 경우 신청 가능\r\n- 거주지와 경작지가 모두 순천시인 자 \r\n지원제외 대상\r\n-타 산업분야에 전업적 직업을 가진자(건강보험자격득실확인서 상 가입자 구분이 직장가입자인 자)\r\n-부부, 직계존비속 중복신청 불가 등",
-    "deadline": "예산 상황에 따라 년 2~3회 신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 순천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110250&bnefType=all&svcId=482000000142",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "순천시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -25197,32 +25277,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "513000000111",
-    "name": "재가암환자 관리 지원",
-    "summary": "재가암환자에게 기본 건강관리서비스 및 영양제 등 제공",
-    "support": "○ 재가암환자관리 : 기본 건강관리서비스(혈압, 혈당검사) 제공, 영양제 및 소모품 제공\r\n○ 수혜대상 : 의료급여수급권자 및 차상위본인부담경감자",
-    "target": "○ 암환자의료비 지원사업 지원 대상자",
-    "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "경상북도 경산시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005287&bnefType=all&svcId=513000000111",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "경북",
-    "sigungu": "경산시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "514000000116",
     "name": "학교급식 후식 지원",
     "summary": "관내 학교 학생 대상으로 후식 지원",
@@ -25249,41 +25303,41 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "516000000105",
-    "name": "GAP 명품사과 재배단지 조성 지원",
-    "summary": "GAP인증 및 신규 희망농가 대상으로 명품사과 재배단지 조성 지원",
-    "support": "- 시기별 병해충 관리 요령 및 GAP 단지 교육실시(정기교육 및 GAP 인증 교육)\r\n     - 우수농산물관리제도(GAP) 인증\r\n     - 홍보행사를 통한 청송사과 이미지 제고\r\n     - 사과원 농자재 투입으로 친환경 농업 실천",
-    "target": "- 2022년 GAP 사업 참여농가(기존)(자부담 입금으로 신청서 대체)\r\n     - 2023년 GAP 신규 희망농가(개소당 0.3ha 내외)",
-    "deadline": "2023-01-16~2023-02-10",
-    "method": "방문신청",
-    "agency": "경상북도 청송군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002074&bnefType=all&svcId=516000000105",
+    "id": "513000000111",
+    "name": "재가암환자 관리 지원",
+    "summary": "재가암환자에게 기본 건강관리서비스 및 영양제 등 제공",
+    "support": "○ 재가암환자관리 : 기본 건강관리서비스(혈압, 혈당검사) 제공, 영양제 및 소모품 제공\r\n○ 수혜대상 : 의료급여수급권자 및 차상위본인부담경감자",
+    "target": "○ 암환자의료비 지원사업 지원 대상자",
+    "deadline": "상시신청",
+    "method": "방문신청||직접입력",
+    "agency": "경상북도 경산시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005287&bnefType=all&svcId=513000000111",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 0,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "청송군",
+    "sigungu": "경산시",
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
   {
-    "id": "516000000110",
-    "name": "사과원 고효율 방제 부착기 설치 지원(시범)",
-    "summary": "과수재배 농업인에게 고지방제기, 안전캡 등 부착 지원",
-    "support": "- 수고가 높은 나무의 방제 효과를 극대화하기 위한 SS기 고지방제기 부착 \r\n    - 농약중독방지를 위한 SS기 안전캡 부착\r\n    - 설치 후 사용 요령 교육 및 사전 테스트 실시\r\n    - 안전캡, 고지방제기 중 1개 기종만 신청 가능",
-    "target": "○ 과수 재배 농업인",
-    "deadline": "2023-01-16~2023-02-10",
+    "id": "516000000116",
+    "name": "농토배양 지원",
+    "summary": "각 사업별 대상농가에 보조금 또는 비용 지원",
+    "support": "○ 객토사업 농가에 보조금 지원\r\n\r\n○ 축분퇴비생산 농가에 보조금 지원\r\n\r\n○ 논갈이경운에 소요되는 비용 지원\r\n\r\n○ 밭갈이경운에 소요되는 비용 지원\r\n\r\n○ 퇴비생산 농가에 보조금 지원",
+    "target": "○ 관내 주소를 둔 객토사업 희망 농가\r\n\r\n○ 관내 주소를 둔 축분공급 희망 농가\r\n\r\n○ 관내 주소를 둔 논을 실경작하고 있는 농가\r\n\r\n○ 관내 주소를 둔 밭을 실경작하고 있는 농가\r\n\r\n○ 관내 주소를 둔 퇴비생산 희망 농가",
+    "deadline": "접수기관 별 상이",
     "method": "방문신청",
     "agency": "경상북도 청송군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002101&bnefType=all&svcId=516000000110",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002157&bnefType=all&svcId=516000000116",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
@@ -25327,35 +25381,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "520000000109",
-    "name": "저소득 주민자녀 장학금 지원",
-    "summary": "저소득주민자녀 중 학업성적이 우수한 고등학생 및 대학생에게 장학금 지급",
-    "support": "○ 저소득층 주민 자녀 중 학업성적이 우수한 학생들에게 장학금을 지급하여 안정적인 배움의 길을 열어주어 건전한 사회인으로 성장할 수 있도록 지원\r\n\r\n○ 지원대상 : 생계․주거․의료․교육급여 수급자 및 기타 저소득층의 자녀로서 학업성적이 우수한 고등학교 및 대학교 학생\r\n\r\n○ 지급인원 :  1명\r\n\r\n○ 지원금액 : 대학생 100만원, 고등학생 50만원",
-    "target": "○ 생계, 주거, 의료, 교육급여 수급자 및 기타 저소득층의 자녀로서 학업성적이 우수한 고등학교 및 대학교 학생",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상북도 고령군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003172&bnefType=all&svcId=520000000109",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "경북",
-    "sigungu": "고령군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "517000000108",
     "name": "저소득가구 명절위문 지원",
     "summary": "기초수급자 및 차상위계층 등에게 명절 위문금 지급",
@@ -25385,6 +25410,35 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "520000000109",
+    "name": "저소득 주민자녀 장학금 지원",
+    "summary": "저소득주민자녀 중 학업성적이 우수한 고등학생 및 대학생에게 장학금 지급",
+    "support": "○ 저소득층 주민 자녀 중 학업성적이 우수한 학생들에게 장학금을 지급하여 안정적인 배움의 길을 열어주어 건전한 사회인으로 성장할 수 있도록 지원\r\n\r\n○ 지원대상 : 생계․주거․의료․교육급여 수급자 및 기타 저소득층의 자녀로서 학업성적이 우수한 고등학교 및 대학교 학생\r\n\r\n○ 지급인원 :  1명\r\n\r\n○ 지원금액 : 대학생 100만원, 고등학생 50만원",
+    "target": "○ 생계, 주거, 의료, 교육급여 수급자 및 기타 저소득층의 자녀로서 학업성적이 우수한 고등학교 및 대학교 학생",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상북도 고령군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003172&bnefType=all&svcId=520000000109",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "경북",
+    "sigungu": "고령군",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "521000000105",
     "name": "결혼이민여성 교육비 지원",
     "summary": "결혼이민여성에게 검정고시학원 수강비, 대학등록금 지원",
@@ -25407,32 +25461,6 @@ window.BENEFITS = [
     },
     "categories": [
       "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "522000000101",
-    "name": "과수품질향상 자재 및 약제 지원",
-    "summary": "과수재배 농업인에게 재배용 봉지, 공동방제 약제 등 지원",
-    "support": "○ 사과, 배, 포도, 복숭아 재배용 봉지지원(보조금 50%)\r\n\r\n○ 포도농가 꽃매미 공동방제 약제 지원",
-    "target": "○ 과수재배 농업인",
-    "deadline": "1-3월중 신청",
-    "method": "방문신청",
-    "agency": "경상북도 칠곡군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000129&bnefType=all&svcId=522000000101",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "경북",
-    "sigungu": "칠곡군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
     ],
     "specialTarget": []
   },
@@ -25467,6 +25495,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "522000000101",
+    "name": "과수품질향상 자재 및 약제 지원",
+    "summary": "과수재배 농업인에게 재배용 봉지, 공동방제 약제 등 지원",
+    "support": "○ 사과, 배, 포도, 복숭아 재배용 봉지지원(보조금 50%)\r\n\r\n○ 포도농가 꽃매미 공동방제 약제 지원",
+    "target": "○ 과수재배 농업인",
+    "deadline": "1-3월중 신청",
+    "method": "방문신청",
+    "agency": "경상북도 칠곡군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000129&bnefType=all&svcId=522000000101",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 120
+    },
+    "region": "경북",
+    "sigungu": "칠곡군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "545000000102",
     "name": "한방약초 안정 생산 지원",
     "summary": "농업인에게 약초재배 시 필요한 모종, 종자 등 농자재 구입비 지원",
@@ -25489,32 +25543,6 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "567000000108",
-    "name": "청년기술창업수당 지원",
-    "summary": "혁신기술 보유 초기 기술창업자의 안정적인 시장진입을 위해 창업활동에 투입되는 비용 보조",
-    "support": "○ 지원대상 : 자격요건을 갖춘 초기 기술창업자 35명 (자세한 자격 요건은 시 누리집 공고 참조)\r\n○ 지원내용 : 연간 최대 630만원 상당의 창업활동비 지원(월 70만원 x 9개월) * 2026년도 사업 기준 \r\n   - 1월: 모집 공고 및 신청접수\r\n   - 2월 : 대상자 선정\r\n   - 3~11월 : 서비스 지원\r\n  - 12월 : 만족도조사 및 정산",
-    "target": "가. 공고연도 1. 1. 기준, 주민등록 상 만19세 이상인 내국인 \r\n\r\n나. 공고일 기준, 사업장 소재지를 창원시에 두고 운영 중인 자\r\n\r\n다. 공고일 기준, 사업자등록증 상 사업개시 후 3개월 이상 3년 이내인 자\r\n\r\n마. 「중소기업창업 지원법」 제2조 및 같은 법 시행령 제2조에 따른 창업자\r\n\r\n바. 「창원시 기술창업 지원조례」에 해당하면서 별도 제외하는 업종이 아닌 기술창업 업종을 영위하는 자 (자세한 업종은 공고내용 참조)",
-    "deadline": "매년 1월중순경 창원시 홈페이지에서 공고 및 접수",
-    "method": "기타 온라인신청",
-    "agency": "경상남도 창원시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001235&bnefType=all&svcId=567000000108",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 120
-    },
-    "region": "경남",
-    "sigungu": "창원시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
     ],
     "specialTarget": []
   },
@@ -25551,6 +25579,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "567000000108",
+    "name": "청년기술창업수당 지원",
+    "summary": "혁신기술 보유 초기 기술창업자의 안정적인 시장진입을 위해 창업활동에 투입되는 비용 보조",
+    "support": "○ 지원대상 : 자격요건을 갖춘 초기 기술창업자 35명 (자세한 자격 요건은 시 누리집 공고 참조)\r\n○ 지원내용 : 연간 최대 630만원 상당의 창업활동비 지원(월 70만원 x 9개월) * 2026년도 사업 기준 \r\n   - 1월: 모집 공고 및 신청접수\r\n   - 2월 : 대상자 선정\r\n   - 3~11월 : 서비스 지원\r\n  - 12월 : 만족도조사 및 정산",
+    "target": "가. 공고연도 1. 1. 기준, 주민등록 상 만19세 이상인 내국인 \r\n\r\n나. 공고일 기준, 사업장 소재지를 창원시에 두고 운영 중인 자\r\n\r\n다. 공고일 기준, 사업자등록증 상 사업개시 후 3개월 이상 3년 이내인 자\r\n\r\n마. 「중소기업창업 지원법」 제2조 및 같은 법 시행령 제2조에 따른 창업자\r\n\r\n바. 「창원시 기술창업 지원조례」에 해당하면서 별도 제외하는 업종이 아닌 기술창업 업종을 영위하는 자 (자세한 업종은 공고내용 참조)",
+    "deadline": "매년 1월중순경 창원시 홈페이지에서 공고 및 접수",
+    "method": "기타 온라인신청",
+    "agency": "경상남도 창원시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001235&bnefType=all&svcId=567000000108",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 120
+    },
+    "region": "경남",
+    "sigungu": "창원시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "O00060800009",
     "name": "학생 해외탐방 프로그램",
     "summary": "고성군 중학생에게 해외문화 및 진로문화예술교육 체험 지원",
@@ -25567,32 +25621,6 @@ window.BENEFITS = [
     },
     "region": "경남",
     "sigungu": "고성군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "O00081000001",
-    "name": "부산사상구장학회 장학금 지급",
-    "summary": "사상구 주민의 자녀인 중고등학생에 대하여 학업, 소득·재산기준에 따라 장학금 지급",
-    "support": "○ 사상구 주민의 자녀인 중고등학생 대상으로 학업, 소득·재산기준에 따라 선발하여 장학금 지급\r\n\r\n○ 연1회 장학금 지급(50만원~300만원)",
-    "target": "○ 사상구 주민의 자녀인 자로서 동장의 추천을 받은 중고등학생\r\n\r\n○ 사상구 주민의 자녀인 자로서 사상구 관내 학교장의 추천을 받은 중고등학생",
-    "deadline": "장학금 종류별 상이(구체적 일정은 매년말~초 공고)",
-    "method": "방문신청",
-    "agency": "부산광역시 사상구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001912&bnefType=all&svcId=O00081000001",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "부산",
-    "sigungu": "사상구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -25628,6 +25656,32 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "O00081000001",
+    "name": "부산사상구장학회 장학금 지급",
+    "summary": "사상구 주민의 자녀인 중고등학생에 대하여 학업, 소득·재산기준에 따라 장학금 지급",
+    "support": "○ 사상구 주민의 자녀인 중고등학생 대상으로 학업, 소득·재산기준에 따라 선발하여 장학금 지급\r\n\r\n○ 연1회 장학금 지급(50만원~300만원)",
+    "target": "○ 사상구 주민의 자녀인 자로서 동장의 추천을 받은 중고등학생\r\n\r\n○ 사상구 주민의 자녀인 자로서 사상구 관내 학교장의 추천을 받은 중고등학생",
+    "deadline": "장학금 종류별 상이(구체적 일정은 매년말~초 공고)",
+    "method": "방문신청",
+    "agency": "부산광역시 사상구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001912&bnefType=all&svcId=O00081000001",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "부산",
+    "sigungu": "사상구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
     ],
     "specialTarget": []
   },
@@ -25740,32 +25794,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "317000000108",
-    "name": "금천구 독립유공자 유족 위문품 지원",
-    "summary": "독립유공자 및 유족에게 위문품(전통시장상품권) 지원",
-    "support": "○ 서울남부보훈지청에 등록된 독립유공자 또는 그 유족에게 연 1회 10만원 상당의 전통시장상품권 지원",
-    "target": "○ 서울남부보훈지청에 등록된 독립유공자 또는 그 유족 중 금천구 거주자",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "서울특별시 금천구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001792&bnefType=all&svcId=317000000108",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "서울",
-    "sigungu": "금천구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "309000000284",
     "name": "도봉구민 안전보험",
     "summary": "급격하고도 우연한 외래 사고로 신체에 상해를 입은 경우 그 피해를 보상",
@@ -25782,6 +25810,32 @@ window.BENEFITS = [
     },
     "region": "서울",
     "sigungu": "도봉구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "317000000108",
+    "name": "금천구 독립유공자 유족 위문품 지원",
+    "summary": "독립유공자 및 유족에게 위문품(전통시장상품권) 지원",
+    "support": "○ 서울남부보훈지청에 등록된 독립유공자 또는 그 유족에게 연 1회 10만원 상당의 전통시장상품권 지원",
+    "target": "○ 서울남부보훈지청에 등록된 독립유공자 또는 그 유족 중 금천구 거주자",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "서울특별시 금천구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001792&bnefType=all&svcId=317000000108",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "서울",
+    "sigungu": "금천구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -25815,32 +25869,6 @@ window.BENEFITS = [
         "51~75%"
       ],
       "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "324000000319",
-    "name": "강동구 구민안전보험",
-    "summary": "재난이나 그밖의 각종 사고로 피해가 발생한 경우 그 피해를 보상",
-    "support": "65세 이상 또는 취약게층(기초생활수급자, 차상위, 한부모)이 상해의 직접 결과로 4주 이상 진단 받은 경우 상해진단위로금(교통상해 제외) 10만원\r\n\r\n대중교통 이용 중 교통사고로 발생한 상해로 부상등급별 부상등급을 받은 경우 대중교통상해 부상치료비(택시, 전세버스 제외) 100만원\r\n\r\n상해로 화상을 입고 수술을 받은 경우(심재성 2도이상) 수술 1회당 화상수술비 50만원\r\n\r\n개물림 등의 사고로 인한 치료시(연간 1회한) 진단비 10만원",
-    "target": "지역 주민 모두",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "서울특별시 강동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128742&bnefType=all&svcId=324000000319",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "서울",
-    "sigungu": "강동구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -26001,32 +26029,6 @@ window.BENEFITS = [
     },
     "region": "부산",
     "sigungu": "사상구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "344000000105",
-    "name": "광견병 예방접종 지원",
-    "summary": "동물등록을 한 반려견 견주에게 광견병 예방접종비 일부 지원",
-    "support": "○ 동물등록을 한 개를 대상으로 광견병 예방접종비 일부를 지원\r\n - 본인부담금 5,000원/두",
-    "target": "○ 대구에 거주중이며 반려견을 동물등록 한 견주",
-    "deadline": "해마다 상이",
-    "method": "방문신청",
-    "agency": "대구광역시 남구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004407&bnefType=all&svcId=344000000105",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 120
-    },
-    "region": "대구",
-    "sigungu": "남구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -26414,32 +26416,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "372000000114",
-    "name": "주민 만성질환 건강관리서비스 제공",
-    "summary": "만성질환자에게 심뇌혈관질환 합병증 예방 안저검사비 지원",
-    "support": "○ 만성질환자 대상으로 심뇌혈관질환 합병증 예방 안저검사비 지원(연 1회)",
-    "target": "○ 북구주소지의 보건소 등록 만성질환자",
-    "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "울산광역시 북구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004934&bnefType=all&svcId=372000000114",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "울산",
-    "sigungu": "북구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "378000000135",
     "name": "성남시 다자녀가구 전세자금 대출이자 지원",
     "summary": "성남시 무주택 다자녀가구에 전세자금 대출이자 지원",
@@ -26465,6 +26441,32 @@ window.BENEFITS = [
         "101~200%"
       ],
       "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "372000000114",
+    "name": "주민 만성질환 건강관리서비스 제공",
+    "summary": "만성질환자에게 심뇌혈관질환 합병증 예방 안저검사비 지원",
+    "support": "○ 만성질환자 대상으로 심뇌혈관질환 합병증 예방 안저검사비 지원(연 1회)",
+    "target": "○ 북구주소지의 보건소 등록 만성질환자",
+    "deadline": "상시신청",
+    "method": "방문신청||직접입력",
+    "agency": "울산광역시 북구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004934&bnefType=all&svcId=372000000114",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "울산",
+    "sigungu": "북구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -26576,6 +26578,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "423000000470",
+    "name": "마을 특화작물 포장재 지원",
+    "summary": "마을 특화작물 농가에 포장재 제작비용 지원",
+    "support": "○ 지역 마을특화작목 품목에 대해 유통비용 절감을 위한 포장재 제작비용 지원\r\n - 포장재 지원 \r\n\r\n ※ 보조 90%, 자부담 10%(추가 금액 발생시 자부담)",
+    "target": "○ 지역 마을특화작목 품목 단지 또는 농가 \r\n - 하도문영농조합법인, 딸기 농가 등",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "강원특별자치도 속초시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001789&bnefType=all&svcId=423000000470",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 120
+    },
+    "region": "강원",
+    "sigungu": "속초시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "418000000230",
     "name": "생계곤란가정 긴급생활용품 지원",
     "summary": "생계가 곤란한 가정에 생활필수품, 의류, 식료품 등 현물지원",
@@ -26601,32 +26629,6 @@ window.BENEFITS = [
         "101~200%"
       ],
       "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "423000000470",
-    "name": "마을 특화작물 포장재 지원",
-    "summary": "마을 특화작물 농가에 포장재 제작비용 지원",
-    "support": "○ 지역 마을특화작목 품목에 대해 유통비용 절감을 위한 포장재 제작비용 지원\r\n - 포장재 지원 \r\n\r\n ※ 보조 90%, 자부담 10%(추가 금액 발생시 자부담)",
-    "target": "○ 지역 마을특화작목 품목 단지 또는 농가 \r\n - 하도문영농조합법인, 딸기 농가 등",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "강원특별자치도 속초시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001789&bnefType=all&svcId=423000000470",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "강원",
-    "sigungu": "속초시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -26820,6 +26822,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "495000000415",
+    "name": "농산물 생산비절감 지원",
+    "summary": "농업인 등에게 농업용 드론, 지게차, 곡물건조기 등 농기계 지원",
+    "support": "○ 농산물 생산비 절감 농기계(농업용 드론, 지게차, 곡물건조기 등) 구입비의 50% 지원",
+    "target": "○ 농업용 드론 \r\n - 들녘별 벼 50ha 이상, 밭 10ha 이상 공동방제 계약을 체결한 농협 또는 농업(법)인(자격증 소지 필수)에게 농업용 드론 구입\r\n\r\n○ 농업용 지게차\r\n - 공동영농(생산분야)을 실천하는 농업인 단체, 작목반, 농업(법)인 등 (면허증 소지 필수)\r\n\r\n○ 곡물건조기\r\n - 벼, 맥류 등 재배면적이 최소 5ha 이상으로 곡물건조기를 공동으로 이용할 수 있는 농업인 단체, 작목반, 농업(법)인 등",
+    "deadline": "매년 연초",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 무안군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002902&bnefType=all&svcId=495000000415",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 120
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "무안군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "472000000110",
     "name": "완주군 4세대 이상 효가정 지원",
     "summary": "4세대 이상 효가정을 위한 효도수당 지원",
@@ -26872,25 +26900,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "495000000415",
-    "name": "농산물 생산비절감 지원",
-    "summary": "농업인 등에게 농업용 드론, 지게차, 곡물건조기 등 농기계 지원",
-    "support": "○ 농산물 생산비 절감 농기계(농업용 드론, 지게차, 곡물건조기 등) 구입비의 50% 지원",
-    "target": "○ 농업용 드론 \r\n - 들녘별 벼 50ha 이상, 밭 10ha 이상 공동방제 계약을 체결한 농협 또는 농업(법)인(자격증 소지 필수)에게 농업용 드론 구입\r\n\r\n○ 농업용 지게차\r\n - 공동영농(생산분야)을 실천하는 농업인 단체, 작목반, 농업(법)인 등 (면허증 소지 필수)\r\n\r\n○ 곡물건조기\r\n - 벼, 맥류 등 재배면적이 최소 5ha 이상으로 곡물건조기를 공동으로 이용할 수 있는 농업인 단체, 작목반, 농업(법)인 등",
-    "deadline": "매년 연초",
+    "id": "501000000103",
+    "name": "정주여건 개선 (쌀)지원",
+    "summary": "기초수급자, 차상위 계층 등 대상자에게 신안쌀 지원",
+    "support": "○ 신안쌀 지원",
+    "target": "○ 해당 면 주민, 기초수급자, 차상위 계층 등",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "전남광주통합특별시 무안군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002902&bnefType=all&svcId=495000000415",
+    "agency": "전남광주통합특별시 신안군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000469&bnefType=all&svcId=501000000103",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 0,
       "max": 120
     },
     "region": "전남광주통합특별시",
-    "sigungu": "무안군",
+    "sigungu": "신안군",
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -26914,35 +26945,6 @@ window.BENEFITS = [
     },
     "region": "전북",
     "sigungu": "장수군",
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "501000000103",
-    "name": "정주여건 개선 (쌀)지원",
-    "summary": "기초수급자, 차상위 계층 등 대상자에게 신안쌀 지원",
-    "support": "○ 신안쌀 지원",
-    "target": "○ 해당 면 주민, 기초수급자, 차상위 계층 등",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 신안군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000469&bnefType=all&svcId=501000000103",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "신안군",
     "regionCheck": false,
     "income": {
       "brackets": [
@@ -26982,32 +26984,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "482000000147",
-    "name": "귀농인 이웃주민 초청행사",
-    "summary": "귀농인과 지역주민의 화합을 통한 안정적 정착을 유도",
-    "support": "이웃주민 초청행사에 소요되는 일정 비용 지원(최대 100만원)",
-    "target": "지원대상\r\n- 1년이상 농촌외의 지역에서 저주 후 농촌지역으로 이주한 자로 전입일로부터 만 5년이 경과하지 않는 자 중 농업경영체 등록 농가(세대주)신청\r\n- 거주지와 경작지가 모두 순천시인 자\r\n지원제외 대상\r\n- 식당, 뷔페 이용 지원 불가\r\n- 행사 추진후 사업을 신청하거나, 사업대상자 확정 전에 사업을 추진한 자\r\n- 타 산업분야에 전업적 직업을 가진 자(건강보험자격득실확인서 상 가입자 구분이 직장가입자인자\r\n- 부부, 직계 존비속 중복신청 불가 등",
-    "deadline": "사업비 소진시까지 상시 신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시 순천시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110255&bnefType=all&svcId=482000000147",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "순천시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "507000000743",
     "name": "AI 차단방역용 시설장비 설치 지원",
     "summary": "양계사육 농가에 AI 차단방역용 시설장비 설치 지원",
@@ -27024,6 +27000,32 @@ window.BENEFITS = [
     },
     "region": "경북",
     "sigungu": "안동시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "482000000147",
+    "name": "귀농인 이웃주민 초청행사",
+    "summary": "귀농인과 지역주민의 화합을 통한 안정적 정착을 유도",
+    "support": "이웃주민 초청행사에 소요되는 일정 비용 지원(최대 100만원)",
+    "target": "지원대상\r\n- 1년이상 농촌외의 지역에서 저주 후 농촌지역으로 이주한 자로 전입일로부터 만 5년이 경과하지 않는 자 중 농업경영체 등록 농가(세대주)신청\r\n- 거주지와 경작지가 모두 순천시인 자\r\n지원제외 대상\r\n- 식당, 뷔페 이용 지원 불가\r\n- 행사 추진후 사업을 신청하거나, 사업대상자 확정 전에 사업을 추진한 자\r\n- 타 산업분야에 전업적 직업을 가진 자(건강보험자격득실확인서 상 가입자 구분이 직장가입자인자\r\n- 부부, 직계 존비속 중복신청 불가 등",
+    "deadline": "사업비 소진시까지 상시 신청",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시 순천시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110255&bnefType=all&svcId=482000000147",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 120
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "순천시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -27060,32 +27062,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "491000000103",
-    "name": "가을철 열성질환 관리 지원",
-    "summary": "농업 관련 종사자 등에게 진드기 매개감염병 예방 기피제 배부 지원",
-    "support": "○ 진드기 매개감염병 예방 교육 및 기피제 배부",
-    "target": "○ 노인일자리사업 어르신  및 농업 관련 종사자 등 야외활동 이 많은 고위험군",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "전남광주통합특별시 장흥군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000576&bnefType=all&svcId=491000000103",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "장흥군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "514000000104",
     "name": "과수농가 자재 지원",
     "summary": "관내 과수농가에 대한 자재 지원",
@@ -27112,22 +27088,22 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "516000000116",
-    "name": "농토배양 지원",
-    "summary": "각 사업별 대상농가에 보조금 또는 비용 지원",
-    "support": "○ 객토사업 농가에 보조금 지원\r\n\r\n○ 축분퇴비생산 농가에 보조금 지원\r\n\r\n○ 논갈이경운에 소요되는 비용 지원\r\n\r\n○ 밭갈이경운에 소요되는 비용 지원\r\n\r\n○ 퇴비생산 농가에 보조금 지원",
-    "target": "○ 관내 주소를 둔 객토사업 희망 농가\r\n\r\n○ 관내 주소를 둔 축분공급 희망 농가\r\n\r\n○ 관내 주소를 둔 논을 실경작하고 있는 농가\r\n\r\n○ 관내 주소를 둔 밭을 실경작하고 있는 농가\r\n\r\n○ 관내 주소를 둔 퇴비생산 희망 농가",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "경상북도 청송군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002157&bnefType=all&svcId=516000000116",
+    "id": "491000000103",
+    "name": "가을철 열성질환 관리 지원",
+    "summary": "농업 관련 종사자 등에게 진드기 매개감염병 예방 기피제 배부 지원",
+    "support": "○ 진드기 매개감염병 예방 교육 및 기피제 배부",
+    "target": "○ 노인일자리사업 어르신  및 농업 관련 종사자 등 야외활동 이 많은 고위험군",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "전남광주통합특별시 장흥군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000576&bnefType=all&svcId=491000000103",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
       "max": 120
     },
-    "region": "경북",
-    "sigungu": "청송군",
+    "region": "전남광주통합특별시",
+    "sigungu": "장흥군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -27138,29 +27114,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "508000000671",
-    "name": "한부모가족 건강검진비 지원",
-    "summary": "저소득 한부모가족 세대주에게 건강검진 1회 지원",
-    "support": "○ 한부모가족 세대주에게 건강검진 비용을 지원합니다\r\n* 중위소득 65% 이하인 저소득층 한부모 및 조손가족 세대주 해당 \r\n○ 1회 지원, 1인당 30만원\r\n○ 50세대까지 지원",
-    "target": "○ 중위소득 65%이하인 한부모 및 조손가족의 세대주",
-    "deadline": "별도모집",
+    "id": "516000000123",
+    "name": "과수전용 농자재 지원사업",
+    "summary": "과수전용 농자재 지원",
+    "support": "○ 지원목적 : 고품질 과실 생산을 위한 친환경 농자재 지원으로 품질경쟁력 및 브랜드가치 제고를 통한 농가소득 증대\r\n\r\n○ 지원내용\r\n - 반사필름(군비 40%, 자부담 60%)\r\n - 과실봉지(군비 30%, 자부담 70%)\r\n - 과원부직포(군비 30%, 자부담 70%)\r\n - 과수전용소형농기계(군비 40%, 자부담 60%, 복숭아적화기 50만원/대 , 꽃가루살포기 90만원/대)\r\n - 기타과수생산기반시설(군비 50%, 자부담 50%,미니스프링쿨러 700만원/ha, 점적관수 400만원/ha 등)\r\n - 과실장기저장제(군비 50%, 자부담 50%, 33,000원/㎡)",
+    "target": "○ 관내 주소를 둔 실거주 농업인, 농업법인",
+    "deadline": "사업별로 상이함",
     "method": "방문신청",
-    "agency": "경상북도 구미시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002096&bnefType=all&svcId=508000000671",
+    "agency": "경상북도 청송군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004142&bnefType=all&svcId=516000000123",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 18,
       "max": 120
     },
     "region": "경북",
-    "sigungu": "구미시",
+    "sigungu": "청송군",
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -27184,32 +27156,6 @@ window.BENEFITS = [
     },
     "region": "경북",
     "sigungu": "청도군",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "520000000101",
-    "name": "동물자원 자체사업",
-    "summary": "어업인에게 내수면 어업장비 지원",
-    "support": "○ 내수면 어업장비지원[자부담 8,000]\r\n \r\n2,000천원 * 8대* 50%",
-    "target": "○ 어업인",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "경상북도 고령군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000733&bnefType=all&svcId=520000000101",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "경북",
-    "sigungu": "고령군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -27246,6 +27192,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "520000000101",
+    "name": "동물자원 자체사업",
+    "summary": "어업인에게 내수면 어업장비 지원",
+    "support": "○ 내수면 어업장비지원[자부담 8,000]\r\n \r\n2,000천원 * 8대* 50%",
+    "target": "○ 어업인",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "경상북도 고령군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000733&bnefType=all&svcId=520000000101",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 120
+    },
+    "region": "경북",
+    "sigungu": "고령군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "522000000103",
     "name": "원예소득작목 기자재 및 시설지원",
     "summary": "채소, 화훼 등 재배농업인에게 단동하우스 등 기자재 및 시설 지원",
@@ -27262,6 +27234,32 @@ window.BENEFITS = [
     },
     "region": "경북",
     "sigungu": "칠곡군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "531000000107",
+    "name": "고혈압·당뇨병 환자 합병증 검사비 지원",
+    "summary": "고혈압 또는 당뇨병 환자에게 내과·안과 검사비 지원",
+    "support": "○ 고혈압, 당뇨병 진단 환자 합병증 검사비 지원\r\n - 지원 내용 : 내과·안과 합병증 검사비 본인부담금 연 2회(내과 1회, 안과 1회)까지 지원\r\n - 내과 검진 : 고혈압 10,000원, 당뇨병 12,000원 이내\r\n - 안과 검진 : 15,000원 이내\r\n - 검사항목\r\n  · 고혈압 2종 :  단백뇨, 이상지질혈증 검사\r\n  · 당뇨병 3종 : 단백뇨, 이상지질혈증 검사, 당화혈색소 검사\r\n  · 안질환 3종 : 세극등검사, 정밀안저검사 및 촬영, 안압검사",
+    "target": "○ 고혈압 또는 당뇨병 진단 환자 중 의사 판단하에 합병증 검사가 필요한 자\r\n - 건강보험 가입자 및 피부양자",
+    "deadline": "당해연도 예산 소진 시까지",
+    "method": "신청불필요",
+    "agency": "경상남도 진주시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001185&bnefType=all&svcId=531000000107",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "경남",
+    "sigungu": "진주시",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -27296,32 +27294,6 @@ window.BENEFITS = [
         "76~100%"
       ],
       "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "531000000107",
-    "name": "고혈압·당뇨병 환자 합병증 검사비 지원",
-    "summary": "고혈압 또는 당뇨병 환자에게 내과·안과 검사비 지원",
-    "support": "○ 고혈압, 당뇨병 진단 환자 합병증 검사비 지원\r\n - 지원 내용 : 내과·안과 합병증 검사비 본인부담금 연 2회(내과 1회, 안과 1회)까지 지원\r\n - 내과 검진 : 고혈압 10,000원, 당뇨병 12,000원 이내\r\n - 안과 검진 : 15,000원 이내\r\n - 검사항목\r\n  · 고혈압 2종 :  단백뇨, 이상지질혈증 검사\r\n  · 당뇨병 3종 : 단백뇨, 이상지질혈증 검사, 당화혈색소 검사\r\n  · 안질환 3종 : 세극등검사, 정밀안저검사 및 촬영, 안압검사",
-    "target": "○ 고혈압 또는 당뇨병 진단 환자 중 의사 판단하에 합병증 검사가 필요한 자\r\n - 건강보험 가입자 및 피부양자",
-    "deadline": "당해연도 예산 소진 시까지",
-    "method": "신청불필요",
-    "agency": "경상남도 진주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001185&bnefType=all&svcId=531000000107",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "경남",
-    "sigungu": "진주시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -27621,6 +27593,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "322000000123",
+    "name": "서울특별시 강남구 구민안전보험",
+    "summary": "재난이나 그밖의 각종 사고로 피해가 발생한 경우 그 피해를 보상",
+    "support": "강남구민이 상해로 화상(심재성2도 이상)을 입고 병원 또는 의원 등에서 수술을 받은 경우 100만원\r\n12세 이하 어린이(강남구민)가 보행중에 교통사고로 인하여 상해를 입은 직접적인 결과로써 자동차사고 부상등급표의 부상등급을 받은 경우 500만원 한도\r\n강남구민이 대중교통이용중(택시, 전세버스 제외) 교통사고로 발생한 상해로 자동차사고부상등급표의 부상등급을 받은 경우 100만원 한도\r\n강남구민이 강력범죄에 피해가 발생하였을 경우로 사망하거나 1개월을 초과하는 의사치료를 요하는 신체상해를 입었을 경우(경찰관이 수사하여 기소된 경우에 지급) (15세 미만자 사망제외) 100만원\r\n강남구민 성폭력 범죄로 인해 피해가 발생하여 1개월을 초과하여 의사의 치료를 요하는 신체상 해를 입었을 경우 (경찰관이 수사하여 기소된 경우에 지급) 500만원\r\n강남구민이 개 물림사고의 직접적인 결과로 병원에 내원하여 치료를 받는 경우 20만원 한도\r\n강남구민이 보험기간 상해(교통상해 제외)로 4주이상 진단을 받은 경우 4~5주 10만원, 6주이상 15만원\r\n강남구민이 상해 (교통상해 제외)의 직접결과로 3%~100% 후유장해가 발생한 경우 500만원 한도\r\n강남구민이 상해 (교통상해 제외)의 직접결과로 인하여 사망한 경우(만15세 미만자 제외) 500만원",
+    "target": "강남구에 주민등록을 두고 있는 모든 주민",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "서울특별시 강남구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128746&bnefType=all&svcId=322000000123",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "서울",
+    "sigungu": "강남구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "323000000112",
     "name": "지역화폐(송파사랑상품권·송파땡겨요상품권)",
     "summary": "상품권 구매자에게 할인 판매 지원\r\n(송파사랑상품권 5%, 송파땡겨요상품권 15%)",
@@ -27689,6 +27687,32 @@ window.BENEFITS = [
     },
     "region": "부산",
     "sigungu": "중구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "326000000248",
+    "name": "부산광역시 서구 구민안전보험",
+    "summary": "재난이나 그밖의 각종 사고로 피해가 발생한 경우 그 피해를 보상",
+    "support": "자연재해(열사병, 일사병, 저체온증 포함)로 사망한 경우(만15세 미만 제외) 2,000만 원\r\n자연재해(열사병, 일사병, 저체온증 포함)로 상해 후유장해가 발생한 경우 1,000만 원 한도\r\n사회재난(재난상황으로 보고된 건에 한함)으로 사망한 경우(만15세 미만 제외) 2,000만 원\r\n사회재난(재난상황으로 보고된 건에 한함)으로 상해 후유장해가 발생한 경우 1,000만 원 한도\r\n폭발·화재·붕괴(땅꺼짐 포함) 사고로 사망한 경우(만15세 미만 제외) 2,000만 원\r\n폭발·화재·붕괴(땅꺼짐 포함) 사고로 상해 후유장해가 발생한 경우 2,000만 원 한도\r\n대중교통 이용 중 사고로 상해 사망한 경우(만15세 미만 제외) 2,000만 원\r\n대중교통 이용 중 사고로 상해 후유장해가 발생한 경우 2,000만 원 한도\r\n뻥소니사고 또는 무보험자동차에 의한 사고로 사망한 경우(만15세 미만 제외) 300만 원\r\n뻥소니사고 또는 무보험자동차에 의한 사고로 3%~100%의 상해 후유장해가 발생한 경우 300만 원 한도\r\n자전고 사고로 인한 상해의 직접적인 결과로 사망한 경우(만15세 미만 제외) 1,000만 원\r\n자전고 사고로 인한 상해의 직접적인 결과로 3~100%의 상해 후유장해가 발생한 경우 300만 원 한도\r\n어린이(만12세이하)가 스쿨존 교통사고로 인해 1~14급의 부상등급을 받은 경우 부상치료비 1,000만 원 한도\r\n만65세 이상 구민이 실버존에서의 교통사고로 인해 1~14급의 부상등급을 받은 경우 부상치료비 1,000만 원 한도\r\n가스사고에 의해 발생한 상해의 직접적인 결과로 사망한 경우(만15세 미만 제외) 1,000만 원\r\n가스사고에 의해 발생한 상해의 직접적인 결과로 상해 후유장해가 발생한 경우 1,000만 원 한도\r\n유독성물질 불의의 중독 및 노출의 직접적인 결과로써 사망한 경우(만15세 미만 제외) 1,000만 원\r\n급격하고도 우연한 익사사고로 인해 사망한 경우(만15세 미만 제외) 2,000만 원\r\n물놀이사고(물가 또는 물속에서 놀이를 목적으로 하는 활동)로 사망한 경우(만15세 미만 제외) 1,000만 원\r\n의사의 진단에 따른 치료 중 또는 치료의 직접결과로 의료사고가 발생하여 법원에 소를 제기한 경우 1,000만 원 한도\r\n청소년(만13~18세)이 타인에 의해 유괴 등 억류상태에서 관할 행정기관에 신고 후 72시간이 경과한 시점까지 구출되지 않을 경우 일당 10만 원\r\n상해로 화상을 입고 화상수술을 받은 경우(심재성 2도 이상) 1회당 100만 원\r\n직무 외 행위로 타인의 생명, 신체 또는 재산의 급벽한 피해를 구제하다 신체상해를 입어 의사상자로 인정된 경우 400만 원 한도\r\n형법 등에서 정하는 강력 범죄로 상해를 입어 사망하거나(만15세 미만 제외) 1개월을 초과하여 치료를 요하는 경우 300만 원\r\n형법 등에서 정하는 성폭력 범죄로 피해를 입은 경우 300만 원\r\n개 물림 또는 부딪힘 사고로 진단 받은 경우 10만 원 한도(1회)\r\n온열질환으로 진단 확정된 경우 10만 원 한도(1회)\r\n한랭질환으로 진단 확정된 경우 10만 원 한도(1회)",
+    "target": "지역 주민 모두",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "부산광역시 서구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128738&bnefType=all&svcId=326000000248",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "부산",
+    "sigungu": "서구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -27826,6 +27850,32 @@ window.BENEFITS = [
     },
     "region": "부산",
     "sigungu": "연제구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "344000000105",
+    "name": "광견병 예방접종 지원",
+    "summary": "동물등록을 한 반려견 견주에게 광견병 예방접종비 일부 지원",
+    "support": "○ 동물등록을 한 개를 대상으로 광견병 예방접종비 일부를 지원\r\n - 본인부담금 5,000원/두",
+    "target": "○ 대구에 거주중이며 반려견을 동물등록 한 견주",
+    "deadline": "해마다 상이",
+    "method": "방문신청",
+    "agency": "대구광역시 남구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004407&bnefType=all&svcId=344000000105",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 120
+    },
+    "region": "대구",
+    "sigungu": "남구",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -28445,32 +28495,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "406000000105",
-    "name": "국가보훈대상자 지원",
-    "summary": "국가보훈대상자 및 유족에게 일시금 및 매월 수당 지급",
-    "support": "○ 파주시 내 국가보훈대상자 및 유족에게 일시금 및 매월 수당 지급\r\n\r\n- 보훈명예수당 :  10만원  (월 1회)\r\n- 사망위로금 : 15만원 (일시금)\r\n- 사망참전유공자 배우자위로금 : 20만원 (연1회)",
-    "target": "○ 파주시에 주소를 둔 국가보훈대상자 및 유족 등",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||기타 온라인신청||방문신청",
-    "agency": "경기도 파주시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000868&bnefType=all&svcId=406000000105",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "경기",
-    "sigungu": "파주시",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "416000000104",
     "name": "축산 환경개선 지원",
     "summary": "축산농가 등에 가축분뇨 수분조절제, 악취저감 미생물 공급 지원",
@@ -28783,15 +28807,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "460000000145",
-    "name": "벼 묘판처리 약제 공급",
-    "summary": "벼 재배농가에 벼 묘판처리 약제 공급 지원",
-    "support": "○  지원대상 : 홍성군 거주(주민등록)하는 벼 재배 1,000㎡이상 경작농가 중 신청자\r\n    - 벼 재배면적 0.1ha ~ 1ha까지 벼 묘판처리약제 소요량 보조\r\n    - 관내 거주 관외경작자 해당, 관외 거주 관내경작자 제외  \r\n \r\n○ 농가당 약제 소요량 산정기준\r\n    - 농가당 소요량 : 농가별 재배면적(㎡)×3.6(원/㎡)/약제공급단가\r\n    - 농가별 봉지단위로 산정하되, 소수점 이하 절사(최소수량 1봉지)\r\n       예시) 소요량 0.3 → 1봉지, 소요량 1.9→1봉지\r\n    - 지원기준외 추가공급 물량은 농가 자부담",
-    "target": "○ 현재 홍성군에 주민등록이 되어 있는 자로서, 벼를 재배하는 농가(0.1ha 미만 농가제외)",
-    "deadline": "20260202~20260213",
+    "id": "460000000146",
+    "name": "농기계 지원",
+    "summary": "벼 및 원예작물 재배농가에 동력살분무기 등 농기계 구입 지원",
+    "support": "○ 동력살분무기, 농산물건조기, 육묘용기계 등 50% 구입 지원",
+    "target": "○ 신청일 기준 홍성군에 주민등록이 되어 있는 자로서, 벼 및 원예작물 재배농가 중 농기계 구입희망 농가 및 농업법인, 작목반 등",
+    "deadline": "접수기관 별 상이",
     "method": "정부24온라인신청||방문신청",
     "agency": "충청남도 홍성군",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004821&bnefType=all&svcId=460000000145",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004844&bnefType=all&svcId=460000000146",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
@@ -29101,6 +29125,35 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "508000000681",
+    "name": "저소득층 기초생활보장 지원",
+    "summary": "기초수급자 대상으로 상수도 요금 및 교복구입비 지원",
+    "support": "○ 상수도 요금 지원 : 기초생계(의료)수급자 상수도 기본요금 상당 분기별 지원\r\n\r\n○ 교복구입비 지원 : 기초생계(의료)수급자 자녀 교복 구입비 지원",
+    "target": "○ 상수도 요금 지원\r\n - 기초생계(의료)수급자 중 상수도 요금을 납부하는 자(장기입원 등에 따른 주거급여 제외자 및 시설수급자, 읍면 간이상수도 사용자 제외)\r\n\r\n○ 교복구입비 지원 \r\n - 기초생계(의료)수급자 자녀 중 중고등학교 신입생",
+    "deadline": "○ 교복구입비 지원 : 매년 2월",
+    "method": "방문신청",
+    "agency": "경상북도 구미시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006468&bnefType=all&svcId=508000000681",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "경북",
+    "sigungu": "구미시",
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "510000000101",
     "name": "지역화폐(영천사랑상품권)",
     "summary": "소비자에게 할인 혜택, 가맹점에는 매출 증대 등 지원",
@@ -29250,6 +29303,58 @@ window.BENEFITS = [
     },
     "region": "경북",
     "sigungu": "경산시",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "516000000125",
+    "name": "고품질 쌀 생산 지원",
+    "summary": "벼 육묘/재배 농가 등에 병해충방제비, 상토, 곡물건조기, 톤백저울, 육묘비, 급유기 지원",
+    "support": "○ 벼병충해방제사업비지원\r\n\r\n○ 벼육묘상토 및 처리제 지원\r\n\r\n○ 곡물건조기지원\r\n\r\n○ 톤백자동계량저울지원\r\n\r\n○ 벼육묘비지원\r\n\r\n○ 농업용급유기지원",
+    "target": "○ 벼 재배규모 일정이상인 농가\r\n\r\n○ 공공비축미 대형포대 출하실적이 있는 농가\r\n\r\n○ 관내 주소를 둔 논,밭을 실경작하고 있는 농가\r\n\r\n○ 벼 육묘 생산농가 및 육묘장\r\n\r\n○ 벼 육묘업을 등록한 육묘장",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "경상북도 청송군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004259&bnefType=all&svcId=516000000125",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 120
+    },
+    "region": "경북",
+    "sigungu": "청송군",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "516000000129",
+    "name": "벼육묘 공장 지원",
+    "summary": "벼 재배농가 등에 벼 육묘장시설 설치비, 상토 및 처리제 비용 지원",
+    "support": "○ 벼육묘장시설 설치 비용 지원\r\n\r\n○ 벼육묘장 상토 및 처리제 비용 지원",
+    "target": "○ 쌀전업농, 쌀작목반, 생산자단체, 벼 재배농가\r\n\r\n○ 벼 육묘장",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "경상북도 청송군",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005063&bnefType=all&svcId=516000000129",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 120
+    },
+    "region": "경북",
+    "sigungu": "청송군",
     "regionCheck": false,
     "income": {
       "unlimited": true
@@ -30185,34 +30290,6 @@ window.BENEFITS = [
     ]
   },
   {
-    "id": "344000000113",
-    "name": "임산부와 영유아를 위한 건강 도서실",
-    "summary": "태교ㆍ임신ㆍ출산ㆍ육아 관련 도서대여(1인 최대 3권, 2주간)",
-    "support": "○ 태교ㆍ임신ㆍ출산ㆍ육아 관련 도서 대여 (1인당 최대 3권, 2주간 대여 가능)",
-    "target": "관내 임산부 및 영유아 부모",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "대구광역시 남구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2108304&bnefType=all&svcId=344000000113",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 50
-    },
-    "region": "대구",
-    "sigungu": "남구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": [
-      "임산부"
-    ]
-  },
-  {
     "id": "355000000101",
     "name": "예비부부 엽산제 지원",
     "summary": "관내 주민등록 예비부부(부모)에게 1인당 엽산제 3개월 지원",
@@ -30475,34 +30552,6 @@ window.BENEFITS = [
     ]
   },
   {
-    "id": "359000000113",
-    "name": "「동구 맘택시 운영 사업」 교통비 지원 신청",
-    "summary": "대상 : 임산부 및 영유아(0~24개월)가정\r\n내용 :「동구 맘택시」이용 교통비(택시요금)",
-    "support": "- 임산부 및 영유아 가정 이동서비스 지원- \r\n「동구 맘택시」운영 사업\r\n\r\n1. 사업대상 : 주민등록상 동구 거주 ①임산부 ②영유아가정(0~24개월) \r\n2. 주요내용 : 의료목적으로 보건소, 병의원, 한방병의원 외출 시,「동구 맘택시」이용 교통비(택시요금) 지원\r\n  가. 지원기간 \r\n    1) 임산부 : 신청일 ~ 출산일\r\n    2) 영유아 가정 : 신청일 ~ 영유아 출생일로부터 24개월 이내 \r\n  나. 지원내용 :  월 최대 30,000원\r\n  다. 지원방법 : 계좌 입금(사업대상자)\r\n  라. 지원절차 : 신청 → 승인 문자(2주 이내) → 「동구 맘택시」전화호출 →  택시요금 결제  → 온라인 교통비 청구 → 교통비 지원\r\n3. 택시이용 \r\n  가. 이용택시 :「동구 맘택시」업무협약 광주빛고을콜택시  ※ 업무협약 택시 외 이용 시, 교통비 지원 불가\r\n  나. 이용방법 :「동구 맘택시」전용 이용번호  ☎062-447-0982\r\n  다. 결제방법 : 「동구 맘택시」이용자 택시요금 결제\r\n  라. 운행구간 : 구)광주광역시 內\r\n4. 교통비 청구\r\n  가. 청구방법 : 온라인 청구\r\n   1) 동구보건소 홈페이지 > 사업안내 > 동구 맘택시운영 사업 > 교통비 청구 및 지급 > 온라인 청구사이트 바로가기 ☞클릭☜\r\n  나. 청구서류 : 병원 관련 영수증(의료목적 증빙서류)\r\n5. 문 의 처 : 동구보건소 공공보건과 ☎062-608-3332\r\n6. 기타 자세한 내용은 동구보건소 홈페이지 > 사업안내 > 동구 맘택시 운영 사업 꼭 참고하여 주시길 바랍니다.",
-    "target": "1. 임산부\r\n  가. 대상 : 전남광주통합특별시 동구에 주소를 두고 있으며 임신사실 확인서 등의 서류로 현재 임신 중임을 확인할 수 있는 자\r\n※  출산이후, 광주 동구에 영유아를 동일 세대로 추가한 경우 임산부 → 영유아가정으로 자동 연장\r\n2. 영유아가정\r\n  가. 대상 : 0~24개월 이내 영유아와 함께 전남광주통합특별시 동구에서 동일세대로 가구를 이루고 있는 가정(보호자)\r\n※ 보호자란?\r\n 0~24개월 이내 영유아를 실제로 양육하는 어머니 또는 아버지를 말함. 어머니와 아버지 모두 자녀를 양육하지 못하는 경우에는 실제로 양육하는 사람으로 함.",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "전남광주통합특별시 동구",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2107906&bnefType=all&svcId=359000000113",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": "동구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": [
-      "임산부"
-    ]
-  },
-  {
     "id": "365000000106",
     "name": "저소득층 명절 지원",
     "summary": "생계·의료수급자 가구에 명절 상품권 2매(10,000*2) 지급",
@@ -30534,6 +30583,34 @@ window.BENEFITS = [
     ]
   },
   {
+    "id": "359000000113",
+    "name": "「동구 맘택시 운영 사업」 교통비 지원 신청",
+    "summary": "대상 : 임산부 및 영유아(0~24개월)가정\r\n내용 :「동구 맘택시」이용 교통비(택시요금)",
+    "support": "- 임산부 및 영유아 가정 이동서비스 지원- \r\n「동구 맘택시」운영 사업\r\n\r\n1. 사업대상 : 주민등록상 동구 거주 ①임산부 ②영유아가정(0~24개월) \r\n2. 주요내용 : 의료목적으로 보건소, 병의원, 한방병의원 외출 시,「동구 맘택시」이용 교통비(택시요금) 지원\r\n  가. 지원기간 \r\n    1) 임산부 : 신청일 ~ 출산일\r\n    2) 영유아 가정 : 신청일 ~ 영유아 출생일로부터 24개월 이내 \r\n  나. 지원내용 :  월 최대 30,000원\r\n  다. 지원방법 : 계좌 입금(사업대상자)\r\n  라. 지원절차 : 신청 → 승인 문자(2주 이내) → 「동구 맘택시」전화호출 →  택시요금 결제  → 온라인 교통비 청구 → 교통비 지원\r\n3. 택시이용 \r\n  가. 이용택시 :「동구 맘택시」업무협약 광주빛고을콜택시  ※ 업무협약 택시 외 이용 시, 교통비 지원 불가\r\n  나. 이용방법 :「동구 맘택시」전용 이용번호  ☎062-447-0982\r\n  다. 결제방법 : 「동구 맘택시」이용자 택시요금 결제\r\n  라. 운행구간 : 구)광주광역시 內\r\n4. 교통비 청구\r\n  가. 청구방법 : 온라인 청구\r\n   1) 동구보건소 홈페이지 > 사업안내 > 동구 맘택시운영 사업 > 교통비 청구 및 지급 > 온라인 청구사이트 바로가기 ☞클릭☜\r\n  나. 청구서류 : 병원 관련 영수증(의료목적 증빙서류)\r\n5. 문 의 처 : 동구보건소 공공보건과 ☎062-608-3332\r\n6. 기타 자세한 내용은 동구보건소 홈페이지 > 사업안내 > 동구 맘택시 운영 사업 꼭 참고하여 주시길 바랍니다.",
+    "target": "1. 임산부\r\n  가. 대상 : 전남광주통합특별시 동구에 주소를 두고 있으며 임신사실 확인서 등의 서류로 현재 임신 중임을 확인할 수 있는 자\r\n※  출산이후, 광주 동구에 영유아를 동일 세대로 추가한 경우 임산부 → 영유아가정으로 자동 연장\r\n2. 영유아가정\r\n  가. 대상 : 0~24개월 이내 영유아와 함께 전남광주통합특별시 동구에서 동일세대로 가구를 이루고 있는 가정(보호자)\r\n※ 보호자란?\r\n 0~24개월 이내 영유아를 실제로 양육하는 어머니 또는 아버지를 말함. 어머니와 아버지 모두 자녀를 양육하지 못하는 경우에는 실제로 양육하는 사람으로 함.",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "전남광주통합특별시 동구",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2107906&bnefType=all&svcId=359000000113",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 120
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": "동구",
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "임산부"
+    ]
+  },
+  {
     "id": "434000000105",
     "name": "저소득층 국민건강보험료 지원",
     "summary": "노인, 장애인, 한부모가족 등에게 국민건강보험료 전액 지원",
@@ -30562,65 +30639,6 @@ window.BENEFITS = [
     ],
     "specialTarget": [
       "장애인"
-    ]
-  },
-  {
-    "id": "O00022200004",
-    "name": "강동구 공영주차장 차량 즉시감면",
-    "summary": "감면 대상 고객에게 강동구 공영주차장 주차요금 감면을 안내",
-    "support": "주차요금 감면\r\n\r\n○ 면제 : 긴급자동차, 성실납세자(스티커 부착차량)\r\n○ 80% 할인 : 장애인, 국가유공자, 고엽제후유증 환자\r\n○ 50% 할인 : 경형자동차(1,000cc미만,), 저공해차량, 서울시 다둥이 행복카드 소지차량 중 2자녀이상(막내 만 18세 이하), 5.18 민주유공자증서 소지자, 장기기증자, 임산부 탑승 자동차\r\n○ 20% 할인 : 병역명문가 예우대상자\r\n\r\n※ 2건 이상의 주차요금 감면대상에 해당되는 때에는 그 중 감면비율 높은 하나만을 적용",
-    "target": "○ 성실납세자\r\n○ 장애인\r\n○ 국가유공자\r\n○ 고엽제후유증 환자\r\n○ 서울시 다둥이 행복카드 소지차량 중 2자녀이상 (막내 만 18세 이하)\r\n○ 5.18 민주유공자증서 소지자\r\n○ 장기기증자\r\n○ 임산부 탑승 자동차\r\n○ 병역명문가 예우대상자",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "서울특별시강동구도시관리공단",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127908&bnefType=all&svcId=O00022200004",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "서울",
-    "sigungu": "강동구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": [
-      "장애인",
-      "국가유공자",
-      "임산부"
-    ]
-  },
-  {
-    "id": "O00022200005",
-    "name": "강동구  거주자우선주차 주차요금 감면 서비스",
-    "summary": "거주자주차 주차요금 감면 서비스 제공",
-    "support": "주차요금 감면 \r\n\r\n○ 80% 할인 : 장애인, 국가유공자, 고엽제후유의증 환자, 독립유공자, 참전유공자, 의사상자\r\n○ 50% 할인 : 5.18민주유공자, 보훈보상대상자, 장기기증자, 경형자동차 및 저공해차량, 서울시 다둥이 행복카드 소지자 (막내 나이 기준 만 18세 이하)\r\n○ 20% 할인 : 병역명문가 예우대상자\r\n\r\n ※2건 이상의 주차요금 감면 사유에 해당하는 때에는 감면비율 높은 하나만을 적용\r\n     대상자는 구획 배정 시 해당 증빙서류 제출",
-    "target": "○ 국가유공자\r\n○ 장애인\r\n○ 고엽제후유의증 환자\r\n○ 5·18 민주화유공자\r\n○ 저공해자동차\r\n○ 다자녀\r\n○ 모범납세자\r\n○ 보훈보상대상자\r\n○ 장기기증자\r\n○ 병역명문가\r\n○ 의사상자",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "서울특별시강동구도시관리공단",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2127909&bnefType=all&svcId=O00022200005",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "서울",
-    "sigungu": "강동구",
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": [
-      "장애인",
-      "국가유공자"
     ]
   },
   {
@@ -31442,28 +31460,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "648000001157",
-    "name": "중장년 맞춤형 창업 지원",
-    "summary": "창업 시 최대 500만 원 지원(유형별 차등 지원), 창업 지원 교육 및 컨설팅",
-    "support": "○ 창업 시 최대 500만 원 지원(유형별 차등 지원)\r\n\r\n○ 창업 지원 교육 및 컨설팅",
-    "target": "○ 40세 이상 69세 이하 경남도민으로 창업을 준비 중이며 '25년 11월 30일 까지 창업이 가능한 예비 창업자",
-    "deadline": "2026-03-04 ~ 2026-04-06",
+    "id": "O00045800003",
+    "name": "중장년 마음돌봄 전화상담",
+    "summary": "경기도 내 중장년 대상 전화 상담, 온라인 심리검사, 마음돌봄 프로그램 제공",
+    "support": "○ 경기도 거주 중장년 대상 심리∙정서지원 전화심리상담, 온라인 심리검사, 찾아가는 집단상담, 사례관리 등 종합적인 마음돌봄 프로그램 진행\r\n - 상담번호 : 031-269-5064 (만40세~65세 미만)",
+    "target": "경기도민 40~65세미만  중장년 및 중장년 가족",
+    "deadline": "상시신청",
     "method": "직접입력",
-    "agency": "경상남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2160043&bnefType=all&svcId=648000001157",
+    "agency": "재단법인경기도사회서비스원",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001380&bnefType=all&svcId=O00045800003",
     "checkedOn": "확인 필요",
     "age": {
       "min": 40,
-      "max": 69
+      "max": 65
     },
-    "region": "경남",
+    "region": null,
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -31520,28 +31538,34 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "O00045800003",
-    "name": "중장년 마음돌봄 전화상담",
-    "summary": "경기도 내 중장년 대상 전화 상담, 온라인 심리검사, 마음돌봄 프로그램 제공",
-    "support": "○ 경기도 거주 중장년 대상 심리∙정서지원 전화심리상담, 온라인 심리검사, 찾아가는 집단상담, 사례관리 등 종합적인 마음돌봄 프로그램 진행\r\n - 상담번호 : 031-269-5064 (만40세~65세 미만)",
-    "target": "경기도민 40~65세미만  중장년 및 중장년 가족",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "재단법인경기도사회서비스원",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001380&bnefType=all&svcId=O00045800003",
+    "id": "611000019635",
+    "name": "우먼업 구직지원금",
+    "summary": "3040 여성들에게 경제 활동 참여 촉진 및 지속 가능한 일·생활 지원",
+    "support": "○ 구직지원금 월 30만 원×3개월 (1인 최대 90만 원)\r\n\r\n - 취·창업 성공금 : 30만 원(구직지원금 수급 기간 중 취·창업에 성공하고, 3개월 간 근로 및 사업 유지 시)\r\n\r\n  ※ 취·창업성공금을 포함하여 1인 최대 90만 원\r\n\r\n - 구직활동지원 : 26개 서울시 여성인력개발기관 연계 맞춤형 구직활동지원(상담, 코칭, 미래일자리직업교육, 일자리매칭데이 등), 최대 6개월까지 취·창업 정보제공·알선 등 사후 관리\r\n\r\n○ 온라인 서울우먼업포인트 지급\r\n\r\n※ 포인트 사용 : 직접적인 구직 활동을 위한 본인의 교육훈련비, 도서 구입비, 자격증 취득 시험 응시료, 자녀 일시 돌봄 비용 등으로 사용 가능\r\n\r\n※ 단, 목적 외 사용 시 환수될 수 있음",
+    "target": "○ 구직활동을 성실히 수행하고 적극적 취·창업 의사가 있는 30~49세(1975.1.1.~1995.12.31.) \r\n\r\n - 서울시 거주 \r\n\r\n - 미 취·창업 여성\r\n\r\n - 가구소득 기준 중위소득 150% 이하인 자\r\n\r\n - 유사·중복사업 동시 참여 미해당자",
+    "deadline": "접수기관 별 상이",
+    "method": "기타 온라인신청",
+    "agency": "서울특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159250&bnefType=all&svcId=611000019635",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 40,
-      "max": 65
+      "min": 30,
+      "max": 49
     },
-    "region": null,
+    "region": "서울",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -31604,29 +31628,27 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "611000019635",
-    "name": "우먼업 구직지원금",
-    "summary": "3040 여성들에게 경제 활동 참여 촉진 및 지속 가능한 일·생활 지원",
-    "support": "○ 구직지원금 월 30만 원×3개월 (1인 최대 90만 원)\r\n\r\n - 취·창업 성공금 : 30만 원(구직지원금 수급 기간 중 취·창업에 성공하고, 3개월 간 근로 및 사업 유지 시)\r\n\r\n  ※ 취·창업성공금을 포함하여 1인 최대 90만 원\r\n\r\n - 구직활동지원 : 26개 서울시 여성인력개발기관 연계 맞춤형 구직활동지원(상담, 코칭, 미래일자리직업교육, 일자리매칭데이 등), 최대 6개월까지 취·창업 정보제공·알선 등 사후 관리\r\n\r\n○ 온라인 서울우먼업포인트 지급\r\n\r\n※ 포인트 사용 : 직접적인 구직 활동을 위한 본인의 교육훈련비, 도서 구입비, 자격증 취득 시험 응시료, 자녀 일시 돌봄 비용 등으로 사용 가능\r\n\r\n※ 단, 목적 외 사용 시 환수될 수 있음",
-    "target": "○ 구직활동을 성실히 수행하고 적극적 취·창업 의사가 있는 30~49세(1975.1.1.~1995.12.31.) \r\n\r\n - 서울시 거주 \r\n\r\n - 미 취·창업 여성\r\n\r\n - 가구소득 기준 중위소득 150% 이하인 자\r\n\r\n - 유사·중복사업 동시 참여 미해당자",
-    "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청",
-    "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159250&bnefType=all&svcId=611000019635",
+    "id": "631000000113",
+    "name": "지역공동체일자리",
+    "summary": "취업취약계층 등에 직접 일자리 제공 및 지원",
+    "support": "○ 취업취약계층 등에 직접일자리 제공으로 고용 및 생계안정 도모",
+    "target": "○ 기준중위소득 60%이하이면서 재산 4억원 이하인 가구\r\n ※ 기준은 매년 지침에 따라 변동 가능",
+    "deadline": "구군 모집 기간별 상이, 구군 홈페이지 공고문 참고",
+    "method": "방문신청",
+    "agency": "울산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002978&bnefType=all&svcId=631000000113",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 30,
-      "max": 49
+      "min": 18,
+      "max": 44
     },
-    "region": "서울",
+    "region": "울산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "brackets": [
         "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
+        "51~75%"
       ],
       "partial": true
     },
@@ -31662,49 +31684,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "631000000113",
-    "name": "지역공동체일자리",
-    "summary": "취업취약계층 등에 직접 일자리 제공 및 지원",
-    "support": "○ 취업취약계층 등에 직접일자리 제공으로 고용 및 생계안정 도모",
-    "target": "○ 기준중위소득 60%이하이면서 재산 4억원 이하인 가구\r\n ※ 기준은 매년 지침에 따라 변동 가능",
-    "deadline": "구군 모집 기간별 상이, 구군 홈페이지 공고문 참고",
-    "method": "방문신청",
+    "id": "631000000707",
+    "name": "울산광역시 대학생 학자금대출 이자지원",
+    "summary": "울산광역시 대학(원)생에게 한국장학재단 학자금대출 이자를 지원해주는 사업",
+    "support": "- 지원내용 : '17년 이후 한국장학재단 대출금 발생이자\r\n- 지원방법 : 한국장학재단을 통해 각 대출계좌별 원리금에 상환(개인별 은행계좌로 입금 X)",
+    "target": "2017년 이후 한국장학재단의 학자금대출을 받은 자\r\n공고일 기준 본인 혹은 직계존속의  주민등록상 주소가 울산이며, 전국 소재 대학교(원)에 재학(휴학)중인 자\r\n* 졸업생은 지원 대상이 아님",
+    "deadline": "매년 상반기(1~2월), 하반기(7~8월) /신청 기간 확인",
+    "method": "기타 온라인신청",
     "agency": "울산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002978&bnefType=all&svcId=631000000113",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113003&bnefType=all&svcId=631000000707",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
-    },
-    "region": "울산",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "631000000742",
-    "name": "지역사회서비스 투자사업(생활영농기술지원서비스)",
-    "summary": "도심 전원환경 조성, 농작물, 수목 및 원예 관리, 반려동물과 함께하는 생활건강 등",
-    "support": "1. 도심 전원환경 조성 과정\r\n  ① 전원주택 생활환경 조성 : 경계목, 담쟁이, 계절초 등 수목 설치\r\n  ② 여가생활을 위한 텃밭 조성 : 상자텃밭, 옥상텃밭, 농장텃밭 등\r\n  ③ 생활영농장비 사용교육 : 각종 영농 자재·장비 및 도구 사용 요령\r\n2. 농작물, 수목 및 원예 관리 과정\r\n  ① 천연비료·약품 생산 및 사용교육 : 생활음식 등을 활용한 퇴비, 유기비료, 천연농약\r\n  ② 원예관리 과정 : 정서를 함양하는 화초, 수목 등 원예관리 과정\r\n  ③ 과수목 관리 과정 : 여가생활을 증진하는 전정작업, 접붙이기 등 실습・관리 과정\r\n  ④ 관상용 화초·토종작물 재배 : 심신 안정을 북돋는 관상용 화초, 토종 작물\r\n3. 반려동물과 함께하는 생활건강\r\n  ① 반려동물 습성과 관리 방법\r\n  ② 집 지키는 가축 사육 및 관리방법 (거위, 오리, 닭 등)\r\n4. 생활영농 심화 체험\r\n  ① 산나물, 야생버섯, 칡 등 야생초 교육 및 채취\r\n  ② 버섯재배, 건강 차 생산 실습\r\n  ③ 향토(저장) 음식 생산과정 (두부, 콩발효, 김치, 장아찌 등) 등 농촌문화 체험",
-    "target": "○ 소    득 : 제한없음\r\n○ 연    령 : 만40세~만70세\r\n○ 가구특성\r\n  1. 도심 속에서 정서안정을 위한 전원생활을 설계하고 있는 가구\r\n  2. 퇴직 후의 은퇴설계 등 귀농․귀촌을 준비하고 있는 가구\r\n※ 연3회 (2월,5월,8월 20,21일) 접수",
-    "deadline": "연3회 (2월,5월,8월) 접수",
-    "method": "방문신청",
-    "agency": "울산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170960&bnefType=all&svcId=631000000742",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 40,
-      "max": 70
+      "min": 19,
+      "max": 40
     },
     "region": "울산",
     "sigungu": null,
@@ -31714,6 +31706,37 @@ window.BENEFITS = [
     },
     "categories": [
       "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "643000000120",
+    "name": "치매환자 돌봄재활 지원",
+    "summary": "치매환자를 위해 주간보호, 방문요양 등 서비스 일부 지원",
+    "support": "○ 치매환자에 대한 주간보호, 방문요양, 단기보호 서비스 일부 지원",
+    "target": "○ 도내 주소를 둔 치매환자로 아래사항 충족\r\n - 중위소득 140%이하\r\n - 치매진단을 받고 치매안심센터에 등록된 자\r\n - 노인장기요양등급 신청대기자 또는 인지지원등급 판정을 받은자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003396&bnefType=all&svcId=643000000120",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 60,
+      "max": 120
+    },
+    "region": "충북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -31770,28 +31793,26 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "643000000120",
-    "name": "치매환자 돌봄재활 지원",
-    "summary": "치매환자를 위해 주간보호, 방문요양 등 서비스 일부 지원",
-    "support": "○ 치매환자에 대한 주간보호, 방문요양, 단기보호 서비스 일부 지원",
-    "target": "○ 도내 주소를 둔 치매환자로 아래사항 충족\r\n - 중위소득 140%이하\r\n - 치매진단을 받고 치매안심센터에 등록된 자\r\n - 노인장기요양등급 신청대기자 또는 인지지원등급 판정을 받은자",
+    "id": "626000000108",
+    "name": "구강건강관리 서비스",
+    "summary": "저소득층 노인에게 맞춤형 구강건강관리 서비스 지원",
+    "support": "○ 저소득층 노인대상으로 맞춤형 구강건강관리 서비스(구강검진, 구강교육, 예방진료 등) 제공",
+    "target": "○ 만65세이상 노인 중 저소득층",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003396&bnefType=all&svcId=643000000120",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "부산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001705&bnefType=all&svcId=626000000108",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
-    "region": "충북",
+    "region": "부산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%"
+        "0~50%"
       ],
       "partial": true
     },
@@ -31853,28 +31874,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "626000000108",
-    "name": "구강건강관리 서비스",
-    "summary": "저소득층 노인에게 맞춤형 구강건강관리 서비스 지원",
-    "support": "○ 저소득층 노인대상으로 맞춤형 구강건강관리 서비스(구강검진, 구강교육, 예방진료 등) 제공",
-    "target": "○ 만65세이상 노인 중 저소득층",
+    "id": "630000000150",
+    "name": "경로식당 무료급식지원",
+    "summary": "만 55세 이상 기초생활수급자 노인 등에게 무료급식 지원",
+    "support": "○ 만 55세 이상 기초생활수급자 노인 및 차상위계층 노인에게 무료급식 지원",
+    "target": "○ 만 55세 이상 기초생활수급자 노인 및 차상위계층 노인",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001705&bnefType=all&svcId=626000000108",
+    "method": "방문신청",
+    "agency": "대전광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005009&bnefType=all&svcId=630000000150",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 55,
       "max": 120
     },
-    "region": "부산",
+    "region": "대전",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -31934,28 +31952,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "630000000150",
-    "name": "경로식당 무료급식지원",
-    "summary": "만 55세 이상 기초생활수급자 노인 등에게 무료급식 지원",
-    "support": "○ 만 55세 이상 기초생활수급자 노인 및 차상위계층 노인에게 무료급식 지원",
-    "target": "○ 만 55세 이상 기초생활수급자 노인 및 차상위계층 노인",
-    "deadline": "상시신청",
+    "id": "631000000742",
+    "name": "지역사회서비스 투자사업(생활영농기술지원서비스)",
+    "summary": "도심 전원환경 조성, 농작물, 수목 및 원예 관리, 반려동물과 함께하는 생활건강 등",
+    "support": "1. 도심 전원환경 조성 과정\r\n  ① 전원주택 생활환경 조성 : 경계목, 담쟁이, 계절초 등 수목 설치\r\n  ② 여가생활을 위한 텃밭 조성 : 상자텃밭, 옥상텃밭, 농장텃밭 등\r\n  ③ 생활영농장비 사용교육 : 각종 영농 자재·장비 및 도구 사용 요령\r\n2. 농작물, 수목 및 원예 관리 과정\r\n  ① 천연비료·약품 생산 및 사용교육 : 생활음식 등을 활용한 퇴비, 유기비료, 천연농약\r\n  ② 원예관리 과정 : 정서를 함양하는 화초, 수목 등 원예관리 과정\r\n  ③ 과수목 관리 과정 : 여가생활을 증진하는 전정작업, 접붙이기 등 실습・관리 과정\r\n  ④ 관상용 화초·토종작물 재배 : 심신 안정을 북돋는 관상용 화초, 토종 작물\r\n3. 반려동물과 함께하는 생활건강\r\n  ① 반려동물 습성과 관리 방법\r\n  ② 집 지키는 가축 사육 및 관리방법 (거위, 오리, 닭 등)\r\n4. 생활영농 심화 체험\r\n  ① 산나물, 야생버섯, 칡 등 야생초 교육 및 채취\r\n  ② 버섯재배, 건강 차 생산 실습\r\n  ③ 향토(저장) 음식 생산과정 (두부, 콩발효, 김치, 장아찌 등) 등 농촌문화 체험",
+    "target": "○ 소    득 : 제한없음\r\n○ 연    령 : 만40세~만70세\r\n○ 가구특성\r\n  1. 도심 속에서 정서안정을 위한 전원생활을 설계하고 있는 가구\r\n  2. 퇴직 후의 은퇴설계 등 귀농․귀촌을 준비하고 있는 가구\r\n※ 연3회 (2월,5월,8월 20,21일) 접수",
+    "deadline": "연3회 (2월,5월,8월) 접수",
     "method": "방문신청",
-    "agency": "대전광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005009&bnefType=all&svcId=630000000150",
+    "agency": "울산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170960&bnefType=all&svcId=631000000742",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 55,
-      "max": 120
+      "min": 40,
+      "max": 70
     },
-    "region": "대전",
+    "region": "울산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -32203,19 +32221,51 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "O00041400001",
-    "name": "춘천 시니어 아카데미",
-    "summary": "50세 이상 춘천시민을 대상으로한 생애재설계 및 교육지원",
-    "support": "○ 교육 서비스 지원 : 신중년 및 노인의 생애재설계를 위한 다양한 교육 진행\r\n- 인생 재설계 과정\r\n- (민간)자격증 취득 과정\r\n- 취미/여가 증진 과정\r\n- 웰다잉 관련 강의\r\n- 전문가, 지도사 과정\r\n- 1인가구 특화 과정\r\n- 디지털 교육, ICT 강사양성 등",
-    "target": "50세 이후 춘천시민 누구나",
-    "deadline": "교육별 상이 / 교육전 춘천 봄내소식지를 통해 공고",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "재단법인춘천지혜의숲",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000907&bnefType=all&svcId=O00041400001",
+    "id": "648000001103",
+    "name": "(경남) 모다드림 청년통장 지원",
+    "summary": "▪ 청년 적립금 : 월 20만원 × 2년 = 480만원\r\n▪ 도, 시군 지원금 : 480만원",
+    "support": "▪ 청년이 월 20만원씩 2년간 적립하면 청년 적립금과 동일한 금액으로 도와 시군 지원금 지원",
+    "target": "▪(거주지) 주민등록상 공고일 현재 경남 거주자\r\n▪(나이) 공고일 기준 18세 이상 ~ 39세 이하 ※ 군복무, 대체근무(산업기능요원 등) 복무에 따른 기간 포함\r\n▪(가구소득) 가구 기준중위소득 50% 초과 ~130% 이하\r\n▪(재직기준) 직장 소재지가 경남도이며, 공고일 기준 3개월 이상 사업장에 계속 근로중인 청년(정규직, 비정규직, 사업자)",
+    "deadline": "2026년 1월(상반기), 7월(하반기)",
+    "method": "기타 온라인신청",
+    "agency": "경상남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2120502&bnefType=all&svcId=648000001103",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 50,
-      "max": 120
+      "min": 18,
+      "max": 39
+    },
+    "region": "경남",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "B55346600001",
+    "name": "중.장기복무 전역예정군인 전직교육서비스",
+    "summary": "전역예정군인의 진로방향 설정 및 전직 목표별 교육제공",
+    "support": "○ 전역예정군인의 전역 후 성공적 재취업 및 안정적 사회정착을 위한 진로방향 설정 및 목표별 전직역량 향상\r\n\r\n○ 사이버아카데미\r\n - 서비스 대상 : 전역예정장병\r\n - 개인별 전직준비 및 생애설계 역량 강화 등의 온라인 교육과정\r\n\r\n○ 진로교육\r\n - 서비스대상 : 전역 2년 전인 중·장기복무 전역예정간부\r\n - 군 복무 중 개발된 개인별 직무역량을 확인하고, 전역 이후 새로운 경력목표를 탐색·수립하는 교육(1박2일)\r\n\r\n○ 전직기본교육\r\n - 서비스대상 : 전역 1년 이내인 중·장기복무 전역예정간부\r\n - 전직목표별(취업, 시험, 창업, 귀농귀촌 등) 맞춤형으로 지원되는 전직역량 향상을 위한 전직지원교육(3박4일)\r\n\r\n○ 맞춤형 전문교육\r\n - 서비스대상 : 전직기본교육을 수료한 중·장기복무 전역예정간부\r\n - 목표분야 자격 취득 등 실제적 취업경쟁력 강화를 위한 교육",
+    "target": "전역예정군인\r\n- 사이버아카데미 : 전 장병\r\n- 전직교육(진로교육, 전직기본교육) : 5년 이상 군 복무한 전역예정간부",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "국방전직교육원",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000463&bnefType=all&svcId=B55346600001",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 20,
+      "max": 60
     },
     "region": null,
     "sigungu": null,
@@ -32225,32 +32275,6 @@ window.BENEFITS = [
     },
     "categories": [
       "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "626000000630",
-    "name": "취업연수생",
-    "summary": "부산 거주 미취업 청년 대상으로 취업연수생 활동을 통한 행정체험 및 취업지원",
-    "support": "○ 신청자격 : 부산주소 만29세이하 고졸이상 졸업후 3년 이내 미취업자\r\n  -  우선선발 :  ① 취약계층, 국가유공자 등 ② 최근 졸업(예정)자 중 신규지원자 ③ 부산시·정부 일자리사업 미경험자\r\n○ 참여자 지위 : 근로자 신분이 아닌 연수생신분, 4대 사회보험 미적용 대상\r\n○ 연수기간 : 상, 하반기 (연 2회) 약 8주\r\n○ 연수장소 : 시, 직속기관, 시의회, 공사ㆍ공단, 출자·출연기관, 국제협력 분야 기관 등\r\n○ 연수조건 : 일 82,560원(시급 10,320원, 2026년 최저임금 기준)",
-    "target": "부산주소 만29세이하 고졸이상 졸업후 3년 이내 미취업자",
-    "deadline": "상, 하반기 2회(선발공고 참고)",
-    "method": "기타 온라인신청",
-    "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148221&bnefType=all&svcId=626000000630",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 29
-    },
-    "region": "부산",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
     ],
     "specialTarget": []
   },
@@ -32284,28 +32308,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "627000000134",
-    "name": "대학생 학자금 대출 부담경감 지원",
-    "summary": "대학생 학자금 대출이자지원 및 신용회복지원",
-    "support": "○ 대출이자지원 : 2009년 2학기 이후 한국장학재단에서 대출받은 일반 상환 및 취업 후 상환 학자금 대출액의 2025년 하반기 및 2026년 상반기 발생이자 지원 \r\n○ 신용회복지원 : 학자금대출 채무자(신용도판단정보 등록된 자에 한함)가 원금 상환을 위해 한국장학재단과의 분할상환약정을 체결하기 위해 소요되는 초입금(장기연체 대출잔액의 5%) 지원",
-    "target": "○ 대출이자지원 : 직계존속이나 본인이 대구에 주민등록을 둔 대구‧경북소재 대학(원)교 재(휴)학생 또는 2021년 이후 졸업생  \r\n○ 신용회복지원 : 대구에 주민등록을 둔 39세 이하 학자금대출 부실채무자로, 신용도판단정보 등록된 자",
-    "deadline": "2026년 8월말 ~ 9월초",
+    "id": "626000000630",
+    "name": "취업연수생",
+    "summary": "부산 거주 미취업 청년 대상으로 취업연수생 활동을 통한 행정체험 및 취업지원",
+    "support": "○ 신청자격 : 부산주소 만29세이하 고졸이상 졸업후 3년 이내 미취업자\r\n  -  우선선발 :  ① 취약계층, 국가유공자 등 ② 최근 졸업(예정)자 중 신규지원자 ③ 부산시·정부 일자리사업 미경험자\r\n○ 참여자 지위 : 근로자 신분이 아닌 연수생신분, 4대 사회보험 미적용 대상\r\n○ 연수기간 : 상, 하반기 (연 2회) 약 8주\r\n○ 연수장소 : 시, 직속기관, 시의회, 공사ㆍ공단, 출자·출연기관, 국제협력 분야 기관 등\r\n○ 연수조건 : 일 82,560원(시급 10,320원, 2026년 최저임금 기준)",
+    "target": "부산주소 만29세이하 고졸이상 졸업후 3년 이내 미취업자",
+    "deadline": "상, 하반기 2회(선발공고 참고)",
     "method": "기타 온라인신청",
-    "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003231&bnefType=all&svcId=627000000134",
+    "agency": "부산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148221&bnefType=all&svcId=626000000630",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
-      "max": 39
+      "min": 18,
+      "max": 29
     },
-    "region": "대구",
+    "region": "부산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -32362,28 +32386,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "628000000752",
-    "name": "드림나래",
-    "summary": "구직청년을 위한 면접정장 무료대여",
-    "support": "○ 면접정장 무료대여 연 최대 5회(1회 3박4일)\r\n - 지원횟수 내 1회 限 면접이미지컨설팅서비스 지원\r\n\r\n○ 운영업체 : 5개소(부평구, 남동구, 서해구, 미추홀구, 연수구)",
-    "target": "○ 고교졸업예정자~39세 인천시 구직청년 및 관내대학 재학생",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||직접입력",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2129017&bnefType=all&svcId=628000000752",
+    "id": "627000000134",
+    "name": "대학생 학자금 대출 부담경감 지원",
+    "summary": "대학생 학자금 대출이자지원 및 신용회복지원",
+    "support": "○ 대출이자지원 : 2009년 2학기 이후 한국장학재단에서 대출받은 일반 상환 및 취업 후 상환 학자금 대출액의 2025년 하반기 및 2026년 상반기 발생이자 지원 \r\n○ 신용회복지원 : 학자금대출 채무자(신용도판단정보 등록된 자에 한함)가 원금 상환을 위해 한국장학재단과의 분할상환약정을 체결하기 위해 소요되는 초입금(장기연체 대출잔액의 5%) 지원",
+    "target": "○ 대출이자지원 : 직계존속이나 본인이 대구에 주민등록을 둔 대구‧경북소재 대학(원)교 재(휴)학생 또는 2021년 이후 졸업생  \r\n○ 신용회복지원 : 대구에 주민등록을 둔 39세 이하 학자금대출 부실채무자로, 신용도판단정보 등록된 자",
+    "deadline": "2026년 8월말 ~ 9월초",
+    "method": "기타 온라인신청",
+    "agency": "대구광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003231&bnefType=all&svcId=627000000134",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 0,
       "max": 39
     },
-    "region": "인천",
+    "region": "대구",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "일자리"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -32444,31 +32468,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "629000000804",
-    "name": "광주형 청년일자리 공제",
-    "summary": "청년이 2년간 500만원 적립하면 기업과 광주시가 500만원 적립, 청년 1,000만원 지",
-    "support": "청년이 2년간 500만원을 적립하면 기업(200만원)과 광주시(300만원)가 각각 적립, 만기공제금 1,000만원 지원\r\n   - 납입비율 : 청년(500) : 기업(200) : 광주시(300)",
-    "target": "○ (청년) 전남광주통합특별시 광주 소재 중소기업에 정규직으로 재직하고 있는 19세~39세 중위소득 150% 이하 청년  *2026기준\r\n○ (기업) 전남광주통합특별시 광주 소재 고용보험 피보험자 수 5인 이상 중소기업  *2026기준",
-    "deadline": "사업공고 시부터 청년 모집 완료시까지",
-    "method": "기타 온라인신청",
-    "agency": "전남광주통합특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148620&bnefType=all&svcId=629000000804",
+    "id": "628000000752",
+    "name": "드림나래",
+    "summary": "구직청년을 위한 면접정장 무료대여",
+    "support": "○ 면접정장 무료대여 연 최대 5회(1회 3박4일)\r\n - 지원횟수 내 1회 限 면접이미지컨설팅서비스 지원\r\n\r\n○ 운영업체 : 5개소(부평구, 남동구, 서해구, 미추홀구, 연수구)",
+    "target": "○ 고교졸업예정자~39세 인천시 구직청년 및 관내대학 재학생",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||직접입력",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2129017&bnefType=all&svcId=628000000752",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 18,
       "max": 39
     },
-    "region": "전남광주통합특별시",
+    "region": "인천",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "일자리"
@@ -32531,106 +32549,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "630000000122",
-    "name": "외국인유학생 장학생 선발",
-    "summary": "학업성적이 우수하고 모범적인 외국인 유학생을 장학생으로 선발",
-    "support": "○ 학업성적이 우수하고 모범적인 외국인 유학생(대학교)\r\n - (평가방법) 학업성적 60% + 한국어능력시험 30% + 추천서 10%\r\n - (신청자격) 공고일 기준 대전 소재 대학 정규 학부과정에 재학 중인 학교(총)장의 추천을 받은 외국인 유학생, 직전학기까지의 전체 평균평점 B0 이상인 학생\r\n - 대전광역시 자매·우호도시 출신 유학생 우선 선발",
-    "target": "○ 학업성적이 우수하고 모범적인 외국인유학생\r\n - 성적 : B0 이상, 한국어능력시험, 및 담당교수 추천 항목 평가 반영\r\n - 대전광역시 자매·우호협력 도시 출신 유학생 우선 선발",
-    "deadline": "상시신청",
+    "id": "629000000804",
+    "name": "광주형 청년일자리 공제",
+    "summary": "청년이 2년간 500만원 적립하면 기업과 광주시가 500만원 적립, 청년 1,000만원 지",
+    "support": "청년이 2년간 500만원을 적립하면 기업(200만원)과 광주시(300만원)가 각각 적립, 만기공제금 1,000만원 지원\r\n   - 납입비율 : 청년(500) : 기업(200) : 광주시(300)",
+    "target": "○ (청년) 전남광주통합특별시 광주 소재 중소기업에 정규직으로 재직하고 있는 19세~39세 중위소득 150% 이하 청년  *2026기준\r\n○ (기업) 전남광주통합특별시 광주 소재 고용보험 피보험자 수 5인 이상 중소기업  *2026기준",
+    "deadline": "사업공고 시부터 청년 모집 완료시까지",
     "method": "기타 온라인신청",
-    "agency": "대전광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002477&bnefType=all&svcId=630000000122",
+    "agency": "전남광주통합특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148620&bnefType=all&svcId=629000000804",
     "checkedOn": "확인 필요",
     "age": {
       "min": 19,
       "max": 39
-    },
-    "region": "대전",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "631000000707",
-    "name": "울산광역시 대학생 학자금대출 이자지원",
-    "summary": "울산광역시 대학(원)생에게 한국장학재단 학자금대출 이자를 지원해주는 사업",
-    "support": "- 지원내용 : '17년 이후 한국장학재단 대출금 발생이자\r\n- 지원방법 : 한국장학재단을 통해 각 대출계좌별 원리금에 상환(개인별 은행계좌로 입금 X)",
-    "target": "2017년 이후 한국장학재단의 학자금대출을 받은 자\r\n공고일 기준 본인 혹은 직계존속의  주민등록상 주소가 울산이며, 전국 소재 대학교(원)에 재학(휴학)중인 자\r\n* 졸업생은 지원 대상이 아님",
-    "deadline": "매년 상반기(1~2월), 하반기(7~8월) /신청 기간 확인",
-    "method": "기타 온라인신청",
-    "agency": "울산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113003&bnefType=all&svcId=631000000707",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 40
-    },
-    "region": "울산",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "629000000188",
-    "name": "결식우려노인무료급식지원",
-    "summary": "만 60세 이상 결식우려가 있는 노인에게 경로식당 무료급식 및 식사배달 제공",
-    "support": "○ 사업목적 : 가정형편이 어렵거나 부득이한 사정으로 식사를 거를 우려가 있는 노인들에게 무료로 식사를 제공하여 기본적 영양보장 및 복지 증진 도모\r\n\r\n○ 지원내용 : 결식 우려가 있는 노인에게 경로식당 무료급식 및 거동불편자 식사배달 \r\n   ( 연중(공휴일 제외) 동구노인종합복지관 등 무료급식기관 30개소에서 대상자에게 중식 1식 제공 )",
-    "target": "○ 만60세이상 기초수급자, 차상위계층, 저소득 독거노인 등 결식우려노인 지원",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005978&bnefType=all&svcId=629000000188",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
-      "max": 120
     },
     "region": "전남광주통합특별시",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%"
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
       ],
       "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "630000000666",
-    "name": "대전 청년성장 프로젝트(청년카페)",
-    "summary": "청년 친화 인프라 및 프로그램 제공, 고용정책 연계 및 사후관리",
-    "support": "○ 청년 카페: 대전일자리지원센터\r\n○ 청년 친화 인프라 제공 : 청년의 일상 유지 및 심리상담 등에 필요한 청년 친화적 공간 및 시설 등 인프라 제공\r\n - 미취업 구직자를 위한 맞춤형 프로그램 제공\r\n - 초기상담 : 초기상담을 통해 참여자 특성 파악 후 개인 맞춤형 컨설팅\r\n - 맞춤형 프로그램 : 지역 청년의 일자리 상황 및 정주여건 등에 부합하는 다양한 프로그램 제공\r\n○ 후속지원 : 청년에게 필요한 고용정책 등이 촘촘히 제공될 수 있도록 연계 지원하고, 참여자의 취업상태 등을 지속적으로 관리",
-    "target": "○ 15세~39세 청년 누구나\r\n※ 대전광역시 청년 기본조례 제2조(청년의 범위)에 의거한 청년은 35∼39세 목표인원의 30% 이내 참여 가능\r\n※ 재학생은 원칙적으로 제외되나, 졸업예정자 및 취업활동 병행이 가능한 방송통신대학, 야간대학, 사이버대 등은 참여 가능",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "대전광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159227&bnefType=all&svcId=630000000666",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 15,
-      "max": 39
-    },
-    "region": "대전",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
     },
     "categories": [
       "일자리"
@@ -32670,21 +32613,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "641000000141",
-    "name": "경로식당무료급식및식사배달지원",
-    "summary": "60세 이상 저소득 어르신에게 무료급식 및 식사배달 제공",
-    "support": "○ 저소득 어르신(기초생활수급자 및 차상위 계층 등)에게 경로식당 무료급식 제공\r\n\r\n○ 저소득 거동불편 어르신(기초생활수급자 및 차상위 계층 등)에게 재가노인 식사배달 제공",
-    "target": "○ 경로식당 무료급식 : 60세 이상 저소득 어르신(기초생활수급자 및 차상위 계층 등)\r\n\r\n○ 재가노인 식사배달 : 거동불편한 60세 이상 저소득 어르신(기초생활수급자 및 차상위 계층 등)",
+    "id": "629000000188",
+    "name": "결식우려노인무료급식지원",
+    "summary": "만 60세 이상 결식우려가 있는 노인에게 경로식당 무료급식 및 식사배달 제공",
+    "support": "○ 사업목적 : 가정형편이 어렵거나 부득이한 사정으로 식사를 거를 우려가 있는 노인들에게 무료로 식사를 제공하여 기본적 영양보장 및 복지 증진 도모\r\n\r\n○ 지원내용 : 결식 우려가 있는 노인에게 경로식당 무료급식 및 거동불편자 식사배달 \r\n   ( 연중(공휴일 제외) 동구노인종합복지관 등 무료급식기관 30개소에서 대상자에게 중식 1식 제공 )",
+    "target": "○ 만60세이상 기초수급자, 차상위계층, 저소득 독거노인 등 결식우려노인 지원",
     "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "경기도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002223&bnefType=all&svcId=641000000141",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005978&bnefType=all&svcId=629000000188",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
-    "region": "경기",
+    "region": "전남광주통합특별시",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -32692,6 +32635,168 @@ window.BENEFITS = [
         "0~50%"
       ],
       "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "630000000122",
+    "name": "외국인유학생 장학생 선발",
+    "summary": "학업성적이 우수하고 모범적인 외국인 유학생을 장학생으로 선발",
+    "support": "○ 학업성적이 우수하고 모범적인 외국인 유학생(대학교)\r\n - (평가방법) 학업성적 60% + 한국어능력시험 30% + 추천서 10%\r\n - (신청자격) 공고일 기준 대전 소재 대학 정규 학부과정에 재학 중인 학교(총)장의 추천을 받은 외국인 유학생, 직전학기까지의 전체 평균평점 B0 이상인 학생\r\n - 대전광역시 자매·우호도시 출신 유학생 우선 선발",
+    "target": "○ 학업성적이 우수하고 모범적인 외국인유학생\r\n - 성적 : B0 이상, 한국어능력시험, 및 담당교수 추천 항목 평가 반영\r\n - 대전광역시 자매·우호협력 도시 출신 유학생 우선 선발",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "대전광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002477&bnefType=all&svcId=630000000122",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 39
+    },
+    "region": "대전",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "641000000679",
+    "name": "경기도 AI 노인말벗서비스",
+    "summary": "AI상담원이 주1회(약 3분) 말벗서비스 제공",
+    "support": "○ 사업내용 : AI상담원이 주1회(약 3분) 말벗서비스 제공\r\n   - 전담인력이 통화내용 모니터링 및 위기징후 감지 시 직접상담\r\n   - 미수신자 및 복지서비스 필요 시 시군 연계",
+    "target": "도내 안부확인이 필요한 65세 이상 노인",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경기도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2144416&bnefType=all&svcId=641000000679",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "경기",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "642000000716",
+    "name": "고령농업인 농작업비 지원",
+    "summary": "고령농업인에게 농작업비 지원",
+    "support": "○ 경운 정지 및 기타 농작업비용 지원",
+    "target": "○ 만65세이상 고령농업인",
+    "deadline": "2025년 1~2월 기간 중 신청하며, 시군별 마감일이 다를 수 있음",
+    "method": "방문신청",
+    "agency": "강원특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005145&bnefType=all&svcId=642000000716",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "강원",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "630000000666",
+    "name": "대전 청년성장 프로젝트(청년카페)",
+    "summary": "청년 친화 인프라 및 프로그램 제공, 고용정책 연계 및 사후관리",
+    "support": "○ 청년 카페: 대전일자리지원센터\r\n○ 청년 친화 인프라 제공 : 청년의 일상 유지 및 심리상담 등에 필요한 청년 친화적 공간 및 시설 등 인프라 제공\r\n - 미취업 구직자를 위한 맞춤형 프로그램 제공\r\n - 초기상담 : 초기상담을 통해 참여자 특성 파악 후 개인 맞춤형 컨설팅\r\n - 맞춤형 프로그램 : 지역 청년의 일자리 상황 및 정주여건 등에 부합하는 다양한 프로그램 제공\r\n○ 후속지원 : 청년에게 필요한 고용정책 등이 촘촘히 제공될 수 있도록 연계 지원하고, 참여자의 취업상태 등을 지속적으로 관리",
+    "target": "○ 15세~39세 청년 누구나\r\n※ 대전광역시 청년 기본조례 제2조(청년의 범위)에 의거한 청년은 35∼39세 목표인원의 30% 이내 참여 가능\r\n※ 재학생은 원칙적으로 제외되나, 졸업예정자 및 취업활동 병행이 가능한 방송통신대학, 야간대학, 사이버대 등은 참여 가능",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "대전광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159227&bnefType=all&svcId=630000000666",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 15,
+      "max": 39
+    },
+    "region": "대전",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "642000000712",
+    "name": "강원특별자치도 청년 취업준비 쿠폰 지원",
+    "summary": "도내 미취업청년에게 구직활동 지원금 지급: 월 50만원 × 6개월(1인당 최대 300만원)",
+    "support": "○ 지원내용\r\n - 청년구직활동 지원금 : 월 50만원 × 6개월(1인당 최대 300만원)\r\n\r\n○ 지원방식 : 온라인 포인트 배정 및 체크카드 사용 후 환급방식 \r\n - 카드 발급 : 지원금 전용체크카드(강원청년카드) 발급,  체크카드 우선 지출 → 사용 승인 신청 → 검토 및 승인 → 포인트 차감 → 사용금액 환급\r\n - 포인트 지급 : 1인당 매월 50만 포인트 배정(매월 1일), 복지몰(현대이지웰) 연계상품 포인트로 결제, 포인트 즉시 차감",
+    "target": "○ 공고일 기준 강원특별자치도 거주, 최종학력 기준 졸업(중퇴), 만18세~45세이하 미취업 청년\r\n -최근 3개월 가구소득액 평균이 기준중위소득 120%초과 ~ 180%이하(만18세~34세 이하), 기준중위소득 180%이하(만35세~45세 이하)",
+    "deadline": "2025년 3~6월",
+    "method": "기타 온라인신청",
+    "agency": "강원특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004846&bnefType=all&svcId=642000000712",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 45
+    },
+    "region": "강원",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "643000000119",
+    "name": "독립유공자 위문품 지원",
+    "summary": "독립유공자에게 위문품 구입 지원",
+    "support": "○ 독립유공자에게 위문품 구입 지원\r\n\r\n   - 년 2회 지급 : 삼일절, 광복절",
+    "target": "○ 국가보훈처에 등록된 독립유공자\r\n   -",
+    "deadline": "삼일절, 광복절 지급",
+    "method": "신청불필요",
+    "agency": "충청북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003395&bnefType=all&svcId=643000000119",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 60,
+      "max": 120
+    },
+    "region": "충북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -32731,21 +32836,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "641000000664",
-    "name": "대학(원) 학자금 대출이자 지원",
-    "summary": "경기도 1년이상 거주(본인 또는 직계존속) 대학 재학·졸업생에게 학자금 대출이자 지원",
-    "support": "○ 지원대상\r\n - 본인 또는 직계존속 중 1명이, 사업공고일 기준 주민등록상 경기도에 1년 이상 계속 거주\r\n - 소득8분위(기준 중위소득200%)이하 또는 다자녀가구(3자녀이상)\r\n - 대학(원) 재학·휴학생 혹은 대학(원) 미취업 졸업·수료생\r\n  ㆍ대학 졸업·수료 후 10년까지, 대학원 졸업·수료 후 4년까지 지원\r\n  ㆍ취업 여부는 건강보험자격득실확인서를 기준으로 판단\r\n\r\n○ 지원내용\r\n - 한국장학재단에서 대출받은 학자금(등록금, 생활비)에서 사업공고일 전 6개월 동안 발생한 이자 지원\r\n\r\n○ 지원방법 : 발생한 이자금액만큼 대출 원리금에서 상환하는 방식\r\n - 한국장학재단 대출계좌로 상환 원칙\r\n  - 지원금 입금 전 전액 상환(완제)된 대출에 대해서는 이자 지원 불가",
-    "target": "○ 지원대상\r\n - 본인 또는 직계존속 중 1명이, 사업공고일 기준 주민등록상 경기도에 1년 이상 계속 거주\r\n - 소득8분위(기준 중위소득200%)이하 또는 다자녀가구(3자녀이상)\r\n - 대학(원) 재학·휴학생 혹은 대학(원) 미취업 졸업·수료생\r\n  ㆍ대학 졸업·수료 후 10년까지, 대학원 졸업·수료 후 4년까지 지원\r\n  ㆍ취업 여부는 건강보험자격득실확인서를 기준으로 판단",
-    "deadline": "상반기 : 2026-01-02~2026-02-13 / 하반기 : 미정",
+    "id": "644000000247",
+    "name": "2026 학자금대출 이자지원",
+    "summary": "공고일 기준 본인 또는 부모가 충청남도에 1년 이상 계속 거주시 학자금 대출 이자 지원",
+    "support": "○ 지원내용 : 2025년 7월 ~2026년 6월동안 1년간 발생한 대출이자 전액\r\n  - 학생 본인에게 현금으로 지급하지 않음(대출이자는 충남평생교육진흥원에서 한국장학재단으로 대위변제 형식으로 납입)\r\n  - 모집시기: 매년 8~10월",
+    "target": "○ 주소지 : 학생 본인 또는 부모님이 공고일 기준 1년 이상 충청남도에 거주\r\n○ 대출조건 : 대학교 또는 대학원에서 2015년 이후에 한국장학재단에서 【일반·취업 후 상환】학자금 대출(등록금·생활비)을 받은 자\r\n○ 예산초과시 : 지원자가 많은 경우에는 대출 이자가 많고 대출 금액이 많은 순서대로 지원",
+    "deadline": "2026년 8월~10월 예정",
     "method": "기타 온라인신청",
-    "agency": "경기도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2115301&bnefType=all&svcId=641000000664",
+    "agency": "충청남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110127&bnefType=all&svcId=644000000247",
     "checkedOn": "확인 필요",
     "age": {
       "min": 19,
-      "max": 40
+      "max": 55
     },
-    "region": "경기",
+    "region": "충남",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -32753,90 +32858,6 @@ window.BENEFITS = [
     },
     "categories": [
       "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "642000000716",
-    "name": "고령농업인 농작업비 지원",
-    "summary": "고령농업인에게 농작업비 지원",
-    "support": "○ 경운 정지 및 기타 농작업비용 지원",
-    "target": "○ 만65세이상 고령농업인",
-    "deadline": "2025년 1~2월 기간 중 신청하며, 시군별 마감일이 다를 수 있음",
-    "method": "방문신청",
-    "agency": "강원특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005145&bnefType=all&svcId=642000000716",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "강원",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "643000000111",
-    "name": "충북행복결혼공제",
-    "summary": "미혼 청년근로자·농업인·소상공인에게 만기 목돈을 지원하는 행복결혼공제사업",
-    "support": "○ 지원대상 : 충북도에 거주하는 19~39세 미혼청년인 도내 중소(견)기업 근로자·농업인·소상공인\r\n○ 지원기간 : 5년\r\n○ 지원내용 : 청년 근로자·농업인·소상공인이 매월 일정액을 적립하면 도시군 및 기업에서 매칭적립, 결혼 및 근속시 만기 목돈 지급\r\n - 근로자(기본형) : 월 80만원 적립(도·시군 30만원, 기업 20만원, 근로자 30만원)\r\n - 농업인·소상공인 : 월 60만원 적립(도·시군 30만원, 농업인·소상공인 30만원)",
-    "target": "○ 주민등록상 도내 거주 중인 미혼 청년(19세~39세)이면서, 도내 중소(중견)기업의 근로자·농업인·소상공인",
-    "deadline": "2026. 12. 31.까지",
-    "method": "방문신청",
-    "agency": "충청북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003186&bnefType=all&svcId=643000000111",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 39
-    },
-    "region": "충북",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "642000000712",
-    "name": "강원특별자치도 청년 취업준비 쿠폰 지원",
-    "summary": "도내 미취업청년에게 구직활동 지원금 지급: 월 50만원 × 6개월(1인당 최대 300만원)",
-    "support": "○ 지원내용\r\n - 청년구직활동 지원금 : 월 50만원 × 6개월(1인당 최대 300만원)\r\n\r\n○ 지원방식 : 온라인 포인트 배정 및 체크카드 사용 후 환급방식 \r\n - 카드 발급 : 지원금 전용체크카드(강원청년카드) 발급,  체크카드 우선 지출 → 사용 승인 신청 → 검토 및 승인 → 포인트 차감 → 사용금액 환급\r\n - 포인트 지급 : 1인당 매월 50만 포인트 배정(매월 1일), 복지몰(현대이지웰) 연계상품 포인트로 결제, 포인트 즉시 차감",
-    "target": "○ 공고일 기준 강원특별자치도 거주, 최종학력 기준 졸업(중퇴), 만18세~45세이하 미취업 청년\r\n -최근 3개월 가구소득액 평균이 기준중위소득 120%초과 ~ 180%이하(만18세~34세 이하), 기준중위소득 180%이하(만35세~45세 이하)",
-    "deadline": "2025년 3~6월",
-    "method": "기타 온라인신청",
-    "agency": "강원특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004846&bnefType=all&svcId=642000000712",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 45
-    },
-    "region": "강원",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "일자리"
     ],
     "specialTarget": []
   },
@@ -32896,28 +32917,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "644000000247",
-    "name": "2026 학자금대출 이자지원",
-    "summary": "공고일 기준 본인 또는 부모가 충청남도에 1년 이상 계속 거주시 학자금 대출 이자 지원",
-    "support": "○ 지원내용 : 2025년 7월 ~2026년 6월동안 1년간 발생한 대출이자 전액\r\n  - 학생 본인에게 현금으로 지급하지 않음(대출이자는 충남평생교육진흥원에서 한국장학재단으로 대위변제 형식으로 납입)\r\n  - 모집시기: 매년 8~10월",
-    "target": "○ 주소지 : 학생 본인 또는 부모님이 공고일 기준 1년 이상 충청남도에 거주\r\n○ 대출조건 : 대학교 또는 대학원에서 2015년 이후에 한국장학재단에서 【일반·취업 후 상환】학자금 대출(등록금·생활비)을 받은 자\r\n○ 예산초과시 : 지원자가 많은 경우에는 대출 이자가 많고 대출 금액이 많은 순서대로 지원",
-    "deadline": "2026년 8월~10월 예정",
-    "method": "기타 온라인신청",
-    "agency": "충청남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110127&bnefType=all&svcId=644000000247",
+    "id": "O00015000004",
+    "name": "보문골프장 입장요금 할인(노인)",
+    "summary": "노령계층에게 보문골프장 이용요금 감면(1만원)",
+    "support": "○ 할매할배의날 보문골프장 입장요금 할인\r\n - 매월 마지막 수요일 만 65세이상 고객 대상 해당일 그린피에서 1만원 감면",
+    "target": "만 65세 이상 고객",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상북도문화관광공사",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001864&bnefType=all&svcId=O00015000004",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 55
+      "min": 65,
+      "max": 120
     },
-    "region": "충남",
+    "region": null,
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "문화"
     ],
     "specialTarget": []
   },
@@ -32975,19 +32996,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "B55346600001",
-    "name": "중.장기복무 전역예정군인 전직교육서비스",
-    "summary": "전역예정군인의 진로방향 설정 및 전직 목표별 교육제공",
-    "support": "○ 전역예정군인의 전역 후 성공적 재취업 및 안정적 사회정착을 위한 진로방향 설정 및 목표별 전직역량 향상\r\n\r\n○ 사이버아카데미\r\n - 서비스 대상 : 전역예정장병\r\n - 개인별 전직준비 및 생애설계 역량 강화 등의 온라인 교육과정\r\n\r\n○ 진로교육\r\n - 서비스대상 : 전역 2년 전인 중·장기복무 전역예정간부\r\n - 군 복무 중 개발된 개인별 직무역량을 확인하고, 전역 이후 새로운 경력목표를 탐색·수립하는 교육(1박2일)\r\n\r\n○ 전직기본교육\r\n - 서비스대상 : 전역 1년 이내인 중·장기복무 전역예정간부\r\n - 전직목표별(취업, 시험, 창업, 귀농귀촌 등) 맞춤형으로 지원되는 전직역량 향상을 위한 전직지원교육(3박4일)\r\n\r\n○ 맞춤형 전문교육\r\n - 서비스대상 : 전직기본교육을 수료한 중·장기복무 전역예정간부\r\n - 목표분야 자격 취득 등 실제적 취업경쟁력 강화를 위한 교육",
-    "target": "전역예정군인\r\n- 사이버아카데미 : 전 장병\r\n- 전직교육(진로교육, 전직기본교육) : 5년 이상 군 복무한 전역예정간부",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "국방전직교육원",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000463&bnefType=all&svcId=B55346600001",
+    "id": "O00041400001",
+    "name": "춘천 시니어 아카데미",
+    "summary": "50세 이상 춘천시민을 대상으로한 생애재설계 및 교육지원",
+    "support": "○ 교육 서비스 지원 : 신중년 및 노인의 생애재설계를 위한 다양한 교육 진행\r\n- 인생 재설계 과정\r\n- (민간)자격증 취득 과정\r\n- 취미/여가 증진 과정\r\n- 웰다잉 관련 강의\r\n- 전문가, 지도사 과정\r\n- 1인가구 특화 과정\r\n- 디지털 교육, ICT 강사양성 등",
+    "target": "50세 이후 춘천시민 누구나",
+    "deadline": "교육별 상이 / 교육전 춘천 봄내소식지를 통해 공고",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "재단법인춘천지혜의숲",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000907&bnefType=all&svcId=O00041400001",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 20,
-      "max": 60
+      "min": 50,
+      "max": 120
     },
     "region": null,
     "sigungu": null,
@@ -33031,15 +33052,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "648000001103",
-    "name": "(경남) 모다드림 청년통장 지원",
-    "summary": "▪ 청년 적립금 : 월 20만원 × 2년 = 480만원\r\n▪ 도, 시군 지원금 : 480만원",
-    "support": "▪ 청년이 월 20만원씩 2년간 적립하면 청년 적립금과 동일한 금액으로 도와 시군 지원금 지원",
-    "target": "▪(거주지) 주민등록상 공고일 현재 경남 거주자\r\n▪(나이) 공고일 기준 18세 이상 ~ 39세 이하 ※ 군복무, 대체근무(산업기능요원 등) 복무에 따른 기간 포함\r\n▪(가구소득) 가구 기준중위소득 50% 초과 ~130% 이하\r\n▪(재직기준) 직장 소재지가 경남도이며, 공고일 기준 3개월 이상 사업장에 계속 근로중인 청년(정규직, 비정규직, 사업자)",
-    "deadline": "2026년 1월(상반기), 7월(하반기)",
+    "id": "648000001110",
+    "name": "경남 청년 면접정장 무료대여",
+    "summary": "도내 구직 청년에게 면접정장 무료 대여",
+    "support": "○ 취업면접을 앞둔 도내 구직 청년(18~39세, 고교졸업예정자 포함)에게 면접용 정장 무료 대여(셔츠, 블라우스, 넥타이 포함)\r\n ※ 택배 이용 시 택배비 신청자 부담, 대여기간 4일(최대 5회/인)",
+    "target": "○ 경상남도에 주소를 둔 18~39세 청년(고교졸업예정자 포함)",
+    "deadline": "상시신청",
     "method": "기타 온라인신청",
     "agency": "경상남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2120502&bnefType=all&svcId=648000001103",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122908&bnefType=all&svcId=648000001110",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
@@ -33049,42 +33070,10 @@ window.BENEFITS = [
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "O00015000004",
-    "name": "보문골프장 입장요금 할인(노인)",
-    "summary": "노령계층에게 보문골프장 이용요금 감면(1만원)",
-    "support": "○ 할매할배의날 보문골프장 입장요금 할인\r\n - 매월 마지막 수요일 만 65세이상 고객 대상 해당일 그린피에서 1만원 감면",
-    "target": "만 65세 이상 고객",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상북도문화관광공사",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001864&bnefType=all&svcId=O00015000004",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": null,
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
       "unlimited": true
     },
     "categories": [
-      "문화"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -33111,6 +33100,32 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "B55190400002",
+    "name": "준고령자 직업선호도검사 서비스",
+    "summary": "개인대상 진로 선택을 위한 직업탐색검사 결과제공",
+    "support": "○ 자신에 대한 흥미 특성에 대한 이해를 돕고 개인의 특성에 보다 적합한 진로분야를 선택할 수 있도록 지원 \r\n - 좋아하는 활동, 관심있는 직업, 선호하는 분야를 탐색하여 자신의 직업흥미유형을 파악하고, 직업흥미유형에 적합한 직업을 탐색할 수 있도록 검사 결과 제공",
+    "target": "만 50세 이상 준고령자",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "한국고용정보원",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001463&bnefType=all&svcId=B55190400002",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 50,
+      "max": 64
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -33146,21 +33161,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "B55190400002",
-    "name": "준고령자 직업선호도검사 서비스",
-    "summary": "개인대상 진로 선택을 위한 직업탐색검사 결과제공",
-    "support": "○ 자신에 대한 흥미 특성에 대한 이해를 돕고 개인의 특성에 보다 적합한 진로분야를 선택할 수 있도록 지원 \r\n - 좋아하는 활동, 관심있는 직업, 선호하는 분야를 탐색하여 자신의 직업흥미유형을 파악하고, 직업흥미유형에 적합한 직업을 탐색할 수 있도록 검사 결과 제공",
-    "target": "만 50세 이상 준고령자",
-    "deadline": "상시신청",
+    "id": "611000019622",
+    "name": "미래 청년 일자리",
+    "summary": "AI·온라인콘텐츠, 제로웨이스트, 소셜벤처 3개 분야 일자리 500명 매칭",
+    "support": "AI·온라인콘텐츠, 제로웨이스트, 소셜벤처 3개 분야 일자리 매칭\r\n주 5일 8시간 근무, 최대 6개월간 월 246만원(서울시 생활임금) 급여 지원\r\n기초&역략강화 교육 지원",
+    "target": "만19세 ~ 39세 서울 거주 미취업 청년\r\n- 의무복무 제대군인은 복무기간에 따라 최대 42세까지 신청 가능",
+    "deadline": "5월(추가모집 진행 시 7월 말~8월 중)",
     "method": "기타 온라인신청",
-    "agency": "한국고용정보원",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001463&bnefType=all&svcId=B55190400002",
+    "agency": "서울특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147904&bnefType=all&svcId=611000019622",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 50,
-      "max": 64
+      "min": 19,
+      "max": 42
     },
-    "region": null,
+    "region": "서울",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -33201,47 +33216,47 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "654000000017",
-    "name": "청년 취업 지원패키지",
-    "summary": "면접비, 면접용 정장 대여비, 면접사진 촬영비, 자격증 응시료 지원",
-    "support": "2026년 사업비(5천만원) 소진 시 까지 자격증 취득 응시 수수료, 면접 실비 등 지원\r\n- 구직(면접) 및 면접용 증명사진 촬영, 면접정장 대여비 지원\r\n- 취업 역량강화를 위한 자격증 취득 경비 지원 등\r\n- 면접비 지원 50,000원(회당) 1인당 최대 2회, 면접용 정장 대여비 지원 50,000원(실비) 1인당 최대 2회, 면접사진 촬영비 지원 20,000원(실비) 최대 1회, 자격증 응시료 지원 50,000원(실비) 1인당 최대 2회",
-    "target": "2026년 기준 도내 청년(18~39세) 1987.1.1. ~ 2008.12.31. 출생자",
-    "deadline": "2026년 1월~12월 중 예산 소진 시까지",
+    "id": "650000001095",
+    "name": "제주특별자치도 학자금 대출 신용회복 지원",
+    "summary": "신용유의자 해제를 위한 분할상환 약정 체결  시 필요한 초입금(채무금액의 10%)지원",
+    "support": "○ 한국장학재단과의 분할상환약정체결을 위한 초입금(채무금액의 10%) 지원\r\n○ 초입금 지원으로 완제 여부와 상관없이 신용유의정보 등록해제",
+    "target": "○ 신청일 기준 6개월 이전부터 제주도에 주민등록이 되어 있는 19세~39세 청년으로 한국장학재단 학자금 대출로 한국신용정보원에 신용유의자로 등록된 자\r\n  ※ 1인 1회만 지원, 타 지자체, 기관지원과 중복 불가\r\n  ※ 지원 예산 소진 시까지 신청 및 분할상환약정 체결 확정 우선순으로 지원\r\n  ※ 지원 예산 소진 시 조기 마감될 수 있음",
+    "deadline": "접수기관 별 상이",
     "method": "직접입력",
-    "agency": "전북특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150122&bnefType=all&svcId=654000000017",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2121707&bnefType=all&svcId=650000001095",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 19,
       "max": 39
     },
-    "region": "전북",
+    "region": "제주",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "일자리"
+      "교육"
     ],
     "specialTarget": []
   },
   {
-    "id": "611000019622",
-    "name": "미래 청년 일자리",
-    "summary": "AI·온라인콘텐츠, 제로웨이스트, 소셜벤처 3개 분야 일자리 500명 매칭",
-    "support": "AI·온라인콘텐츠, 제로웨이스트, 소셜벤처 3개 분야 일자리 매칭\r\n주 5일 8시간 근무, 최대 6개월간 월 246만원(서울시 생활임금) 급여 지원\r\n기초&역략강화 교육 지원",
-    "target": "만19세 ~ 39세 서울 거주 미취업 청년\r\n- 의무복무 제대군인은 복무기간에 따라 최대 42세까지 신청 가능",
-    "deadline": "5월(추가모집 진행 시 7월 말~8월 중)",
+    "id": "627000000727",
+    "name": "희망옷장(면접정장 무료대여)",
+    "summary": "취업 면접용 남녀 정장 등 무료 대여",
+    "support": "○ 신청기간 : 연중\r\n\r\n○ 지원대상 : 면접을 앞둔 취업준비생으로, 대구에 주소를 둔 고교  졸업예정자 ~ 만 39세 청년 및 대구 소재 대학 재적생\r\n\r\n○ 주요내용 : 입사 면접용 남녀 정장 무료 대여\r\n  - 대여횟수 : 연 3회 제공(동일회사 면접은 3차까지 1회로 적용)\r\n  - 대여품목 : 신체 사이즈를 고려하여 대여 의상 사이즈별 구비\r\n  ㆍ(남성) 정장, 셔츠, 구두, 넥타이, 벨트\r\n  ㆍ(여성) 정장(치마, 바지), 블라우스, 구두\r\n  - 대여장소 : 대구행복기숙사 1층 '희망옷장'(중구 서성로20길 25)\r\n  - 대여기간 : 대여일로부터 3박 4일\r\n  - 본인부담 : 세탁비 7천원\r\n  - 대여신청 : 희망옷장 홈페이지(http://fulldress.daegu.go.kr)에서 신청 후 방문\r\n\r\n○ 수행기관 : 대구경북패션사업협동조합",
+    "target": "○ 대구광역시에 주소를 둔 취업 면접전형 응시 대상자(고교 졸업예정자(고2/17세)~만 39세(40세)까지)\r\n  - 본인 주민등록 또는 초본 발급 시 현주소가 대구광역시\r\n\r\n○ 대구시 거점 대학교 재학생\r\n  - 재학 증명서 필수 첨부",
+    "deadline": "상시신청",
     "method": "기타 온라인신청",
-    "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147904&bnefType=all&svcId=611000019622",
+    "agency": "대구광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123218&bnefType=all&svcId=627000000727",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 42
+      "min": 17,
+      "max": 40
     },
-    "region": "서울",
+    "region": "대구",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -33282,51 +33297,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "630000000131",
-    "name": "미래두배 청년통장",
-    "summary": "소득자가 매월 15만원씩 2년간 적립하면 만기시 적립금만큼 지급(25년 선정자 기준)",
-    "support": "○ 2022년 : 근로청년이 매월 15만원 3년간 적금시 시에서도 동일 매칭금 입금\r\n○ 2023년~24년 : 근로청년이 매월 10만원 또는 15만원씩 2년 또는 3년간 적립하면 만기시 적립금과 동일금액 지원\r\n○ 2025년: 근로 청년이 매월 15만원씩 3년간 적립하면 적립금과 동일 금액 지원\r\n○  신청자 중 기준에 의거 대상자 선발\r\n      - 저소득자 우선 선발\r\n\r\n사업의 내용, 대상, 기간은 사업계획에 의거 변경될 수 있습니다.\r\n정부에서 시행하는 희망적금과는 중복신청이 가능합니다.",
-    "target": "○ 대전시에 주소를 둔 18~39세의 지역 근로청년 중 중위소득(건강보험 기준) 140% 이하인자\r\n○ 근로자의 경우 3개월 이상 근로, 사업자의 경우 6개월 이상 사업자로 매출액이 있는 자",
-    "deadline": "공고에 따름",
-    "method": "기타 온라인신청",
-    "agency": "대전광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002503&bnefType=all&svcId=630000000131",
+    "id": "654000000017",
+    "name": "청년 취업 지원패키지",
+    "summary": "면접비, 면접용 정장 대여비, 면접사진 촬영비, 자격증 응시료 지원",
+    "support": "2026년 사업비(5천만원) 소진 시 까지 자격증 취득 응시 수수료, 면접 실비 등 지원\r\n- 구직(면접) 및 면접용 증명사진 촬영, 면접정장 대여비 지원\r\n- 취업 역량강화를 위한 자격증 취득 경비 지원 등\r\n- 면접비 지원 50,000원(회당) 1인당 최대 2회, 면접용 정장 대여비 지원 50,000원(실비) 1인당 최대 2회, 면접사진 촬영비 지원 20,000원(실비) 최대 1회, 자격증 응시료 지원 50,000원(실비) 1인당 최대 2회",
+    "target": "2026년 기준 도내 청년(18~39세) 1987.1.1. ~ 2008.12.31. 출생자",
+    "deadline": "2026년 1월~12월 중 예산 소진 시까지",
+    "method": "직접입력",
+    "agency": "전북특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150122&bnefType=all&svcId=654000000017",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
       "max": 39
     },
-    "region": "대전",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "627000000727",
-    "name": "희망옷장(면접정장 무료대여)",
-    "summary": "취업 면접용 남녀 정장 등 무료 대여",
-    "support": "○ 신청기간 : 연중\r\n\r\n○ 지원대상 : 면접을 앞둔 취업준비생으로, 대구에 주소를 둔 고교  졸업예정자 ~ 만 39세 청년 및 대구 소재 대학 재적생\r\n\r\n○ 주요내용 : 입사 면접용 남녀 정장 무료 대여\r\n  - 대여횟수 : 연 3회 제공(동일회사 면접은 3차까지 1회로 적용)\r\n  - 대여품목 : 신체 사이즈를 고려하여 대여 의상 사이즈별 구비\r\n  ㆍ(남성) 정장, 셔츠, 구두, 넥타이, 벨트\r\n  ㆍ(여성) 정장(치마, 바지), 블라우스, 구두\r\n  - 대여장소 : 대구행복기숙사 1층 '희망옷장'(중구 서성로20길 25)\r\n  - 대여기간 : 대여일로부터 3박 4일\r\n  - 본인부담 : 세탁비 7천원\r\n  - 대여신청 : 희망옷장 홈페이지(http://fulldress.daegu.go.kr)에서 신청 후 방문\r\n\r\n○ 수행기관 : 대구경북패션사업협동조합",
-    "target": "○ 대구광역시에 주소를 둔 취업 면접전형 응시 대상자(고교 졸업예정자(고2/17세)~만 39세(40세)까지)\r\n  - 본인 주민등록 또는 초본 발급 시 현주소가 대구광역시\r\n\r\n○ 대구시 거점 대학교 재학생\r\n  - 재학 증명서 필수 첨부",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123218&bnefType=all&svcId=627000000727",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 17,
-      "max": 40
-    },
-    "region": "대구",
+    "region": "전북",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -33334,6 +33319,32 @@ window.BENEFITS = [
     },
     "categories": [
       "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "630000000128",
+    "name": "독립유공자 위문 지원",
+    "summary": "독립유공자 및 유족에게 위문 지원",
+    "support": "○ 애국지사 위문 : 대전시에 주소를 둔 생존독립유공자 대상, 1년 4회(설, 3.1절, 광복절, 추석) \r\n\r\n○ 독립유공자 유족 위문 : 대전광역시에 주소를 둔 독립유공자의 선순위유족 대상, 1년 2회(3.1절, 광복절)",
+    "target": "○ 대전광역시에 주소를 둔 독립유공자",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "대전광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002500&bnefType=all&svcId=630000000128",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 60,
+      "max": 120
+    },
+    "region": "대전",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -33477,74 +33488,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "641000000679",
-    "name": "경기도 AI 노인말벗서비스",
-    "summary": "AI상담원이 주1회(약 3분) 말벗서비스 제공",
-    "support": "○ 사업내용 : AI상담원이 주1회(약 3분) 말벗서비스 제공\r\n   - 전담인력이 통화내용 모니터링 및 위기징후 감지 시 직접상담\r\n   - 미수신자 및 복지서비스 필요 시 시군 연계",
-    "target": "도내 안부확인이 필요한 65세 이상 노인",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경기도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2144416&bnefType=all&svcId=641000000679",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "경기",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "641000000698",
-    "name": "경기도 간병 SOS 프로젝트(간병비 지급)",
-    "summary": "65세 이상 저소득층 노인, 연 최대 120만원 간병비 지원(횟수제한 없음)",
-    "support": "○ 지원대상  : 경기도 내 65세 이상 저소득층(기초생활수급자, 차상위계층) 노인 중, 상해 및 질병 등으로 병원급 의료기관에 입원하여 간병서비스를 받은 경우\r\n     \r\n       ※ 간병서비스를 최초로 받은 일자에 65세 이상이어야 하며, 2026.1.1. 이후의 간병에 대해 소급지급 가능\r\n       ※ 신청일 기준 사망자는 신청이 불가하나, 신청 후 사망자는 지급 가능 \r\n       ※「민법 」제777조에 따른 친족 간에 간병을 한 경우 지급 불가\r\n       ※  입원 중에도 신청 가능(횟수 제한 없음)\r\n\r\n○  지원내용 :  1인 당 연간 최대 120만원의 간병비 지원(횟수 제한 없음)\r\n\r\n○ 신청절차 : 병원에 입원하여 간병서비스를 받은 후 선 지급하고 거주지 읍면동 행정복지센터에 신청하면 심사 후 지급\r\n   \r\n       ※ 주민등록 상 거주지가 사업 시군에 해당하면 의료기관의 소재지는 전국 어디나 상관 없음     \r\n\r\n○ 2025년 사업 시군 : 화성, 남양주, 평택, 시흥, 광주, 광명, 이천, 안성, 양평, 여주, 동두천, 과천, 가평, 연천, 의왕\r\n\r\n○ 지급방법 : 계좌입금(지원대상자) / 본인 계좌개설이 어렵거나 사용이 곤란한 경우 배우자, 직계혈족 대리수령 가능\r\n\r\n○  신청시기 : 수시",
-    "target": "경기도 내 주민등록 상 거주지를 둔 65세 이상 저소득층(기초생활수급자, 차상위) 어르신 중, 상해 또는 질병으로 병원급* 의료기관에 입원하여 간병서비를 받으신 분\r\n\r\n* 병원, 치과병원, 한방병원, 요양병원, 정신병원, 종합병원, 상급종합병원",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "경기도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154328&bnefType=all&svcId=641000000698",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "경기",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "642000000719",
-    "name": "청년농업인 육성지원",
-    "summary": "청년농업인에게 취업지원 및 농지임차비 지원/ 생산, 유통, 가공, 체험 등 농업기반 지원",
-    "support": "○ 지원기준\r\n - 취업지원 등 : 200만 원/명\r\n - 창업기반 : 3,700만 원 ~ 10,000만 원/명",
-    "target": "사업년도 1월 1일 기준 만 18세이상 ~ 만 40세 미만\r\n - 취업농 : 농업법인 취업 및 예비 농업창업 농업인\r\n - 창업기반구축 : 영농경력 5년 이하, 청년농업인",
-    "deadline": "매년 1~2월",
-    "method": "방문신청",
+    "id": "642000000723",
+    "name": "청년후게농 영농정착지원",
+    "summary": "청년농업인 영농정착금 지원",
+    "support": "○ 지원기준 : 독립경영 (1년차) 월 110만원, (2년차) 월 100만원, (3년차) 90만원",
+    "target": "○ 연령 : 사업년도 1월 1일 기준 만 18세이상 ~ 만 40세 이하\r\n\r\n○ 영농경력 : 독립경영예정자 및 독립경영 3년 이하\r\n\r\n○ 병역 : 병역필 또는 병역면제자",
+    "deadline": "매년 1월",
+    "method": "기타 온라인신청",
     "agency": "강원특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005521&bnefType=all&svcId=642000000719",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005675&bnefType=all&svcId=642000000723",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 39
+      "max": 45
     },
     "region": "강원",
     "sigungu": null,
@@ -33558,51 +33514,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "643000000119",
-    "name": "독립유공자 위문품 지원",
-    "summary": "독립유공자에게 위문품 구입 지원",
-    "support": "○ 독립유공자에게 위문품 구입 지원\r\n\r\n   - 년 2회 지급 : 삼일절, 광복절",
-    "target": "○ 국가보훈처에 등록된 독립유공자\r\n   -",
-    "deadline": "삼일절, 광복절 지급",
-    "method": "신청불필요",
-    "agency": "충청북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003395&bnefType=all&svcId=643000000119",
+    "id": "641000000141",
+    "name": "경로식당무료급식및식사배달지원",
+    "summary": "60세 이상 저소득 어르신에게 무료급식 및 식사배달 제공",
+    "support": "○ 저소득 어르신(기초생활수급자 및 차상위 계층 등)에게 경로식당 무료급식 제공\r\n\r\n○ 저소득 거동불편 어르신(기초생활수급자 및 차상위 계층 등)에게 재가노인 식사배달 제공",
+    "target": "○ 경로식당 무료급식 : 60세 이상 저소득 어르신(기초생활수급자 및 차상위 계층 등)\r\n\r\n○ 재가노인 식사배달 : 거동불편한 60세 이상 저소득 어르신(기초생활수급자 및 차상위 계층 등)",
+    "deadline": "상시신청",
+    "method": "방문신청||직접입력",
+    "agency": "경기도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002223&bnefType=all&svcId=641000000141",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
-    "region": "충북",
+    "region": "경기",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "646000000184",
-    "name": "취약계층 건강검진 지원",
-    "summary": "40세 이상 취약계층에 간염검사 비용 지원",
-    "support": "○ B형(항원, 항체)·C형 간염검사(항체) 검사(혈액검사) 비용 지원",
-    "target": "○ 40세 이상 도민(간염 고위험군 우선 선정)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005273&bnefType=all&svcId=646000000184",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 40,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -33636,47 +33569,47 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "644000000859",
-    "name": "청년농업인 스마트팜 기술연수",
-    "summary": "현장중심의 교육 프로그램 운영 및 스마트팜 관련 기관 방문",
-    "support": "○ 연수방법 : 현장중심의 교육 프로그램 운영 및 스마트팜 관련 기관 방문\r\n\r\n - 맞춤형 프로그램 설계: 참가자의 관심사항에 따른 맞춤형 교육\r\n\r\n - 스마트팜 시설 구축 및 운영, 재배기술, 경영관리, 판로개척 등\r\n\r\n - 스마트팜 선도기관 방문 등\r\n\r\n※  연수국가 및 일정, 대상 기관  등은 연도 별 상이 ※\r\n\r\n※ 세부견적 및 현지상황에 따라 자부담 추가 발생될 수 있음",
-    "target": "○ 충청남도  청년농업인(만 18세 이상~ 만 45세 미만인 자)",
-    "deadline": "접수기관 별 상이",
-    "method": "직접입력",
-    "agency": "충청남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159760&bnefType=all&svcId=644000000859",
+    "id": "643000000737",
+    "name": "산모신생아 건강관리 지원",
+    "summary": "산후 건강관리 가정방문서비스를 받을 수 있는 이용권(바우처) 지급",
+    "support": "○ 건강관리사가 출산가정을 방문하여 산모의 산후관리 및 신생아 양육을 도와주는 서비스 이용권(바우처) 지급\r\n  - 산모 건강관리 : 유방관리, 부종관리, 영양관리, 좌욕지원, 산후 위생관리\r\n  - 신생아 건강관리 : 신생아 청결·위생관리(목욕, 배꼽관리, 기저귀교체, 용품소독), 수유 및 예방접종 지원\r\n  - 산모·신생아 가사지원 : 산모 식사준비, 산모 및 신생아 주 생활공간 청소, 산모 및 신생아 의류 세탁\r\n  - 산모 정보제공 및 정서지원 : 응급상황 발견 및 대응, 감염 예방 및 관리, 정서 상태 이해 및 지지\r\n ※ 산모·신생아 외 다른 가족 돌봄이나 일반 가사활동영역은 표준 서비스에 포함되지 않는 부가 서비스이므로 원하는 경우 별도로 추가구매가 필요함",
+    "target": "○ 소득기준 무관, 충청북도에 주민등록 또는 외국인 등록(적법한 유효기간 내의 등록)을 둔 모든 출산가정\r\n  - 태아 유형 및 출산 순위에 따른 서비스 내용 상이함\r\n  - 단, 부부 모두가 외국인인 경우 각 국내 체류자격 비자(사증) 종류가 F-2(거주), F-5(영주), F-6(결혼이민)인 경우에 한함",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "충청북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2131717&bnefType=all&svcId=643000000737",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 45
+      "max": 54
     },
-    "region": "충남",
+    "region": "충북",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
   {
-    "id": "647000000160",
-    "name": "경로식당 무료급식 지원",
-    "summary": "65세 이상 저소득 어르신에게 무료 급식 제공",
-    "support": "○ 점심을 거르는 어르신들에게 무료 급식소에서 식사를 제공하여 어르신 건강 지원",
-    "target": "○ (우선) 65세 이상 저소득(기초생활, 차상위계층) 어르신\r\n - 부득이한 사정으로 결식 우려가 있는 60세 이상 노인 가능",
+    "id": "641000000698",
+    "name": "경기도 간병 SOS 프로젝트(간병비 지급)",
+    "summary": "65세 이상 저소득층 노인, 연 최대 120만원 간병비 지원(횟수제한 없음)",
+    "support": "○ 지원대상  : 경기도 내 65세 이상 저소득층(기초생활수급자, 차상위계층) 노인 중, 상해 및 질병 등으로 병원급 의료기관에 입원하여 간병서비스를 받은 경우\r\n     \r\n       ※ 간병서비스를 최초로 받은 일자에 65세 이상이어야 하며, 2026.1.1. 이후의 간병에 대해 소급지급 가능\r\n       ※ 신청일 기준 사망자는 신청이 불가하나, 신청 후 사망자는 지급 가능 \r\n       ※「민법 」제777조에 따른 친족 간에 간병을 한 경우 지급 불가\r\n       ※  입원 중에도 신청 가능(횟수 제한 없음)\r\n\r\n○  지원내용 :  1인 당 연간 최대 120만원의 간병비 지원(횟수 제한 없음)\r\n\r\n○ 신청절차 : 병원에 입원하여 간병서비스를 받은 후 선 지급하고 거주지 읍면동 행정복지센터에 신청하면 심사 후 지급\r\n   \r\n       ※ 주민등록 상 거주지가 사업 시군에 해당하면 의료기관의 소재지는 전국 어디나 상관 없음     \r\n\r\n○ 2025년 사업 시군 : 화성, 남양주, 평택, 시흥, 광주, 광명, 이천, 안성, 양평, 여주, 동두천, 과천, 가평, 연천, 의왕\r\n\r\n○ 지급방법 : 계좌입금(지원대상자) / 본인 계좌개설이 어렵거나 사용이 곤란한 경우 배우자, 직계혈족 대리수령 가능\r\n\r\n○  신청시기 : 수시",
+    "target": "경기도 내 주민등록 상 거주지를 둔 65세 이상 저소득층(기초생활수급자, 차상위) 어르신 중, 상해 또는 질병으로 병원급* 의료기관에 입원하여 간병서비를 받으신 분\r\n\r\n* 병원, 치과병원, 한방병원, 요양병원, 정신병원, 종합병원, 상급종합병원",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006310&bnefType=all&svcId=647000000160",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "경기도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154328&bnefType=all&svcId=641000000698",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": "경북",
+    "region": "경기",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -33723,136 +33656,47 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "646000000136",
-    "name": "청년 취업자 주거비 지원",
-    "summary": "중위소득 150% 이하의 청년 취업자에게 주거비 지원",
-    "support": "○ 청년 노동자 및 사업자에게 월 20만원 지원(최대 12개월)",
-    "target": "○ 도내 거주 18세~45세 청년 노동자 및 사업자",
-    "deadline": "사업공고에 따른 신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002968&bnefType=all&svcId=646000000136",
+    "id": "644000000859",
+    "name": "청년농업인 스마트팜 기술연수",
+    "summary": "현장중심의 교육 프로그램 운영 및 스마트팜 관련 기관 방문",
+    "support": "○ 연수방법 : 현장중심의 교육 프로그램 운영 및 스마트팜 관련 기관 방문\r\n\r\n - 맞춤형 프로그램 설계: 참가자의 관심사항에 따른 맞춤형 교육\r\n\r\n - 스마트팜 시설 구축 및 운영, 재배기술, 경영관리, 판로개척 등\r\n\r\n - 스마트팜 선도기관 방문 등\r\n\r\n※  연수국가 및 일정, 대상 기관  등은 연도 별 상이 ※\r\n\r\n※ 세부견적 및 현지상황에 따라 자부담 추가 발생될 수 있음",
+    "target": "○ 충청남도  청년농업인(만 18세 이상~ 만 45세 미만인 자)",
+    "deadline": "접수기관 별 상이",
+    "method": "직접입력",
+    "agency": "충청남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159760&bnefType=all&svcId=644000000859",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
       "max": 45
     },
-    "region": "전남광주통합특별시",
+    "region": "충남",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "일자리"
+      "교육"
     ],
     "specialTarget": []
   },
   {
-    "id": "650000000324",
-    "name": "노인 생활안전사고 예방 지원사업",
-    "summary": "장기요양등급외(A,B)노인, 성인용보행기, 안전손잡이, 미끄럼방지용품 지원",
-    "support": "○ 거동이 불편하지만 장기요양수급자로 판정을 받지 못한 등급외(A,B)노인의 안전한 보행과 낙상예방을 위해 성인용보행기, 안전손잡이, 미끄럼방지용품 지원",
-    "target": "○ 선정기준: 서귀포시에 주소지를 두고 실제로 거주하는 65세 이상인 \r\n「노인장기요양보험법」제15조제2항에 따른 장기요양 수급자로 판정을 받지 못한 등급 외 A, B인 자(국민건강보험공단에서 정한 등급 외  A, B 판정을 받은 자)",
+    "id": "646000000184",
+    "name": "취약계층 건강검진 지원",
+    "summary": "40세 이상 취약계층에 간염검사 비용 지원",
+    "support": "○ B형(항원, 항체)·C형 간염검사(항체) 검사(혈액검사) 비용 지원",
+    "target": "○ 40세 이상 도민(간염 고위험군 우선 선정)",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||기타 온라인신청||방문신청",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006639&bnefType=all&svcId=650000000324",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005273&bnefType=all&svcId=646000000184",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 40,
       "max": 120
     },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "648000001110",
-    "name": "경남 청년 면접정장 무료대여",
-    "summary": "도내 구직 청년에게 면접정장 무료 대여",
-    "support": "○ 취업면접을 앞둔 도내 구직 청년(18~39세, 고교졸업예정자 포함)에게 면접용 정장 무료 대여(셔츠, 블라우스, 넥타이 포함)\r\n ※ 택배 이용 시 택배비 신청자 부담, 대여기간 4일(최대 5회/인)",
-    "target": "○ 경상남도에 주소를 둔 18~39세 청년(고교졸업예정자 포함)",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "경상남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122908&bnefType=all&svcId=648000001110",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 39
-    },
-    "region": "경남",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "B27000100006",
-    "name": "무료 소송대리 서비스(경찰·소방공무원)",
-    "summary": "경찰·소방공무원 대상으로 민사, 가사사건 등 지원",
-    "support": "○ 사회·경제적 약자에 대한 법률구조서비스 제공으로 법률복지증진\r\n\r\n○ 무료 법률상담\r\n\r\n○ 무료 소송대리",
-    "target": "○ 경찰·소방공무원\r\n - 건강보험료 본인부담금 합산액이 기준중위소득 125% 이하인 자",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청||직접입력",
-    "agency": "대한법률구조공단",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001046&bnefType=all&svcId=B27000100006",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 60
-    },
-    "region": null,
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "650000001099",
-    "name": "여성농업인 특수건강검진 지원",
-    "summary": "근골격계, 심혈관계질환 등 여성농업인이 취약한 질환에 대한 건강검진 및 예방상담 지원",
-    "support": "○ 검진비용 지원: 22만원 기준 자부담 2만원 내외\r\n○ 검진항목(5영역 10항목) : 근골격계, 심혈관계, 골절·손상위험도, 폐활량, 농약중독\r\n○ 예방교육(4항목) : 근골격계질환, 농약중독, 낙상에 의한 골절, 심혈관계질환",
-    "target": "짝수년도에 출생한 51세~80세 여성농업인(26년 1월 1일 기준 46.1.1.~75.12.31.기간 출생자 중 짝수년도 출생자)",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123501&bnefType=all&svcId=650000001099",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 51,
-      "max": 80
-    },
-    "region": "제주",
+    "region": "전남광주통합특별시",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -33890,52 +33734,53 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "B27000100025",
-    "name": "무료 소송대리 서비스(결혼이민자·귀화허가자)",
-    "summary": "결혼이민자·귀화허가자 대상으로 민사, 가사사건 등 지원",
-    "support": "○ 사회·경제적 약자에 대한 법률구조서비스 제공으로 법률복지사증진\r\n\r\n○ 무료 법률상담\r\n\r\n○ 무료 소송대리",
-    "target": "○ 결혼이민자·귀화허가자\r\n - 건강보험료 본인부담금 합산액이 기준중위소득 125% 이하인 자",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청||직접입력",
-    "agency": "대한법률구조공단",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001174&bnefType=all&svcId=B27000100025",
+    "id": "646000000136",
+    "name": "청년 취업자 주거비 지원",
+    "summary": "중위소득 150% 이하의 청년 취업자에게 주거비 지원",
+    "support": "○ 청년 노동자 및 사업자에게 월 20만원 지원(최대 12개월)",
+    "target": "○ 도내 거주 18세~45세 청년 노동자 및 사업자",
+    "deadline": "사업공고에 따른 신청",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002968&bnefType=all&svcId=646000000136",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 45
     },
-    "region": null,
+    "region": "전남광주통합특별시",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "brackets": [
         "0~50%",
         "51~75%",
-        "76~100%"
+        "76~100%",
+        "101~200%"
       ],
       "partial": true
     },
     "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
   {
-    "id": "B50000100003",
-    "name": "K-water 사랑샘터",
-    "summary": "소외지역의  취약계층(독거노인 등)에 특수차량을 이용한 세탁 서비스 제공",
-    "support": "이동식 세탁 차량을 활용한 방문 세탁 서비스 제공(지역 내 기관 연계 필수)",
-    "target": "소외지역 독거노인 등 취약계층",
+    "id": "647000000160",
+    "name": "경로식당 무료급식 지원",
+    "summary": "65세 이상 저소득 어르신에게 무료 급식 제공",
+    "support": "○ 점심을 거르는 어르신들에게 무료 급식소에서 식사를 제공하여 어르신 건강 지원",
+    "target": "○ (우선) 65세 이상 저소득(기초생활, 차상위계층) 어르신\r\n - 부득이한 사정으로 결식 우려가 있는 60세 이상 노인 가능",
     "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "한국수자원공사",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000181&bnefType=all&svcId=B50000100003",
+    "method": "방문신청",
+    "agency": "경상북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006310&bnefType=all&svcId=647000000160",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": null,
+    "region": "경북",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -33976,19 +33821,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "B27000100043",
-    "name": "무료 소송대리 서비스(미혼모·부)",
-    "summary": "미혼모·부 대상으로 민사, 가사사건 등 지원",
-    "support": "○ 사회·경제적 약자에 대한 법률구조서비스 제공으로 법률복지증진\r\n\r\n○ 무료 법률상담\r\n\r\n○ 무료 소송대리\r\n - 출생증명서 등이 없는 경우(「가족관계의 등록 등에 관한 법률」제44조의 2) 또는 친생자 출생신고를 위한 확인 신청사건(동법 제57조)",
-    "target": "○ 미혼모·부\r\n - 건강보험료 본인부담금 합산액이 기준중위소득 125% 이하인 자",
+    "id": "B27000100006",
+    "name": "무료 소송대리 서비스(경찰·소방공무원)",
+    "summary": "경찰·소방공무원 대상으로 민사, 가사사건 등 지원",
+    "support": "○ 사회·경제적 약자에 대한 법률구조서비스 제공으로 법률복지증진\r\n\r\n○ 무료 법률상담\r\n\r\n○ 무료 소송대리",
+    "target": "○ 경찰·소방공무원\r\n - 건강보험료 본인부담금 합산액이 기준중위소득 125% 이하인 자",
     "deadline": "상시신청",
     "method": "기타 온라인신청||방문신청||직접입력",
     "agency": "대한법률구조공단",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001576&bnefType=all&svcId=B27000100043",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001046&bnefType=all&svcId=B27000100006",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 60
     },
     "region": null,
     "sigungu": null,
@@ -34007,28 +33852,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "O00030500001",
-    "name": "삼다수봉사대",
-    "summary": "제주 관내 수요에 맞춘 자원봉사활동 지원",
-    "support": "○ 제주 관내 수요에 맞춘 자원봉사활동 운영\r\n - 환경정화활동, 행복밥차 운영, 주거환경개선 봉사, 물품기부 등",
-    "target": "독거노인, 취약계층 등 복지시설",
+    "id": "650000000324",
+    "name": "노인 생활안전사고 예방 지원사업",
+    "summary": "장기요양등급외(A,B)노인, 성인용보행기, 안전손잡이, 미끄럼방지용품 지원",
+    "support": "○ 거동이 불편하지만 장기요양수급자로 판정을 받지 못한 등급외(A,B)노인의 안전한 보행과 낙상예방을 위해 성인용보행기, 안전손잡이, 미끄럼방지용품 지원",
+    "target": "○ 선정기준: 서귀포시에 주소지를 두고 실제로 거주하는 65세 이상인 \r\n「노인장기요양보험법」제15조제2항에 따른 장기요양 수급자로 판정을 받지 못한 등급 외 A, B인 자(국민건강보험공단에서 정한 등급 외  A, B 판정을 받은 자)",
     "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "제주특별자치도개발공사",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001269&bnefType=all&svcId=O00030500001",
+    "method": "정부24온라인신청||기타 온라인신청||방문신청",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006639&bnefType=all&svcId=650000000324",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": null,
+    "region": "제주",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -34062,21 +33904,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "O00037500009",
-    "name": "퇴원환자 지역사회 연계 서비스",
-    "summary": "맞춤형 교육과 지역사회 연계  등 건강관리 서비스 제공",
-    "support": "○ 대상 :  폐렴, 천식, 만성폐쇄성폐질환, 뇌졸중, 노인골절로 입원한 환자, 재활의학과 입원한 자\r\n\r\n○ 사업내용\r\n - 사업 질환군으로 입원한 환자에게  건강관리 서비스를 제공. ( 맞춤형 교육, 지역사회 연계 서비스 등)\r\n - 퇴원 후 지속적인 건강관리를 통해  재입원과 건강상태 악화를 예방.\r\n\r\n○ 신청방법  : 강원도삼척의료원 공공보건의료협력팀 문의 (033-570-7333)",
-    "target": "폐렴(J12~J18), 천식(J45), 만성폐쇄성폐질환(COPD-J44)을 주소로 입원치료를 받는 만 65세 이상 환자 \r\n뇌졸중(I60~I69)을 주소로 입원치료를 받은 환자 \r\n노인골절을 주소로 입원치료를 받는 환자\r\n재활의학과 입원한 자",
+    "id": "650000001099",
+    "name": "여성농업인 특수건강검진 지원",
+    "summary": "근골격계, 심혈관계질환 등 여성농업인이 취약한 질환에 대한 건강검진 및 예방상담 지원",
+    "support": "○ 검진비용 지원: 22만원 기준 자부담 2만원 내외\r\n○ 검진항목(5영역 10항목) : 근골격계, 심혈관계, 골절·손상위험도, 폐활량, 농약중독\r\n○ 예방교육(4항목) : 근골격계질환, 농약중독, 낙상에 의한 골절, 심혈관계질환",
+    "target": "짝수년도에 출생한 51세~80세 여성농업인(26년 1월 1일 기준 46.1.1.~75.12.31.기간 출생자 중 짝수년도 출생자)",
     "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "강원특별자치도삼척의료원",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100943&bnefType=all&svcId=O00037500009",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2123501&bnefType=all&svcId=650000001099",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 120
+      "min": 51,
+      "max": 80
     },
-    "region": null,
+    "region": "제주",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -34140,15 +33982,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "O00037600009",
-    "name": "협약 사회복지기관 진료비 지원",
-    "summary": "영월권내 협약된 노인요양시설 입소자에게 진료비 지원",
-    "support": "○ 외래 및 입원 진료비 본인부담금 100%지원(비급여 제외)\r\n - 「국민기초생활 보장법」에 의한 국민기초생활보장 수급자\r\n\r\n○ 외래 및 입원 진료비 본인부담금 20%지원(비급여 제외)\r\n - 「국민건강보험법」에 의한 건강보험 가입자",
-    "target": "○ 영월권내 협약된 사회복지시설(노인요양 시설)입소자 중\r\n - 국민기초생활보장 수급자\r\n - 건강보험 가입자",
-    "deadline": "별도의 신청절차가 없음",
-    "method": "신청불필요",
-    "agency": "강원특별자치도영월의료원",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001778&bnefType=all&svcId=O00037600009",
+    "id": "B50000100003",
+    "name": "K-water 사랑샘터",
+    "summary": "소외지역의  취약계층(독거노인 등)에 특수차량을 이용한 세탁 서비스 제공",
+    "support": "이동식 세탁 차량을 활용한 방문 세탁 서비스 제공(지역 내 기관 연계 필수)",
+    "target": "소외지역 독거노인 등 취약계층",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "한국수자원공사",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000181&bnefType=all&svcId=B50000100003",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -34221,6 +34063,175 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "B27000100025",
+    "name": "무료 소송대리 서비스(결혼이민자·귀화허가자)",
+    "summary": "결혼이민자·귀화허가자 대상으로 민사, 가사사건 등 지원",
+    "support": "○ 사회·경제적 약자에 대한 법률구조서비스 제공으로 법률복지사증진\r\n\r\n○ 무료 법률상담\r\n\r\n○ 무료 소송대리",
+    "target": "○ 결혼이민자·귀화허가자\r\n - 건강보험료 본인부담금 합산액이 기준중위소득 125% 이하인 자",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청||직접입력",
+    "agency": "대한법률구조공단",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001174&bnefType=all&svcId=B27000100025",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "O00030500001",
+    "name": "삼다수봉사대",
+    "summary": "제주 관내 수요에 맞춘 자원봉사활동 지원",
+    "support": "○ 제주 관내 수요에 맞춘 자원봉사활동 운영\r\n - 환경정화활동, 행복밥차 운영, 주거환경개선 봉사, 물품기부 등",
+    "target": "독거노인, 취약계층 등 복지시설",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "제주특별자치도개발공사",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001269&bnefType=all&svcId=O00030500001",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "611000000144",
+    "name": "취업날개 서비스",
+    "summary": "서울시 거주 청년에게 면접정장 무료대여 지원",
+    "support": "- 1회에 3박 4일간, 1인당 연 10회까지 대여 가능\r\n\r\n- 운영기관 : 12개 대여업체(15개소)\r\n마이스윗인터뷰(신촌홍대), 열린옷장(건대성수), 체인지레이디(왕십리, 강남), 슈트갤러리(회기), 야베스컬렉션(이수), 드림윙즈(신촌홍대),  달콤정장(성북, 태릉), 스완제이서북(노원, 신림), 종로신사(종로), 강동원정장(천호), 정장명가(송파), 가온핏정장(영등포)",
+    "target": "서울시 거주 청년(고교졸업예정자 ~ 39세 이하) \r\n※ 주민등록지가 서울인 청년 및 추가증빙을 통하여 서울에 거소를 두고 있음이 확인된 청년",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "서울특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 39
+    },
+    "region": "서울",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "B27000100043",
+    "name": "무료 소송대리 서비스(미혼모·부)",
+    "summary": "미혼모·부 대상으로 민사, 가사사건 등 지원",
+    "support": "○ 사회·경제적 약자에 대한 법률구조서비스 제공으로 법률복지증진\r\n\r\n○ 무료 법률상담\r\n\r\n○ 무료 소송대리\r\n - 출생증명서 등이 없는 경우(「가족관계의 등록 등에 관한 법률」제44조의 2) 또는 친생자 출생신고를 위한 확인 신청사건(동법 제57조)",
+    "target": "○ 미혼모·부\r\n - 건강보험료 본인부담금 합산액이 기준중위소득 125% 이하인 자",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청||직접입력",
+    "agency": "대한법률구조공단",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001576&bnefType=all&svcId=B27000100043",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "O00037500009",
+    "name": "퇴원환자 지역사회 연계 서비스",
+    "summary": "맞춤형 교육과 지역사회 연계  등 건강관리 서비스 제공",
+    "support": "○ 대상 :  폐렴, 천식, 만성폐쇄성폐질환, 뇌졸중, 노인골절로 입원한 환자, 재활의학과 입원한 자\r\n\r\n○ 사업내용\r\n - 사업 질환군으로 입원한 환자에게  건강관리 서비스를 제공. ( 맞춤형 교육, 지역사회 연계 서비스 등)\r\n - 퇴원 후 지속적인 건강관리를 통해  재입원과 건강상태 악화를 예방.\r\n\r\n○ 신청방법  : 강원도삼척의료원 공공보건의료협력팀 문의 (033-570-7333)",
+    "target": "폐렴(J12~J18), 천식(J45), 만성폐쇄성폐질환(COPD-J44)을 주소로 입원치료를 받는 만 65세 이상 환자 \r\n뇌졸중(I60~I69)을 주소로 입원치료를 받은 환자 \r\n노인골절을 주소로 입원치료를 받는 환자\r\n재활의학과 입원한 자",
+    "deadline": "상시신청",
+    "method": "신청불필요",
+    "agency": "강원특별자치도삼척의료원",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100943&bnefType=all&svcId=O00037500009",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "611000019617",
+    "name": "서울 청년 마음건강 지원 사업",
+    "summary": "마음상태 유형별 1:1 심리상담 및 유형별 사후관리 프로그램 지원",
+    "support": "ㅇ 1:1 심층 심리상담 (최대 6회) + 유형별 사후관리 지원\r\n   － (마음검진) 사전 심리검사(2종) 및 심층상담을 통한 마음상태 유형 분류\r\n   － (자기이해상담) 유형군별 1:1 맞춤 상담 지원(최대 6회)\r\n   － (사후관리) 유형군별 상담 후속 프로그램 제공(심리지원형, 성장지원형)",
+    "target": "서울시 거주 만 19세~39세 청년\r\n('26년 기준 : 1986년생~2007년생)",
+    "deadline": "분기별 모집(1월, 3월, 7월, 9월)",
+    "method": "기타 온라인신청",
+    "agency": "서울특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147841&bnefType=all&svcId=611000019617",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 39
+    },
+    "region": "서울",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "647000000189",
     "name": "어르신 대중교통 무료승차 지원",
     "summary": "교통복지 서비스를 강화",
@@ -34273,28 +34284,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "611000000144",
-    "name": "취업날개 서비스",
-    "summary": "서울시 거주 청년에게 면접정장 무료대여 지원",
-    "support": "- 1회에 3박 4일간, 1인당 연 10회까지 대여 가능\r\n\r\n- 운영기관 : 12개 대여업체(15개소)\r\n마이스윗인터뷰(신촌홍대), 열린옷장(건대성수), 체인지레이디(왕십리, 강남), 슈트갤러리(회기), 야베스컬렉션(이수), 드림윙즈(신촌홍대),  달콤정장(성북, 태릉), 스완제이서북(노원, 신림), 종로신사(종로), 강동원정장(천호), 정장명가(송파), 가온핏정장(영등포)",
-    "target": "서울시 거주 청년(고교졸업예정자 ~ 39세 이하) \r\n※ 주민등록지가 서울인 청년 및 추가증빙을 통하여 서울에 거소를 두고 있음이 확인된 청년",
+    "id": "626000000113",
+    "name": "청년 임차보증금 대출 및 대출이자 지원(머물자리론)",
+    "summary": "청년에게 임차보증금 대출이자 지원",
+    "support": "임차보증금 최대 1억원 대출 및 소득별 이자 차등 지원\r\n- 연소득 4천5백만원 이하 2.5% 지원 (본인부담 1.0%)\r\n   연소득 4천5백만원 초과 2%    지원 (본인부담 1.5%)\r\n \r\n단, 본인 신용·소득,임차물건지에 따라 대출금액은 다를 수 있음",
+    "target": "<신청대상자>\r\n- 신청일 기준 부산광역시에 주민등록이 되어 있는 자(배우자 포함)\r\n- 신청일 기준 만19세~39세 무주택(배우자 포함) 세대주\r\n- 연소득 본인 6천만원 이하, 부부합산 1억원 이하(신혼부부 제외)\r\n- 임대차 계약을 체결하고 임차보증금 5% 이상을 지불한 자\r\n\r\n<대상주택>\r\n- 부산시 소재 주택 및 주거용 오피스텔 등(단, 금융기관 제 규정 충족 및 건축물 대장상 주택만 가능)\r\n- 임차보증금 2억원 이하이면서 전·월세 전환율 6.1% 이하",
     "deadline": "상시신청",
     "method": "기타 온라인신청",
-    "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004930&bnefType=all&svcId=611000000144",
+    "agency": "부산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001801&bnefType=all&svcId=626000000113",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 19,
       "max": 39
     },
-    "region": "서울",
+    "region": "부산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "unlimited": true
     },
     "categories": [
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -34352,21 +34363,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "611000019617",
-    "name": "서울 청년 마음건강 지원 사업",
-    "summary": "마음상태 유형별 1:1 심리상담 및 유형별 사후관리 프로그램 지원",
-    "support": "ㅇ 1:1 심층 심리상담 (최대 6회) + 유형별 사후관리 지원\r\n   － (마음검진) 사전 심리검사(2종) 및 심층상담을 통한 마음상태 유형 분류\r\n   － (자기이해상담) 유형군별 1:1 맞춤 상담 지원(최대 6회)\r\n   － (사후관리) 유형군별 상담 후속 프로그램 제공(심리지원형, 성장지원형)",
-    "target": "서울시 거주 만 19세~39세 청년\r\n('26년 기준 : 1986년생~2007년생)",
-    "deadline": "분기별 모집(1월, 3월, 7월, 9월)",
-    "method": "기타 온라인신청",
-    "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147841&bnefType=all&svcId=611000019617",
+    "id": "626000000116",
+    "name": "보호아동자립정착금및대학등록금지원",
+    "summary": "아동복지시설 보호종료아동에게 자립정착금, 대학등록금 지원",
+    "support": "○ 만 18세 이상 아동복지시설 보호종료아동 자립정착금, 대학등록금 지원",
+    "target": "○ 만 18세 이상 아동복지시설 보호종료아동",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "부산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001804&bnefType=all&svcId=626000000116",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 39
+      "min": 18,
+      "max": 19
     },
-    "region": "서울",
+    "region": "부산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -34430,18 +34441,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "626000000113",
-    "name": "청년 임차보증금 대출 및 대출이자 지원(머물자리론)",
-    "summary": "청년에게 임차보증금 대출이자 지원",
-    "support": "임차보증금 최대 1억원 대출 및 소득별 이자 차등 지원\r\n- 연소득 4천5백만원 이하 2.5% 지원 (본인부담 1.0%)\r\n   연소득 4천5백만원 초과 2%    지원 (본인부담 1.5%)\r\n \r\n단, 본인 신용·소득,임차물건지에 따라 대출금액은 다를 수 있음",
-    "target": "<신청대상자>\r\n- 신청일 기준 부산광역시에 주민등록이 되어 있는 자(배우자 포함)\r\n- 신청일 기준 만19세~39세 무주택(배우자 포함) 세대주\r\n- 연소득 본인 6천만원 이하, 부부합산 1억원 이하(신혼부부 제외)\r\n- 임대차 계약을 체결하고 임차보증금 5% 이상을 지불한 자\r\n\r\n<대상주택>\r\n- 부산시 소재 주택 및 주거용 오피스텔 등(단, 금융기관 제 규정 충족 및 건축물 대장상 주택만 가능)\r\n- 임차보증금 2억원 이하이면서 전·월세 전환율 6.1% 이하",
+    "id": "626000000629",
+    "name": "청년 신용회복 지원(희망신용상담센터)",
+    "summary": "청년의 채무부담 해소를 위한 신용회복 지원",
+    "support": "1. 1:1 맞춤형 재무상담\r\n2. 채무조정비용 지원\r\n3. 연체예방비용 지원\r\n4. 맞춤형 경제교육",
+    "target": "주민등록상 부산 거주 18~39세 청년",
     "deadline": "상시신청",
-    "method": "기타 온라인신청",
+    "method": "기타 온라인신청||방문신청",
     "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001801&bnefType=all&svcId=626000000113",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147846&bnefType=all&svcId=626000000629",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 18,
       "max": 39
     },
     "region": "부산",
@@ -34485,21 +34496,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "611000000145",
-    "name": "저소득어르신급식지원",
-    "summary": "결식 우려가 있는 저소득 어르신에게 도시락, 밑반찬배달 지원",
-    "support": "○ 저소득 어르신 급식지원사업\r\n\r\n○ 지원대상 : 만 60세 이상 결식우려 기초생활수급자 및 저소득 어르신\r\n - 경로식당 만 60세 이상\r\n - 도시락∙밑반찬배달 만 65세 이상\r\n\r\n○ 지원내용 : 주중 경로식당 이용, 도시락배달, 밑반찬배달",
-    "target": "○ 만 60세 이상 결식우려 기초생활수급자 및 저소득 어르신(경로식당)\r\n○ 만 65세 이상 결식우려 기초생활수급자 및 저소득 어르신(도시락배달, 밑반찬배달)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005128&bnefType=all&svcId=611000000145",
+    "id": "O00037600009",
+    "name": "협약 사회복지기관 진료비 지원",
+    "summary": "영월권내 협약된 노인요양시설 입소자에게 진료비 지원",
+    "support": "○ 외래 및 입원 진료비 본인부담금 100%지원(비급여 제외)\r\n - 「국민기초생활 보장법」에 의한 국민기초생활보장 수급자\r\n\r\n○ 외래 및 입원 진료비 본인부담금 20%지원(비급여 제외)\r\n - 「국민건강보험법」에 의한 건강보험 가입자",
+    "target": "○ 영월권내 협약된 사회복지시설(노인요양 시설)입소자 중\r\n - 국민기초생활보장 수급자\r\n - 건강보험 가입자",
+    "deadline": "별도의 신청절차가 없음",
+    "method": "신청불필요",
+    "agency": "강원특별자치도영월의료원",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001778&bnefType=all&svcId=O00037600009",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
-    "region": "서울",
+    "region": null,
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -34514,19 +34525,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "626000000116",
-    "name": "보호아동자립정착금및대학등록금지원",
-    "summary": "아동복지시설 보호종료아동에게 자립정착금, 대학등록금 지원",
-    "support": "○ 만 18세 이상 아동복지시설 보호종료아동 자립정착금, 대학등록금 지원",
-    "target": "○ 만 18세 이상 아동복지시설 보호종료아동",
-    "deadline": "상시신청",
-    "method": "방문신청",
+    "id": "626000000635",
+    "name": "청년 마음이음 지원",
+    "summary": "청년 감수성에 맞춘 1:1 전문심리상담, 마음치유 프로그램(집단상담) 등 무료 지원",
+    "support": "청년 감수성에 맞춘 1:1 전문심리상담, 마음치유 프로그램(집단상담) 등 무료 지원",
+    "target": "부산시 거주 18~39세 청년",
+    "deadline": "프로그램별 상이 (4~9월)",
+    "method": "기타 온라인신청",
     "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001804&bnefType=all&svcId=626000000116",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149717&bnefType=all&svcId=626000000635",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 19
+      "max": 39
     },
     "region": "부산",
     "sigungu": null,
@@ -34566,25 +34577,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "611000000148",
-    "name": "참전명예수당",
-    "summary": "참전유공자 본인에게 참전명예수당 지급",
-    "support": "○ 참전유공자에 참전명예수당 지급\r\n - 만 65세 이상 만 80세 미만 유공자 월 15만원 지급\r\n - 만 80세 이상 유공자 월 20만원 지급",
-    "target": "○ 만 65세 이상 참전유공자로서 서울특별시에 주민등록을 두고 1개월 이상 거주한 사람\r\n   ※참전유공자: 참전유공자예우 및 단체설립에 관한 법률 제5조에 따라 국가보훈처에 참전유공자로 등록된 사람",
+    "id": "611000000145",
+    "name": "저소득어르신급식지원",
+    "summary": "결식 우려가 있는 저소득 어르신에게 도시락, 밑반찬배달 지원",
+    "support": "○ 저소득 어르신 급식지원사업\r\n\r\n○ 지원대상 : 만 60세 이상 결식우려 기초생활수급자 및 저소득 어르신\r\n - 경로식당 만 60세 이상\r\n - 도시락∙밑반찬배달 만 65세 이상\r\n\r\n○ 지원내용 : 주중 경로식당 이용, 도시락배달, 밑반찬배달",
+    "target": "○ 만 60세 이상 결식우려 기초생활수급자 및 저소득 어르신(경로식당)\r\n○ 만 65세 이상 결식우려 기초생활수급자 및 저소득 어르신(도시락배달, 밑반찬배달)",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005242&bnefType=all&svcId=611000000148",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005128&bnefType=all&svcId=611000000145",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "서울",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -34592,19 +34606,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "626000000629",
-    "name": "청년 신용회복 지원(희망신용상담센터)",
-    "summary": "청년의 채무부담 해소를 위한 신용회복 지원",
-    "support": "1. 1:1 맞춤형 재무상담\r\n2. 채무조정비용 지원\r\n3. 연체예방비용 지원\r\n4. 맞춤형 경제교육",
-    "target": "주민등록상 부산 거주 18~39세 청년",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
+    "id": "626000000637",
+    "name": "부산시 사람유두종바이러스 예방접종 지원",
+    "summary": "부산시민 25~26세 여성 대상 HPV 예방접종비 일부 지원(10만원/회)",
+    "support": "? 부산시에 주소를 둔 26세 여성 대상 HPV 예방접종 비용 일부 지원\r\n    * 2026년 지원 대상은 1999년생~2000년생 여성\r\n\r\n ★ 사업개요  ★\r\n✔ (지원기간) 2026. 1. 1. ~ 12. 31.까지(25세(2000년생)는 2026. 7. 1.부터 시행)\r\n\r\n✔ (지원대상) 주민등록상 부산시 25~26세 여성 (1999년생~2000년생) \r\n\r\n✔ (접종장소) 부산시 內 구·군별 지정의료기관 358여개소\r\n\r\n✔ (지원백신) HPV 9가 또는 HPV 4가(교차접종 불가)\r\n\r\n✔ (지원내용) 10만원/회\r\n           * 의료기관 마다 접종 비용 상이하며 지원 금액을 제외한 나머지 비용은 본인 부담\r\n\r\n✔ (지원횟수) 최대 3회 (15세 미만에 첫 접종을 받은 경우 2회, 15세 이상에 첫 접종시 3회)\r\n          * 표준 접종 일정: 1차 접종 – 2개월 후 2차 접종 – 4개월 후 3차 접종 \r\n          * 과거 접종한 이력이 있다면 기접종 횟수 만큼 지원횟수에서 제외\r\n          * 해당대상연령의 저소득층은 HPV4가 접종시 국가지원으로 무료 접종 가능\r\n       ☞ 접종 완료시까지 최소 6개월이 소요되므로 서둘러 접종하시기 바랍니다!!\r\n\r\n ✔ (준 비 물) 신분증 및 주민등록등본 (정부24 어플 전자증명서 등)\r\n          * 접종일 당일 기준 주민등록상 부산시민 확인 가능한 증빙자료 지참\r\n\r\n ✔ (의료기관찾기) 부산시 감염병포털 누리집 또는 구·군 보건소 누리집",
+    "target": "부산시에 주민등록 주소를 둔 25~26세(1999년~2000년 출생) 여성",
+    "deadline": "해당없음",
+    "method": "직접입력",
     "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147846&bnefType=all&svcId=626000000629",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150324&bnefType=all&svcId=626000000637",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 39
+      "min": 25,
+      "max": 26
     },
     "region": "부산",
     "sigungu": null,
@@ -34618,19 +34632,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "611000019621",
-    "name": "서울시 다태아 안심보험 지원",
-    "summary": "'24.1.1. 이후 출생한 서울시 주민등록 다태아(쌍둥이)에 대하여 자녀보험 가입 지원",
-    "support": "○ 지원대상 : '24.1.1. 이후 출생한 서울시 주민등록 다태아(쌍둥이)\r\n - 서울시 주민등록 시 자동가입(보험료 전액 지원)\r\n - 타 시도에서 출생한 다태아 서울시 전입시 자동가입, 서울시에서 출생한 다태아 타 시도 전출시 자동해지\r\n - 타 보험과 관계없이 중복 보장 가능\r\n○ 보장기간 : 출생일로부터 2년\r\n -  (예) '24.1.1. 출생아는 '24.1.1. ~ '26.1.1. 기간 내 발생한 사고에 대하여 보장받을 수 있음\r\n - 보험금 청구는 보험사고 발생시점으로부터 3년 이내에 가능\r\n○ 주요보장 : 응급실 내원비, 특정 전염병 진단비, 골절·화상 수술비, 상해 또는 질병치료 입원비, 암진단비 등\r\n - 출생연도에 따라 보장내용이 다를 수 있으며, 세부 보장내용은 계약보험사 약관 확인(https://mbi.seoul.insboon.com/)\r\n○ 신청방법 : 다태아 안심보험 청구센터에서 청구(https://mbi.seoul.insboon.com/)\r\n - 구비서류 : 보험금 청구서, 주민등록등본, 출생증명서, 진료비영수증, 통장사본 등",
-    "target": "○ 지원대상 : '24.1.1. 이후 출생한 서울시 주민등록 다태아(쌍둥이)\r\n - 서울시 주민등록 시 자동가입(보험료 전액 지원)\r\n - 타 시도에서 출생한 다태아 서울시 전입시 자동가입, 서울시에서 출생한 다태아 타 시도 전출시 자동해지\r\n - 타 보험과 관계없이 중복 보장 가능",
+    "id": "611000000148",
+    "name": "참전명예수당",
+    "summary": "참전유공자 본인에게 참전명예수당 지급",
+    "support": "○ 참전유공자에 참전명예수당 지급\r\n - 만 65세 이상 만 80세 미만 유공자 월 15만원 지급\r\n - 만 80세 이상 유공자 월 20만원 지급",
+    "target": "○ 만 65세 이상 참전유공자로서 서울특별시에 주민등록을 두고 1개월 이상 거주한 사람\r\n   ※참전유공자: 참전유공자예우 및 단체설립에 관한 법률 제5조에 따라 국가보훈처에 참전유공자로 등록된 사람",
     "deadline": "상시신청",
-    "method": "기타 온라인신청",
+    "method": "방문신청",
     "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149038&bnefType=all&svcId=611000019621",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005242&bnefType=all&svcId=611000000148",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 17,
-      "max": 49
+      "min": 65,
+      "max": 120
     },
     "region": "서울",
     "sigungu": null,
@@ -34670,21 +34684,99 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "626000000635",
-    "name": "청년 마음이음 지원",
-    "summary": "청년 감수성에 맞춘 1:1 전문심리상담, 마음치유 프로그램(집단상담) 등 무료 지원",
-    "support": "청년 감수성에 맞춘 1:1 전문심리상담, 마음치유 프로그램(집단상담) 등 무료 지원",
-    "target": "부산시 거주 18~39세 청년",
-    "deadline": "프로그램별 상이 (4~9월)",
-    "method": "기타 온라인신청",
-    "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149717&bnefType=all&svcId=626000000635",
+    "id": "627000000721",
+    "name": "청년 희망주택 대출이자 지원",
+    "summary": "청년계층 입주자 중 전세자금 대출자에 대해서 표준임대보증금 대출이자 50% 지원",
+    "support": "○ 전세자금 대출자를 대상으로 표준임대보증금 범위내에서 대출이자 50% 지원\r\n  - 임대보증금 표준임대보증금을 초과할 경우 표준임대보증금 부족분에 대한 지원대상 대출금액 이자 50% 지원\r\n  - 표준임대보증금, 월임대표 등은 입주자 모집공고문에서 확인\r\n○ 이자지원 금리는 정부의 전세자금 대출상품인 버팀목 전세자금(1.8~2.7%) 대출금리 적용\r\n    ※ 버팀목 외 대출자는 전세자금 대출금리와 버팀목 최대금리 중 낮은 금리 적용",
+    "target": "○ 대구형 청년희망주택의 대학생·청년·신혼부부 등 청년계층 입주자 중 전세자금 대출자\r\n○ 청년희망주택 계약자, 전세자금 대출자, 이자지원 신청자가 동일해야함",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "대구광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113723&bnefType=all&svcId=627000000721",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 19,
       "max": 39
     },
-    "region": "부산",
+    "region": "대구",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "611000019621",
+    "name": "서울시 다태아 안심보험 지원",
+    "summary": "'24.1.1. 이후 출생한 서울시 주민등록 다태아(쌍둥이)에 대하여 자녀보험 가입 지원",
+    "support": "○ 지원대상 : '24.1.1. 이후 출생한 서울시 주민등록 다태아(쌍둥이)\r\n - 서울시 주민등록 시 자동가입(보험료 전액 지원)\r\n - 타 시도에서 출생한 다태아 서울시 전입시 자동가입, 서울시에서 출생한 다태아 타 시도 전출시 자동해지\r\n - 타 보험과 관계없이 중복 보장 가능\r\n○ 보장기간 : 출생일로부터 2년\r\n -  (예) '24.1.1. 출생아는 '24.1.1. ~ '26.1.1. 기간 내 발생한 사고에 대하여 보장받을 수 있음\r\n - 보험금 청구는 보험사고 발생시점으로부터 3년 이내에 가능\r\n○ 주요보장 : 응급실 내원비, 특정 전염병 진단비, 골절·화상 수술비, 상해 또는 질병치료 입원비, 암진단비 등\r\n - 출생연도에 따라 보장내용이 다를 수 있으며, 세부 보장내용은 계약보험사 약관 확인(https://mbi.seoul.insboon.com/)\r\n○ 신청방법 : 다태아 안심보험 청구센터에서 청구(https://mbi.seoul.insboon.com/)\r\n - 구비서류 : 보험금 청구서, 주민등록등본, 출생증명서, 진료비영수증, 통장사본 등",
+    "target": "○ 지원대상 : '24.1.1. 이후 출생한 서울시 주민등록 다태아(쌍둥이)\r\n - 서울시 주민등록 시 자동가입(보험료 전액 지원)\r\n - 타 시도에서 출생한 다태아 서울시 전입시 자동가입, 서울시에서 출생한 다태아 타 시도 전출시 자동해지\r\n - 타 보험과 관계없이 중복 보장 가능",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "서울특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149038&bnefType=all&svcId=611000019621",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 17,
+      "max": 49
+    },
+    "region": "서울",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "628000000153",
+    "name": "국가보훈대상자 수당 지원",
+    "summary": "국가보훈대상자에게 수당 지원",
+    "support": "○ 인천시에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자  및 사망한 참전유공자의 배우자 수당 지원\r\n    (국가보훈부 발급 국가보훈등록증 소지자)",
+    "target": "○ 인천시에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자 및 사망한 참전유공자의 배우자 수당 지원\r\n     (국가보훈부 발급 국가보훈등록증 소지자)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005382&bnefType=all&svcId=628000000153",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "인천",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "628000000760",
+    "name": "인천광역시 청년 주택임차보증금 이자 지원",
+    "summary": "19~39세 이하의 무주택 청년세대주에게 대출한도 1억원 이내 대출금에 대한 이자 지원",
+    "support": "(지원대상 )19~39세 이하의 무주택 청년세대주로 인천시에 주소를 두거나, 인천시로 전입예정인 자\r\n\r\n(지원내용) 대출한도 1억원 이내 대출금에 대한 이자 지원\r\n- (1자녀 이상 가구) 연 3.5% 지원, (그 외 가구) 연 3.0% 지원\r\n- 임차보증금 90% 이내에서 최대 1억원 이하\r\n- 본 사업을 통한 대출은 생애 1회로 제한\r\n- 본 사업 전용 협약대출상품으로 대출해야 함(NH농협은행 인천관내 영업점)",
+    "target": "지원연령 :19세 ~ 39세\r\n지원조건\r\n(주소) 인천광역시에 주민등록이 되어 있거나 전입예정인 자\r\n· 전입예정인 자는 대출실행 후 1개월 내 대상 주택으로 본인을 세대주로 전입신고 하여야 함\r\n(나이) 19세 이상 39세이하의 무주택 청년\r\n· 대출신청일(보증신청일) 기준 39세 이하 이어야 함\r\n· 주택소유 여부는 부부합산, 자녀 포함 기준 (부부·자녀가 포함된 공동명의는 1주택 소유자로 간주)\r\n(세대주) 세대주 본인 또는 세대주 인정자\r\n· 세대주 인정자는 세대주와 동일세대를 이루고 있는 세대원 중 다음 어느 하나에 해당하는 자[ ① 배우자 ② 직계존비속 및 그의 배우자 ③ 세대주 및 배우자의 형제자매 ④ 배우자의 직계존비속 및 그의 배우자 ⑤ 보증신청일로부터 3개월 이내에 결혼하기로 예정된 자]\r\n(소득기준) (미혼) 본인 연소득 6천만원 이하, (기혼) 부부합산 연소득 8천만원 이하\r\n· 연소득은 세전이며 대출신청일 기준 최근년도 소득금액으로 확인 (1년 미만 재직근로자는 급여명세서 등 자료로 연환산)\r\n· 정확한 연소득 기준은 대출신청시 은행의 소득심사로 결정함\r\n(주택기준) 임차보증금 2억5천만원 이하 주택 또는 주거용 오피스텔\r\n· 인천시 소재 건축물 대장상 주택으로 전용면적 85㎡이하 주택",
+    "deadline": "2026. 5",
+    "method": "기타 온라인신청",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147907&bnefType=all&svcId=628000000760",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 39
+    },
+    "region": "인천",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -34728,15 +34820,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "628000000153",
-    "name": "국가보훈대상자 수당 지원",
-    "summary": "국가보훈대상자에게 수당 지원",
-    "support": "○ 인천시에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자  및 사망한 참전유공자의 배우자 수당 지원\r\n    (국가보훈부 발급 국가보훈등록증 소지자)",
-    "target": "○ 인천시에 주민등록을 두고 거주하는 65세 이상 국가보훈대상자 및 사망한 참전유공자의 배우자 수당 지원\r\n     (국가보훈부 발급 국가보훈등록증 소지자)",
+    "id": "628000000767",
+    "name": "대상포진 예방접종 지원",
+    "summary": "대상포진 예방접종 비용(백신비 및 위탁의료기관 시행비) 지원",
+    "support": "대상포진 예방접종 비용(백신비 및 위탁의료기관 시행비) 지원",
+    "target": "65세 이상 기초생활보장수급자",
     "deadline": "상시신청",
-    "method": "방문신청",
+    "method": "신청불필요",
     "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005382&bnefType=all&svcId=628000000153",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153518&bnefType=all&svcId=628000000767",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -34746,7 +34838,10 @@ window.BENEFITS = [
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -34754,21 +34849,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "626000000637",
-    "name": "부산시 사람유두종바이러스 예방접종 지원",
-    "summary": "부산시민 25~26세 여성 대상 HPV 예방접종비 일부 지원(10만원/회)",
-    "support": "? 부산시에 주소를 둔 26세 여성 대상 HPV 예방접종 비용 일부 지원\r\n    * 2026년 지원 대상은 1999년생~2000년생 여성\r\n\r\n ★ 사업개요  ★\r\n✔ (지원기간) 2026. 1. 1. ~ 12. 31.까지(25세(2000년생)는 2026. 7. 1.부터 시행)\r\n\r\n✔ (지원대상) 주민등록상 부산시 25~26세 여성 (1999년생~2000년생) \r\n\r\n✔ (접종장소) 부산시 內 구·군별 지정의료기관 358여개소\r\n\r\n✔ (지원백신) HPV 9가 또는 HPV 4가(교차접종 불가)\r\n\r\n✔ (지원내용) 10만원/회\r\n           * 의료기관 마다 접종 비용 상이하며 지원 금액을 제외한 나머지 비용은 본인 부담\r\n\r\n✔ (지원횟수) 최대 3회 (15세 미만에 첫 접종을 받은 경우 2회, 15세 이상에 첫 접종시 3회)\r\n          * 표준 접종 일정: 1차 접종 – 2개월 후 2차 접종 – 4개월 후 3차 접종 \r\n          * 과거 접종한 이력이 있다면 기접종 횟수 만큼 지원횟수에서 제외\r\n          * 해당대상연령의 저소득층은 HPV4가 접종시 국가지원으로 무료 접종 가능\r\n       ☞ 접종 완료시까지 최소 6개월이 소요되므로 서둘러 접종하시기 바랍니다!!\r\n\r\n ✔ (준 비 물) 신분증 및 주민등록등본 (정부24 어플 전자증명서 등)\r\n          * 접종일 당일 기준 주민등록상 부산시민 확인 가능한 증빙자료 지참\r\n\r\n ✔ (의료기관찾기) 부산시 감염병포털 누리집 또는 구·군 보건소 누리집",
-    "target": "부산시에 주민등록 주소를 둔 25~26세(1999년~2000년 출생) 여성",
-    "deadline": "해당없음",
-    "method": "직접입력",
-    "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150324&bnefType=all&svcId=626000000637",
+    "id": "628000000780",
+    "name": "자립준비청년 자립정착금 지원",
+    "summary": "자립준비청년 자립정착금 지원",
+    "support": "보호종료 시 자립정착금 1,000만원 지급(인, 1회)",
+    "target": "○ 지원대상\r\n - 만 15세 이후 아동복지시설(아동양육시설, 공동생활가정), 가정위탁 보호 조기 종료 된 아동\r\n   [단, 아동복지법('24.2.9.)이후 만 18세가 된 사람부터 적용]\r\n - 만 18세 이후 아동복지시설(아동양육시설, 공동생활가정), 가정위탁 보호 만기·연장보호종료 아동\r\n  ※ 지원제외 : 보호 조기 종료 이후 원가정으로 복귀한 경우",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164745&bnefType=all&svcId=628000000780",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 25,
-      "max": 26
+      "min": 18,
+      "max": 19
     },
-    "region": "부산",
+    "region": "인천",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -34812,174 +34907,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "628000000160",
-    "name": "고령운전자 운전면허 자진반납 지원",
-    "summary": "인천시 거주 만 65세 이상 운전면허증 자진반납자에게  지원",
-    "support": "○ 운전면허증 자진반납 고령운전자(만 65세 이상)에게 최초 1회에 한해 10만원이 충전된 인천e음카드 제공\r\n      ※ 실제운전 증빙의 경우 추가 10만원 충전(총 20만원)",
-    "target": "○ 만65세 이상",
-    "deadline": "2026.01.01~2026.12.31",
-    "method": "방문신청",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "인천",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "627000000721",
-    "name": "청년 희망주택 대출이자 지원",
-    "summary": "청년계층 입주자 중 전세자금 대출자에 대해서 표준임대보증금 대출이자 50% 지원",
-    "support": "○ 전세자금 대출자를 대상으로 표준임대보증금 범위내에서 대출이자 50% 지원\r\n  - 임대보증금 표준임대보증금을 초과할 경우 표준임대보증금 부족분에 대한 지원대상 대출금액 이자 50% 지원\r\n  - 표준임대보증금, 월임대표 등은 입주자 모집공고문에서 확인\r\n○ 이자지원 금리는 정부의 전세자금 대출상품인 버팀목 전세자금(1.8~2.7%) 대출금리 적용\r\n    ※ 버팀목 외 대출자는 전세자금 대출금리와 버팀목 최대금리 중 낮은 금리 적용",
-    "target": "○ 대구형 청년희망주택의 대학생·청년·신혼부부 등 청년계층 입주자 중 전세자금 대출자\r\n○ 청년희망주택 계약자, 전세자금 대출자, 이자지원 신청자가 동일해야함",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113723&bnefType=all&svcId=627000000721",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 39
-    },
-    "region": "대구",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "626000000647",
-    "name": "신혼부부 주택융자 및 대출이자 지원사업",
-    "summary": "신혼부부 주거비 부담 완화로 결혼·출산 친화 환경 조성",
-    "support": "○ 지원내용 : 전세자금 대출 최대 2억원(단, 임차보증금 90% 이내) 및 대출금리 최대 연 2%\r\n\r\n※ 부산시 자격요건에 해당하더라도 부산은행과 한국주택금융공사의 대출(보증) 심사 및 신용평가 결과에서 제외될 수 있음\r\n\r\n○ 대상주택 : 전세보증금 4억원 이하의 주택 또는 주거용 오피스텔\r\n\r\n※ 건축물 대장상 주택이 아닌 곳은 불가\r\n\r\n※ 협약은행 내규에 따라 아파트를 제외한 주택유형의 경우 임대인이 신청일 기준 해당 주택 소유기간 3개월 미만인 경우 보증 신청 불가\r\n\r\n(문의처 ☞ 부산은행 콜센터(☎1588-6200)​ 및 부산은행 영업점)\r\n\r\n○ 대출신청시기\r\n\r\n - 신규임차 : 임대차계약서 상 잔금일과 주민등록전입일 중 빠른 날짜로부터 3개월이내\r\n\r\n - 계약갱신 : 주민등록전입일로부터 3개월 이상 경과 후 계약갱신일로부터 3개월 이내\r\n\r\n○ 대출한도 :  최대 2억 원(임차보증금의 90% 내 ▶ 나머지 본인부담)\r\n\r\n※한국주택금융공사의 보증료 0.02% 본인 부담\r\n\r\n○ 대출기간 : 기본 2년, 최대 10년 (지원 기간 내 자녀 임신·출산 시 1명당 2년씩 연장, 난임치료 1년 이상 1회(2년) 연장)",
-    "target": "○ 부산시 거주 무주택 신혼부부(혼인예정 3개월 ~ 혼인신고일 기준 7년 이내)\r\n \r\n- 부부합산 소득 연 1억 3천만원 이하인자 \r\n\r\n※ 소득심사는 협약은행에서 별도 실시\r\n\r\n※ 지원제외 : 수급자, 공공임대주택 거주자, 직계혈족과 임대차 계약 시",
-    "deadline": "분기",
-    "method": "직접입력",
-    "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159231&bnefType=all&svcId=626000000647",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 55
-    },
-    "region": "부산",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "51~75%",
-        "76~100%",
-        "101~200%",
-        "200% 초과"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "628000000767",
-    "name": "대상포진 예방접종 지원",
-    "summary": "대상포진 예방접종 비용(백신비 및 위탁의료기관 시행비) 지원",
-    "support": "대상포진 예방접종 비용(백신비 및 위탁의료기관 시행비) 지원",
-    "target": "65세 이상 기초생활보장수급자",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153518&bnefType=all&svcId=628000000767",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "인천",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "628000000760",
-    "name": "인천광역시 청년 주택임차보증금 이자 지원",
-    "summary": "19~39세 이하의 무주택 청년세대주에게 대출한도 1억원 이내 대출금에 대한 이자 지원",
-    "support": "(지원대상 )19~39세 이하의 무주택 청년세대주로 인천시에 주소를 두거나, 인천시로 전입예정인 자\r\n\r\n(지원내용) 대출한도 1억원 이내 대출금에 대한 이자 지원\r\n- (1자녀 이상 가구) 연 3.5% 지원, (그 외 가구) 연 3.0% 지원\r\n- 임차보증금 90% 이내에서 최대 1억원 이하\r\n- 본 사업을 통한 대출은 생애 1회로 제한\r\n- 본 사업 전용 협약대출상품으로 대출해야 함(NH농협은행 인천관내 영업점)",
-    "target": "지원연령 :19세 ~ 39세\r\n지원조건\r\n(주소) 인천광역시에 주민등록이 되어 있거나 전입예정인 자\r\n· 전입예정인 자는 대출실행 후 1개월 내 대상 주택으로 본인을 세대주로 전입신고 하여야 함\r\n(나이) 19세 이상 39세이하의 무주택 청년\r\n· 대출신청일(보증신청일) 기준 39세 이하 이어야 함\r\n· 주택소유 여부는 부부합산, 자녀 포함 기준 (부부·자녀가 포함된 공동명의는 1주택 소유자로 간주)\r\n(세대주) 세대주 본인 또는 세대주 인정자\r\n· 세대주 인정자는 세대주와 동일세대를 이루고 있는 세대원 중 다음 어느 하나에 해당하는 자[ ① 배우자 ② 직계존비속 및 그의 배우자 ③ 세대주 및 배우자의 형제자매 ④ 배우자의 직계존비속 및 그의 배우자 ⑤ 보증신청일로부터 3개월 이내에 결혼하기로 예정된 자]\r\n(소득기준) (미혼) 본인 연소득 6천만원 이하, (기혼) 부부합산 연소득 8천만원 이하\r\n· 연소득은 세전이며 대출신청일 기준 최근년도 소득금액으로 확인 (1년 미만 재직근로자는 급여명세서 등 자료로 연환산)\r\n· 정확한 연소득 기준은 대출신청시 은행의 소득심사로 결정함\r\n(주택기준) 임차보증금 2억5천만원 이하 주택 또는 주거용 오피스텔\r\n· 인천시 소재 건축물 대장상 주택으로 전용면적 85㎡이하 주택",
-    "deadline": "2026. 5",
-    "method": "기타 온라인신청",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147907&bnefType=all&svcId=628000000760",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 39
-    },
-    "region": "인천",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "627000000152",
-    "name": "한부모가족복지시설 퇴소자 자립정착금지원",
-    "summary": "퇴소자에게 자립정착을 위한 지원금으로 세대당 500만원 지원",
-    "support": "○ 한부모가족복지시설(생활지원 5개소, 양육지원시설 2개소)의 2년 이상 거주 후 퇴소자에게 자립정착을 위한 지원금으로 세대당 500만원 지원",
-    "target": "○ 생활지원시설(5개소), 양육지원시설(2개소) 2년 이상 거주후 퇴소자",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005584&bnefType=all&svcId=627000000152",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 45
-    },
-    "region": "대구",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "629000000109",
     "name": "참전유공자명예수당",
     "summary": "6.25 및 월남전 참전유공자에게 명예수당 지원",
@@ -34992,88 +34919,6 @@ window.BENEFITS = [
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "628000000780",
-    "name": "자립준비청년 자립정착금 지원",
-    "summary": "자립준비청년 자립정착금 지원",
-    "support": "보호종료 시 자립정착금 1,000만원 지급(인, 1회)",
-    "target": "○ 지원대상\r\n - 만 15세 이후 아동복지시설(아동양육시설, 공동생활가정), 가정위탁 보호 조기 종료 된 아동\r\n   [단, 아동복지법('24.2.9.)이후 만 18세가 된 사람부터 적용]\r\n - 만 18세 이후 아동복지시설(아동양육시설, 공동생활가정), 가정위탁 보호 만기·연장보호종료 아동\r\n  ※ 지원제외 : 보호 조기 종료 이후 원가정으로 복귀한 경우",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2164745&bnefType=all&svcId=628000000780",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 19
-    },
-    "region": "인천",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "629000000139",
-    "name": "한부모가족 아동양육비 등 지원",
-    "summary": "한부모가족 아동 양육비 등 지원",
-    "support": "○ 한부모가족 아동양육비 지원(18세미만 자녀 1인당 월 23만원) 등\r\n * 단, 고등학교 재학(고3 12월까지) 중인 경우 만 22세 미만 자녀",
-    "target": "○ 중위소득 65%이하 한부모가족(청소년한부모는 중위소득 72%이하)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001712&bnefType=all&svcId=629000000139",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 60
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "629000000162",
-    "name": "4·19혁명 유공자 및 단체위문금 지급",
-    "summary": "4.19혁명 유공자 등에게 기념일 및 명절위문금 지원",
-    "support": "○ 국가보훈처 등록 4·19혁명 유공자(광주거주) 및 단체(공법단체, 관련단체)에게 위문금 지급\r\n - 명절(설·추석)위문금 : 4·19혁명 공법단체 3개소 / 각 30만원\r\n - 4·19혁명 기념일 위문금 : 4·19혁명 관련단체 6개소+4·19혁명 유공자(광주거주) / 각 20만원",
-    "target": "○ 4·19혁명 유공자(국가보훈처 등록) 및 4·19혁명 관련 단체",
-    "deadline": "상시신청",
-    "method": "신청불필요",
-    "agency": "전남광주통합특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004502&bnefType=all&svcId=629000000162",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
       "max": 120
     },
     "region": "전남광주통합특별시",
@@ -35120,26 +34965,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "629000000183",
-    "name": "한부모가족 복지시설 퇴소자 자립 지원",
-    "summary": "한부모가족복지시설을 퇴소하는 세대에게 자립정착금 지원",
-    "support": "○ 세대당 자립정착금 700만원 지원\r\n - 1년 6개월 이상 거주 후 퇴소시 심의위원회를 통하여 자립능력 판단 후 지급",
-    "target": "○ 한부모가족복지시설 1년 6개월 이상 거주 후 퇴소하는 세대",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005832&bnefType=all&svcId=629000000183",
+    "id": "626000000647",
+    "name": "신혼부부 주택융자 및 대출이자 지원사업",
+    "summary": "신혼부부 주거비 부담 완화로 결혼·출산 친화 환경 조성",
+    "support": "○ 지원내용 : 전세자금 대출 최대 2억원(단, 임차보증금 90% 이내) 및 대출금리 최대 연 2%\r\n\r\n※ 부산시 자격요건에 해당하더라도 부산은행과 한국주택금융공사의 대출(보증) 심사 및 신용평가 결과에서 제외될 수 있음\r\n\r\n○ 대상주택 : 전세보증금 4억원 이하의 주택 또는 주거용 오피스텔\r\n\r\n※ 건축물 대장상 주택이 아닌 곳은 불가\r\n\r\n※ 협약은행 내규에 따라 아파트를 제외한 주택유형의 경우 임대인이 신청일 기준 해당 주택 소유기간 3개월 미만인 경우 보증 신청 불가\r\n\r\n(문의처 ☞ 부산은행 콜센터(☎1588-6200)​ 및 부산은행 영업점)\r\n\r\n○ 대출신청시기\r\n\r\n - 신규임차 : 임대차계약서 상 잔금일과 주민등록전입일 중 빠른 날짜로부터 3개월이내\r\n\r\n - 계약갱신 : 주민등록전입일로부터 3개월 이상 경과 후 계약갱신일로부터 3개월 이내\r\n\r\n○ 대출한도 :  최대 2억 원(임차보증금의 90% 내 ▶ 나머지 본인부담)\r\n\r\n※한국주택금융공사의 보증료 0.02% 본인 부담\r\n\r\n○ 대출기간 : 기본 2년, 최대 10년 (지원 기간 내 자녀 임신·출산 시 1명당 2년씩 연장, 난임치료 1년 이상 1회(2년) 연장)",
+    "target": "○ 부산시 거주 무주택 신혼부부(혼인예정 3개월 ~ 혼인신고일 기준 7년 이내)\r\n \r\n- 부부합산 소득 연 1억 3천만원 이하인자 \r\n\r\n※ 소득심사는 협약은행에서 별도 실시\r\n\r\n※ 지원제외 : 수급자, 공공임대주택 거주자, 직계혈족과 임대차 계약 시",
+    "deadline": "분기",
+    "method": "직접입력",
+    "agency": "부산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159231&bnefType=all&svcId=626000000647",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 55
     },
-    "region": "전남광주통합특별시",
+    "region": "부산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%"
+        "51~75%",
+        "76~100%",
+        "101~200%",
+        "200% 초과"
       ],
       "partial": true
     },
@@ -35149,21 +34997,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "630000000128",
-    "name": "독립유공자 위문 지원",
-    "summary": "독립유공자 및 유족에게 위문 지원",
-    "support": "○ 애국지사 위문 : 대전시에 주소를 둔 생존독립유공자 대상, 1년 4회(설, 3.1절, 광복절, 추석) \r\n\r\n○ 독립유공자 유족 위문 : 대전광역시에 주소를 둔 독립유공자의 선순위유족 대상, 1년 2회(3.1절, 광복절)",
-    "target": "○ 대전광역시에 주소를 둔 독립유공자",
+    "id": "629000000162",
+    "name": "4·19혁명 유공자 및 단체위문금 지급",
+    "summary": "4.19혁명 유공자 등에게 기념일 및 명절위문금 지원",
+    "support": "○ 국가보훈처 등록 4·19혁명 유공자(광주거주) 및 단체(공법단체, 관련단체)에게 위문금 지급\r\n - 명절(설·추석)위문금 : 4·19혁명 공법단체 3개소 / 각 30만원\r\n - 4·19혁명 기념일 위문금 : 4·19혁명 관련단체 6개소+4·19혁명 유공자(광주거주) / 각 20만원",
+    "target": "○ 4·19혁명 유공자(국가보훈처 등록) 및 4·19혁명 관련 단체",
     "deadline": "상시신청",
     "method": "신청불필요",
-    "agency": "대전광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002500&bnefType=all&svcId=630000000128",
+    "agency": "전남광주통합특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004502&bnefType=all&svcId=629000000162",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
       "max": 120
     },
-    "region": "대전",
+    "region": "전남광주통합특별시",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -35201,6 +35049,35 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "627000000152",
+    "name": "한부모가족복지시설 퇴소자 자립정착금지원",
+    "summary": "퇴소자에게 자립정착을 위한 지원금으로 세대당 500만원 지원",
+    "support": "○ 한부모가족복지시설(생활지원 5개소, 양육지원시설 2개소)의 2년 이상 거주 후 퇴소자에게 자립정착을 위한 지원금으로 세대당 500만원 지원",
+    "target": "○ 생활지원시설(5개소), 양육지원시설(2개소) 2년 이상 거주후 퇴소자",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "대구광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005584&bnefType=all&svcId=627000000152",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 45
+    },
+    "region": "대구",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "630000000151",
     "name": "보훈대상자 위문",
     "summary": "국가보훈대상자를 위한 각종 위문 지원",
@@ -35220,6 +35097,66 @@ window.BENEFITS = [
     "regionCheck": false,
     "income": {
       "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "630000000131",
+    "name": "미래두배 청년통장",
+    "summary": "소득자가 매월 15만원씩 2년간 적립하면 만기시 적립금만큼 지급(25년 선정자 기준)",
+    "support": "○ 2022년 : 근로청년이 매월 15만원 3년간 적금시 시에서도 동일 매칭금 입금\r\n○ 2023년~24년 : 근로청년이 매월 10만원 또는 15만원씩 2년 또는 3년간 적립하면 만기시 적립금과 동일금액 지원\r\n○ 2025년: 근로 청년이 매월 15만원씩 3년간 적립하면 적립금과 동일 금액 지원\r\n○  신청자 중 기준에 의거 대상자 선발\r\n      - 저소득자 우선 선발\r\n\r\n사업의 내용, 대상, 기간은 사업계획에 의거 변경될 수 있습니다.\r\n정부에서 시행하는 희망적금과는 중복신청이 가능합니다.",
+    "target": "○ 대전시에 주소를 둔 18~39세의 지역 근로청년 중 중위소득(건강보험 기준) 140% 이하인자\r\n○ 근로자의 경우 3개월 이상 근로, 사업자의 경우 6개월 이상 사업자로 매출액이 있는 자",
+    "deadline": "공고에 따름",
+    "method": "기타 온라인신청",
+    "agency": "대전광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002503&bnefType=all&svcId=630000000131",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 39
+    },
+    "region": "대전",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "629000000139",
+    "name": "한부모가족 아동양육비 등 지원",
+    "summary": "한부모가족 아동 양육비 등 지원",
+    "support": "○ 한부모가족 아동양육비 지원(18세미만 자녀 1인당 월 23만원) 등\r\n * 단, 고등학교 재학(고3 12월까지) 중인 경우 만 22세 미만 자녀",
+    "target": "○ 중위소득 65%이하 한부모가족(청소년한부모는 중위소득 72%이하)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001712&bnefType=all&svcId=629000000139",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 60
+    },
+    "region": "전남광주통합특별시",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -35289,29 +35226,26 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "631000000125",
-    "name": "울산 신혼부부 주거지원",
-    "summary": "신혼부부 가구에 주거 임대료 및 관리비, 임차보증금 무상 지원",
-    "support": "○ 지원대상 : 공공임대주택에 입주한 19세~45세 이하 신혼부부가구\r\n\r\n○ 지원내용 : 임대료 및 관리비, 임차보증금 지원(임대료5~25만원/관리비5~10만원/임차보증금 최대 5만원)\r\n\r\n○ 지원기간 : 혼인신고일로부터 최대 10년간 지원",
-    "target": "공공임대주택에 입주한 19세~45세 이하 신혼부부가구(혼인기간 10년 이내)",
+    "id": "629000000183",
+    "name": "한부모가족 복지시설 퇴소자 자립 지원",
+    "summary": "한부모가족복지시설을 퇴소하는 세대에게 자립정착금 지원",
+    "support": "○ 세대당 자립정착금 700만원 지원\r\n - 1년 6개월 이상 거주 후 퇴소시 심의위원회를 통하여 자립능력 판단 후 지급",
+    "target": "○ 한부모가족복지시설 1년 6개월 이상 거주 후 퇴소하는 세대",
     "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "울산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005149&bnefType=all&svcId=631000000125",
+    "method": "방문신청",
+    "agency": "전남광주통합특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005832&bnefType=all&svcId=629000000183",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 45
+      "min": 18,
+      "max": 44
     },
-    "region": "울산",
+    "region": "전남광주통합특별시",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
+        "0~50%"
       ],
       "partial": true
     },
@@ -35376,25 +35310,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "642000000723",
-    "name": "청년후게농 영농정착지원",
-    "summary": "청년농업인 영농정착금 지원",
-    "support": "○ 지원기준 : 독립경영 (1년차) 월 110만원, (2년차) 월 100만원, (3년차) 90만원",
-    "target": "○ 연령 : 사업년도 1월 1일 기준 만 18세이상 ~ 만 40세 이하\r\n\r\n○ 영농경력 : 독립경영예정자 및 독립경영 3년 이하\r\n\r\n○ 병역 : 병역필 또는 병역면제자",
-    "deadline": "매년 1월",
+    "id": "631000000125",
+    "name": "울산 신혼부부 주거지원",
+    "summary": "신혼부부 가구에 주거 임대료 및 관리비, 임차보증금 무상 지원",
+    "support": "○ 지원대상 : 공공임대주택에 입주한 19세~45세 이하 신혼부부가구\r\n\r\n○ 지원내용 : 임대료 및 관리비, 임차보증금 지원(임대료5~25만원/관리비5~10만원/임차보증금 최대 5만원)\r\n\r\n○ 지원기간 : 혼인신고일로부터 최대 10년간 지원",
+    "target": "공공임대주택에 입주한 19세~45세 이하 신혼부부가구(혼인기간 10년 이내)",
+    "deadline": "상시신청",
     "method": "기타 온라인신청",
-    "agency": "강원특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005675&bnefType=all&svcId=642000000723",
+    "agency": "울산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005149&bnefType=all&svcId=631000000125",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 19,
       "max": 45
     },
-    "region": "강원",
+    "region": "울산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -35457,19 +35397,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "643000000737",
-    "name": "산모신생아 건강관리 지원",
-    "summary": "산후 건강관리 가정방문서비스를 받을 수 있는 이용권(바우처) 지급",
-    "support": "○ 건강관리사가 출산가정을 방문하여 산모의 산후관리 및 신생아 양육을 도와주는 서비스 이용권(바우처) 지급\r\n  - 산모 건강관리 : 유방관리, 부종관리, 영양관리, 좌욕지원, 산후 위생관리\r\n  - 신생아 건강관리 : 신생아 청결·위생관리(목욕, 배꼽관리, 기저귀교체, 용품소독), 수유 및 예방접종 지원\r\n  - 산모·신생아 가사지원 : 산모 식사준비, 산모 및 신생아 주 생활공간 청소, 산모 및 신생아 의류 세탁\r\n  - 산모 정보제공 및 정서지원 : 응급상황 발견 및 대응, 감염 예방 및 관리, 정서 상태 이해 및 지지\r\n ※ 산모·신생아 외 다른 가족 돌봄이나 일반 가사활동영역은 표준 서비스에 포함되지 않는 부가 서비스이므로 원하는 경우 별도로 추가구매가 필요함",
-    "target": "○ 소득기준 무관, 충청북도에 주민등록 또는 외국인 등록(적법한 유효기간 내의 등록)을 둔 모든 출산가정\r\n  - 태아 유형 및 출산 순위에 따른 서비스 내용 상이함\r\n  - 단, 부부 모두가 외국인인 경우 각 국내 체류자격 비자(사증) 종류가 F-2(거주), F-5(영주), F-6(결혼이민)인 경우에 한함",
+    "id": "643000000758",
+    "name": "의료비후불제  산부인과 질환 확대",
+    "summary": "모든 산모 대상 산부인과 의료비(분만비 및 산후조리비) 무이자 융자 지원",
+    "support": "○ 의료비후불제 산부인과 질환 확대\r\n  -  기존 의료취약계층(기초생활수급자, 차상위계층, 장애인, 국가유공자) 산모 대상에서 모든 산모 대상으로 확대\r\n  - 산부인과 질환(분만비 및 산후조리비) 치료비 최대 500만원 융자 지원\r\n -  환자는 의료비후불제 대출 실행 후 무이자 분할 상환(최대 4년), 도에서는 이자 지원",
+    "target": "○ 충청북도 내 모든 산모\r\n - 신청일 현재 대한민국  국적을 가지고 충청북도에 거주하는 모든 산모",
     "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
+    "method": "방문신청",
     "agency": "충청북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2131717&bnefType=all&svcId=643000000737",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153416&bnefType=all&svcId=643000000758",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 54
+      "min": 19,
+      "max": 49
     },
     "region": "충북",
     "sigungu": null,
@@ -35540,21 +35480,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "643000000752",
-    "name": "인구감소지역 결혼지원금",
-    "summary": "신혼부부당 결혼지원금 100만원 지급",
-    "support": "신혼부부당 결혼지원금 100만원 지급",
-    "target": "○ 지원대상 : 도내 인구감소지역 5개* 시·군의 청년 신혼부부   * 제천시, 보은군, 영동군, 괴산군, 단양군\r\n○ 지원내용 : 청년 신혼부부당 결혼지원금 100만원 지급\r\n○ 지급방식 : 현금지급(개인계좌 지급)  *1회 일괄 지급\r\n  ※ 부부 중 1인이라도 2025년 충청북도 ‘작은 결혼식 지원’ 지원금  또는 ‘인구감소지역 결혼지원금’을 수령한 경우 신청 불가  \r\n\r\n○ 자격요건 : 부부 중 1인은 혼인·연령·거주·국적 4가지 기준을 동시에 충족해야 함\r\n - 혼인기준 : 부부 중 1인 이상이 초혼 혼인신고자(모두 재혼 시 지원 불가)\r\n - 연령기준 : 혼인신고일 기준, 해당 시·군별 청년 기본 조례상 청년 연령*인 자\r\n   * 제천시(19~45세), 보은군(18~45세), 영동군(19~45세), 괴산군(19~49세), 단양군(19~49세)\r\n - 거주기준 : 혼인신고일을 포함하여 신청일까지 주민등록상 해당 인구감소지역에 6개월 이상 계속하여 거주 중인 자\r\n  ※ 혼인신고일 시점 해당 시군에 주민등록을 두어야 함 \r\n  ※ 결혼지원금 지급일 기준 타 시군으로 주소 이전 시 지원 제외\r\n - 국적기준 : 혼인신고일 기준, 대한민국 국적을 보유한 내국인 \r\n\r\n○ 신청기한 : 혼인신고일로부터 1년 이내 \r\n   - 다만, 혼인신고일이 2025. 1. 1. ~ 12. 31.인 경우 2026. 12 11.(금)까지 신청 가능* \r\n    * 지원기준 변경에 따른 유예기간이며, 예산 소진 시 신청이 조기 마감될 수 있음\r\n○ 신청방법 : ‘충청북도 가치자람’ 홈페이지 온라인 신청 또는 주민등록주소지 읍·면·동 행정복지센터 방문 신청\r\n○ 신  청  자 : 부부 구성원 중 1인이 신청(대리신청 불가)",
-    "deadline": "2026-02-02 ~ 2026-12-11",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "충청북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148627&bnefType=all&svcId=643000000752",
+    "id": "644000000187",
+    "name": "다자녀 맘 산후 건강관리 지원",
+    "summary": "둘째 이상 출산산모에게 산후 진료비 등 본인부담금 지원(20만원 이내)",
+    "support": "○ 산후 모든 진료비 및 약제치료재료 구입비 본인부담금 지원(최대 20만원)\r\n  - 출산 후 1년 이내에 진료 및 신청(분만당일 제외)\r\n  - 임신출산 진료비(국민행복카드) 소진 후 신청 가능(소진 후 진료 및 처방받은 내용에 대해서 지원)",
+    "target": "○ 신청일 기준 6개월 이상 충청남도 주민등록 거주 중인 2자녀 이상 출산(유산·사산 포함) 산모",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002428&bnefType=all&svcId=644000000187",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 49
+      "min": 18,
+      "max": 44
     },
-    "region": "충북",
+    "region": "충남",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -35618,21 +35558,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "643000000758",
-    "name": "의료비후불제  산부인과 질환 확대",
-    "summary": "모든 산모 대상 산부인과 의료비(분만비 및 산후조리비) 무이자 융자 지원",
-    "support": "○ 의료비후불제 산부인과 질환 확대\r\n  -  기존 의료취약계층(기초생활수급자, 차상위계층, 장애인, 국가유공자) 산모 대상에서 모든 산모 대상으로 확대\r\n  - 산부인과 질환(분만비 및 산후조리비) 치료비 최대 500만원 융자 지원\r\n -  환자는 의료비후불제 대출 실행 후 무이자 분할 상환(최대 4년), 도에서는 이자 지원",
-    "target": "○ 충청북도 내 모든 산모\r\n - 신청일 현재 대한민국  국적을 가지고 충청북도에 거주하는 모든 산모",
+    "id": "644000000240",
+    "name": "2024년 충청남도 청년 주택임차보증금 이자 지원사업(연장 신청)",
+    "summary": "2024년 충청남도 청년 주택임차보증금 이자 지원사업 선정자 대상 연장 신청입니다.",
+    "support": "2024년 충청남도 청년 주택임차보증금 이자 지원사업 선정자 대상 연장 신청입니다.\r\n관련사항은 '충청남도 홈페이지 - 알림마당 - 도정공고 -2024년 충청남도 청년 주택임차보증금 이자 지원사업 연장 신청 공고'를 참고해주시기 바랍니다.",
+    "target": "2024년 최초 선정 당시 자녀가 있거나, 선정 이후 출산하여 자녀를 둔 경우로서 연장요건을 충족한 자\r\n- 선정 당시 자녀가 있는 경우 2년 / 선정 이후 출산 시 자녀 1인당 2년(최대 4년)",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153416&bnefType=all&svcId=643000000758",
+    "method": "정부24온라인신청||직접입력",
+    "agency": "충청남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809506&bnefType=all&svcId=644000000240",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 49
+      "min": 18,
+      "max": 40
     },
-    "region": "충북",
+    "region": "충남",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -35703,19 +35643,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "644000000187",
-    "name": "다자녀 맘 산후 건강관리 지원",
-    "summary": "둘째 이상 출산산모에게 산후 진료비 등 본인부담금 지원(20만원 이내)",
-    "support": "○ 산후 모든 진료비 및 약제치료재료 구입비 본인부담금 지원(최대 20만원)\r\n  - 출산 후 1년 이내에 진료 및 신청(분만당일 제외)\r\n  - 임신출산 진료비(국민행복카드) 소진 후 신청 가능(소진 후 진료 및 처방받은 내용에 대해서 지원)",
-    "target": "○ 신청일 기준 6개월 이상 충청남도 주민등록 거주 중인 2자녀 이상 출산(유산·사산 포함) 산모",
-    "deadline": "상시신청",
+    "id": "644000000849",
+    "name": "청년자립형 스마트팜 신축 지원",
+    "summary": "신규 창업 청년농 대상 스마트팜 온실 신축 지원",
+    "support": "사업규모 : 스마트팜 신축 50개소\r\n사업대상 : 충남에 정착을 희망하는 만 18세~45세 미만 신규 창업 청년농(신청일 기준)\r\n지원기준 : 개소당 0.3~0.5ha 기준 450백만원(보조 70%, 자부담 30%)\r\n사업내용 : 생산(재배) 목적의  시설채소 및 화훼 재배 스마트팜 신축 지원(ICT융복합시설 필수)",
+    "target": "영농기반이 부족한 신규 창업 청년농업인",
+    "deadline": "익년도 사업대상자 모집 : 전년도 하반기(9~10월)",
     "method": "방문신청",
     "agency": "충청남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002428&bnefType=all&svcId=644000000187",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150326&bnefType=all&svcId=644000000849",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 45
     },
     "region": "충남",
     "sigungu": null,
@@ -35787,21 +35727,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "644000000240",
-    "name": "2024년 충청남도 청년 주택임차보증금 이자 지원사업(연장 신청)",
-    "summary": "2024년 충청남도 청년 주택임차보증금 이자 지원사업 선정자 대상 연장 신청입니다.",
-    "support": "2024년 충청남도 청년 주택임차보증금 이자 지원사업 선정자 대상 연장 신청입니다.\r\n관련사항은 '충청남도 홈페이지 - 알림마당 - 도정공고 -2024년 충청남도 청년 주택임차보증금 이자 지원사업 연장 신청 공고'를 참고해주시기 바랍니다.",
-    "target": "2024년 최초 선정 당시 자녀가 있거나, 선정 이후 출산하여 자녀를 둔 경우로서 연장요건을 충족한 자\r\n- 선정 당시 자녀가 있는 경우 2년 / 선정 이후 출산 시 자녀 1인당 2년(최대 4년)",
+    "id": "646000000122",
+    "name": "청년부부 결혼축하금 지원",
+    "summary": "도내 신혼 청년부부에게 가구당 200만원 결혼축하금 지원",
+    "support": "○ 도내 신혼 청년부부에게 가구당 200만원 결혼축하금 지원",
+    "target": "○ (연령) 부부 모두 49세 이하\r\n○ (거주)\r\n  - 결혼축하금 신청일 직전까지 부부 모두 계속해서 도내에 6개월 이상 주소를 두고 거주\r\n  - 신청일부터 지급일까지 부부 모두 도내에 주소를 두고 거주하고, 신청자는 해당 시군(결혼축하금을 신청한 시군)에 주소를 두고 거주\r\n○ (신청시기) 혼인신고일 기준, 6개월 후부터 신청가능하며\r\n                        혼인신고일 기준 1년 6개월 이내 신청",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||직접입력",
-    "agency": "충청남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809506&bnefType=all&svcId=644000000240",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "전남광주통합특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000543&bnefType=all&svcId=646000000122",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 40
+      "max": 49
     },
-    "region": "충남",
+    "region": "전남광주통합특별시",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -35865,21 +35805,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "644000000849",
-    "name": "청년자립형 스마트팜 신축 지원",
-    "summary": "신규 창업 청년농 대상 스마트팜 온실 신축 지원",
-    "support": "사업규모 : 스마트팜 신축 50개소\r\n사업대상 : 충남에 정착을 희망하는 만 18세~45세 미만 신규 창업 청년농(신청일 기준)\r\n지원기준 : 개소당 0.3~0.5ha 기준 450백만원(보조 70%, 자부담 30%)\r\n사업내용 : 생산(재배) 목적의  시설채소 및 화훼 재배 스마트팜 신축 지원(ICT융복합시설 필수)",
-    "target": "영농기반이 부족한 신규 창업 청년농업인",
-    "deadline": "익년도 사업대상자 모집 : 전년도 하반기(9~10월)",
+    "id": "646000000193",
+    "name": "결혼이민자 국적취득비용(수수료) 지원",
+    "summary": "결혼이민자에게 국적취득비용(수수료) 지원",
+    "support": "○ 16.6.1.이후 국적을 취득하고 배우자가 국적취득일 기준 6개월 이전부터 도내에 주소를 둔 경우, 귀화허가신청 수수료 30만원 지원",
+    "target": "○ 16.6.1.이후 국적을 취득하고 배우자가 국적취득일 기준 6개월 이전부터 도내에 주소를 둔 경우",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "충청남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150326&bnefType=all&svcId=644000000849",
+    "agency": "전남광주통합특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005790&bnefType=all&svcId=646000000193",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 45
+      "max": 44
     },
-    "region": "충남",
+    "region": "전남광주통합특별시",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -35943,25 +35883,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "646000000122",
-    "name": "청년부부 결혼축하금 지원",
-    "summary": "도내 신혼 청년부부에게 가구당 200만원 결혼축하금 지원",
-    "support": "○ 도내 신혼 청년부부에게 가구당 200만원 결혼축하금 지원",
-    "target": "○ (연령) 부부 모두 49세 이하\r\n○ (거주)\r\n  - 결혼축하금 신청일 직전까지 부부 모두 계속해서 도내에 6개월 이상 주소를 두고 거주\r\n  - 신청일부터 지급일까지 부부 모두 도내에 주소를 두고 거주하고, 신청자는 해당 시군(결혼축하금을 신청한 시군)에 주소를 두고 거주\r\n○ (신청시기) 혼인신고일 기준, 6개월 후부터 신청가능하며\r\n                        혼인신고일 기준 1년 6개월 이내 신청",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
+    "id": "646000000200",
+    "name": "청년 희망디딤돌 통장 운영",
+    "summary": "기준중위소득 120%이하 일하는 청년의 자립형성 지원",
+    "support": "○ 청년과 지자체가 공동적립통장을 개설, 본인부담금(월10만원) 적립시 동일금액 지자체 매칭 지원(3년간)",
+    "target": "○ 기준중위소득 120% 이하 도내 청년(18~ 45세)",
+    "deadline": "사업공고에 따른 신청",
+    "method": "방문신청",
     "agency": "전남광주통합특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000543&bnefType=all&svcId=646000000122",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006645&bnefType=all&svcId=646000000200",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 49
+      "max": 45
     },
     "region": "전남광주통합특별시",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -36024,166 +35970,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "646000000193",
-    "name": "결혼이민자 국적취득비용(수수료) 지원",
-    "summary": "결혼이민자에게 국적취득비용(수수료) 지원",
-    "support": "○ 16.6.1.이후 국적을 취득하고 배우자가 국적취득일 기준 6개월 이전부터 도내에 주소를 둔 경우, 귀화허가신청 수수료 30만원 지원",
-    "target": "○ 16.6.1.이후 국적을 취득하고 배우자가 국적취득일 기준 6개월 이전부터 도내에 주소를 둔 경우",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005790&bnefType=all&svcId=646000000193",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 44
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "650000000234",
-    "name": "고령운전자 운전면허 자진반납 지원",
-    "summary": "운전면허를 자진반납한 어르신(65세이상 제주도민)에게 교통비 지원",
-    "support": "○ 제주특별자치도에 주민등록 된 65세 이상 어르신 중 2019.6.12. 이후 운전면허 자진반납한 사람 대상으로 교통비 지원(1회에 한함)\r\n    - 일반반납 10만원,    실제운전증빙 반납자 20만원\r\n   * 실제운전증빙 자료: 본인명의 자동차보험가입증명서, 차량등록증, 교통범칙금 내역, 차량 렌트(3일이상) 내역 등",
-    "target": "○ 신청일 현재 제주특별자치도에 주소(주민등록)를 두고 제1종, 제2종 운전면허(원동기면허 포함)를 자진반납한 65세 이상 도민",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002359&bnefType=all&svcId=650000000234",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "642000000737",
-    "name": "도내 대학생 장학금 지원(생활비)",
-    "summary": "○ 도내 고교출신 도내 대학생 생활비 지원 장학금",
-    "support": "○ 도내 고교출신 도내 대학생 생활비 지원 장학금\r\n - 선발 공고 및 접수, 심의 및 선발 : 9월\r\n - 지급시기 : 10월\r\n - 지원금액 : 1인 100만원",
-    "target": "○ 도내 고교출신 도내 대학생(학자금 지원구간 3구간 이하)",
-    "deadline": "생활비지원 장학생 선발 공고 시",
-    "method": "기타 온라인신청",
-    "agency": "강원특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809984&bnefType=all&svcId=642000000737",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 34
-    },
-    "region": "강원",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "646000000200",
-    "name": "청년 희망디딤돌 통장 운영",
-    "summary": "기준중위소득 120%이하 일하는 청년의 자립형성 지원",
-    "support": "○ 청년과 지자체가 공동적립통장을 개설, 본인부담금(월10만원) 적립시 동일금액 지자체 매칭 지원(3년간)",
-    "target": "○ 기준중위소득 120% 이하 도내 청년(18~ 45세)",
-    "deadline": "사업공고에 따른 신청",
-    "method": "방문신청",
-    "agency": "전남광주통합특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006645&bnefType=all&svcId=646000000200",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 45
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "650000001126",
-    "name": "어르신 무료 스케일링 및 불소도포 지원",
-    "summary": "만65세 이상 어르신 대상 무료스케일링·불소도포 및 구강용품 제공",
-    "support": "○ 대상: 만 65세 이상 노인(제주시내 거주자)\r\n○ 내용\r\n - 연 1회 무료 스케일링 및 불소도포 서비스 제공\r\n - 구강보건교육 및 구강관리용품(칫솔, 불소양치용액 등) 제공",
-    "target": "○ 제주시 내 주소를 둔 만 65세 이상 어르신 누구나",
-    "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2152119&bnefType=all&svcId=650000001126",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": null,
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "644000000857",
-    "name": "청년 자살예방 조기검진",
-    "summary": "청년 정신건강 검진(우울, 자살 등) 시행, 고위험군 발견 즉시 개입(상담, 치료)",
-    "support": "○  마음치유 힐링캠프 등 예방 프로그램 운영, 청년 정신건강 검진(우울, 자살 등) 시행, 고위험군 발견 즉시 개입(상담, 치료), 치료비 지원과의 체계적 연계",
-    "target": "○ 만 19세 ~ 39세, 정신 건강 검진 및 심리 지원이 필요한 도 내 청년",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "충청남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159758&bnefType=all&svcId=644000000857",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 39
-    },
-    "region": "충남",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "646000000207",
     "name": "경력단절여성 경력이음바우처 지원 서비스",
     "summary": "○ 경력단절여성의 구직활동을 위한 인센티브지원",
@@ -36216,21 +36002,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "B55145700001",
-    "name": "철도 공공할인 서비스(경로)",
-    "summary": "만65세 이상 어르신 대상으로 철도운임 감면",
-    "support": "1. 할인율\r\n- KTX (KTX-산천/청룡): 30% 할인(토, 일, 공휴일은 제외)\r\n- 새마을호(ITX-새마을/마음) : 30% 할인(토, 일, 공휴일은 제외)\r\n- 무궁화호(누리로) : 30% 할인",
-    "target": "노인복지법에 정한 만 65세 이상 노인",
+    "id": "650000000234",
+    "name": "고령운전자 운전면허 자진반납 지원",
+    "summary": "운전면허를 자진반납한 어르신(65세이상 제주도민)에게 교통비 지원",
+    "support": "○ 제주특별자치도에 주민등록 된 65세 이상 어르신 중 2019.6.12. 이후 운전면허 자진반납한 사람 대상으로 교통비 지원(1회에 한함)\r\n    - 일반반납 10만원,    실제운전증빙 반납자 20만원\r\n   * 실제운전증빙 자료: 본인명의 자동차보험가입증명서, 차량등록증, 교통범칙금 내역, 차량 렌트(3일이상) 내역 등",
+    "target": "○ 신청일 현재 제주특별자치도에 주소(주민등록)를 두고 제1종, 제2종 운전면허(원동기면허 포함)를 자진반납한 65세 이상 도민",
     "deadline": "상시신청",
-    "method": "기타 온라인신청||직접입력",
-    "agency": "한국철도공사",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000946&bnefType=all&svcId=B55145700001",
+    "method": "방문신청",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002359&bnefType=all&svcId=650000000234",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
       "max": 120
     },
-    "region": null,
+    "region": "제주",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -36242,21 +36028,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "647000000123",
-    "name": "청년근로자 사랑채움",
-    "summary": "중소,중견기업에 근무 중인 미혼청년에게 자산형성 지원",
-    "support": "○ 지원내용 : 청년근로자 자산형성 지원(2년 만기예금, 1,080만원+이자)\r\n - 청년 480만원(매월 20만원, 총 24회 적립)\r\n - 지자체 480만원(분기당 120만원, 총 4회 적립)\r\n - 결혼축하금 120만원(만기 시 결혼 여부 확인)\r\n\r\n ※ 2025년 기준 : 22개 시군 사업 참여",
-    "target": "○ 경북도내 중소,중견기업에 근무 중인 19세 ~ 39세 미혼 청년",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "경상북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001957&bnefType=all&svcId=647000000123",
+    "id": "642000000719",
+    "name": "청년농업인 육성지원",
+    "summary": "청년농업인에게 취업지원 및 농지임차비 지원/ 생산, 유통, 가공, 체험 등 농업기반 지원",
+    "support": "○ 지원기준\r\n - 취업지원 등 : 200만 원/명\r\n - 창업기반 : 3,700만 원 ~ 10,000만 원/명",
+    "target": "사업년도 1월 1일 기준 만 18세이상 ~ 만 40세 미만\r\n - 취업농 : 농업법인 취업 및 예비 농업창업 농업인\r\n - 창업기반구축 : 영농경력 5년 이하, 청년농업인",
+    "deadline": "매년 1~2월",
+    "method": "방문신청",
+    "agency": "강원특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005521&bnefType=all&svcId=642000000719",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 18,
       "max": 39
     },
-    "region": "경북",
+    "region": "강원",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -36300,47 +36086,45 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "B55214900002",
-    "name": "농업인 노후생활 안정 지원",
-    "summary": "소유농지를 담보로 노후생활안정자금을 매월 연금형식으로 제공",
-    "support": "○ 농지소유자의 농지를 담보로 하여 농지가격, 가입연령, 지급방식에 따라 매월 월지급금을 결정하여 최대 300만원 한도내에서 지급\r\n - 농지가격은 공시지가 100% 또는 감정평가 90% 중 선택하여 결정",
-    "target": "○ 지원대상\r\n - 농지를 소유한 60세 이상 농업인으로, 전체 영농기간 5년 이상인자\r\n\r\n○ 대상농지\r\n - 공부상 지목이 농지(전, 답, 과수원)로 실제 영농에 이용되고 있는 농지, 보유기간이 2년 이상이면서 담보농지가 소재하는 시군군및 연접한 시군구 또는 직선거리 30㎞ 이내인 농지",
+    "id": "650000001126",
+    "name": "어르신 무료 스케일링 및 불소도포 지원",
+    "summary": "만65세 이상 어르신 대상 무료스케일링·불소도포 및 구강용품 제공",
+    "support": "○ 대상: 만 65세 이상 노인(제주시내 거주자)\r\n○ 내용\r\n - 연 1회 무료 스케일링 및 불소도포 서비스 제공\r\n - 구강보건교육 및 구강관리용품(칫솔, 불소양치용액 등) 제공",
+    "target": "○ 제주시 내 주소를 둔 만 65세 이상 어르신 누구나",
     "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "한국농어촌공사",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000483&bnefType=all&svcId=B55214900002",
+    "method": "방문신청||직접입력",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2152119&bnefType=all&svcId=650000001126",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
-    "region": null,
+    "region": "제주",
     "sigungu": null,
     "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
+    "income": null,
     "categories": [
       "혜택"
     ],
     "specialTarget": []
   },
   {
-    "id": "647000000140",
-    "name": "농업계고 졸업생 창업비용 지급",
-    "summary": "농업계고 졸업 후 5년 이내의 자로 사업대상자로 선정된 후 3개월이상 영농 종사자",
-    "support": "○ 영농정착 및 창업 지원금 :  500만원/1인(3년간 지원)\r\n\r\n  - 농업용 기계, 농자재 구입비로 사용",
-    "target": "○ 농업계 고등학교 졸업자로서 졸업 후 5년 이내의 자(1,2,3년차 해당)\r\n\r\n○ 농산업 분야 영농 또는 창업을 위한 3년간 과제이수 계획서를 제출한 자",
-    "deadline": "재학중인 학교 또는 시·군청에서 안내",
-    "method": "방문신청",
-    "agency": "경상북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004252&bnefType=all&svcId=647000000140",
+    "id": "642000000737",
+    "name": "도내 대학생 장학금 지원(생활비)",
+    "summary": "○ 도내 고교출신 도내 대학생 생활비 지원 장학금",
+    "support": "○ 도내 고교출신 도내 대학생 생활비 지원 장학금\r\n - 선발 공고 및 접수, 심의 및 선발 : 9월\r\n - 지급시기 : 10월\r\n - 지원금액 : 1인 100만원",
+    "target": "○ 도내 고교출신 도내 대학생(학자금 지원구간 3구간 이하)",
+    "deadline": "생활비지원 장학생 선발 공고 시",
+    "method": "기타 온라인신청",
+    "agency": "강원특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809984&bnefType=all&svcId=642000000737",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 24
+      "max": 34
     },
-    "region": "경북",
+    "region": "강원",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -36378,6 +36162,162 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "B55145700001",
+    "name": "철도 공공할인 서비스(경로)",
+    "summary": "만65세 이상 어르신 대상으로 철도운임 감면",
+    "support": "1. 할인율\r\n- KTX (KTX-산천/청룡): 30% 할인(토, 일, 공휴일은 제외)\r\n- 새마을호(ITX-새마을/마음) : 30% 할인(토, 일, 공휴일은 제외)\r\n- 무궁화호(누리로) : 30% 할인",
+    "target": "노인복지법에 정한 만 65세 이상 노인",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||직접입력",
+    "agency": "한국철도공사",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000946&bnefType=all&svcId=B55145700001",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "644000000857",
+    "name": "청년 자살예방 조기검진",
+    "summary": "청년 정신건강 검진(우울, 자살 등) 시행, 고위험군 발견 즉시 개입(상담, 치료)",
+    "support": "○  마음치유 힐링캠프 등 예방 프로그램 운영, 청년 정신건강 검진(우울, 자살 등) 시행, 고위험군 발견 즉시 개입(상담, 치료), 치료비 지원과의 체계적 연계",
+    "target": "○ 만 19세 ~ 39세, 정신 건강 검진 및 심리 지원이 필요한 도 내 청년",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "충청남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159758&bnefType=all&svcId=644000000857",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 39
+    },
+    "region": "충남",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "647000000188",
+    "name": "경상북도 남성 난임시술 지원",
+    "summary": "폐쇄성 남성 난임자에게 고환조직 정자채취술과 정계정맥류 절제 시술에 대한 시술비 지원",
+    "support": "* 허위 내용 및 부정한 방법으로 보조금을 신청하고 지원받은 경우, 지원된 보조금은 지방자치단체 보조금 관리에 관한 법률 및 공공재정환수법에 따라 환수 조치됨.\r\n* 보조금 수령을 목적으로 허위로 전입신고를 하는 경우 「주민등록법」제20조(사실조사와 직권조치)에 따라 사실 조사를 할 수 있으며, 허위 전입신고로 확인된 경우  「주민등록법」제37조제1항제3호의2(벌칙)에 따라 처벌될 수 있음.\r\n\r\nㅇ 난임으로 진단받은 남성 중 고환조직 정자채취술, 정계정맥류 절제 시술에 대한 시술비 지원\r\n    ❶ 고환조직 정자채취술 : 3회,  시술비 최대 70만원, 정자동결비 최대 30만원\r\n    ❷ 정계정맥류절제술 : 1회, 시술비 최대 100만원   * 시술 ❶과 ❷ 중복지원 불가\r\n     ※ 단, 비급여, 병실료, 환자특식, 보호자 식대, 난임 검사비, 난임 진단서 발급 비용 등 시술과 직접 관련이 없는 진료비 제외",
+    "target": "* 허위 내용 및 부정한 방법으로 보조금을 신청하고 지원받은 경우, 지원된 보조금은 「지방자치단체 보조금 관리에 관한 법률」및 「공공재정환수법」에 따라 환수 조치됨.\r\n* 보조금 수령을 목적으로 허위로 전입신고를 하는 경우 「주민등록법」제20조(사실조사와 직권조치)에 따라 사실 조사를 할 수 있으며, 허위 전입신고로 확인된 경우  「주민등록법」제37조제1항제3호의2(벌칙)에 따라 처벌될 수 있음.\r\n\r\n*신청일 기준 연속해서 경상북에 6개월 이상 주민등록,  남성 난임자\r\n  - 의료적 시술 기간 및 보조금 신청 시 경북 도민이 아닌 경우 지원 불가",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "경상북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147820&bnefType=all&svcId=647000000188",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 60
+    },
+    "region": "경북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "B55214900002",
+    "name": "농업인 노후생활 안정 지원",
+    "summary": "소유농지를 담보로 노후생활안정자금을 매월 연금형식으로 제공",
+    "support": "○ 농지소유자의 농지를 담보로 하여 농지가격, 가입연령, 지급방식에 따라 매월 월지급금을 결정하여 최대 300만원 한도내에서 지급\r\n - 농지가격은 공시지가 100% 또는 감정평가 90% 중 선택하여 결정",
+    "target": "○ 지원대상\r\n - 농지를 소유한 60세 이상 농업인으로, 전체 영농기간 5년 이상인자\r\n\r\n○ 대상농지\r\n - 공부상 지목이 농지(전, 답, 과수원)로 실제 영농에 이용되고 있는 농지, 보유기간이 2년 이상이면서 담보농지가 소재하는 시군군및 연접한 시군구 또는 직선거리 30㎞ 이내인 농지",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "한국농어촌공사",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000483&bnefType=all&svcId=B55214900002",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 60,
+      "max": 120
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "647000000123",
+    "name": "청년근로자 사랑채움",
+    "summary": "중소,중견기업에 근무 중인 미혼청년에게 자산형성 지원",
+    "support": "○ 지원내용 : 청년근로자 자산형성 지원(2년 만기예금, 1,080만원+이자)\r\n - 청년 480만원(매월 20만원, 총 24회 적립)\r\n - 지자체 480만원(분기당 120만원, 총 4회 적립)\r\n - 결혼축하금 120만원(만기 시 결혼 여부 확인)\r\n\r\n ※ 2025년 기준 : 22개 시군 사업 참여",
+    "target": "○ 경북도내 중소,중견기업에 근무 중인 19세 ~ 39세 미혼 청년",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "경상북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001957&bnefType=all&svcId=647000000123",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 39
+    },
+    "region": "경북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "648000001097",
+    "name": "신혼부부 및 출산가구 주택구입 대출이자 지원",
+    "summary": "주택구입 대출잔액(5천만원 한도)의 이자 3% 이내 지원(지원기준 유지 시 5년간)",
+    "support": "○  신혼부부(혼인기간 7년 이내)\r\n‣ (소득기준) 부부합산 연소득 1억 원 이하\r\n‣ (주택기준) 전용면적 85m2이하, 주택매입가격 6억원 이하, 단독주택·공동주택·주거용 오피스텔\r\n‣ (구입시기) 혼인신고일 이후 7년 이내 또는 혼인신고일 이전 1년 이내구입한 주택\r\n‣ (대출용도) ‘주택자금’ 또는 ‘주택구입목적자금’\r\n\r\n○출산가구(주민등록상 출생일로부터 24개월 이내 영아를 양육하는 세대)\r\n‣ (소득기준) 기준 중위소득 180% 이하\r\n‣ (주택기준) 전용면적 85m2이하, 주택매입가격 6억원 이하, 단독주택·공동주택·주거용 오피스텔\r\n‣ (대출용도) ‘주택자금’ 또는 ‘주택구입목적자금’",
+    "target": "○  신혼부부(혼인기간 7년 이내)\r\n‣ (소득기준) 부부합산 연소득 1억 원 이하\r\n‣ (주택기준) 전용면적 85m2이하, 주택매입가격 6억원 이하, 단독주택·공동주택·주거용 오피스텔\r\n‣ (구입시기) 혼인신고일 이후 7년 이내 또는 혼인신고일 이전 1년 이내구입한 주택\r\n‣ (대출용도) ‘주택자금’ 또는 ‘주택구입목적자금’\r\n\r\n○ 출산가구(주민등록상 출생일로부터 24개월 이내 영아를 양육하는 세대)\r\n‣ (소득기준) 기준 중위소득 180% 이하\r\n‣ (주택기준) 전용면적 85m2이하, 주택매입가격 6억원 이하, 단독주택·공동주택·주거용 오피스텔\r\n‣ (대출용도) ‘주택자금’ 또는 ‘주택구입목적자금’",
+    "deadline": "7~8월 중(시군별 상이)",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "경상남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113505&bnefType=all&svcId=648000001097",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "경남",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "O00015000005",
     "name": "안동레이크골프장 입장요금 할인(노인)",
     "summary": "노령계층에게 안동레이크골프장 이용요금 감면(1만원)",
@@ -36387,6 +36327,84 @@ window.BENEFITS = [
     "method": "방문신청",
     "agency": "경상북도문화관광공사",
     "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001865&bnefType=all&svcId=O00015000005",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "문화"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "647000000140",
+    "name": "농업계고 졸업생 창업비용 지급",
+    "summary": "농업계고 졸업 후 5년 이내의 자로 사업대상자로 선정된 후 3개월이상 영농 종사자",
+    "support": "○ 영농정착 및 창업 지원금 :  500만원/1인(3년간 지원)\r\n\r\n  - 농업용 기계, 농자재 구입비로 사용",
+    "target": "○ 농업계 고등학교 졸업자로서 졸업 후 5년 이내의 자(1,2,3년차 해당)\r\n\r\n○ 농산업 분야 영농 또는 창업을 위한 3년간 과제이수 계획서를 제출한 자",
+    "deadline": "재학중인 학교 또는 시·군청에서 안내",
+    "method": "방문신청",
+    "agency": "경상북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004252&bnefType=all&svcId=647000000140",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 24
+    },
+    "region": "경북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "648000001118",
+    "name": "청년후계농 농지 임대료 지원",
+    "summary": "◦ 지자체 및 한국농어촌공사(농지은행사업) 또는 개인 농지·시설하우스 임대료 일부 지원",
+    "support": "◦ 지원내용: 지자체 및 한국농어촌공사(농지은행사업) 또는 개인 농지·시설하우스 임대차 계약 시 임대료 일부 지원",
+    "target": "사업대상자 : 도내 18세 이상 50세 미만 청년농업인 중 우선지원 순으로 지원(예산의 범위내에서 지원)\r\n     * ‘26년 사업 신청가능 연령 : 1976.1.1 ∼ 2008.12.31. 출생자",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "경상남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122915&bnefType=all&svcId=648000001118",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 50
+    },
+    "region": "경남",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "O00015000018",
+    "name": "경주엑스포대공원 입장요금 할인(경로)",
+    "summary": "65세 이상 공원 입장요금 할인",
+    "support": "65세 이상 대상 공원 입장요금 할인(4,000원)",
+    "target": "65세 이상 대상 공원 입장요금 할인(4,000원)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상북도문화관광공사",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116805&bnefType=all&svcId=O00015000018",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -36430,103 +36448,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "647000000188",
-    "name": "경상북도 남성 난임시술 지원",
-    "summary": "폐쇄성 남성 난임자에게 고환조직 정자채취술과 정계정맥류 절제 시술에 대한 시술비 지원",
-    "support": "* 허위 내용 및 부정한 방법으로 보조금을 신청하고 지원받은 경우, 지원된 보조금은 지방자치단체 보조금 관리에 관한 법률 및 공공재정환수법에 따라 환수 조치됨.\r\n* 보조금 수령을 목적으로 허위로 전입신고를 하는 경우 「주민등록법」제20조(사실조사와 직권조치)에 따라 사실 조사를 할 수 있으며, 허위 전입신고로 확인된 경우  「주민등록법」제37조제1항제3호의2(벌칙)에 따라 처벌될 수 있음.\r\n\r\nㅇ 난임으로 진단받은 남성 중 고환조직 정자채취술, 정계정맥류 절제 시술에 대한 시술비 지원\r\n    ❶ 고환조직 정자채취술 : 3회,  시술비 최대 70만원, 정자동결비 최대 30만원\r\n    ❷ 정계정맥류절제술 : 1회, 시술비 최대 100만원   * 시술 ❶과 ❷ 중복지원 불가\r\n     ※ 단, 비급여, 병실료, 환자특식, 보호자 식대, 난임 검사비, 난임 진단서 발급 비용 등 시술과 직접 관련이 없는 진료비 제외",
-    "target": "* 허위 내용 및 부정한 방법으로 보조금을 신청하고 지원받은 경우, 지원된 보조금은 「지방자치단체 보조금 관리에 관한 법률」및 「공공재정환수법」에 따라 환수 조치됨.\r\n* 보조금 수령을 목적으로 허위로 전입신고를 하는 경우 「주민등록법」제20조(사실조사와 직권조치)에 따라 사실 조사를 할 수 있으며, 허위 전입신고로 확인된 경우  「주민등록법」제37조제1항제3호의2(벌칙)에 따라 처벌될 수 있음.\r\n\r\n*신청일 기준 연속해서 경상북에 6개월 이상 주민등록,  남성 난임자\r\n  - 의료적 시술 기간 및 보조금 신청 시 경북 도민이 아닌 경우 지원 불가",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경상북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147820&bnefType=all&svcId=647000000188",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 60
-    },
-    "region": "경북",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "O00015000018",
-    "name": "경주엑스포대공원 입장요금 할인(경로)",
-    "summary": "65세 이상 공원 입장요금 할인",
-    "support": "65세 이상 대상 공원 입장요금 할인(4,000원)",
-    "target": "65세 이상 대상 공원 입장요금 할인(4,000원)",
+    "id": "648000001154",
+    "name": "산모신생아 건강관리 지원 확대(구 산후조리비)",
+    "summary": "산모신생아 건강관리서비스의 본인부담금 지원",
+    "support": "후회복과 신생아 양육지원을 희망하는 도내 출산가정에 산모신생아 건강관리사 서비스 이용 본인부담 산후조리비 지원",
+    "target": "내 기준중위소득 180% 이하 출산가정(최대 15일 한도)",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상북도문화관광공사",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116805&bnefType=all&svcId=O00015000018",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": null,
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "문화"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "650000001112",
-    "name": "청년이어드림지원금",
-    "summary": "정책 코디네이팅을 희망하는 도내 청년에게 지원금 제공",
-    "support": "(대상) 청년이어드림 정책상담(상담-정책참여-피드백)을 완료한 청년\r\n(지급수단) 지역화폐(탐나는전) 지급\r\n(상담주기) 상담간(정책상담-피드백상담) 최소 60일\r\n(지급방식) 1단계(정책상담) - 2단계(정책참여) - 3단계(피드백상담) 단계별 지급\r\n(지급액) 정책참여청년 10~60만원 / 정책미참여청년 10~40만원",
-    "target": "제주특별자치도 내에 주소지를 둔 청년(19~39세)",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||기타 온라인신청",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128550&bnefType=all&svcId=650000001112",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 39
-    },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "648000001097",
-    "name": "신혼부부 및 출산가구 주택구입 대출이자 지원",
-    "summary": "주택구입 대출잔액(5천만원 한도)의 이자 3% 이내 지원(지원기준 유지 시 5년간)",
-    "support": "○  신혼부부(혼인기간 7년 이내)\r\n‣ (소득기준) 부부합산 연소득 1억 원 이하\r\n‣ (주택기준) 전용면적 85m2이하, 주택매입가격 6억원 이하, 단독주택·공동주택·주거용 오피스텔\r\n‣ (구입시기) 혼인신고일 이후 7년 이내 또는 혼인신고일 이전 1년 이내구입한 주택\r\n‣ (대출용도) ‘주택자금’ 또는 ‘주택구입목적자금’\r\n\r\n○출산가구(주민등록상 출생일로부터 24개월 이내 영아를 양육하는 세대)\r\n‣ (소득기준) 기준 중위소득 180% 이하\r\n‣ (주택기준) 전용면적 85m2이하, 주택매입가격 6억원 이하, 단독주택·공동주택·주거용 오피스텔\r\n‣ (대출용도) ‘주택자금’ 또는 ‘주택구입목적자금’",
-    "target": "○  신혼부부(혼인기간 7년 이내)\r\n‣ (소득기준) 부부합산 연소득 1억 원 이하\r\n‣ (주택기준) 전용면적 85m2이하, 주택매입가격 6억원 이하, 단독주택·공동주택·주거용 오피스텔\r\n‣ (구입시기) 혼인신고일 이후 7년 이내 또는 혼인신고일 이전 1년 이내구입한 주택\r\n‣ (대출용도) ‘주택자금’ 또는 ‘주택구입목적자금’\r\n\r\n○ 출산가구(주민등록상 출생일로부터 24개월 이내 영아를 양육하는 세대)\r\n‣ (소득기준) 기준 중위소득 180% 이하\r\n‣ (주택기준) 전용면적 85m2이하, 주택매입가격 6억원 이하, 단독주택·공동주택·주거용 오피스텔\r\n‣ (대출용도) ‘주택자금’ 또는 ‘주택구입목적자금’",
-    "deadline": "7~8월 중(시군별 상이)",
-    "method": "기타 온라인신청||방문신청",
     "agency": "경상남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113505&bnefType=all&svcId=648000001097",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156217&bnefType=all&svcId=648000001154",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 55
     },
     "region": "경남",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -36560,181 +36506,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "650000001116",
-    "name": "청년농업인 영농정착지원",
-    "summary": "- 영농정착 지원금 지급: 영농경력에 따라 차등 지급",
-    "support": "- 영농정착 지원금 지급: 영농경력에 따라 차등 지급\r\n     (독립경영 1년차 월 110만원, 2년차 월 100만원, 3년차 월 90만원 지급)\r\n   - 후계농업경영인 육성자금 지원: 세대당 최대 5억원 대출 지원",
-    "target": "ㅇ (사업 대상)  독립경영 3년 이하 또는 독립영농 예정자\r\n   - (연령 기준) 18세~39세 \r\n   - (소득 기준) 건강보험료 납부 기준으로 판단\r\n   - (기타 조건) 병역(병역필 또는 면제자), 거주시(사업신청 시군구에 거주)",
-    "deadline": "사업시행 전년도 11~12월 신청(농식품부 지침에 따라 변경될 수 있음)",
-    "method": "기타 온라인신청",
+    "id": "650000001112",
+    "name": "청년이어드림지원금",
+    "summary": "정책 코디네이팅을 희망하는 도내 청년에게 지원금 제공",
+    "support": "(대상) 청년이어드림 정책상담(상담-정책참여-피드백)을 완료한 청년\r\n(지급수단) 지역화폐(탐나는전) 지급\r\n(상담주기) 상담간(정책상담-피드백상담) 최소 60일\r\n(지급방식) 1단계(정책상담) - 2단계(정책참여) - 3단계(피드백상담) 단계별 지급\r\n(지급액) 정책참여청년 10~60만원 / 정책미참여청년 10~40만원",
+    "target": "제주특별자치도 내에 주소지를 둔 청년(19~39세)",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||기타 온라인신청",
     "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2129022&bnefType=all&svcId=650000001116",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 39
-    },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "648000001118",
-    "name": "청년후계농 농지 임대료 지원",
-    "summary": "◦ 지자체 및 한국농어촌공사(농지은행사업) 또는 개인 농지·시설하우스 임대료 일부 지원",
-    "support": "◦ 지원내용: 지자체 및 한국농어촌공사(농지은행사업) 또는 개인 농지·시설하우스 임대차 계약 시 임대료 일부 지원",
-    "target": "사업대상자 : 도내 18세 이상 50세 미만 청년농업인 중 우선지원 순으로 지원(예산의 범위내에서 지원)\r\n     * ‘26년 사업 신청가능 연령 : 1976.1.1 ∼ 2008.12.31. 출생자",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "경상남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122915&bnefType=all&svcId=648000001118",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 50
-    },
-    "region": "경남",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "O00026200004",
-    "name": "고령친화 맞춤형 집수리 지원",
-    "summary": "만65세 이상 고령자 대상으로 집수리 항목 도출 및 지원",
-    "support": "○ 고령친화 집수리 지원\r\n - 주택 내 행위 수행의 어려움을 해소하여 자립성을 높이는 방향으로 고령친화 집수리 항목을 도출하여 집수리 공사 지원",
-    "target": "만 65세 이상 고령자 [인천관내 9개 구(도서지역 제외)]",
-    "deadline": "문의",
-    "method": "직접입력",
-    "agency": "인천도시공사",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000932&bnefType=all&svcId=O00026200004",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": null,
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "650000001119",
-    "name": "제주 청년 희망충전 월세 지원",
-    "summary": "무주택 청년 세대주(35~39세)에게 임차료 월 20만원 이하 지원(최대 12개월)",
-    "support": "○제주 청년 희망충전 월세 지원\r\n - 지원대상: 부모와 별도 거주하는 35~39세 무주택 청년 세대주    *2026년 기준: 1986년 ~ 1990년생까지 신청 가능\r\n - 소득요건: 기준 중위소득 60% 이하\r\n - 재산요건: 1억 2천 2백만원 이하\r\n - 지원내용: 임차료 월 20만원 이하 지원(최대 12개월)",
-    "target": "○제주 청년 희망충전 월세 지원\r\n - 지원대상: 부모와 별도 거주하는 35~39세 무주택 청년 세대주\r\n    *2026년 기준: 1986년 ~ 1990년생까지 신청 가능\r\n - 소득요건: 기준 중위소득 60% 이하\r\n - 재산요건: 1억 2천 2백만원 이하\r\n - 지원내용: 임차료 월 20만원 이하 지원(최대 12개월)",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130316&bnefType=all&svcId=650000001119",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 35,
-      "max": 39
-    },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "648000001154",
-    "name": "산모신생아 건강관리 지원 확대(구 산후조리비)",
-    "summary": "산모신생아 건강관리서비스의 본인부담금 지원",
-    "support": "후회복과 신생아 양육지원을 희망하는 도내 출산가정에 산모신생아 건강관리사 서비스 이용 본인부담 산후조리비 지원",
-    "target": "내 기준중위소득 180% 이하 출산가정(최대 15일 한도)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156217&bnefType=all&svcId=648000001154",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 55
-    },
-    "region": "경남",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "O00093700002",
-    "name": "문해교육센터 지원",
-    "summary": "비문해자 및 고령자 대상으로 문해교육 지원",
-    "support": "○ 성인문해교육 프로그램 지원\r\n - 교육내용 : 한글 등 기초문해교육, 디지털 문해교육, 생활문해교육(금융, 역사, 문화예술) 지원",
-    "target": "비문해자 및 고령자",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "재단법인전남인재평생교육진흥원",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000751&bnefType=all&svcId=O00093700002",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": null,
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "650000001131",
-    "name": "빛나는 제주 청년희망 대출 이차보전 지원",
-    "summary": "이차보전: 신용등급 1~3등급 3.5%, 신용등급 4~9등급 4.5%",
-    "support": "ㅇ 대출상품명: 빛나는 제주 청년희망 대출 3.0\r\n ㅇ 융자지원 기간: 신용대출 융자지원은 융자기간 최대 5년(균등 분할상환)\r\n ㅇ 대출한도: 신규대출 1,000만원, 대환대출 3,500만원(단, 기존대출 잔액 이내)\r\n   ※ 신규대출, 대환대출은 택1이며, 중복 지원 불가\r\n ㅇ 지원내용: 융자지원 추천액 대출 실행에 따른 이자차액 보전\r\n ㅇ 이차보전율: 신용등급 1~3등급 3.5%, 신용등급 4~9등급 4.5%",
-    "target": "ㅇ 지원대상\r\n  - 연소득 5,000만원 이하, 재직기간 1개월 이상인 만19 ~ 39세 청년\r\n  - 대출 신청일 기준 제주특별자치도에 주민등록상 주소지를 두고 있으면서, 신청일 이전까지 제주특별자치도에 주민등록상 주소지를 두고 있었던 기간을 모두 합산하여 총 36개월 이상인 자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154016&bnefType=all&svcId=650000001131",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128550&bnefType=all&svcId=650000001112",
     "checkedOn": "확인 필요",
     "age": {
       "min": 19,
@@ -36778,6 +36558,166 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "O00026200004",
+    "name": "고령친화 맞춤형 집수리 지원",
+    "summary": "만65세 이상 고령자 대상으로 집수리 항목 도출 및 지원",
+    "support": "○ 고령친화 집수리 지원\r\n - 주택 내 행위 수행의 어려움을 해소하여 자립성을 높이는 방향으로 고령친화 집수리 항목을 도출하여 집수리 공사 지원",
+    "target": "만 65세 이상 고령자 [인천관내 9개 구(도서지역 제외)]",
+    "deadline": "문의",
+    "method": "직접입력",
+    "agency": "인천도시공사",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000932&bnefType=all&svcId=O00026200004",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "650000001116",
+    "name": "청년농업인 영농정착지원",
+    "summary": "- 영농정착 지원금 지급: 영농경력에 따라 차등 지급",
+    "support": "- 영농정착 지원금 지급: 영농경력에 따라 차등 지급\r\n     (독립경영 1년차 월 110만원, 2년차 월 100만원, 3년차 월 90만원 지급)\r\n   - 후계농업경영인 육성자금 지원: 세대당 최대 5억원 대출 지원",
+    "target": "ㅇ (사업 대상)  독립경영 3년 이하 또는 독립영농 예정자\r\n   - (연령 기준) 18세~39세 \r\n   - (소득 기준) 건강보험료 납부 기준으로 판단\r\n   - (기타 조건) 병역(병역필 또는 면제자), 거주시(사업신청 시군구에 거주)",
+    "deadline": "사업시행 전년도 11~12월 신청(농식품부 지침에 따라 변경될 수 있음)",
+    "method": "기타 온라인신청",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2129022&bnefType=all&svcId=650000001116",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 39
+    },
+    "region": "제주",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "650000000283",
+    "name": "산모·신생아 건강관리 서비스 본인부담금 지원",
+    "summary": "출산가정에 산모신생아 건강관리 서비스 본인부담금 지원",
+    "support": "산모신생아 건강관리 서비스 정부지원금 외 본인부담금 일부 지원\r\n\r\n○ 본인부담금의 50%지원: 최대 40만원",
+    "target": "보건복지부「산모·신생아 건강관리 지원사업」서비스 이용자 중 신생아 출생일 기준, 제주특별자치도에 주민등록을 두고 거주하는 자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003935&bnefType=all&svcId=650000000283",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 54
+    },
+    "region": "제주",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "O00093700002",
+    "name": "문해교육센터 지원",
+    "summary": "비문해자 및 고령자 대상으로 문해교육 지원",
+    "support": "○ 성인문해교육 프로그램 지원\r\n - 교육내용 : 한글 등 기초문해교육, 디지털 문해교육, 생활문해교육(금융, 역사, 문화예술) 지원",
+    "target": "비문해자 및 고령자",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "재단법인전남인재평생교육진흥원",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000751&bnefType=all&svcId=O00093700002",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "650000001119",
+    "name": "제주 청년 희망충전 월세 지원",
+    "summary": "무주택 청년 세대주(35~39세)에게 임차료 월 20만원 이하 지원(최대 12개월)",
+    "support": "○제주 청년 희망충전 월세 지원\r\n - 지원대상: 부모와 별도 거주하는 35~39세 무주택 청년 세대주    *2026년 기준: 1986년 ~ 1990년생까지 신청 가능\r\n - 소득요건: 기준 중위소득 60% 이하\r\n - 재산요건: 1억 2천 2백만원 이하\r\n - 지원내용: 임차료 월 20만원 이하 지원(최대 12개월)",
+    "target": "○제주 청년 희망충전 월세 지원\r\n - 지원대상: 부모와 별도 거주하는 35~39세 무주택 청년 세대주\r\n    *2026년 기준: 1986년 ~ 1990년생까지 신청 가능\r\n - 소득요건: 기준 중위소득 60% 이하\r\n - 재산요건: 1억 2천 2백만원 이하\r\n - 지원내용: 임차료 월 20만원 이하 지원(최대 12개월)",
+    "deadline": "상시신청",
+    "method": "정부24온라인신청||방문신청",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130316&bnefType=all&svcId=650000001119",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 35,
+      "max": 39
+    },
+    "region": "제주",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "650000001157",
+    "name": "신규해녀 초기정착금 지원",
+    "summary": "제주특별자치도내 신규해녀 1인당 월 50만원(3개년 간 지원)",
+    "support": "○ 사업집행주체: 행정시\r\n○ 지원대상: 만 45세 미만 신규현직해녀\r\n - 제주특별자치도지사가 정한 「해녀」의 자격을 취득하고 현재 해녀 어업에 종사하는 만 45세 미만의 현직해녀(단, 성별이 남자인 경우와 신청일 직전반기 현직해녀로 만 45세 미만인 자 포함)\r\n○ 지원금액: 신규해녀 1인당 월 50만원(3개년 간 지급)\r\n - 단, 지급 후 5년 이내 어촌계 탈퇴 및 퇴출 시, 기 지급된 정착 지원금은 지방세 징수의 예에 따라 전액 반환(회수)조치함\r\n○ 지 원 율: 사회보장적 수혜금(자체재원)\r\n○ 신청대상자\r\n - 만 45세 미만인 자\r\n - 해녀학교 해녀양성과정을 이수한자 또는 현직해녀 대표로부터 물질능력을 인정받은 자\r\n - 어촌계에 가입한 신규 현직해녀\r\n○ 신청대상 제외자\r\n - 만 45세 이상의 현직해녀(단, 신청일 직전반기 현직해녀로 만 45세 미만인 자 포함)\r\n - 만 45세 미만의 신규 현직해녀 중 다음 각 호에 해당하는 자\r\n  · 제주특별자치도 외에 주소를 둔 자\r\n  · 매 반기 이내 조업실적이 없는 자\r\n  · 해당어촌계 마을어장 내에서 잠수하여 수산물을 포획․채취하지 않으면서 어촌계 육상(직판매장)에서 수산물만을 판매하는 자\r\n  · 연간 조업일중 해조류만을 채취하기 위해 조업하는 자\r\n -  농․수산업 등 타 규정에 의한 유사한 지원을 받는 자",
+    "target": "○ 제주특별자치도지사가 정한 「해녀」의 자격을 취득하고 현재 해녀 어업에 종사하는 만 45세 미만의 현직해녀(단, 성별이 남자인 경우와 신청일 직전반기 현직해녀로 만 45세 미만인 자 포함)",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190523&bnefType=all&svcId=650000001157",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "제주",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "O00107400008",
     "name": "치매조기 검진사업",
     "summary": "치매환자 대상 조기 진단 및 치료를 위한 맞춤형 서비스 제공",
@@ -36787,6 +36727,84 @@ window.BENEFITS = [
     "method": "방문신청",
     "agency": "충청남도천안의료원",
     "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001657&bnefType=all&svcId=O00107400008",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 60,
+      "max": 120
+    },
+    "region": null,
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "650000001131",
+    "name": "빛나는 제주 청년희망 대출 이차보전 지원",
+    "summary": "이차보전: 신용등급 1~3등급 3.5%, 신용등급 4~9등급 4.5%",
+    "support": "ㅇ 대출상품명: 빛나는 제주 청년희망 대출 3.0\r\n ㅇ 융자지원 기간: 신용대출 융자지원은 융자기간 최대 5년(균등 분할상환)\r\n ㅇ 대출한도: 신규대출 1,000만원, 대환대출 3,500만원(단, 기존대출 잔액 이내)\r\n   ※ 신규대출, 대환대출은 택1이며, 중복 지원 불가\r\n ㅇ 지원내용: 융자지원 추천액 대출 실행에 따른 이자차액 보전\r\n ㅇ 이차보전율: 신용등급 1~3등급 3.5%, 신용등급 4~9등급 4.5%",
+    "target": "ㅇ 지원대상\r\n  - 연소득 5,000만원 이하, 재직기간 1개월 이상인 만19 ~ 39세 청년\r\n  - 대출 신청일 기준 제주특별자치도에 주민등록상 주소지를 두고 있으면서, 신청일 이전까지 제주특별자치도에 주민등록상 주소지를 두고 있었던 기간을 모두 합산하여 총 36개월 이상인 자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154016&bnefType=all&svcId=650000001131",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 39
+    },
+    "region": "제주",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "650000001159",
+    "name": "신규해녀 어촌계 가입비 지원",
+    "summary": "어촌계 신규가입 희망자에 가입비 지원 1,000천원/1인당(초과 가입비는 가입자 부담)",
+    "support": "○ 사업집행주체: 행정시\r\n○ 보조사업자: 어촌계\r\n○ 지원대상: 어촌계 신규가입 희망자로 어촌계 총회의 승인을 받고, 전업으로 나잠 어업에 종사할 만 60세 미만의 해녀  (단, 성별이 남자인 경우도 포함된다)\r\n○ 지원내용: 어촌계 신규가입 희망자에 가입비 지원\r\n○ 지원기준: 1,000천원/1인당(초과 가입비는 가입자 부담)",
+    "target": "어촌계 신규가입 희망자로 어촌계 총회의 승인을 받고, 전업으로 나잠 어업에 종사할 만 60세 미만의 해녀  (단, 성별이 남자인 경우도 포함)",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190525&bnefType=all&svcId=650000001159",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 60
+    },
+    "region": "제주",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "O00108600005",
+    "name": "치매조기검진사업",
+    "summary": "만60세이상 어르신에게 치매 조기 검진 지원",
+    "support": "치매 검진 및 검사(혈액 검사 및 CT)",
+    "target": "1. 공주시 및 청양군에 거주하는 만 60세 노인으로 보건소장이 치매예방 및 관리를 위하여 치매정밀검진이 필요하다고 인정 하는자.\r\n2. 치매안심센터 이용자 주소지 제한 완화 제도로 주민등록상 주소지가 아니더라도 타지역(실거주지)에서도 이용이 가능함.\r\n    (치매검진비 지원의 경우 주소지 외 협력병원에서 검사를 받은 경우 해당 주민등록상 주소지 치매안심센터로 직접 신청)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청남도공주의료원",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001904&bnefType=all&svcId=O00108600005",
     "checkedOn": "확인 필요",
     "age": {
       "min": 60,
@@ -36830,110 +36848,34 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "650000000283",
-    "name": "산모·신생아 건강관리 서비스 본인부담금 지원",
-    "summary": "출산가정에 산모신생아 건강관리 서비스 본인부담금 지원",
-    "support": "산모신생아 건강관리 서비스 정부지원금 외 본인부담금 일부 지원\r\n\r\n○ 본인부담금의 50%지원: 최대 40만원",
-    "target": "보건복지부「산모·신생아 건강관리 지원사업」서비스 이용자 중 신생아 출생일 기준, 제주특별자치도에 주민등록을 두고 거주하는 자",
+    "id": "B01000300006",
+    "name": "국민행복기금 학자금 대출 채무조정",
+    "summary": "국민행복기금이 채권 상환능력에 따라 채무감면 및 분할상환",
+    "support": "ㅇ 국민행복기금이 한국장학재단에서 매입한 채권을 상환능력에 따라 채무감면 및 분할상환 등 신용회복을 지원\r\n\r\nㅇ 한국장학재단에서 매입한 국민행복기금 학자금 채무조정",
+    "target": "ㅇ 13년 2월말 기준 6개월 이상 연체된 한국장학재단 학자금 대출 채무 중 14년 9월말 국민행복기금으로 채권이 매각되어 관리중인 채무자",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003935&bnefType=all&svcId=650000000283",
+    "method": "직접입력",
+    "agency": "한국자산관리공사",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001133&bnefType=all&svcId=B01000300006",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 54
-    },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "O00108600005",
-    "name": "치매조기검진사업",
-    "summary": "만60세이상 어르신에게 치매 조기 검진 지원",
-    "support": "치매 검진 및 검사(혈액 검사 및 CT)",
-    "target": "1. 공주시 및 청양군에 거주하는 만 60세 노인으로 보건소장이 치매예방 및 관리를 위하여 치매정밀검진이 필요하다고 인정 하는자.\r\n2. 치매안심센터 이용자 주소지 제한 완화 제도로 주민등록상 주소지가 아니더라도 타지역(실거주지)에서도 이용이 가능함.\r\n    (치매검진비 지원의 경우 주소지 외 협력병원에서 검사를 받은 경우 해당 주민등록상 주소지 치매안심센터로 직접 신청)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "충청남도공주의료원",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001904&bnefType=all&svcId=O00108600005",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 60,
-      "max": 120
+      "max": 40
     },
     "region": null,
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "650000001138",
-    "name": "(제주)청년 및 주거취약계층을 위한 주택 중개수수료 지원",
-    "summary": "주택 중개보수 30만원(부가가치세 포함) 이내 지원",
-    "support": "○ 지원내용: 주택 중개보수 30만원(부가가치세 포함) 이내 지원\r\n○ 지원대상: 청년(만 19세~39세), 신혼부부(혼인신고한지 7년이 경과되지 않은 부부), 기초생활수급자, 차상위계층, 한부모가족   * 청년, 신혼부부는 무주택자에 한함\r\n○ 지원요건: 3억원 이하의 주택 매매·전월세 계약(계약 체결일 기준 1년 이내 신청) \r\n  ※ 2년 1회(신청일 기준), 최대 3회 지원\r\n○ 신청서류 \r\n  - 공통서류: 주택 중개수수료 지원신청서, 매매·임대차 계약서, 개인정보 수집 이용·동의서, 통장사본, 주민등록등본, 중개수수료 영수증\r\n  - 청년·신혼부부: 지방세 세목별 과세증명서(전국단위), 혼인관계증명서(신혼부부에 한함)\r\n     * 청년, 신혼부부 유형은 반드시 지방세 세목별 과세증명서(전국단위, 재산세 주택, 과세연도 표시) 서류 제출해야 함. 미제출 시 지원대상에서 제외될 수 있음.\r\n     * 신혼부부는 본인, 배우자분 지방세 세목별 과세증명서 같이 발급해서 제출해야 함. \r\n     * 과세증명서는 계약 체결된 당해년도와 전년도 기준의 전국단위 재산세 항목(예: 계약년도가 2026년이면 과세년도 2025 ~ 2026으로 설정해서 발급)\r\n  - 수급자·차상위계층·한부모가족: 관련 증명서\r\n○ 신청문의: 제주특별자치도 주택토지과(064-710-4253)",
-    "target": "○ 지원대상: 「주민등록법」상 제주특별자치도에 거주하는 사람 중 다음 각 호에 해당하는 사람\r\n   1. 「제주특별자치도 청년 기본 조례」 제3조에 따른 19세부터 39세*까지의 청년 중 무주택자 (*출생연도 : 1986년생 ~ 2007년생)\r\n   2. 신혼부부 중 무주택자\r\n    - 혼인 신고한지 7년이 경과되지 않은 부부 중에서 혼인 관계를 유지 중이며, 제주에 거주(부부 중 1명 이상)하고 있는 부부 \r\n   3. 「국민기초생활 보장법」 제2조에 따른 수급자 및 차상위계층\r\n   4. 「한부모가족지원법」 제4조에 따른 한부모가족   \r\n   ※ 청년의 나이와 혼인 기간 및 주택 소유 여부는 부동산 거래 계약일 기준",
-    "deadline": "2026.01.19~2026.12.31",
-    "method": "직접입력",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170966&bnefType=all&svcId=650000001138",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 39
-    },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
       "brackets": [
         "0~50%",
-        "51~75%"
+        "51~75%",
+        "76~100%",
+        "101~200%"
       ],
       "partial": true
     },
     "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "650000001157",
-    "name": "신규해녀 초기정착금 지원",
-    "summary": "제주특별자치도내 신규해녀 1인당 월 50만원(3개년 간 지원)",
-    "support": "○ 사업집행주체: 행정시\r\n○ 지원대상: 만 45세 미만 신규현직해녀\r\n - 제주특별자치도지사가 정한 「해녀」의 자격을 취득하고 현재 해녀 어업에 종사하는 만 45세 미만의 현직해녀(단, 성별이 남자인 경우와 신청일 직전반기 현직해녀로 만 45세 미만인 자 포함)\r\n○ 지원금액: 신규해녀 1인당 월 50만원(3개년 간 지급)\r\n - 단, 지급 후 5년 이내 어촌계 탈퇴 및 퇴출 시, 기 지급된 정착 지원금은 지방세 징수의 예에 따라 전액 반환(회수)조치함\r\n○ 지 원 율: 사회보장적 수혜금(자체재원)\r\n○ 신청대상자\r\n - 만 45세 미만인 자\r\n - 해녀학교 해녀양성과정을 이수한자 또는 현직해녀 대표로부터 물질능력을 인정받은 자\r\n - 어촌계에 가입한 신규 현직해녀\r\n○ 신청대상 제외자\r\n - 만 45세 이상의 현직해녀(단, 신청일 직전반기 현직해녀로 만 45세 미만인 자 포함)\r\n - 만 45세 미만의 신규 현직해녀 중 다음 각 호에 해당하는 자\r\n  · 제주특별자치도 외에 주소를 둔 자\r\n  · 매 반기 이내 조업실적이 없는 자\r\n  · 해당어촌계 마을어장 내에서 잠수하여 수산물을 포획․채취하지 않으면서 어촌계 육상(직판매장)에서 수산물만을 판매하는 자\r\n  · 연간 조업일중 해조류만을 채취하기 위해 조업하는 자\r\n -  농․수산업 등 타 규정에 의한 유사한 지원을 받는 자",
-    "target": "○ 제주특별자치도지사가 정한 「해녀」의 자격을 취득하고 현재 해녀 어업에 종사하는 만 45세 미만의 현직해녀(단, 성별이 남자인 경우와 신청일 직전반기 현직해녀로 만 45세 미만인 자 포함)",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190523&bnefType=all&svcId=650000001157",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 44
-    },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -36996,116 +36938,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "650000001159",
-    "name": "신규해녀 어촌계 가입비 지원",
-    "summary": "어촌계 신규가입 희망자에 가입비 지원 1,000천원/1인당(초과 가입비는 가입자 부담)",
-    "support": "○ 사업집행주체: 행정시\r\n○ 보조사업자: 어촌계\r\n○ 지원대상: 어촌계 신규가입 희망자로 어촌계 총회의 승인을 받고, 전업으로 나잠 어업에 종사할 만 60세 미만의 해녀  (단, 성별이 남자인 경우도 포함된다)\r\n○ 지원내용: 어촌계 신규가입 희망자에 가입비 지원\r\n○ 지원기준: 1,000천원/1인당(초과 가입비는 가입자 부담)",
-    "target": "어촌계 신규가입 희망자로 어촌계 총회의 승인을 받고, 전업으로 나잠 어업에 종사할 만 60세 미만의 해녀  (단, 성별이 남자인 경우도 포함)",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190525&bnefType=all&svcId=650000001159",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 60
-    },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "654000000018",
-    "name": "청년창업농 정책자금 이차보전",
-    "summary": "청년후계농에게 정착지금 이자 일부 지원",
-    "support": "○ 청년후계농으로 선정된 이후 실행한 정책자금 이자 일부 지원",
-    "target": "도내에 주소지와 영농기반을 둔 자로서 농식품부 청년후계농으로 선발된 이후, 후계농업경영인 육성 정책자금(융자)를 실행한 자",
-    "deadline": "2026. 1.  ~ 2026. 1. (연도별 상이)",
-    "method": "방문신청",
-    "agency": "전북특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153916&bnefType=all&svcId=654000000018",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 39
-    },
-    "region": "전북",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "B01000300006",
-    "name": "국민행복기금 학자금 대출 채무조정",
-    "summary": "국민행복기금이 채권 상환능력에 따라 채무감면 및 분할상환",
-    "support": "ㅇ 국민행복기금이 한국장학재단에서 매입한 채권을 상환능력에 따라 채무감면 및 분할상환 등 신용회복을 지원\r\n\r\nㅇ 한국장학재단에서 매입한 국민행복기금 학자금 채무조정",
-    "target": "ㅇ 13년 2월말 기준 6개월 이상 연체된 한국장학재단 학자금 대출 채무 중 14년 9월말 국민행복기금으로 채권이 매각되어 관리중인 채무자",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "한국자산관리공사",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001133&bnefType=all&svcId=B01000300006",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 40
-    },
-    "region": null,
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "654000000019",
-    "name": "청년창업농 영농기반 임차지원",
-    "summary": "농지, 농산물 재배시설, 축사 등 임차료 일부 지원",
-    "support": "○ 농지, 농산물 재배시설, 축사 등 임차료 일부 지원",
-    "target": "○  농식품부 청년창업농 또는 전북형 청년창업농로 선발된자( 2021년~2025년)",
-    "deadline": "2026. 1.  ~ 2026. 1. (연도별 상이)",
-    "method": "방문신청",
-    "agency": "전북특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153917&bnefType=all&svcId=654000000019",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 39
-    },
-    "region": "전북",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "B37003100012",
     "name": "개발도상국 스포츠행정가 교육제공",
     "summary": "개도국 스포츠행정 분야 또는 국제대회 참가 경력자에게 석사학위과정 지원",
@@ -37132,15 +36964,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "654000000021",
-    "name": "신혼부부 및 청년 전세자금 대출이자 지원",
-    "summary": "도내 민간주택에 거주하는 무주택 신혼부부 및 청년 의 전세자금 대출이자 지원",
-    "support": "도내 민간주택에 거주하는 무주택 신혼부부 및 청년의 전세자금 대출이자 지원\r\n - 민간주택 전세자금 대출이자 연 최대 150만원(최대 연 3%) 지원",
-    "target": "도내 민간주택에 거주하는 무주택 신혼부부 및 청년\r\n - 혼인신고일 기준 7년 이내 신혼부부\r\n - 만 18세~39세 청년\r\n - 기분 중위소득 180% 이하\r\n - 전세보증금 3억원 이하 및 주거 전용면적 85㎡ 이하의 주택",
-    "deadline": "접수기관 별 상이",
+    "id": "654000000018",
+    "name": "청년창업농 정책자금 이차보전",
+    "summary": "청년후계농에게 정착지금 이자 일부 지원",
+    "support": "○ 청년후계농으로 선정된 이후 실행한 정책자금 이자 일부 지원",
+    "target": "도내에 주소지와 영농기반을 둔 자로서 농식품부 청년후계농으로 선발된 이후, 후계농업경영인 육성 정책자금(융자)를 실행한 자",
+    "deadline": "2026. 1.  ~ 2026. 1. (연도별 상이)",
     "method": "방문신청",
     "agency": "전북특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156016&bnefType=all&svcId=654000000021",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153916&bnefType=all&svcId=654000000018",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
@@ -37150,13 +36982,7 @@ window.BENEFITS = [
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -37190,19 +37016,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "654000000025",
-    "name": "자립준비청년 자립정착금 지원",
-    "summary": "자립정착금 천만 원 지원(1회)",
-    "support": "자립정착금 천만 원 지원(1회)",
-    "target": "18세 이상 아동복지시설 및 가정위탁 보호종료 아동",
-    "deadline": "상시신청",
+    "id": "654000000019",
+    "name": "청년창업농 영농기반 임차지원",
+    "summary": "농지, 농산물 재배시설, 축사 등 임차료 일부 지원",
+    "support": "○ 농지, 농산물 재배시설, 축사 등 임차료 일부 지원",
+    "target": "○  농식품부 청년창업농 또는 전북형 청년창업농로 선발된자( 2021년~2025년)",
+    "deadline": "2026. 1.  ~ 2026. 1. (연도별 상이)",
     "method": "방문신청",
     "agency": "전북특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159782&bnefType=all&svcId=654000000025",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2153917&bnefType=all&svcId=654000000019",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 19
+      "max": 39
     },
     "region": "전북",
     "sigungu": null,
@@ -37241,6 +37067,64 @@ window.BENEFITS = [
         "101~200%"
       ],
       "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "654000000021",
+    "name": "신혼부부 및 청년 전세자금 대출이자 지원",
+    "summary": "도내 민간주택에 거주하는 무주택 신혼부부 및 청년 의 전세자금 대출이자 지원",
+    "support": "도내 민간주택에 거주하는 무주택 신혼부부 및 청년의 전세자금 대출이자 지원\r\n - 민간주택 전세자금 대출이자 연 최대 150만원(최대 연 3%) 지원",
+    "target": "도내 민간주택에 거주하는 무주택 신혼부부 및 청년\r\n - 혼인신고일 기준 7년 이내 신혼부부\r\n - 만 18세~39세 청년\r\n - 기분 중위소득 180% 이하\r\n - 전세보증금 3억원 이하 및 주거 전용면적 85㎡ 이하의 주택",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "전북특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156016&bnefType=all&svcId=654000000021",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 39
+    },
+    "region": "전북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "654000000025",
+    "name": "자립준비청년 자립정착금 지원",
+    "summary": "자립정착금 천만 원 지원(1회)",
+    "support": "자립정착금 천만 원 지원(1회)",
+    "target": "18세 이상 아동복지시설 및 가정위탁 보호종료 아동",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "전북특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159782&bnefType=all&svcId=654000000025",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 19
+    },
+    "region": "전북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -37459,36 +37343,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "643000000142",
-    "name": "지역공동체일자리사업",
-    "summary": "취약계층 대상 직접일자리 지원",
-    "support": "취업 취약계층에 대한 생계지원 대책 마련과 안정적이고 지속적인 일자리 마련",
-    "target": "18세 이상인 근로능력자로서 기준 중위소득 60%이하이면서 재산 4억원 미만인 가구의 구성원(외국인등록번호를 소지한 자 포함)",
-    "deadline": "상하반기 시군 공고 신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "충청북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006549&bnefType=all&svcId=643000000142",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 64
-    },
-    "region": "충북",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "643000000129",
     "name": "청소년 장학금 지원",
     "summary": "저소득층 및 근로청소년에게 장학금 지급",
@@ -37544,6 +37398,36 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "643000000142",
+    "name": "지역공동체일자리사업",
+    "summary": "취약계층 대상 직접일자리 지원",
+    "support": "취업 취약계층에 대한 생계지원 대책 마련과 안정적이고 지속적인 일자리 마련",
+    "target": "18세 이상인 근로능력자로서 기준 중위소득 60%이하이면서 재산 4억원 미만인 가구의 구성원(외국인등록번호를 소지한 자 포함)",
+    "deadline": "상하반기 시군 공고 신청",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "충청북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006549&bnefType=all&svcId=643000000142",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 64
+    },
+    "region": "충북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "644000000214",
     "name": "지역공동체일자리사업",
     "summary": "취업취약계층에 지역공동체 일자리 제공",
@@ -37570,32 +37454,6 @@ window.BENEFITS = [
     },
     "categories": [
       "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "650000000305",
-    "name": "저소득 한부모가족 자립 지원",
-    "summary": "저소득 한부모가족에게 중·고교 자녀학습비, 세대주 직업훈련비, 월동준비금 등 자립 지원",
-    "support": "○ 한부모가족 세대주 직업훈련비 지원 : 1인/월 30만원(최대 6개월 지원)\r\n\r\n\r\n○ 한부모가족 중지 가구(자녀 연령도래) 자립정착금 지원 : 1세대/300만원\r\n - 단 1회 지원\r\n\r\n\r\n○ 한부모가족 월동준비금 지원 : 1세대/30만원(10월 말 지급)\r\n - 최근 2년 간 지원 받은 경우 지원 제외\r\n\r\n\r\n○ 한부모가족 대학 신입생 자녀 입학금 지원: 1인/100만원\r\n- 급여신청일이 당해년도 3.31. 이전인 한부모가정 자녀\r\n\r\n\r\n○ 중·고등학생 한부모가족 자녀학습비 지원 : 1인/월10만원(최대 6개월 지원)",
-    "target": "○ 세대주 직업훈련비 : 취.창업 준비를 위한 직업훈련기관, 대학교, 학원 등에 등록하여 수강을 받는 저소득 한부모가족 세대주\r\n\r\n○ 월동준비금 : 월동준비가 극히 어려운 저소득 한부모가족\r\n\r\n○ 자립정착금 : 저소득 한부모가족 보장 중지(자녀 연령 도래 등) 세대\r\n\r\n○ 중·고등학생 자녀학습비 : 저소득 한부모가족 중․고교 재학생 자녀 (체육과목 수강시, 스포츠강좌이용권 선 지원 대상자  제외)\r\n\r\n○ 대학 신입생 입학지원금 : 급여신청일이 당해년도 3.31. 이전인 한부모가정 자녀\r\n\r\n ※ 「한부모가족지원법 」상 한부모가족에게 지원\r\n(단, 국민기초수급자 생계, 의료, 주거급여 지원대상자 제외)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005498&bnefType=all&svcId=650000000305",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 19,
-      "max": 120
-    },
-    "region": "제주",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
     ],
     "specialTarget": []
   },
@@ -37826,6 +37684,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "641000000739",
+    "name": "미래기술학교 운영 지원",
+    "summary": "경기도 미취업자 대상 미래기술 교육 통해 기업맞춤형 인재양성·취업지원",
+    "support": "경기도내 15세 이상 미취업자 대상 기술 기능 양성 훈련",
+    "target": "경기도에 거주하는 15세 이상 미취업자",
+    "deadline": "접수기관 별 상이",
+    "method": "직접입력",
+    "agency": "경기도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159417&bnefType=all&svcId=641000000739",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 15,
+      "max": 65
+    },
+    "region": "경기",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "642000000669",
     "name": "도내 대학생 장학금 지원(등록금)",
     "summary": "도내 고교출신 도내 대학생에게 등록금 지원",
@@ -37853,36 +37737,6 @@ window.BENEFITS = [
     },
     "categories": [
       "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "642000000696",
-    "name": "지역공동체일자리사업",
-    "summary": "취업취약계층에 지역공동체 일자리 제공",
-    "support": "○ 대상 : 도내 취업취약계층\r\n\r\n○ 내용 : 저소득 취약계층에 공공분야 일자리 제공을 통한 근로의욕 고취 및 생활안정 도모",
-    "target": "○ 취업취약계층",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "강원특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003409&bnefType=all&svcId=642000000696",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "강원",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
-    },
-    "categories": [
-      "일자리"
     ],
     "specialTarget": []
   },
@@ -37942,6 +37796,36 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "642000000696",
+    "name": "지역공동체일자리사업",
+    "summary": "취업취약계층에 지역공동체 일자리 제공",
+    "support": "○ 대상 : 도내 취업취약계층\r\n\r\n○ 내용 : 저소득 취약계층에 공공분야 일자리 제공을 통한 근로의욕 고취 및 생활안정 도모",
+    "target": "○ 취업취약계층",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "강원특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003409&bnefType=all&svcId=642000000696",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 120
+    },
+    "region": "강원",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "648000001025",
     "name": "여성어업인 바우처 지원",
     "summary": "여성어업인에게 문화여가 활동에 사용할 수 있는 바우처 카드 제공",
@@ -37964,6 +37848,58 @@ window.BENEFITS = [
     },
     "categories": [
       "문화"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "650000000305",
+    "name": "저소득 한부모가족 자립 지원",
+    "summary": "저소득 한부모가족에게 중·고교 자녀학습비, 세대주 직업훈련비, 월동준비금 등 자립 지원",
+    "support": "○ 한부모가족 세대주 직업훈련비 지원 : 1인/월 30만원(최대 6개월 지원)\r\n\r\n\r\n○ 한부모가족 중지 가구(자녀 연령도래) 자립정착금 지원 : 1세대/300만원\r\n - 단 1회 지원\r\n\r\n\r\n○ 한부모가족 월동준비금 지원 : 1세대/30만원(10월 말 지급)\r\n - 최근 2년 간 지원 받은 경우 지원 제외\r\n\r\n\r\n○ 한부모가족 대학 신입생 자녀 입학금 지원: 1인/100만원\r\n- 급여신청일이 당해년도 3.31. 이전인 한부모가정 자녀\r\n\r\n\r\n○ 중·고등학생 한부모가족 자녀학습비 지원 : 1인/월10만원(최대 6개월 지원)",
+    "target": "○ 세대주 직업훈련비 : 취.창업 준비를 위한 직업훈련기관, 대학교, 학원 등에 등록하여 수강을 받는 저소득 한부모가족 세대주\r\n\r\n○ 월동준비금 : 월동준비가 극히 어려운 저소득 한부모가족\r\n\r\n○ 자립정착금 : 저소득 한부모가족 보장 중지(자녀 연령 도래 등) 세대\r\n\r\n○ 중·고등학생 자녀학습비 : 저소득 한부모가족 중․고교 재학생 자녀 (체육과목 수강시, 스포츠강좌이용권 선 지원 대상자  제외)\r\n\r\n○ 대학 신입생 입학지원금 : 급여신청일이 당해년도 3.31. 이전인 한부모가정 자녀\r\n\r\n ※ 「한부모가족지원법 」상 한부모가족에게 지원\r\n(단, 국민기초수급자 생계, 의료, 주거급여 지원대상자 제외)",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005498&bnefType=all&svcId=650000000305",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 120
+    },
+    "region": "제주",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "648000001142",
+    "name": "아이돌봄서비스 본인부담금 추가 지원",
+    "summary": "아이돌봄서비스 이용 시 자부담 일부(중위소득별 10~40%)를 추가 지원",
+    "support": "아이돌봄 지원사업 이용 시 자부담(본인부담금) 일부(중위소득별 10~40%)를 추가 지원(영아종일제 서비스 및 시간제 서비스 이용 시 지원)",
+    "target": "○ 양육공백이 발생하여 아이돌봄서비스를 이용하는 가정",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "경상남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147889&bnefType=all&svcId=648000001142",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "경남",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
     ],
     "specialTarget": []
   },
@@ -38020,41 +37956,46 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "648000001142",
-    "name": "아이돌봄서비스 본인부담금 추가 지원",
-    "summary": "아이돌봄서비스 이용 시 자부담 일부(중위소득별 10~40%)를 추가 지원",
-    "support": "아이돌봄 지원사업 이용 시 자부담(본인부담금) 일부(중위소득별 10~40%)를 추가 지원(영아종일제 서비스 및 시간제 서비스 이용 시 지원)",
-    "target": "○ 양육공백이 발생하여 아이돌봄서비스를 이용하는 가정",
+    "id": "611000000129",
+    "name": "서울형 입원 생활비 지원",
+    "summary": "아파도 생계 걱정으로 제때 치료받지 못하는 노동약자를 위한 입원/검진 기간 생활비 지원",
+    "support": "ㅇ 지원대상 : 국민건강보험 지역가입자인 근로 및 사업 소득자로서 입원(입원연계 외래진료) 치료 및 국민건강보험공단 일반건강검진을 받은 서울시민\r\nㅇ 지원자격 : 소득은 기준 중위소득 100% 이하, 재산 4억원 이하\r\nㅇ 지원내용 : 연 최대 14일 생활비 지원[입원 13일(입원 연계 외래진료 3일 포함), 공단 일반건강검진 1일]\r\nㅇ 지원금액 : 1일 96,960원(’26년 서울시 생활임금 기준)",
+    "target": "ㅇ 지원대상 : 국민건강보험 지역가입자인 근로소득자 또는 사업소득자로서, 입원 및 국민건강보험공단 일반건강검진을 실시한 서울시민\r\n- [입원/검진받은 전월 포함 이전 3개월간]+[입원/검진 당월 1일부터 입원/검진 직전일까지] 기간 동안 24일 이상 근로 또는 45일 이상 개인사업 유지\r\nㅇ 선정기준 : 소득 및 재산 조사\r\n - 소득 : 기준 중위소득 100% 이하\r\n - 재산 : 4억원 이하(토지, 건축물, 주택, 임차보증금 등 일반재산액)",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "경상남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2147889&bnefType=all&svcId=648000001142",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "서울특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002480&bnefType=all&svcId=611000000129",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
       "max": 120
     },
-    "region": "경남",
+    "region": "서울",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%"
+      ],
+      "partial": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
   {
-    "id": "627000000102",
-    "name": "사랑의 그린(중고)PC  보급 지원",
-    "summary": "기초생활수급자 등에게 중고PC 보급 지원",
-    "support": "○ 공공기관, 기업 등에서 수집한 불용PC를 점검·정비 등을 통해 양품화하여, 정보취약계층 대상, 기관에 보급",
-    "target": "○ 기초생활수급자, 비영리복지단체",
-    "deadline": "3월말",
-    "method": "기타 온라인신청||직접입력",
+    "id": "627000000104",
+    "name": "환경공무직 자녀 장학금 지급",
+    "summary": "환경공무직 대학생 자녀에게 장학금 지급",
+    "support": "대구시 환경공무직 자녀 중 성적 및 예체능부문 우수 대학생에게 장학금 지급",
+    "target": "대구시 환경공무직 대학생 자녀 중\r\n\r\n1. 직전 학기 학업성적이 평균 70점 이상이거나 평균 C학점 이상인 사람\r\n2. 예·체능에 소질과 재능이 뛰어난 사람으로서 장학금 지급 연도 또는 직전 연도에 중앙정부 또는 지방자치단체, 시․도 단위 이상의 민간단체가 주관하는 국내대회나 국제대회에서 입상한 사람\r\n3. 신입생은 입학성적(수시 또는 정시 전형)이 상위 100분의 50 이내인 사람",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
     "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000359&bnefType=all&svcId=627000000102",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000418&bnefType=all&svcId=627000000104",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -38064,10 +38005,7 @@ window.BENEFITS = [
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "교육"
@@ -38106,15 +38044,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "611000000129",
-    "name": "서울형 입원 생활비 지원",
-    "summary": "아파도 생계 걱정으로 제때 치료받지 못하는 노동약자를 위한 입원/검진 기간 생활비 지원",
-    "support": "ㅇ 지원대상 : 국민건강보험 지역가입자인 근로 및 사업 소득자로서 입원(입원연계 외래진료) 치료 및 국민건강보험공단 일반건강검진을 받은 서울시민\r\nㅇ 지원자격 : 소득은 기준 중위소득 100% 이하, 재산 4억원 이하\r\nㅇ 지원내용 : 연 최대 14일 생활비 지원[입원 13일(입원 연계 외래진료 3일 포함), 공단 일반건강검진 1일]\r\nㅇ 지원금액 : 1일 96,960원(’26년 서울시 생활임금 기준)",
-    "target": "ㅇ 지원대상 : 국민건강보험 지역가입자인 근로소득자 또는 사업소득자로서, 입원 및 국민건강보험공단 일반건강검진을 실시한 서울시민\r\n- [입원/검진받은 전월 포함 이전 3개월간]+[입원/검진 당월 1일부터 입원/검진 직전일까지] 기간 동안 24일 이상 근로 또는 45일 이상 개인사업 유지\r\nㅇ 선정기준 : 소득 및 재산 조사\r\n - 소득 : 기준 중위소득 100% 이하\r\n - 재산 : 4억원 이하(토지, 건축물, 주택, 임차보증금 등 일반재산액)",
+    "id": "611000000181",
+    "name": "돌봄SOS 사업 운영",
+    "summary": "긴급·일시적인 돌봄이 필요한 시민에게 맞춤형 돌봄서비스를 제공함으로써 돌봄사각지대 해소",
+    "support": "ㅇ 사업대상 : 돌봄이 필요한 시민\r\n  - 기본적으로 모든 성인 서울시민이 사업 대상이나, 서비스 제공은 돌봄매니저의 현장방문을 통한 시급･심각성 등 적격성을 판단하여 결정\r\nㅇ 사업내용 : 신청·발굴된 돌봄 대상자에게 돌봄매니저 방문, 맞춤형 서비스 지원\r\n  - 기준중위소득 100% 이하 시민에게 서비스 비용 전액 지원, 그 외 시민 자부담\r\n  - 1인 연간 최대지원 금액 : 1,800,000원\r\nㅇ 돌봄SOS 제공 서비스\r\n  - 5대 단기 돌봄서비스 : 일시재가, 단기시설, 동행지원, 주거편의, 식사배달\r\nㅇ 사업절차 : 신청·접수 → 돌봄매니저 현장확인 → 돌봄계획수립 → 서비스 제공\r\n  - 신청문의 : 거주지 동주민센터 또는 다산콜센터(☎02-120)",
+    "target": "ㅇ 사업대상 : 돌봄이 필요한 시민\r\nㅇ 비용지원 : 중위소득 100%이하 서비스 비용 전액 지원, 그 외 시민 자부담\r\nㅇ 돌봄SOS 서비스 이용자 적격 판단 기준\r\n  1. 서비스 신청 현재 이용자 혼자 거동하기 어렵거나 독립적인 일상생활 수행이 어려운 경우\r\n  2. 서비스 신청 현재 이용자를 수발할 수 있는 가족 등이 부재하거나 수발할 수 없는 경우\r\n  3. 서비스 신청 현재 공적 돌봄서비스를 이용하지 않거나 서비스 이용 중 위급상황 발생으로 돌봄 공백이 발생한 경우\r\n  4. 서비스 신청 기준 최근 1~3개월 이내 돌봄이 필요한 변화사항이 발생한 경우",
     "deadline": "상시신청",
     "method": "기타 온라인신청||방문신청",
     "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002480&bnefType=all&svcId=611000000129",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109824&bnefType=all&svcId=611000000181",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -38127,7 +38065,8 @@ window.BENEFITS = [
       "brackets": [
         "0~50%",
         "51~75%",
-        "76~100%"
+        "76~100%",
+        "101~200%"
       ],
       "partial": true
     },
@@ -38192,15 +38131,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "611000000181",
-    "name": "돌봄SOS 사업 운영",
-    "summary": "긴급·일시적인 돌봄이 필요한 시민에게 맞춤형 돌봄서비스를 제공함으로써 돌봄사각지대 해소",
-    "support": "ㅇ 사업대상 : 돌봄이 필요한 시민\r\n  - 기본적으로 모든 성인 서울시민이 사업 대상이나, 서비스 제공은 돌봄매니저의 현장방문을 통한 시급･심각성 등 적격성을 판단하여 결정\r\nㅇ 사업내용 : 신청·발굴된 돌봄 대상자에게 돌봄매니저 방문, 맞춤형 서비스 지원\r\n  - 기준중위소득 100% 이하 시민에게 서비스 비용 전액 지원, 그 외 시민 자부담\r\n  - 1인 연간 최대지원 금액 : 1,800,000원\r\nㅇ 돌봄SOS 제공 서비스\r\n  - 5대 단기 돌봄서비스 : 일시재가, 단기시설, 동행지원, 주거편의, 식사배달\r\nㅇ 사업절차 : 신청·접수 → 돌봄매니저 현장확인 → 돌봄계획수립 → 서비스 제공\r\n  - 신청문의 : 거주지 동주민센터 또는 다산콜센터(☎02-120)",
-    "target": "ㅇ 사업대상 : 돌봄이 필요한 시민\r\nㅇ 비용지원 : 중위소득 100%이하 서비스 비용 전액 지원, 그 외 시민 자부담\r\nㅇ 돌봄SOS 서비스 이용자 적격 판단 기준\r\n  1. 서비스 신청 현재 이용자 혼자 거동하기 어렵거나 독립적인 일상생활 수행이 어려운 경우\r\n  2. 서비스 신청 현재 이용자를 수발할 수 있는 가족 등이 부재하거나 수발할 수 없는 경우\r\n  3. 서비스 신청 현재 공적 돌봄서비스를 이용하지 않거나 서비스 이용 중 위급상황 발생으로 돌봄 공백이 발생한 경우\r\n  4. 서비스 신청 기준 최근 1~3개월 이내 돌봄이 필요한 변화사항이 발생한 경우",
+    "id": "611000000182",
+    "name": "지역사회서비스투자사업",
+    "summary": "지역사회 주도로 지역 특성 및 주민 수요에 맞는 서비스 개발,제공",
+    "support": "○ 기준 중위소득 140% 이하 가구를 대상으로 (일부 사업 예외 적용) 주민 수요에 맞는 서비스 개발 및 제공\r\n  - 아동청소년 심리지원서비스\r\n  - 시각장애인 안마서비스\r\n  - 정신건강 토탈케어서비스\r\n  - 아동청소년 정서발달지원서비스\r\n  - 영유아 발달지원서비스\r\n  - 부모 성장을 위한 심리지원 서비스\r\n  - 장애인보조기기 렌탈 서비스\r\n  - 우리아이 꿈 그리기 꿈 부르기 서비스\r\n  - 성인장애인 건강을 위한 맞춤운동서비스\r\n  - 아동청소년 비전형성지원서비스\r\n  - 어린이 베토벤, 피카소 따라잡기\r\n  - 노는 은평, 크는 아이\r\n  - 장애아동청소년 자립생활역량강화서비스\r\n  - 아동 예술 멘토링 지원 서비스\r\n  - 어르신 정서 지원 서비스\r\n\r\n○ 이용방법 : 바우처 전용카드를 서비스 대상자 명의로 발급·사용",
+    "target": "○ 기준중위소득 140% 이하 가구 원칙 (일부사업 예외적용)",
     "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
+    "method": "방문신청",
     "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109824&bnefType=all&svcId=611000000181",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110120&bnefType=all&svcId=611000000182",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -38276,15 +38215,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "611000000182",
-    "name": "지역사회서비스투자사업",
-    "summary": "지역사회 주도로 지역 특성 및 주민 수요에 맞는 서비스 개발,제공",
-    "support": "○ 기준 중위소득 140% 이하 가구를 대상으로 (일부 사업 예외 적용) 주민 수요에 맞는 서비스 개발 및 제공\r\n  - 아동청소년 심리지원서비스\r\n  - 시각장애인 안마서비스\r\n  - 정신건강 토탈케어서비스\r\n  - 아동청소년 정서발달지원서비스\r\n  - 영유아 발달지원서비스\r\n  - 부모 성장을 위한 심리지원 서비스\r\n  - 장애인보조기기 렌탈 서비스\r\n  - 우리아이 꿈 그리기 꿈 부르기 서비스\r\n  - 성인장애인 건강을 위한 맞춤운동서비스\r\n  - 아동청소년 비전형성지원서비스\r\n  - 어린이 베토벤, 피카소 따라잡기\r\n  - 노는 은평, 크는 아이\r\n  - 장애아동청소년 자립생활역량강화서비스\r\n  - 아동 예술 멘토링 지원 서비스\r\n  - 어르신 정서 지원 서비스\r\n\r\n○ 이용방법 : 바우처 전용카드를 서비스 대상자 명의로 발급·사용",
-    "target": "○ 기준중위소득 140% 이하 가구 원칙 (일부사업 예외적용)",
+    "id": "611000019640",
+    "name": "서울마음편의점",
+    "summary": "외로움, 고립감을 느끼는 서울시민을 위한 소통 및 상담 공간",
+    "support": "□ 서울마음편의점이란?\r\n\r\n＊외로운 서울시민 누구나 편하게 방문하여 이야기 나눌 수 있고, 외로움 자가진단·상담을 하면서 관련 정보도 얻어갈 수 있는 소통 및 상담공간\r\n\r\n○ 외로움 자가 진단, 고립 경험 당사자 등과 상담 및 고립회복 경험 공유,외로움 해소를 위한 맞춤 서비스 연계 및 정보 지원\r\n\r\n○라면 등 간단한 식품과 건강기구 등을 비치하고, 지점별 관련 프로그램 및 커뮤니티 참여 등 외로운 시민 누구나 편하게 소통할 수 있는 사회적 교류 공간으로 운영\r\n\r\n○ 사업장소 :  종합사회복지관 17개소, 1인가구지원센터 2개소",
+    "target": "○ 외로운 서울시민 누구나",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110120&bnefType=all&svcId=611000000182",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159263&bnefType=all&svcId=611000019640",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -38294,13 +38233,7 @@ window.BENEFITS = [
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -38334,21 +38267,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "611000019640",
-    "name": "서울마음편의점",
-    "summary": "외로움, 고립감을 느끼는 서울시민을 위한 소통 및 상담 공간",
-    "support": "□ 서울마음편의점이란?\r\n\r\n＊외로운 서울시민 누구나 편하게 방문하여 이야기 나눌 수 있고, 외로움 자가진단·상담을 하면서 관련 정보도 얻어갈 수 있는 소통 및 상담공간\r\n\r\n○ 외로움 자가 진단, 고립 경험 당사자 등과 상담 및 고립회복 경험 공유,외로움 해소를 위한 맞춤 서비스 연계 및 정보 지원\r\n\r\n○라면 등 간단한 식품과 건강기구 등을 비치하고, 지점별 관련 프로그램 및 커뮤니티 참여 등 외로운 시민 누구나 편하게 소통할 수 있는 사회적 교류 공간으로 운영\r\n\r\n○ 사업장소 :  종합사회복지관 17개소, 1인가구지원센터 2개소",
-    "target": "○ 외로운 서울시민 누구나",
+    "id": "626000000142",
+    "name": "여성폭력피해자지원",
+    "summary": "24일 365일 상담 및 긴급피난처 운영",
+    "support": "○ 여성폭력피해자 상담 및 긴급피난처 지원",
+    "target": "○ 여성폭력피해자 및 동반가족",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159263&bnefType=all&svcId=611000019640",
+    "method": "직접입력",
+    "agency": "부산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005428&bnefType=all&svcId=626000000142",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
       "max": 120
     },
-    "region": "서울",
+    "region": "부산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -38412,18 +38345,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "626000000142",
-    "name": "여성폭력피해자지원",
-    "summary": "24일 365일 상담 및 긴급피난처 운영",
-    "support": "○ 여성폭력피해자 상담 및 긴급피난처 지원",
-    "target": "○ 여성폭력피해자 및 동반가족",
+    "id": "626000000153",
+    "name": "한부모가족지원사업단 운영",
+    "summary": "한부모가족 맞춤형 서비스 제공",
+    "support": "○ 면접교섭서비스 : 양육부모-자녀간 만남시 집단·개별 프로그램 제공\r\n○ 양육비이행 지원 : 상담 및 신청지원\r\n○ 상담·정보제공, 부모교육, 자조모임, 정서지원, 가족프로그램 지원 등\r\n○ 가사지원서비스",
+    "target": "○ 한부모가족 (소득수준 무관) \r\n    - 단, 일부 지원서비스에 대해서는 지원기준이 있으므로 전화상담 필요",
     "deadline": "상시신청",
-    "method": "직접입력",
+    "method": "기타 온라인신청||방문신청||직접입력",
     "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005428&bnefType=all&svcId=626000000142",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810209&bnefType=all&svcId=626000000153",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 19,
       "max": 120
     },
     "region": "부산",
@@ -38496,25 +38429,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "626000000153",
-    "name": "한부모가족지원사업단 운영",
-    "summary": "한부모가족 맞춤형 서비스 제공",
-    "support": "○ 면접교섭서비스 : 양육부모-자녀간 만남시 집단·개별 프로그램 제공\r\n○ 양육비이행 지원 : 상담 및 신청지원\r\n○ 상담·정보제공, 부모교육, 자조모임, 정서지원, 가족프로그램 지원 등\r\n○ 가사지원서비스",
-    "target": "○ 한부모가족 (소득수준 무관) \r\n    - 단, 일부 지원서비스에 대해서는 지원기준이 있으므로 전화상담 필요",
+    "id": "626000000613",
+    "name": "저소득층 화재피해주민 지원",
+    "summary": "저소득층 대상 화재피해주민 지원\r\n(심리상담, 임시거처, 생활안정자금, 119안전하우스)",
+    "support": "부산광역시 저소득층 화재피해주민 지원에 관한 조례\r\n1. 지원대상\r\n  가. 신청대상: 부산시에 거주하고 화재피해를 입은 「국민기초생활 보장법」에 따른 수급자 또는 차상위계층*으로서, 18세 미만 아동, 65세 노인, 장애의 정도가 심한 장애인**이 속한 가구\r\n     *차상위계층: 해당연도 기준 중위소득 50%\r\n     ** 장애의 정도: 장애인복지법 시행규칙 [별표1] 각 유형별 장애의 정도가 심한 장애인\r\n \r\n 나. 제외대상\r\n  1) 타인의 실화로 인한 피해로 배상청구 및 보상이 가능할 경우\r\n  2) 화재원인이 신청인(지원대상자)의 방화(의심)인 경우\r\n  3) 119안전기금 등의 생활안정자금 지원을 받은 경우\r\n  4) 다른 법률에 따라 동일하거나 유사한 지원을 받은 경우\r\n\r\n○ 생활안정자금 지원\r\n - 화재로 재산피해를 입은 저소득층 시민을 대상으로 생활안정자금 지원\r\n - 화재피해액(화재조사서) 이내로 최대 500만원 지원\r\n - 지원대상자 계좌 입금\r\n - 지급결정: 소방재난본부 자체 심의회 개최 가/부 결정\r\n\r\n○ 119안전하우스 지원\r\n - 화재로 인해 전소된 주택을 수리, 보수 지원\r\n - 신청자 본인 거주 필요\r\n - 본인소유 주택: 건축물대장(건축물 미등재 대상 제외) 및 토지대장\r\n - 임대주택 : 임대계약서(신청 월부터 5년간 계약서)\r\n - 지원금액 : 화재피해액(화재조사서) 이내로 최대 2,000만원 \r\n - 지원방법 : 입찰 또는 수의계약  \r\n - 지급결정 : 소방재난본부 자체 심의회 개최 가/부 결정\r\n\r\n○ 심리회복 지원\r\n - 화재로 인해 피해 입은 시민의 심리회복 상담 지원\r\n - 지원방법: 서류심사 후 심리상담 기관‧단체 의뢰(실비지급)\r\n\r\n○ 임시거처 지원(7일 이내 숙박비)\r\n - 화재로 인해 피해 입은 시민의 임시거처 지원\r\n - 최대 7일 이내 숙박비 지원  \r\n - 지원방법 : 임시거처의 소유자 또는 관리자 등 관계인에게 지급\r\n - 임시거처 수 : 2인 당 1실\r\n - 지원금액 : 공무원 여비 규정 국내여비 제2호 숙박비 준하여 지급",
+    "target": "○ 부산광역시에 발생한 화재로 인하여 직접적인 피해를 입은 부산광역시에 주소를 둔 시민\r\n - 「국민기초생활보장법」에 따른 수급자 또는 차상위계층\r\n - 그 밖에 부산광역시 화재피해주민 지원위원회 심의를 통해 피해복구 지원이 필요하다고 인정한 자",
     "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청||직접입력",
+    "method": "정부24온라인신청||기타 온라인신청||방문신청",
     "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810209&bnefType=all&svcId=626000000153",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2120001&bnefType=all&svcId=626000000613",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 0,
       "max": 120
     },
     "region": "부산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -38551,18 +38487,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "641000000739",
-    "name": "미래기술학교 운영 지원",
-    "summary": "경기도 미취업자 대상 미래기술 교육 통해 기업맞춤형 인재양성·취업지원",
-    "support": "경기도내 15세 이상 미취업자 대상 기술 기능 양성 훈련",
-    "target": "경기도에 거주하는 15세 이상 미취업자",
+    "id": "641000000742",
+    "name": "미래 성장산업 취업전환 지원",
+    "summary": "친환경 자동차 정비 및 미래 에너지 운영 인력 양성으로 미래산업 대비",
+    "support": "친환경 자동차 정비 및 미래 에너지 운영 인력 양성",
+    "target": "경기도 내 19세 이상 미취업자",
     "deadline": "접수기관 별 상이",
-    "method": "직접입력",
+    "method": "기타 온라인신청",
     "agency": "경기도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159417&bnefType=all&svcId=641000000739",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159420&bnefType=all&svcId=641000000742",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 15,
+      "min": 19,
       "max": 65
     },
     "region": "경기",
@@ -38572,33 +38508,31 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "교육",
+      "일자리"
     ],
     "specialTarget": []
   },
   {
-    "id": "626000000613",
-    "name": "저소득층 화재피해주민 지원",
-    "summary": "저소득층 대상 화재피해주민 지원\r\n(심리상담, 임시거처, 생활안정자금, 119안전하우스)",
-    "support": "부산광역시 저소득층 화재피해주민 지원에 관한 조례\r\n1. 지원대상\r\n  가. 신청대상: 부산시에 거주하고 화재피해를 입은 「국민기초생활 보장법」에 따른 수급자 또는 차상위계층*으로서, 18세 미만 아동, 65세 노인, 장애의 정도가 심한 장애인**이 속한 가구\r\n     *차상위계층: 해당연도 기준 중위소득 50%\r\n     ** 장애의 정도: 장애인복지법 시행규칙 [별표1] 각 유형별 장애의 정도가 심한 장애인\r\n \r\n 나. 제외대상\r\n  1) 타인의 실화로 인한 피해로 배상청구 및 보상이 가능할 경우\r\n  2) 화재원인이 신청인(지원대상자)의 방화(의심)인 경우\r\n  3) 119안전기금 등의 생활안정자금 지원을 받은 경우\r\n  4) 다른 법률에 따라 동일하거나 유사한 지원을 받은 경우\r\n\r\n○ 생활안정자금 지원\r\n - 화재로 재산피해를 입은 저소득층 시민을 대상으로 생활안정자금 지원\r\n - 화재피해액(화재조사서) 이내로 최대 500만원 지원\r\n - 지원대상자 계좌 입금\r\n - 지급결정: 소방재난본부 자체 심의회 개최 가/부 결정\r\n\r\n○ 119안전하우스 지원\r\n - 화재로 인해 전소된 주택을 수리, 보수 지원\r\n - 신청자 본인 거주 필요\r\n - 본인소유 주택: 건축물대장(건축물 미등재 대상 제외) 및 토지대장\r\n - 임대주택 : 임대계약서(신청 월부터 5년간 계약서)\r\n - 지원금액 : 화재피해액(화재조사서) 이내로 최대 2,000만원 \r\n - 지원방법 : 입찰 또는 수의계약  \r\n - 지급결정 : 소방재난본부 자체 심의회 개최 가/부 결정\r\n\r\n○ 심리회복 지원\r\n - 화재로 인해 피해 입은 시민의 심리회복 상담 지원\r\n - 지원방법: 서류심사 후 심리상담 기관‧단체 의뢰(실비지급)\r\n\r\n○ 임시거처 지원(7일 이내 숙박비)\r\n - 화재로 인해 피해 입은 시민의 임시거처 지원\r\n - 최대 7일 이내 숙박비 지원  \r\n - 지원방법 : 임시거처의 소유자 또는 관리자 등 관계인에게 지급\r\n - 임시거처 수 : 2인 당 1실\r\n - 지원금액 : 공무원 여비 규정 국내여비 제2호 숙박비 준하여 지급",
-    "target": "○ 부산광역시에 발생한 화재로 인하여 직접적인 피해를 입은 부산광역시에 주소를 둔 시민\r\n - 「국민기초생활보장법」에 따른 수급자 또는 차상위계층\r\n - 그 밖에 부산광역시 화재피해주민 지원위원회 심의를 통해 피해복구 지원이 필요하다고 인정한 자",
+    "id": "626000000664",
+    "name": "부산시민 무료법률상담서비스",
+    "summary": "법률 상담이 필요한 분을 위하여 법률 전문가인 변호사와 연계, 무료 법률 상담을 실시",
+    "support": "○ 운영일시 : 매주 화요일ㆍ목요일\r\n  - 오전 상담 : 10:00∼12:00, 오후 상담 : 14:00∼16:00\r\n○ 상담장소 : 부산광역시청 1층 무료법률상담실\r\n○ 신청대상 : 부산광역시에 주소 또는 거소를 둔 사람\r\n○ 상담분야\r\n - 시민의 일상생활과 관련된 민사ㆍ형사ㆍ가사사건에 관한 사항\r\n - 그 밖의 생활법률 및 각종 법령의 해석에 관한 사항\r\n○ 상담방법 : 전화 또는 방문 상담\r\n○ 신청방법 : 사전예약 필수\r\n - 예약접수 : 부산시 법무담당관실(☎888-2297, 2296, 2299)\r\n   위 번호는 상담 예약 전용이며, 해당 번호로는 법률상담이 진행되지 않습니다.",
+    "target": "○ 법률 상담이 필요한 부산 시민",
     "deadline": "상시신청",
-    "method": "정부24온라인신청||기타 온라인신청||방문신청",
+    "method": "직접입력",
     "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2120001&bnefType=all&svcId=626000000613",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159832&bnefType=all&svcId=626000000664",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 18,
       "max": 120
     },
     "region": "부산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -38658,21 +38592,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "626000000664",
-    "name": "부산시민 무료법률상담서비스",
-    "summary": "법률 상담이 필요한 분을 위하여 법률 전문가인 변호사와 연계, 무료 법률 상담을 실시",
-    "support": "○ 운영일시 : 매주 화요일ㆍ목요일\r\n  - 오전 상담 : 10:00∼12:00, 오후 상담 : 14:00∼16:00\r\n○ 상담장소 : 부산광역시청 1층 무료법률상담실\r\n○ 신청대상 : 부산광역시에 주소 또는 거소를 둔 사람\r\n○ 상담분야\r\n - 시민의 일상생활과 관련된 민사ㆍ형사ㆍ가사사건에 관한 사항\r\n - 그 밖의 생활법률 및 각종 법령의 해석에 관한 사항\r\n○ 상담방법 : 전화 또는 방문 상담\r\n○ 신청방법 : 사전예약 필수\r\n - 예약접수 : 부산시 법무담당관실(☎888-2297, 2296, 2299)\r\n   위 번호는 상담 예약 전용이며, 해당 번호로는 법률상담이 진행되지 않습니다.",
-    "target": "○ 법률 상담이 필요한 부산 시민",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159832&bnefType=all&svcId=626000000664",
+    "id": "641000000117",
+    "name": "동물등록제비용지원",
+    "summary": "등록대상동물에 대한 내장형 무선식별장치 등록비용 지원",
+    "support": "○ 등록대상동물에 대한 내장칩 동물등록 비용 지원 (선착순 지원)\r\n - 지원내용 : 경기도 내 등록대상동물에 대한 내장형 무선식별장치 등록비용 지원\r\n - 지원대상 : 경기도민이 소유한 ① 2개월령 이상 된 개, ② 고양이\r\n - 안내사항 : 동물등록 관련 진료상담 비용(1만원 이하) 청구",
+    "target": "○ 등록대상동물(개, 고양이)",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "경기도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000940&bnefType=all&svcId=641000000117",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 19,
       "max": 120
     },
-    "region": "부산",
+    "region": "경기",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -38740,18 +38674,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "641000000117",
-    "name": "동물등록제비용지원",
-    "summary": "등록대상동물에 대한 내장형 무선식별장치 등록비용 지원",
-    "support": "○ 등록대상동물에 대한 내장칩 동물등록 비용 지원 (선착순 지원)\r\n - 지원내용 : 경기도 내 등록대상동물에 대한 내장형 무선식별장치 등록비용 지원\r\n - 지원대상 : 경기도민이 소유한 ① 2개월령 이상 된 개, ② 고양이\r\n - 안내사항 : 동물등록 관련 진료상담 비용(1만원 이하) 청구",
-    "target": "○ 등록대상동물(개, 고양이)",
-    "deadline": "접수기관 별 상이",
+    "id": "641000000672",
+    "name": "경기도 서민금융복지지원센터 운영 지원",
+    "summary": "채무조정 지원, 재무상담, 금융복지상담 및 연계, 찾아가는 금융복지상담",
+    "support": "금융취약계층을 대상으로 채무조정 지원, 재무상담, 금융복지상담 및 연계, 찾아가는 금융복지상담 지원",
+    "target": "경기도 내 금융취약계층",
+    "deadline": "상시신청",
     "method": "방문신청",
     "agency": "경기도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000940&bnefType=all&svcId=641000000117",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2143621&bnefType=all&svcId=641000000672",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 0,
       "max": 120
     },
     "region": "경기",
@@ -38829,15 +38763,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "641000000672",
-    "name": "경기도 서민금융복지지원센터 운영 지원",
-    "summary": "채무조정 지원, 재무상담, 금융복지상담 및 연계, 찾아가는 금융복지상담",
-    "support": "금융취약계층을 대상으로 채무조정 지원, 재무상담, 금융복지상담 및 연계, 찾아가는 금융복지상담 지원",
-    "target": "경기도 내 금융취약계층",
+    "id": "641000000730",
+    "name": "누구나 돌봄",
+    "summary": "돌봄이 필요한 도민에게 인당 연 최대 1,500천원 한도 돌봄서비스 제공",
+    "support": "○ 지원비용 : 인당 연 최대 1,500천원 한도 돌봄서비스 제공\r\n※ 중위소득 120%이하 전액지원, 120%초과~150%이하 50%지원, 150%초과 자부담\r\n\r\n○ 돌봄분야\r\n - 기본형 5개 분야,  확대형 3개 분야  (※ 확대형 : 시군 자율선택)\r\n - 기본형<5개> : 생활돌봄, 동행돌봄, 주거안전, 식사지원, 일시보호\r\n - 확대형<3개> : 재활돌봄, 심리상담, 방문의료 \r\n\r\n① 생활돌봄서비스\t : 갑작스러운 사고 등 돌봄공백이 발생한 경우, 대상자 돌봄 서비스\r\n - 서비스 비용: 1시간 미만 17,450원\r\n - 이용한도 : 연간 최대 60시간(일/8시간까지 가능, 원칙상 60일 이내)\r\n\r\n② 동행돌봄서비스\t: 거동불편, 질병 등으로 필수적 외출이 필요한 경우, 동행돌봄 서비스\r\n - 서비스 비용:1시간 미만 17,410원\r\n - 이용한도 : 연간 최대 60시간(일/8시간까지 가능, 원칙상 60일 이내)\r\n\r\n③ 주거안전서비스\t: 독거 어르신 등 대상자의 가정 내 간단한 수리·보수 관련 서비스 및 대청소, 대형세탁, 소독·방역 서비스\r\n - 서비스 비용:1시간 미만 17,410원\r\n - 이용한도 : 연간 최대 60시간(일/8시간까지 가능)\r\n\r\n④ 식사지원서비스\t: 대상자의 기본적인 식생활 유지가 곤란한 경우, 도시락제공 서비스\r\n - 서비스 비용:1식당 11,000원\r\n - 이용한도  : 일 1~3식(연 최대 45식, 원칙상 60일 이내)\r\n\r\n⑤ 일시보호서비스\t: 가정 내 돌봄이 어려운 경우, 일정기간 시설보호 서비스\r\n - 서비스 비용:1일 74,060원\r\n - 이용한도  : 연간 최대 15일 이내\r\n\r\n⑥ 재활돌봄서비스\t: 일상생활 수행능력 향상이 필요한 경우, 맞춤형재활서비스 제공\r\n - 서비스 비용:1시간 60,000원\r\n - 이용한도  : 연간 최대 10회 이내(1주/1~2회에 1시간 이내)\r\n\r\n⑦ 심리상담서비스\t: 일상생활과 관련하여 심리적 어려움에 처한 경우, 심리상담제공\r\n - 서비스 비용:1시간 60,000원\r\n - 이용한도  : 연간 최대 10회 이내(1주/1~2회에 1시간이내)\r\n\r\n⑧ 방문의료서비스 : 거동 불편 등으로 병원방문이 어려운 경우, 의료진이 가정방문 진료 \r\n - 서비스 비용: 방문진료 본인부담금 (1회 5만원 내외)\r\n - 이용한도  : 월 6회 이내 (원칙상 60일 이내)",
+    "target": "○ 돌봄이 필요한 31개 시·군 도민 누구나\r\n\r\n○ 적격 판단 기준  ( ※ 3가지 위기 상황 모두 충족하여야 지원 가능)\r\n - 혼자 거동이 어렵거나 독립적인 일상생활 수행이 어려운 경우\r\n - 수발 할 수 있는 가족 등이 없거나 수발 할 수 없는 경우\r\n - 공적 돌봄 서비스를 이용하지 않거나 서비스 이용 중 불가피한 공백이 발생한 경우",
     "deadline": "상시신청",
-    "method": "방문신청",
+    "method": "기타 온라인신청||방문신청||직접입력",
     "agency": "경기도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2143621&bnefType=all&svcId=641000000672",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2158817&bnefType=all&svcId=641000000730",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -38881,54 +38815,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "650000000230",
-    "name": "조손가정 학습 지원",
-    "summary": "경제적으로 어려운 조손 가정에 아동 교육 프로그램 지원",
-    "support": "○ 조손 가정 아동 교육 : 학습, 미술교육, NIE프로그램",
-    "target": "○ 경제적으로 어려운 조손 가정",
-    "deadline": "보조사업으로 공모를 통해 신청(통상적 공모시기 : 2월)",
-    "method": "신청불필요",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000781&bnefType=all&svcId=650000000230",
+    "id": "648000001074",
+    "name": "지역공동체일자리사업",
+    "summary": "○ 참여자 인건비, 4대보험료 등 지원",
+    "support": "○ 참여자 인건비, 4대보험료 등 지원",
+    "target": "○ 기준중위소득 60%이하이면서 재산 3억원 이하인 자",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "경상남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005775&bnefType=all&svcId=648000001074",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 120
+      "min": 18,
+      "max": 65
     },
-    "region": "제주",
+    "region": "경남",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
-      "교육"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "641000000730",
-    "name": "누구나 돌봄",
-    "summary": "돌봄이 필요한 도민에게 인당 연 최대 1,500천원 한도 돌봄서비스 제공",
-    "support": "○ 지원비용 : 인당 연 최대 1,500천원 한도 돌봄서비스 제공\r\n※ 중위소득 120%이하 전액지원, 120%초과~150%이하 50%지원, 150%초과 자부담\r\n\r\n○ 돌봄분야\r\n - 기본형 5개 분야,  확대형 3개 분야  (※ 확대형 : 시군 자율선택)\r\n - 기본형<5개> : 생활돌봄, 동행돌봄, 주거안전, 식사지원, 일시보호\r\n - 확대형<3개> : 재활돌봄, 심리상담, 방문의료 \r\n\r\n① 생활돌봄서비스\t : 갑작스러운 사고 등 돌봄공백이 발생한 경우, 대상자 돌봄 서비스\r\n - 서비스 비용: 1시간 미만 17,450원\r\n - 이용한도 : 연간 최대 60시간(일/8시간까지 가능, 원칙상 60일 이내)\r\n\r\n② 동행돌봄서비스\t: 거동불편, 질병 등으로 필수적 외출이 필요한 경우, 동행돌봄 서비스\r\n - 서비스 비용:1시간 미만 17,410원\r\n - 이용한도 : 연간 최대 60시간(일/8시간까지 가능, 원칙상 60일 이내)\r\n\r\n③ 주거안전서비스\t: 독거 어르신 등 대상자의 가정 내 간단한 수리·보수 관련 서비스 및 대청소, 대형세탁, 소독·방역 서비스\r\n - 서비스 비용:1시간 미만 17,410원\r\n - 이용한도 : 연간 최대 60시간(일/8시간까지 가능)\r\n\r\n④ 식사지원서비스\t: 대상자의 기본적인 식생활 유지가 곤란한 경우, 도시락제공 서비스\r\n - 서비스 비용:1식당 11,000원\r\n - 이용한도  : 일 1~3식(연 최대 45식, 원칙상 60일 이내)\r\n\r\n⑤ 일시보호서비스\t: 가정 내 돌봄이 어려운 경우, 일정기간 시설보호 서비스\r\n - 서비스 비용:1일 74,060원\r\n - 이용한도  : 연간 최대 15일 이내\r\n\r\n⑥ 재활돌봄서비스\t: 일상생활 수행능력 향상이 필요한 경우, 맞춤형재활서비스 제공\r\n - 서비스 비용:1시간 60,000원\r\n - 이용한도  : 연간 최대 10회 이내(1주/1~2회에 1시간 이내)\r\n\r\n⑦ 심리상담서비스\t: 일상생활과 관련하여 심리적 어려움에 처한 경우, 심리상담제공\r\n - 서비스 비용:1시간 60,000원\r\n - 이용한도  : 연간 최대 10회 이내(1주/1~2회에 1시간이내)\r\n\r\n⑧ 방문의료서비스 : 거동 불편 등으로 병원방문이 어려운 경우, 의료진이 가정방문 진료 \r\n - 서비스 비용: 방문진료 본인부담금 (1회 5만원 내외)\r\n - 이용한도  : 월 6회 이내 (원칙상 60일 이내)",
-    "target": "○ 돌봄이 필요한 31개 시·군 도민 누구나\r\n\r\n○ 적격 판단 기준  ( ※ 3가지 위기 상황 모두 충족하여야 지원 가능)\r\n - 혼자 거동이 어렵거나 독립적인 일상생활 수행이 어려운 경우\r\n - 수발 할 수 있는 가족 등이 없거나 수발 할 수 없는 경우\r\n - 공적 돌봄 서비스를 이용하지 않거나 서비스 이용 중 불가피한 공백이 발생한 경우",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청||직접입력",
-    "agency": "경기도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2158817&bnefType=all&svcId=641000000730",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "경기",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -38952,6 +38864,37 @@ window.BENEFITS = [
     "regionCheck": false,
     "income": {
       "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "642000000722",
+    "name": "지역사회서비스 지원",
+    "summary": "지역주민대상 바우처 서비스 제공(지역사회서비스, 가사간병 방문지원, 일상돌봄, 긴급돌봄)",
+    "support": "○ 지역사회서비스 : 아동,노인,장애인 신체건강관리, 아동역량개발 등 바우처 서비스\r\n○ 가사간병방문지원 : 65세 미만 취약계층(기초생활수급자, 차상위계층)대상 가사간병 서비스\r\n○ 일상돌봄서비스지원 : 질병, 고립 등으로 일상생활에 돌봄이 필요한 청(소)년중장년(13~64세) 또는 질병·정신질환 등을 앓고 있는 가족을 돌보거나 그로 인해 생계책임을 지고 있는 청(소)년(39세 이하) 대상 서비스\r\n○ 긴급돌봄 지원 : 질병, 주돌봄자 부재(사망, 입원 등) 등으로 긴급돌봄이 필요한 위기상황이 발생했으나, 기존 서비스로 돌봄을 받기 어려운 자(13세 이상)",
+    "target": "○ 지역사회서비스 : 기준 중위소득별, 서비스별 상이(본인부담금 10% 이상)\r\n\r\n○ 가사간병 : 만 65세 미만자 중 차상위계층, 생계의료주거교육급여 수급자 등\r\n\r\n○ 일상돌봄 : 돌봄 필요 청·중장년(13~64세), 가족돌봄청년(39세 이하)\r\n\r\n○ 긴급돌봄 : 질병, 주돌봄자 부재(사망, 입원 등) 등으로 긴급돌봄이 필요한 13세 이상 국민",
+    "deadline": "연중(수시) → 시군청 복지 부서로 직접문의",
+    "method": "방문신청",
+    "agency": "강원특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005660&bnefType=all&svcId=642000000722",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "강원",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -39011,30 +38954,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "642000000722",
-    "name": "지역사회서비스 지원",
-    "summary": "지역주민대상 바우처 서비스 제공(지역사회서비스, 가사간병 방문지원, 일상돌봄, 긴급돌봄)",
-    "support": "○ 지역사회서비스 : 아동,노인,장애인 신체건강관리, 아동역량개발 등 바우처 서비스\r\n○ 가사간병방문지원 : 65세 미만 취약계층(기초생활수급자, 차상위계층)대상 가사간병 서비스\r\n○ 일상돌봄서비스지원 : 질병, 고립 등으로 일상생활에 돌봄이 필요한 청(소)년중장년(13~64세) 또는 질병·정신질환 등을 앓고 있는 가족을 돌보거나 그로 인해 생계책임을 지고 있는 청(소)년(39세 이하) 대상 서비스\r\n○ 긴급돌봄 지원 : 질병, 주돌봄자 부재(사망, 입원 등) 등으로 긴급돌봄이 필요한 위기상황이 발생했으나, 기존 서비스로 돌봄을 받기 어려운 자(13세 이상)",
-    "target": "○ 지역사회서비스 : 기준 중위소득별, 서비스별 상이(본인부담금 10% 이상)\r\n\r\n○ 가사간병 : 만 65세 미만자 중 차상위계층, 생계의료주거교육급여 수급자 등\r\n\r\n○ 일상돌봄 : 돌봄 필요 청·중장년(13~64세), 가족돌봄청년(39세 이하)\r\n\r\n○ 긴급돌봄 : 질병, 주돌봄자 부재(사망, 입원 등) 등으로 긴급돌봄이 필요한 13세 이상 국민",
-    "deadline": "연중(수시) → 시군청 복지 부서로 직접문의",
+    "id": "643000000133",
+    "name": "자살위험자 응급개입치료비 지원",
+    "summary": "자살위험자의 응급상황 발생 시 신속한 치료비를 지원하여 적절한 의료개입을 유도하고, 치료",
+    "support": "❍ 지원기준(대상)\r\n    - 연령제한 없음\r\n    - 주민등록상 충청북도 내 거주자에 한함\r\n    - 정신과적 치료 및 자살시도로 인한 신체적 질환 치료의 경우 지원가능\r\n    - 치료비 지원 이후 지속적 사례관리를 위해 기초정신건강복지센터에 \r\n      회원 등록에 동의한 경우만 지원 가능\r\n    - 1년 1회 지원 원칙, 다만 지속적인 치료와 더불어 지역센터 또는 광역센터의 사례관리에 동의한 경우 재지원 가능\r\n    - 스스로 치료를 중단하거나, 포기할 경우 지원 중단\r\n ❍ 지원순위\r\n    - 기초생활수급자 및 차상위계층 우선순위 지원\r\n    - 기타 경제적, 정신적 여건 등 여러 조건을 감안하여 치료비 지원이 필요하다고 보건소장 및 정신건강복지센터장이 인정하는 자  \r\n ❍ 지원범위[본인부담 비용만 가능(본인부담금, 선택진료비 등)]\r\n    - 입원비(연 최대 300만원), 외래 진료비(연 60만원), 응급이송비(최대 35만원), 검사료(연 최대20만원) * 지원\r\n      *정신의학과 전문의가 의사소견을 바탕으로 정신질환과 관련이 있다고  소명할 경우, 진료에 필요한 검사료 지원 가능\r\n ❍ 신청기간 : 퇴원일 기준 180일 이내  ※기한내 미신청시 지급불가\r\n ❍ 신청기관 : 대상자 주민등록 주소지 관할 기초정신건강복지센터 또는 보건소 등",
+    "target": "○ 자살위험자 응급개입치료비 지원(입원비, 외래진료비, 응급이송비)",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "강원특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005660&bnefType=all&svcId=642000000722",
+    "agency": "충청북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005486&bnefType=all&svcId=643000000133",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 19,
       "max": 120
     },
-    "region": "강원",
+    "region": "충북",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -39097,18 +39035,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "643000000133",
-    "name": "자살위험자 응급개입치료비 지원",
-    "summary": "자살위험자의 응급상황 발생 시 신속한 치료비를 지원하여 적절한 의료개입을 유도하고, 치료",
-    "support": "❍ 지원기준(대상)\r\n    - 연령제한 없음\r\n    - 주민등록상 충청북도 내 거주자에 한함\r\n    - 정신과적 치료 및 자살시도로 인한 신체적 질환 치료의 경우 지원가능\r\n    - 치료비 지원 이후 지속적 사례관리를 위해 기초정신건강복지센터에 \r\n      회원 등록에 동의한 경우만 지원 가능\r\n    - 1년 1회 지원 원칙, 다만 지속적인 치료와 더불어 지역센터 또는 광역센터의 사례관리에 동의한 경우 재지원 가능\r\n    - 스스로 치료를 중단하거나, 포기할 경우 지원 중단\r\n ❍ 지원순위\r\n    - 기초생활수급자 및 차상위계층 우선순위 지원\r\n    - 기타 경제적, 정신적 여건 등 여러 조건을 감안하여 치료비 지원이 필요하다고 보건소장 및 정신건강복지센터장이 인정하는 자  \r\n ❍ 지원범위[본인부담 비용만 가능(본인부담금, 선택진료비 등)]\r\n    - 입원비(연 최대 300만원), 외래 진료비(연 60만원), 응급이송비(최대 35만원), 검사료(연 최대20만원) * 지원\r\n      *정신의학과 전문의가 의사소견을 바탕으로 정신질환과 관련이 있다고  소명할 경우, 진료에 필요한 검사료 지원 가능\r\n ❍ 신청기간 : 퇴원일 기준 180일 이내  ※기한내 미신청시 지급불가\r\n ❍ 신청기관 : 대상자 주민등록 주소지 관할 기초정신건강복지센터 또는 보건소 등",
-    "target": "○ 자살위험자 응급개입치료비 지원(입원비, 외래진료비, 응급이송비)",
+    "id": "643000000732",
+    "name": "초 다자녀 가정 지원",
+    "summary": "4자녀 이상인 다자녀 가정에 양육비 지원",
+    "support": "1. 지원대상: 가족관계등록부상 4자녀 이상 가구이면서, 주민등록표상 1명 이상의 18세 이하 자녀가 부 또는 모와 함께 도내 거주하고 있는 다자녀 가정\r\n2. 지원내용\r\n   - 4자녀 가정 : 가구당 연 100만원\r\n   - 5명 이상인 가정 :  18세 이하 자녀 1명당 연 100만원, 연 최대 500만원\r\n3. 지원방식: 분기별 연 4회(1회 25만원) 해당 시군 지역화폐 지급\r\n  - 충전형 카드 또는 모바일 앱을 통한 지급 원칙\r\n4. 신청시기: 최초 신청 후 분기별 지급\r\n  - 전체 자녀 수 및 18세 이하 자녀수(출생 또는 사망), 주소지(전출 유무) 변동 등 확인 후 지급\r\n  - 자녀의 출생 또는 사망 등으로 자녀수 변동 시 별도 변경신청서 제출 필요\r\n5. 신청방법: 충북 가치자람 플랫폼 온라인 신청(원칙), 부 또는 모의 주민등록 주소지 읍면동 행정복지센터 방문 신청(병행)",
+    "target": "가족관계등록부상 4자녀 이상 가구이면서, 주민등록표상 1명 이상의 18세 이하 자녀가 부 또는 모와 함께 도내 거주하고 있는 다자녀 가정",
     "deadline": "상시신청",
-    "method": "방문신청",
+    "method": "기타 온라인신청||방문신청",
     "agency": "충청북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005486&bnefType=all&svcId=643000000133",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130848&bnefType=all&svcId=643000000732",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 0,
       "max": 120
     },
     "region": "충북",
@@ -39175,19 +39113,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "643000000732",
-    "name": "초 다자녀 가정 지원",
-    "summary": "4자녀 이상인 다자녀 가정에 양육비 지원",
-    "support": "1. 지원대상: 가족관계등록부상 4자녀 이상 가구이면서, 주민등록표상 1명 이상의 18세 이하 자녀가 부 또는 모와 함께 도내 거주하고 있는 다자녀 가정\r\n2. 지원내용\r\n   - 4자녀 가정 : 가구당 연 100만원\r\n   - 5명 이상인 가정 :  18세 이하 자녀 1명당 연 100만원, 연 최대 500만원\r\n3. 지원방식: 분기별 연 4회(1회 25만원) 해당 시군 지역화폐 지급\r\n  - 충전형 카드 또는 모바일 앱을 통한 지급 원칙\r\n4. 신청시기: 최초 신청 후 분기별 지급\r\n  - 전체 자녀 수 및 18세 이하 자녀수(출생 또는 사망), 주소지(전출 유무) 변동 등 확인 후 지급\r\n  - 자녀의 출생 또는 사망 등으로 자녀수 변동 시 별도 변경신청서 제출 필요\r\n5. 신청방법: 충북 가치자람 플랫폼 온라인 신청(원칙), 부 또는 모의 주민등록 주소지 읍면동 행정복지센터 방문 신청(병행)",
-    "target": "가족관계등록부상 4자녀 이상 가구이면서, 주민등록표상 1명 이상의 18세 이하 자녀가 부 또는 모와 함께 도내 거주하고 있는 다자녀 가정",
+    "id": "643000000748",
+    "name": "충북형 도시농부 육성 사업",
+    "summary": "일손이 필요한 농업인에게는 인력을 지원하고 도시민에게는 농촌 일자리 제공",
+    "support": "ㅇ 인력이 부족한 농업인에게 도시농부 인력 지원\r\nㅇ 일손이 필요한 도시민에 농업 일자리 제공\r\nㅇ 농업인에게 도시농부 활용시 인건비의 40% 지원\r\n     (4시간 근무시 인건비 6만원 중 2.4만원 지원)\r\nㅇ 도시농부에게 농작업 장소까지 이동에 필요한 교통비 지원\r\n    (이동 거리에 따라 상이)\r\nㅇ 도시농부 교육 실비 및 상해보험료 지원",
+    "target": "ㅇ 도시농부 : 20~75세의 농업을 경영하지 유휴인력\r\nㅇ 인력지원대상 : 충청북도에 거주하는 농업인, 농업법인, 농산물 생산자 단체",
     "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
+    "method": "직접입력",
     "agency": "충청북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130848&bnefType=all&svcId=643000000732",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148119&bnefType=all&svcId=643000000748",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
-      "max": 120
+      "min": 20,
+      "max": 75
     },
     "region": "충북",
     "sigungu": null,
@@ -39257,21 +39195,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "643000000748",
-    "name": "충북형 도시농부 육성 사업",
-    "summary": "일손이 필요한 농업인에게는 인력을 지원하고 도시민에게는 농촌 일자리 제공",
-    "support": "ㅇ 인력이 부족한 농업인에게 도시농부 인력 지원\r\nㅇ 일손이 필요한 도시민에 농업 일자리 제공\r\nㅇ 농업인에게 도시농부 활용시 인건비의 40% 지원\r\n     (4시간 근무시 인건비 6만원 중 2.4만원 지원)\r\nㅇ 도시농부에게 농작업 장소까지 이동에 필요한 교통비 지원\r\n    (이동 거리에 따라 상이)\r\nㅇ 도시농부 교육 실비 및 상해보험료 지원",
-    "target": "ㅇ 도시농부 : 20~75세의 농업을 경영하지 유휴인력\r\nㅇ 인력지원대상 : 충청북도에 거주하는 농업인, 농업법인, 농산물 생산자 단체",
+    "id": "647000000135",
+    "name": "자살예방환경조성",
+    "summary": "자살고위험군 등을 대상으로 치료비 지원",
+    "support": "○ 자살시도자 치료비 지원",
+    "target": "○ 자살고위험군 또는 자살시도자\r\n - 저소득층(기초생활수급대상자 혹은 차상위계층 등)\r\n - 보건소장 및 정신건강복지센터장 추천자\r\n ※ 경상북도에 주소지를 둔 자\r\n ※ 3개월 이상 사례관리에 동의한 자",
     "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "충청북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2148119&bnefType=all&svcId=643000000748",
+    "method": "방문신청",
+    "agency": "경상북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003654&bnefType=all&svcId=647000000135",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 20,
-      "max": 75
+      "min": 19,
+      "max": 120
     },
-    "region": "충북",
+    "region": "경북",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -39338,18 +39276,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "647000000135",
-    "name": "자살예방환경조성",
-    "summary": "자살고위험군 등을 대상으로 치료비 지원",
-    "support": "○ 자살시도자 치료비 지원",
-    "target": "○ 자살고위험군 또는 자살시도자\r\n - 저소득층(기초생활수급대상자 혹은 차상위계층 등)\r\n - 보건소장 및 정신건강복지센터장 추천자\r\n ※ 경상북도에 주소지를 둔 자\r\n ※ 3개월 이상 사례관리에 동의한 자",
+    "id": "647000000147",
+    "name": "잠수어업인 진료비 지원",
+    "summary": "나잠어업인에게 진료비 본인부담금 전액 지원",
+    "support": "○ 열악한 조업환경 등 각종 질환에 시달리는 잠수어업인들의 건강보호를 위해 진료비 지원\r\n\r\n○ 사업내용 : 잠수어업인 외래 진료시 본인부담금(약제비 포함) 전액지원\r\n\r\n○ 보조비율 : 도비 30%, 시군비 70%",
+    "target": "○ 도내 나잠어업인 및 잠수기어업인",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "경상북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003654&bnefType=all&svcId=647000000135",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005331&bnefType=all&svcId=647000000147",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 18,
       "max": 120
     },
     "region": "경북",
@@ -39416,18 +39354,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "647000000147",
-    "name": "잠수어업인 진료비 지원",
-    "summary": "나잠어업인에게 진료비 본인부담금 전액 지원",
-    "support": "○ 열악한 조업환경 등 각종 질환에 시달리는 잠수어업인들의 건강보호를 위해 진료비 지원\r\n\r\n○ 사업내용 : 잠수어업인 외래 진료시 본인부담금(약제비 포함) 전액지원\r\n\r\n○ 보조비율 : 도비 30%, 시군비 70%",
-    "target": "○ 도내 나잠어업인 및 잠수기어업인",
+    "id": "647000000157",
+    "name": "국가보훈대상자예우및지원",
+    "summary": "독립유공자 및 유족에게 의료비, 명예수당 등 지급",
+    "support": "○ 서비스내용\r\n - 독립유공자 본인 및 선순위 유족(각 배우자 포함)에게 의료비 지원\r\n  ㆍ국민건강보험법에 따른 요양급여비용 중 본인부담금(비급여 제외) : 전국 병·의원, 약국 의료비\r\n - 참전유공자 및 유족 명예수당 지급\r\n\r\n○ 서비스금액\r\n - 독립유공자 본인 및 선순위 유족 의료비 지원\r\n  ㆍ가구당 연간 400만원 이내 지원\r\n - 참전유공자 및 유족 명예수당(1인당 5만원/월)\r\n ※ 국가보훈처 월32만원, 시군 참전명예수당 10만원 별도 지급",
+    "target": "○ 독립유공자 및 유족 의료비 지원\r\n - 도내 독립유공자 본인 및 선순위 유족(각 배우자 포함)\r\n\r\n○ 참전유공자 및 유족 명예수당\r\n - 도내 6.25전쟁 및 월남전 참전유공자, 전몰군경유족(선순위 1명)",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "경상북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005331&bnefType=all&svcId=647000000147",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006068&bnefType=all&svcId=647000000157",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 0,
       "max": 120
     },
     "region": "경북",
@@ -39502,18 +39440,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "647000000157",
-    "name": "국가보훈대상자예우및지원",
-    "summary": "독립유공자 및 유족에게 의료비, 명예수당 등 지급",
-    "support": "○ 서비스내용\r\n - 독립유공자 본인 및 선순위 유족(각 배우자 포함)에게 의료비 지원\r\n  ㆍ국민건강보험법에 따른 요양급여비용 중 본인부담금(비급여 제외) : 전국 병·의원, 약국 의료비\r\n - 참전유공자 및 유족 명예수당 지급\r\n\r\n○ 서비스금액\r\n - 독립유공자 본인 및 선순위 유족 의료비 지원\r\n  ㆍ가구당 연간 400만원 이내 지원\r\n - 참전유공자 및 유족 명예수당(1인당 5만원/월)\r\n ※ 국가보훈처 월32만원, 시군 참전명예수당 10만원 별도 지급",
-    "target": "○ 독립유공자 및 유족 의료비 지원\r\n - 도내 독립유공자 본인 및 선순위 유족(각 배우자 포함)\r\n\r\n○ 참전유공자 및 유족 명예수당\r\n - 도내 6.25전쟁 및 월남전 참전유공자, 전몰군경유족(선순위 1명)",
+    "id": "647000000171",
+    "name": "경상북도 난임부부 시술비 확대 지원",
+    "summary": "연속 6개월 이상 경상북도 주민등록 난임부부(여성, 사실혼 포함)에 난임시술비 지원",
+    "support": "ㅁ 지원대상 : 6개월 이상 주민등록 주소 경상북도, 난임진단 부부(사실혼 포함) * 기준 요건 : 여성  \r\n    ★ 사실혼 부부의 경우 최초 신청 시에는 주소지 관할 보건소 직접 방문 신청\r\nㅁ 신청방법 : 지원대상자 본인(난임부부 중 여성) 신청 가능\r\nㅁ 주의사항\r\n  - 다자간(배우자)의 동의가 필요한 사업으로 문자 메시지로 발송된 동의에 불응한 경우 지원이 불가합니다.\r\n  - 난임시술 전 반드시 경북형 난임시술 결정통지서를 발급받고 의료기관을 방문하시기 바랍니다.\r\n   *  난임 시술관련 당일 병원 방문 후 18시 이후에 시스템으로 신청할 경우 관련 서류의 적합 여부 확인이 어려워 지원이 불가합니다.   \r\nㅁ 지원내용 : 난임부부의 시술(체외수정, 인공수정 등) 비용 지원 \r\n -  건강보험이 적용되는 시술 대상 :  체외수정 및 인공수정 시술시 일부, 전액 본인부담금과 비급여 중 배아동결비(30만원), 착상보조제(20만원), 유산방지제(20만원) 등을 포함하여 시술별 상한 범위 내 지원 \r\n - 건강보험이 적용되지 않는 시술 대상 : 시술별 상한 범위 내 정액 지원, 단, 배아동결비(30만원), 착상보조제(20만원), 유산방지제(20만원)을 초과하여 지원할 수 없으며, 시술 전 '난임 시술이 가능'하다는 의사의 소견(진단서) 자료 첨부가 필수\r\n ㅁ 지원금액\r\n     ① 지원 횟수 : 무제한\r\n    ② 지원금액\r\n        1) 신선배아 최대 150만원(정부지원금 110만원 포함한 지원 금액)\r\n        2) 동결배아  최대 70만원(정부지원금 50만원 포함한 지원 금액)\r\n        3) 인공수정 최대 40만원(정부지원금 30만원 포함한 지원 금액)",
+    "target": "허위 내용 및 부정한 방법으로 보조금을 신청하고 지원받은 경우, 지원된 보조금은 「지방자치단체 보조금 관리에 관한 법률」및 「공공재정환수법」에 따라 환수 조치됨.\r\n* 보조금 수령을 목적으로 허위로 전입신고를 하는 경우 「주민등록법」제20조(사실조사와 직권조치)에 따라 사실 조사를 할 수 있으며, 허위 전입신고로 확인된 경우  「주민등록법」제37조제1항제3호의2(벌칙)에 따라 처벌될 수 있음.\r\n\r\n* 연속해서 6개월 이상 경상북도에 주민등록 주소, 난임진단을 받은 부부(사실혼 포함)   ※  기준 : 여성\r\n  - 사실혼 부부는 최초 난임부부 시술비를 신청할 경우 주소지 관할 보건소 직접 방문\r\n     ★ 서비스 신청과 관련된 자세한 문의사항은 주소지 관할 시군 보건소로 문의",
     "deadline": "상시신청",
-    "method": "방문신청",
+    "method": "정부24온라인신청||방문신청",
     "agency": "경상북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006068&bnefType=all&svcId=647000000157",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113217&bnefType=all&svcId=647000000171",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 18,
       "max": 120
     },
     "region": "경북",
@@ -39580,25 +39518,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "647000000171",
-    "name": "경상북도 난임부부 시술비 확대 지원",
-    "summary": "연속 6개월 이상 경상북도 주민등록 난임부부(여성, 사실혼 포함)에 난임시술비 지원",
-    "support": "ㅁ 지원대상 : 6개월 이상 주민등록 주소 경상북도, 난임진단 부부(사실혼 포함) * 기준 요건 : 여성  \r\n    ★ 사실혼 부부의 경우 최초 신청 시에는 주소지 관할 보건소 직접 방문 신청\r\nㅁ 신청방법 : 지원대상자 본인(난임부부 중 여성) 신청 가능\r\nㅁ 주의사항\r\n  - 다자간(배우자)의 동의가 필요한 사업으로 문자 메시지로 발송된 동의에 불응한 경우 지원이 불가합니다.\r\n  - 난임시술 전 반드시 경북형 난임시술 결정통지서를 발급받고 의료기관을 방문하시기 바랍니다.\r\n   *  난임 시술관련 당일 병원 방문 후 18시 이후에 시스템으로 신청할 경우 관련 서류의 적합 여부 확인이 어려워 지원이 불가합니다.   \r\nㅁ 지원내용 : 난임부부의 시술(체외수정, 인공수정 등) 비용 지원 \r\n -  건강보험이 적용되는 시술 대상 :  체외수정 및 인공수정 시술시 일부, 전액 본인부담금과 비급여 중 배아동결비(30만원), 착상보조제(20만원), 유산방지제(20만원) 등을 포함하여 시술별 상한 범위 내 지원 \r\n - 건강보험이 적용되지 않는 시술 대상 : 시술별 상한 범위 내 정액 지원, 단, 배아동결비(30만원), 착상보조제(20만원), 유산방지제(20만원)을 초과하여 지원할 수 없으며, 시술 전 '난임 시술이 가능'하다는 의사의 소견(진단서) 자료 첨부가 필수\r\n ㅁ 지원금액\r\n     ① 지원 횟수 : 무제한\r\n    ② 지원금액\r\n        1) 신선배아 최대 150만원(정부지원금 110만원 포함한 지원 금액)\r\n        2) 동결배아  최대 70만원(정부지원금 50만원 포함한 지원 금액)\r\n        3) 인공수정 최대 40만원(정부지원금 30만원 포함한 지원 금액)",
-    "target": "허위 내용 및 부정한 방법으로 보조금을 신청하고 지원받은 경우, 지원된 보조금은 「지방자치단체 보조금 관리에 관한 법률」및 「공공재정환수법」에 따라 환수 조치됨.\r\n* 보조금 수령을 목적으로 허위로 전입신고를 하는 경우 「주민등록법」제20조(사실조사와 직권조치)에 따라 사실 조사를 할 수 있으며, 허위 전입신고로 확인된 경우  「주민등록법」제37조제1항제3호의2(벌칙)에 따라 처벌될 수 있음.\r\n\r\n* 연속해서 6개월 이상 경상북도에 주민등록 주소, 난임진단을 받은 부부(사실혼 포함)   ※  기준 : 여성\r\n  - 사실혼 부부는 최초 난임부부 시술비를 신청할 경우 주소지 관할 보건소 직접 방문\r\n     ★ 서비스 신청과 관련된 자세한 문의사항은 주소지 관할 시군 보건소로 문의",
-    "deadline": "상시신청",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "경상북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113217&bnefType=all&svcId=647000000171",
+    "id": "648000001036",
+    "name": "저소득층 자녀 안경 지원",
+    "summary": "저소득층 자녀에게 안경 제작 지원",
+    "support": "○ 도내 저소득 세대 학생(초·중·고) 및 학교 밖 만 18세 미만 청소년 중 저시력으로 안경 신규착용 및 교체가 필요한 학생\r\n\r\n○ 1인 5만원 상당 안경제작 지원(안경테 및 안경렌즈)\r\n    \r\n  ※ 문의처 : 각 시·군 보건소",
+    "target": "○   세대주 또는 사업대상자가 신청일 현재 경상남도에 주소를 두고 사업대상자는\r\n      경상남도 소재 교육기관(초·중·고등학교)에 재학 중이거나 학교 밖 청소년*으로서 다음 중 어느 하나에 해당되는 도민\r\n   * (학교 밖 청소년) 경상남도 내 교육기관에 재학 이력이 있는 자\r\n  ① 국민기초생활수급자(생계·의료·주거·교육) 가정의 세대주 또는 세대원\r\n  ② 법정 차상위계층 가정의 세대주 또는 세대원\r\n  ③ 법정 한부모세대 가정의 세대주 또는 세대원\r\n  ④ 기타 학교장 추천 저소득 세대\r\n  ※ (제외대상) 미용 목적 및 유사 사업(재정투입 안경지원) 기 지원자",
+    "deadline": "접수기관 별 상이",
+    "method": "직접입력",
+    "agency": "경상남도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001207&bnefType=all&svcId=648000001036",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 0,
       "max": 120
     },
-    "region": "경북",
+    "region": "경남",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -39667,29 +39609,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "648000001036",
-    "name": "저소득층 자녀 안경 지원",
-    "summary": "저소득층 자녀에게 안경 제작 지원",
-    "support": "○ 도내 저소득 세대 학생(초·중·고) 및 학교 밖 만 18세 미만 청소년 중 저시력으로 안경 신규착용 및 교체가 필요한 학생\r\n\r\n○ 1인 5만원 상당 안경제작 지원(안경테 및 안경렌즈)\r\n    \r\n  ※ 문의처 : 각 시·군 보건소",
-    "target": "○   세대주 또는 사업대상자가 신청일 현재 경상남도에 주소를 두고 사업대상자는\r\n      경상남도 소재 교육기관(초·중·고등학교)에 재학 중이거나 학교 밖 청소년*으로서 다음 중 어느 하나에 해당되는 도민\r\n   * (학교 밖 청소년) 경상남도 내 교육기관에 재학 이력이 있는 자\r\n  ① 국민기초생활수급자(생계·의료·주거·교육) 가정의 세대주 또는 세대원\r\n  ② 법정 차상위계층 가정의 세대주 또는 세대원\r\n  ③ 법정 한부모세대 가정의 세대주 또는 세대원\r\n  ④ 기타 학교장 추천 저소득 세대\r\n  ※ (제외대상) 미용 목적 및 유사 사업(재정투입 안경지원) 기 지원자",
-    "deadline": "접수기관 별 상이",
-    "method": "직접입력",
+    "id": "648000001056",
+    "name": "잠수어업인 진료비 지원",
+    "summary": "잠수병 질환이 있는 잠수어업인에게 외래진료 본인부담금 지원",
+    "support": "○ 국민건강보험법」,「의료급여법」에 따른 요양급여 대상자 중 외래진료에 따른 본인부담금을 예산의 범위 내에서 지원\r\n - 지원금액 : 월 4회까지 무상, 5회부터는 50%",
+    "target": "○ 경남내 거주하며 잠수병 관련 질환으로 진료를 받은 도내 등록 잠수어업인",
+    "deadline": "상시신청",
+    "method": "방문신청",
     "agency": "경상남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001207&bnefType=all&svcId=648000001036",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004298&bnefType=all&svcId=648000001056",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 18,
       "max": 120
     },
     "region": "경남",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -39749,25 +39687,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "648000001056",
-    "name": "잠수어업인 진료비 지원",
-    "summary": "잠수병 질환이 있는 잠수어업인에게 외래진료 본인부담금 지원",
-    "support": "○ 국민건강보험법」,「의료급여법」에 따른 요양급여 대상자 중 외래진료에 따른 본인부담금을 예산의 범위 내에서 지원\r\n - 지원금액 : 월 4회까지 무상, 5회부터는 50%",
-    "target": "○ 경남내 거주하며 잠수병 관련 질환으로 진료를 받은 도내 등록 잠수어업인",
+    "id": "648000001077",
+    "name": "한부모가족 자립지원",
+    "summary": "한부모가족에게 생활자립금, 난방연료비, 건강관리비, 방과 후 자녀학습비 지급",
+    "support": "○ 생활자립금 : 세대당 창업자금 및 사업정착금 3백만원이내(최근 5년이내 지원자 제외)\r\n\r\n○ 난방연료비 : 세대당 연간 40만원이내(1~3월, 10~12월 지원)\r\n\r\n○ 건강관리비 : 치료비, 진료비, 약값 등 세대당 연간 20만원 이내\r\n\r\n○ 방과 후 자녀학습비 : 중고등학생 1인당 연간 60만원(월 5만원)",
+    "target": "○ 소득인정액 기준 중위소득 65%이하 한부모가족",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "경상남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004298&bnefType=all&svcId=648000001056",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006055&bnefType=all&svcId=648000001077",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 15,
       "max": 120
     },
     "region": "경남",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -39827,27 +39769,26 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "648000001077",
-    "name": "한부모가족 자립지원",
-    "summary": "한부모가족에게 생활자립금, 난방연료비, 건강관리비, 방과 후 자녀학습비 지급",
-    "support": "○ 생활자립금 : 세대당 창업자금 및 사업정착금 3백만원이내(최근 5년이내 지원자 제외)\r\n\r\n○ 난방연료비 : 세대당 연간 40만원이내(1~3월, 10~12월 지원)\r\n\r\n○ 건강관리비 : 치료비, 진료비, 약값 등 세대당 연간 20만원 이내\r\n\r\n○ 방과 후 자녀학습비 : 중고등학생 1인당 연간 60만원(월 5만원)",
-    "target": "○ 소득인정액 기준 중위소득 65%이하 한부모가족",
+    "id": "650000000216",
+    "name": "빅데이터 기반 1인 가구 안부 살피미",
+    "summary": "수급자 등에 속하는 1인가구를 대상으로 안부살피미 서비스 지원",
+    "support": "○ 서비스내용\r\n - 전력, 통신 사용 여부를 분석하여 이상 감지 발생 시 읍면동에서 안부확인 서비스\r\n - 한국전력공사\r\n\r\n○ 지원대상 : 혼자 사는 1인가구\r\n - 한국전력에 전기요금을 납부하며, 스마트폰을 보유한 대상 가구\r\n - 기초생활수급자/ 차상위 계층/ 읍면동장이 추천하는 가구 등",
+    "target": "○ 혼자 생활하는 1인 가구\r\n ※ 기초생활수급자/ 차상위 계층/ 읍면동장이 추천 하는 가구 등",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "경상남도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006055&bnefType=all&svcId=648000001077",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000125&bnefType=all&svcId=650000000216",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 15,
+      "min": 0,
       "max": 120
     },
-    "region": "경남",
+    "region": "제주",
     "sigungu": null,
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%",
-        "51~75%"
+        "0~50%"
       ],
       "partial": true
     },
@@ -39909,18 +39850,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "650000000216",
-    "name": "빅데이터 기반 1인 가구 안부 살피미",
-    "summary": "수급자 등에 속하는 1인가구를 대상으로 안부살피미 서비스 지원",
-    "support": "○ 서비스내용\r\n - 전력, 통신 사용 여부를 분석하여 이상 감지 발생 시 읍면동에서 안부확인 서비스\r\n - 한국전력공사\r\n\r\n○ 지원대상 : 혼자 사는 1인가구\r\n - 한국전력에 전기요금을 납부하며, 스마트폰을 보유한 대상 가구\r\n - 기초생활수급자/ 차상위 계층/ 읍면동장이 추천하는 가구 등",
-    "target": "○ 혼자 생활하는 1인 가구\r\n ※ 기초생활수급자/ 차상위 계층/ 읍면동장이 추천 하는 가구 등",
+    "id": "650000000264",
+    "name": "취약계층 1인 가구 건강음료 지원사업",
+    "summary": "고독사 위험군 1인가구를 대상으로 건강음료 배달 및 안부 확인",
+    "support": "○ 서비스내용 : 건강음료 전문판매원 활용, 건강음료 배달 시 안부확인을 병행하여 1인 가구의 건강한 삶 지원\r\n\r\n○ 지원대상 : 고독사 등에 취약한 1인 가구 \r\n - 사회적 고립가구 조사표에 의거하여 대상자 선정 : 기초생활수급자/ 차상위 계층/ 읍면동장이 추천하는 가구 등\r\n\r\n○ 제공내용 : 월 15회 건강음료 배달원을 통해 안부확인\r\n - 회당 2,000원 이내 건강음료 지원",
+    "target": "○ 혼자 생활하는 1인 가구 중 지원이 필요한 가구\r\n ※ 사회적 고립가구 조사표에 의거하여 위험군에 속한 가구\r\n ※ 기초생활수급자/ 차상위 계층/ 읍면동장이 추천 하는 가구 등",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000125&bnefType=all&svcId=650000000216",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002563&bnefType=all&svcId=650000000264",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 19,
       "max": 120
     },
     "region": "제주",
@@ -39990,28 +39931,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "650000000264",
-    "name": "취약계층 1인 가구 건강음료 지원사업",
-    "summary": "고독사 위험군 1인가구를 대상으로 건강음료 배달 및 안부 확인",
-    "support": "○ 서비스내용 : 건강음료 전문판매원 활용, 건강음료 배달 시 안부확인을 병행하여 1인 가구의 건강한 삶 지원\r\n\r\n○ 지원대상 : 고독사 등에 취약한 1인 가구 \r\n - 사회적 고립가구 조사표에 의거하여 대상자 선정 : 기초생활수급자/ 차상위 계층/ 읍면동장이 추천하는 가구 등\r\n\r\n○ 제공내용 : 월 15회 건강음료 배달원을 통해 안부확인\r\n - 회당 2,000원 이내 건강음료 지원",
-    "target": "○ 혼자 생활하는 1인 가구 중 지원이 필요한 가구\r\n ※ 사회적 고립가구 조사표에 의거하여 위험군에 속한 가구\r\n ※ 기초생활수급자/ 차상위 계층/ 읍면동장이 추천 하는 가구 등",
+    "id": "650000000301",
+    "name": "고엽제후유(의)증환자 도외병원 수진교통비",
+    "summary": "고엽제후유(의)증환자에게 연1회 등급판정을 위한 신체검사시 도외병원에 대한 수진교통비 지원",
+    "support": "○ 지원대상: 2026년 1월 ~ 12월 중 도외검진을 받은 고엽제 후유(의)증 환자\r\n  * 연 1회 등급판정을 위한 신체검사에 한해 지원, 일반건강검진 제외\r\n\r\n○ 지원내용: 항공료 및 도선료 실비(왕복요금)\r\n  * 예산범위 내 지원하며, 부가서비스(위탁수하물, 사전좌석 지정 등) 제외",
+    "target": "○ 지원대상: 2026년 1월 ~ 12월 중 도외검진을 받은 고엽제 후유(의)증 환자\r\n  * 연 1회 등급판정을 위한 신체검사에 한해 지원, 일반건강검진 제외",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002563&bnefType=all&svcId=650000000264",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005175&bnefType=all&svcId=650000000301",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 0,
       "max": 120
     },
     "region": "제주",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -40071,18 +40009,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "650000000301",
-    "name": "고엽제후유(의)증환자 도외병원 수진교통비",
-    "summary": "고엽제후유(의)증환자에게 연1회 등급판정을 위한 신체검사시 도외병원에 대한 수진교통비 지원",
-    "support": "○ 지원대상: 2026년 1월 ~ 12월 중 도외검진을 받은 고엽제 후유(의)증 환자\r\n  * 연 1회 등급판정을 위한 신체검사에 한해 지원, 일반건강검진 제외\r\n\r\n○ 지원내용: 항공료 및 도선료 실비(왕복요금)\r\n  * 예산범위 내 지원하며, 부가서비스(위탁수하물, 사전좌석 지정 등) 제외",
-    "target": "○ 지원대상: 2026년 1월 ~ 12월 중 도외검진을 받은 고엽제 후유(의)증 환자\r\n  * 연 1회 등급판정을 위한 신체검사에 한해 지원, 일반건강검진 제외",
-    "deadline": "상시신청",
-    "method": "방문신청",
+    "id": "650000001160",
+    "name": "해녀 진료비 지원",
+    "summary": "전현직 해녀 대상「국민건강보험법」상 요양 급여대상 외래진료비의 본인부담금 지원",
+    "support": "○ 사업집행주체: 행정시\r\n○ 지원대상: 해녀증을 소지한 해녀\r\n○ 진료기관: 행정시장이 지정한 병․의원 \r\n○ 진료비 부담율: (복권기금) 국비 100% (＊향후 진료비 부족분 발생 시 자체재원 추가 확보)\r\n○ 지원내용:「국민건강보험법」상 요양 급여대상 외래진료비의 본인부담금. 단, 초음파 검사비용, 약제비, 수술비는 제외하며 1인당 연간 4,000천원 지원 한도",
+    "target": "○ 해녀증을 소지한 전현직 해녀",
+    "deadline": "해당없음",
+    "method": "신청불필요",
     "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005175&bnefType=all&svcId=650000000301",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190526&bnefType=all&svcId=650000001160",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 18,
       "max": 120
     },
     "region": "제주",
@@ -40152,25 +40090,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "650000001160",
-    "name": "해녀 진료비 지원",
-    "summary": "전현직 해녀 대상「국민건강보험법」상 요양 급여대상 외래진료비의 본인부담금 지원",
-    "support": "○ 사업집행주체: 행정시\r\n○ 지원대상: 해녀증을 소지한 해녀\r\n○ 진료기관: 행정시장이 지정한 병․의원 \r\n○ 진료비 부담율: (복권기금) 국비 100% (＊향후 진료비 부족분 발생 시 자체재원 추가 확보)\r\n○ 지원내용:「국민건강보험법」상 요양 급여대상 외래진료비의 본인부담금. 단, 초음파 검사비용, 약제비, 수술비는 제외하며 1인당 연간 4,000천원 지원 한도",
-    "target": "○ 해녀증을 소지한 전현직 해녀",
-    "deadline": "해당없음",
-    "method": "신청불필요",
-    "agency": "제주특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190526&bnefType=all&svcId=650000001160",
+    "id": "O00092800001",
+    "name": "공공보건의료사업 지원",
+    "summary": "저소득 취약계층 대상으로 의료비 지원(중위소득80%미만)",
+    "support": "○ 입원/외래 진료비 지원\r\n   - 의료원 입원/외래 진료중인 환자이고\r\n   - ｢지역보건법｣ 제18조 및 ｢같은 법 시행규칙｣ 제11조에 따라 ｢공공보건의료에 관한 법률｣과 우리의료원 ｢정관｣ 에 따른 공공의료기관 역할 강화와 취약계층 지원\r\n   -「국민기초생활 보장법」에 의한 국민기초생활보장 수급자 \r\n\r\n○ 건강검진비용지원\r\n   -「아동복지법」에 의한 학대피해아동쉼터로 보호조치 된 아동 건강검진\r\n   - 재능 기부(의료)\r\n\r\n○ 장례식장 시설사용료 감면(30%)\r\n   - 상조회 및 개인 등에 위탁시 감면 미적용\r\n   - 국가유공자(참전, 5․18 민주유공자 포함) 본인, 유공자 배우자, 직계가족\r\n   -「국민기초생활 보장법」에 의한 국민기초생활보장 수급자\r\n   - 순천의료원 내 입원 중 사망 시",
+    "target": "○ 국민기초생활수급자\r\n\r\n○ 저소득 취약계층(중위소득80%미만) 서류 증빙",
+    "deadline": "평일 08:30~17:30",
+    "method": "방문신청||직접입력",
+    "agency": "전남광주통합특별시순천의료원",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000860&bnefType=all&svcId=O00092800001",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 0,
       "max": 120
     },
-    "region": "제주",
+    "region": "전남광주통합특별시",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -40223,36 +40165,6 @@ window.BENEFITS = [
     "regionCheck": false,
     "income": {
       "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "O00092800001",
-    "name": "공공보건의료사업 지원",
-    "summary": "저소득 취약계층 대상으로 의료비 지원(중위소득80%미만)",
-    "support": "○ 입원/외래 진료비 지원\r\n   - 의료원 입원/외래 진료중인 환자이고\r\n   - ｢지역보건법｣ 제18조 및 ｢같은 법 시행규칙｣ 제11조에 따라 ｢공공보건의료에 관한 법률｣과 우리의료원 ｢정관｣ 에 따른 공공의료기관 역할 강화와 취약계층 지원\r\n   -「국민기초생활 보장법」에 의한 국민기초생활보장 수급자 \r\n\r\n○ 건강검진비용지원\r\n   -「아동복지법」에 의한 학대피해아동쉼터로 보호조치 된 아동 건강검진\r\n   - 재능 기부(의료)\r\n\r\n○ 장례식장 시설사용료 감면(30%)\r\n   - 상조회 및 개인 등에 위탁시 감면 미적용\r\n   - 국가유공자(참전, 5․18 민주유공자 포함) 본인, 유공자 배우자, 직계가족\r\n   -「국민기초생활 보장법」에 의한 국민기초생활보장 수급자\r\n   - 순천의료원 내 입원 중 사망 시",
-    "target": "○ 국민기초생활수급자\r\n\r\n○ 저소득 취약계층(중위소득80%미만) 서류 증빙",
-    "deadline": "평일 08:30~17:30",
-    "method": "방문신청||직접입력",
-    "agency": "전남광주통합특별시순천의료원",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000860&bnefType=all&svcId=O00092800001",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "전남광주통합특별시",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%"
-      ],
-      "partial": true
     },
     "categories": [
       "혜택"
@@ -40421,32 +40333,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "626000000617",
-    "name": "부산시 전세피해임차인 주거안정지원금 지원",
-    "summary": "주거안정지원금(155만원) 지원",
-    "support": "□ 특별법에 따라 '전세사기피해자(등)'으로 결정된 자에게 주거안정지원금 지원(155만원, 생애 1회)\r\n  ※특별법:「전세사기피해자 지원 및 주거안정에 관한 특별법」",
-    "target": "○ 신청일 현재, 부산광역시에 주민등록이 되어있는 자\r\n○ 임대차계약을 체결한 전세사기 피해주택이 부산광역시 내 소재할 것\r\n○ 전세사기피해 결정자, 본 사업 신청자가 모두 동일인일 것\r\n○ '23~'27.5월 까지 특별법에 따라 전세사기피해자 결정신청을 완료하고, 전세사기피해자(등)으로 결정된 자\r\n※특별법:「전세사기피해자 지원 및 주거안정에 관한 특별법」",
-    "deadline": "2026.01.01~2026.12.31",
-    "method": "정부24온라인신청||방문신청",
-    "agency": "부산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124701&bnefType=all&svcId=626000000617",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 0,
-      "max": 120
-    },
-    "region": "부산",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "626000000627",
     "name": "(변경·중지·연장 등 )부산광역시 평생함께 청년모두가 주거비 지원",
     "summary": "「평생함께 청년모두가 주거비 지원」지원대상자 선정 후 변경·중지 사유 발생 시 신고",
@@ -40473,28 +40359,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "627000000104",
-    "name": "환경공무직 자녀 장학금 지급",
-    "summary": "환경공무직 대학생 자녀에게 장학금 지급",
-    "support": "대구시 환경공무직 자녀 중 성적 및 예체능부문 우수 대학생에게 장학금 지급",
-    "target": "대구시 환경공무직 대학생 자녀 중\r\n\r\n1. 직전 학기 학업성적이 평균 70점 이상이거나 평균 C학점 이상인 사람\r\n2. 예·체능에 소질과 재능이 뛰어난 사람으로서 장학금 지급 연도 또는 직전 연도에 중앙정부 또는 지방자치단체, 시․도 단위 이상의 민간단체가 주관하는 국내대회나 국제대회에서 입상한 사람\r\n3. 신입생은 입학성적(수시 또는 정시 전형)이 상위 100분의 50 이내인 사람",
-    "deadline": "접수기관 별 상이",
+    "id": "626000000658",
+    "name": "차상위계층 특별우대 통장",
+    "summary": "「희망찬 미래로」가계우대 정기적금, 「희망찬 미래로」부산사랑 자유적금 연 3% 추가 적용",
+    "support": "○ 정기적립식 : “「희망찬 미래로」가계우대 정기적금” (우대금리 적용 기간 최대 3년)\r\n\r\n○ 자유적립식 : “「희망찬 미래로」부산사랑 자유적금”(1년 이상~3년 이내)\r\n\r\n○ 적용우대금리 : 일반 고시 금리에 연 3% 추가 금리 적용\r\n\r\n※ 특별우대금리 적용 해제 : 우대금리 적용 기간(최대 3년)이 만료되었거나 1년 이상 휴면계좌 유지 시 \r\n\r\n○ 취급지점 : 부산은행 전 지점",
+    "target": "○ 차상위계층",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000418&bnefType=all&svcId=627000000104",
+    "agency": "부산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159826&bnefType=all&svcId=626000000658",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
       "max": 120
     },
-    "region": "대구",
+    "region": "부산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -40606,32 +40495,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "627000000140",
-    "name": "농기계구입비지원",
-    "summary": "농업인이 필요한 농기계의 구입비 지원",
-    "support": "트랙터, 경운기 등 농기계 구입가격의 일부 지원을 통한 농업생산성 향상과 농가부담 경감 도모",
-    "target": "○ 농업인 본인 직접 신청 원칙, 고령 농업인은 이통장을 통해서 신청 후 읍면동 행정복지센터에서 확인 방문",
-    "deadline": "2026-02-01~2026-12-31",
-    "method": "방문신청",
-    "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004414&bnefType=all&svcId=627000000140",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "대구",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "627000000150",
     "name": "맞춤형 채소류 토양비료 지원",
     "summary": "농업인에게 맞춤형 채소류 토양비료 지원",
@@ -40670,32 +40533,6 @@ window.BENEFITS = [
     "checkedOn": "확인 필요",
     "age": {
       "min": 14,
-      "max": 120
-    },
-    "region": "대구",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "627000000728",
-    "name": "대구광역시 전세사기 피해자 이주비 지원",
-    "summary": "이주비 지원(1회 한정, 100만원)",
-    "support": "□ 이주비 지원\r\n ∘  이주비 100만원 지원(1회 한정)\r\n    - 지원대상(아래 요건을 모두 충족하는 자)\r\n       ⦁ 전세사기피해자법에 따라 “전세사기피해자 또는 전세사기피해자등”으로 결정받은 자\r\n       ⦁ 신청일 현재 대구광역시에 주민등록이 되어있는 자\r\n       ⦁ 전세사기 피해주택이 대구광역시에 소재하면서, 대구광역시에 소재한 공공‧민간 주택에 이주하여 실제 거주하는 자 \r\n       ⦁ 피해주택과 이주주택의 임대차계약서 상 임차인(이주주택이 자가인 경우는 명의자), 본 사업의 신청자가 모두 동일인이어야 함\r\n       ※ 이주주택의 임대차계약서 상 임차인 또는 명의자가 배우자인 경우도 인정\r\n    - 지원제외 \r\n       ⦁ 전세사기피해자등 결정을 철회한 경우\r\n       ⦁ 보증금 전액을 배당받거나 회수한 경우",
-    "target": "○ 지원대상(아래 요건을 모두 충족하는 자)\r\n     - 전세사기피해자법에 따라 “전세사기피해자 또는 전세사기피해자등”으로 결정받은 자\r\n     - 신청일 현재 대구광역시에 주민등록이 되어있는 자\r\n     - 전세사기 피해주택이 대구광역시에 소재하면서, 대구광역시에 소재한 공공‧민간 주택에 이주하여 실제 거주하는 자 \r\n     - 피해주택과 이주주택의 임대차계약서 상 임차인(이주주택이 자가인 경우는 명의자), 본 사업의 신청자가 모두 동일인이어야 함\r\n       ※ 이주주택의 임대차계약서 상 임차인 또는 명의자가 배우자인 경우도 인정\r\n○ 지원제외 \r\n     - 전세사기피해자등 결정을 철회한 경우\r\n     - 보증금 전액을 배당받거나 회수한 경우",
-    "deadline": "2025.01.20~2026.12.31",
-    "method": "정부24온라인신청||방문신청||직접입력",
-    "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2125601&bnefType=all&svcId=627000000728",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
       "max": 120
     },
     "region": "대구",
@@ -40758,32 +40595,6 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "627000000759",
-    "name": "대구광역시 다자녀가정 상수도요금 감면",
-    "summary": "부모와 자녀모두 대구시에 주민등록을 둔 3자녀이상(막내19세미만)다자녀가정 상수도요금 감면",
-    "support": "사업기간 : 2026년 9월 1일 ~ 상시\r\n지원대상 : 부모와 자녀모두 대구광역시에 주민등록을 둔 3자녀이상(막내자녀가 19세 미만)인 다자녀가정\r\n감면범위 : 가정용 상수도요금 월3천원\r\n신청방법 : 온라인(대구상수도사업본부 홈페이지 / PC또는 모바일) 또는 상수도사업본부 지역사업소\r\n신청기간 : 2026년 7월 6일 부터\r\n     ※ 요금감면은 접수일기준 9월1일 이후 최초로 도래하는 요금고지분부터",
-    "target": "부모와 자녀모두 대구광역시에 주민등록을 둔 3자녀이상(막내자녀 19세미만)인 다자녀가정",
-    "deadline": "2026-07-06 ~",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2182616&bnefType=all&svcId=627000000759",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "대구",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육"
     ],
     "specialTarget": []
   },
@@ -40923,32 +40734,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "628000000130",
-    "name": "자원봉사 병간호비 지원",
-    "summary": "자원봉사 총 누적 500시간 이상 본인 및 배우자, 본인 및 배우자의 부모",
-    "support": "○ 1인 최대 60만원 범위내 병간호비 지원\r\n\r\n ※ 유의사항 : 예산소진시 서비스는 종료됩니다.",
-    "target": "○ 자원봉사 누적 500시간 이상자\r\n○ 인천시 군·구 자원봉사센터 등록·확인 가능자\r\n○ 인천 지역 내 100시간 이상 봉사활동 기록이 있는 자\r\n○ 본인 및 배우자, 본인 및 배우자의 부모\r\n○ 총 5개년 이상 지원 혜택을 받지 않은 자\r\n○ 현재 인천 거주 중이며 등본상 주소지가 인천시로 되어 있는자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003127&bnefType=all&svcId=628000000130",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 64
-    },
-    "region": "인천",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "628000000139",
     "name": "지역사랑상품권(인천사랑상품권)",
     "summary": "인천사랑상품권(인천e음) 사용자에게 캐시백 지원",
@@ -40962,6 +40747,32 @@ window.BENEFITS = [
     "age": {
       "min": 19,
       "max": 120
+    },
+    "region": "인천",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "628000000130",
+    "name": "자원봉사 병간호비 지원",
+    "summary": "자원봉사 총 누적 500시간 이상 본인 및 배우자, 본인 및 배우자의 부모",
+    "support": "○ 1인 최대 60만원 범위내 병간호비 지원\r\n\r\n ※ 유의사항 : 예산소진시 서비스는 종료됩니다.",
+    "target": "○ 자원봉사 누적 500시간 이상자\r\n○ 인천시 군·구 자원봉사센터 등록·확인 가능자\r\n○ 인천 지역 내 100시간 이상 봉사활동 기록이 있는 자\r\n○ 본인 및 배우자, 본인 및 배우자의 부모\r\n○ 총 5개년 이상 지원 혜택을 받지 않은 자\r\n○ 현재 인천 거주 중이며 등본상 주소지가 인천시로 되어 있는자",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003127&bnefType=all&svcId=628000000130",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 64
     },
     "region": "인천",
     "sigungu": null,
@@ -41053,32 +40864,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "628000000176",
-    "name": "인천 전세보증금반환보증 보증료 지원",
-    "summary": "신청인이 기 납부한 보증료의 전부 또는 일부를 신청인 본인 계좌로 이체(최대30만원)",
-    "support": "○ 임차보증금 3억원 이하 주택에 대하여 신청일 기준 보증 효력이 유효한 전세금반환보증(HUG, HF, SGI) 보증료 기납액을 지원\r\n\r\n -  연소득: ❶(청년)5천만원, ❷(청년 외)6천만원, ❸(신혼부부)7.5천만원 이하 무주택 임차인\r\n - 지원액: 기납부한 전세보증금반환보증 보증료에 대해 전부 또는 일부(최대30만원)를 지원\r\n❶ 청년: 신청인이 기납부한 보증료 (최대30만원)\r\n❷ 청년 외: 신청인이 기납부한 보증료의 90%(최대30만원)\r\n❸ 신혼부부: 신청인이 기납부한 보증료(최대30만원)\r\n\r\n○ 심사결과 알림\r\n- 기한: 신청접수 후 30일 이내 통지. 연장 필요 시 신청인에게 연장 필요 통지 후 15일까지 연장 가능\r\n- 방법: 결정 결과(적합·부적합)를 서면 또는 문자메시지, 전자우편으로 신청인에게 통지\r\n\r\n○ 지급방법: 현금(본인 명의 게좌로 이체)",
-    "target": "○ 대상: 신청일 기준 보증효력이 유효한 전세보증반환보*증에 가입한 주민등록상 인천시 거주 무주택자(본인 및 배우자 모두 무주택자)\r\n     * 보증기관: 주택보도시보증공사(HUG), 한국주택금융공사(HF), 서울보증보험(SGI)\r\n\r\n○ 주택조건: 임차보증금 3억이하\r\n    *  주민등록상 주소지와 보증가입 물건지는 동일해야 함\r\n\r\n ○ 소득기준\r\n❶ 청년(신청일 기준 만18세이상 39세이하): 연소득 5천만원 이하\r\n❷ 청년 외: 연소득 6천만원 이하(기혼자는 부부 합산임)\r\n❸ 신혼부부(신청일 기준 혼인신고일이 7년이내인 부부): 부부 합산 연소득: 7천5백만원 이하\r\n\r\n< 지원제외대상>\r\n   - 외국인 및 국내에 거주하지 않는 재외국민\r\n   -「민간임대주택에 관한 특별법」에 따른 등록임대사업자의 임대주택에 거주하는 임차인\r\n      → 부동산등기사항 전부증명서(등기부등본) 상 부기내역에서 확인 가능\r\n   - 임차인이 법인인 경우(회사 지원 숙소 등)\r\n      → 임대차계약서 또는 전세보증금 반환 보증서에서 확인 가능\r\n   - 그 밖에 해당 지자체장이 지원이 적합하지 않다고 판단하는 경우\r\n\r\n○ 소급지원: 2024.1.1.~2024.3.4.(시행일) 이전 기간의 청년 또는 신혼부부가 같은 기간 중 유요한 전세보증금 반환보증 가입한 경우 2024.6.30.이전 지원 신청 시 지원 가능\r\n*청년:만18세~만39세이하/신혼부부: 혼인신고일이 7년 이내인 부부(연령 무관)",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109109&bnefType=all&svcId=628000000176",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 120
-    },
-    "region": "인천",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "628000000177",
     "name": "영종·용유·북도면 지역주민 영종·인천대교 통행료 지원",
     "summary": "영종·용유·북도면 지역주민 영종·인천대교 통행료 지원(1가구당 1대 왕복 1회/일)",
@@ -41106,10 +40891,10 @@ window.BENEFITS = [
   },
   {
     "id": "628000000742",
-    "name": "인천 전세사기 피해자 주거안정 지원사업(이자, 월세, 이사비, 보증료)",
-    "summary": "이사비(최대150만원), 월세(월40만원,최대1년), 이자(전액,최대2년), 보증료(전액)",
-    "support": "□ 이사비용\r\n  ㅇ 공공·민간 주택 입주시 최대 150만원/1회\r\n  ㅇ 전세사기피해자가 공공·민간 주택으로 이사 시  부담한 이사비용 실비 지급\r\n       (포장이사비, 일반이사비, 사다리차 이용비, 에어컨 이전·설치비 등)\r\n \r\n□ 월세\r\n  ㅇ 민간주택 이주시 월 40만원 한도/최대 1년\r\n  ㅇ 특별법에 따라 전세사기피해자로 결정된 자가 인천시 내 민간주택 월세 계약 체결 후 지불한 월 차임(임차보증금, 관리비, 공과금 등은 제외)\r\n   ※신청일 기준 전월 이미 납부한 월세 지원 불가\r\n\r\n□ 전세피해임차인 버팀목대출 이자지원(전액, 최대24개월)\r\n  ㅇ 전세피해임차인 버팀목 전세자금 신규 또는 대출대출 이자 전액 지원(최대 24개월)\r\n    ※신청일 기준 전월 이미 납부한 이자 지원 불가\r\n\r\n□ 전세보증금반환보증 보증료 지원(세대당 기 납부한 보증료 전액 지원,1회)\r\n  ㅇ 특별법에 따라 전세사기피해자로 결정된 자 중 신청일 기준 보증 효력이 유효한 전세보증금반환보증(HUG, HF, SGI) 보증료 전액 지원",
-    "target": "□ 이사비용(공공·민간 임대주택 입주시, 최대 150만원)\r\n   ㅇ 전세사기피해자가 공공·민간 주택*으로 이사 시  부담한 이사비용 실비 지급(포장이사비, 일반이사비, 사다리차 이용비, 에어컨 이전·설치비 등)\r\n       * 단독주택, 다가구주택, 아파트, 연립주택, 다세대주택, 기숙사, 고시원, 오피스텔에 한함(불법, 무허가 건축물 지원 불가)\r\n   ㅇ 신청일 현재, 인천시에 주민등록 되어있고 전세피해주택이 인천 소재인 자\r\n   ㅇ 아래1가지 이상 해당하는 전세피해자등으로 결정된 자\r\n        - 「전세사기피해자법」에 따라 전세사기피해자등 결정된 자(불인정자 제외)\r\n        -  HUG 전세피해확인서 발급자로 긴급지원주택으로 입주한 자\r\n\r\n□ 월세(민간주택 이주시 월 40만원 한도, 최대 1년)\r\n   ㅇ 특별법에 따라 전세사기피해자로 결정된 자가 인천시 내 민간주택 월세 계약 체결 후 지불한 월 차임(임차보증금, 관리비, 공과금 등은 제외)\r\n   ㅇ 전입신고 후, 월세계약서상 주소지에 실제  거주하여야함\r\n   ㅇ 단독주택, 아파트, 연립 및 다세대주택, 기숙사, 고시원, 오피스텔 가능/ 불법(무허가) 건축물 제외\r\n   ㅇ 신청일 현재, 인천시에 주민등록 되어있고 전세피해주택이 인천 소재인 자\r\n\r\n□ 전세피해임차인 버팀목대출 이자지원(전액, 최대24개월)\r\n   ㅇ 전세피해임차인 버팀목전세자금 신규 또는 대환대출 받은 자\r\n   ㅇ 신청일 현재, 인천시에 주민등록 되어있고 전세피해주택이 인천 소재인 자\r\n\r\n□ 전세보증금반환보증 보증료 지원(세대당 기 납부한 보증료 전액 지원,1회)\r\n   ㅇ 특별법에 따라 전세사기피해자로 결정된 자 중 신청일 기준 보증 효력이 유효한 전세보증금반환보증(HUG, HF, SGI)에 가입한 자\r\n   ㅇ 신청일 현재, 인천시에 주민등록 되어있고 전세피해주택이 인천 소재인 자\r\n\r\n※ 지원제외대상\r\n     - 긴급복지지원법에 따라 긴급복지지원을 받은 자\r\n       (전세사기피해로 인한 위기상황으로 긴급복지 지원받은 경우)\r\n     - 전세사기피해 소상공인 경영안정자금 지원을 받은 자\r\n     - 대출이자, 월세, 이사비, 보증료 간 중복 지원 불가\r\n     - 청년월세 지원사업에 따라 현재 월세를 지원받고 있는 자(월세 지원만 해당)\r\n     -  청년이사비 지원사업에 따라 이사비 지원받은 자(이사비지원만 해당)\r\n     - 저소득층 전세보증금반환보증 보증료 지원사업에 따라 보증료 지원받은 자(보증료 지원만 해당)",
+    "name": "인천 전세사기 피해자 주거안정 지원사업(이자, 월세, 보증료)",
+    "summary": "월세(월40만원,최대1년), 이자(전액,최대2년), 보증료(전액)",
+    "support": "□ 월세\r\n  ㅇ 민간주택 이주시 월 40만원 한도/최대 1년\r\n  ㅇ 특별법에 따라 전세사기피해자로 결정된 자가 인천시 내 민간주택 월세 계약 체결 후 지불한 월 차임(임차보증금, 관리비, 공과금 등은 제외)\r\n   ※신청일 기준 전월 이미 납부한 월세 지원 불가\r\n\r\n□ 전세피해임차인 버팀목대출 이자지원(전액, 최대24개월)\r\n  ㅇ 전세피해임차인 버팀목 전세자금 신규 또는 대출대출 이자 전액 지원(최대 24개월)\r\n    ※신청일 기준 전월 이미 납부한 이자 지원 불가\r\n\r\n□ 전세보증금반환보증 보증료 지원(세대당 기 납부한 보증료 전액 지원,1회)\r\n  ㅇ 특별법에 따라 전세사기피해자로 결정된 자 중 신청일 기준 보증 효력이 유효한 전세보증금반환보증(HUG, HF, SGI) 보증료 전액 지원",
+    "target": "□ 월세(민간주택 이주시 월 40만원 한도, 최대 1년)\r\n   ㅇ 특별법에 따라 전세사기피해자로 결정된 자가 인천시 내 민간주택 월세 계약 체결 후 지불한 월 차임(임차보증금, 관리비, 공과금 등은 제외)\r\n   ㅇ 전입신고 후, 월세계약서상 주소지에 실제  거주하여야함\r\n   ㅇ 단독주택, 아파트, 연립 및 다세대주택, 기숙사, 고시원, 오피스텔 가능/ 불법(무허가) 건축물 제외\r\n   ㅇ 신청일 현재, 인천시에 주민등록 되어있고 전세피해주택이 인천 소재인 자\r\n\r\n□ 전세피해임차인 버팀목대출 이자지원(전액, 최대24개월)\r\n   ㅇ 전세피해임차인 버팀목전세자금 신규 또는 대환대출 받은 자\r\n   ㅇ 신청일 현재, 인천시에 주민등록 되어있고 전세피해주택이 인천 소재인 자\r\n\r\n□ 전세보증금반환보증 보증료 지원(세대당 기 납부한 보증료 전액 지원,1회)\r\n   ㅇ 특별법에 따라 전세사기피해자로 결정된 자 중 신청일 기준 보증 효력이 유효한 전세보증금반환보증(HUG, HF, SGI)에 가입한 자\r\n   ㅇ 신청일 현재, 인천시에 주민등록 되어있고 전세피해주택이 인천 소재인 자\r\n\r\n※ 지원제외대상\r\n     - 긴급복지지원법에 따라 긴급복지지원을 받은 자\r\n       (전세사기피해로 인한 위기상황으로 긴급복지 지원받은 경우)\r\n     - 전세사기피해 소상공인 경영안정자금 지원을 받은 자\r\n     - 대출이자, 월세, 보증료 간 중복 지원 불가\r\n     - 청년월세 지원사업에 따라 현재 월세를 지원받고 있는 자(월세 지원만 해당)\r\n     - 저소득층 전세보증금반환보증 보증료 지원사업에 따라 보증료 지원받은 자(보증료 지원만 해당)",
     "deadline": "2023.06.15~2028.02.22",
     "method": "정부24온라인신청||방문신청",
     "agency": "인천광역시",
@@ -41133,9 +40918,9 @@ window.BENEFITS = [
   {
     "id": "628000000743",
     "name": "인천 전세사기 피해자 주거안정 지원사업(긴급생계비)",
-    "summary": "긴급생계비(100만원 정액 지원, 1회)",
-    "support": "□ 긴급생계비\r\n  ㅇ 특별법에 따른 전세사기피해 결정자 100만원 정액 지원(1회)",
-    "target": "□ 긴급생계비  \r\n ㅇ  「전세사기피해자법」에 따라 전세사기피해자(등) 결정된 자(불인정자 제외)    \r\n      * 사업 시행 이전 특별법에 따라 전세사기피해자(등) 결정된 자도 소급 적용\r\n      * 긴급생계비 공고 전 이사비, 대출이자 지원사업 수혜자 중 100만원 미만 지급자에 대하여 차액 지급",
+    "summary": "긴급생계비(200만원 정액 지원, 1회)",
+    "support": "□ 긴급생계비\r\n  ○ 특별법에 따른 전세사기피해 결정자 200만원 정액 지원(1회)\r\n     - 기존 인천형 지원사업 수급자 중 200만원 미만 수급자에 대해서도 차액 지원",
+    "target": "□ 긴급생계비  \r\n   ○  「전세사기피해자법」에 따라 전세사기피해자(등) 결정된 자(불인정자 제외)    \r\n      - 사업 시행 이전 특별법에 따라 전세사기피해자(등) 결정된 자도 소급 적용\r\n      - 이사비, 대출이자, 월세 등 기존 지원사업 수혜자 중 200만원 미만 지급자에 대하여 차액 지급 (특별법에 따른 전세사기피해자(등)으로 결정된 자 한)",
     "deadline": "2024.12.06~2028.02.22",
     "method": "정부24온라인신청||방문신청",
     "agency": "인천광역시",
@@ -41144,32 +40929,6 @@ window.BENEFITS = [
     "age": {
       "min": 0,
       "max": 120
-    },
-    "region": "인천",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "628000000746",
-    "name": "군복무 인천청년 상해보험 지원",
-    "summary": "군복무(휴가·외출 포함) 중 사망, 상해, 질병 및 후유장해 등 피해발생시 보험지원",
-    "support": "군복무(휴가·외출 포함) 중 사망, 상해, 질병 및 후유장해 등 피해발생시 보험지원\r\n(보험 적용기간 : 2024. 3. 1. ~ 2026. 12. 31.) 해당 기간중 최초 발생한 피해에 대한 보험적용\r\n\r\n보장내용\r\n- 상해사망 : 보험기간 내 상해로 사망한 경우 1,000만원 보장\r\n- 상해후유장해 : 보험기간 내 상해로 후유장해가 발생한 경우 장해지급률(3~100%)에 따라 1,000만원 보장\r\n- 질병사망 : 보험기간 내 질병으로 사망한 경우 1,000만원 보장\r\n- 질병후유장해 : 보험기간 내 질병으로 80% 이상의 후유장해가 발생한 경우 1,000만원 보장\r\n- 중증장해진단비 : 보험기간 내 상해로 장해지급률이 100%에 해당되는 고도후유장해 진단시 1,000만원 보장\r\n- 상해입원(일당) : 보험기간 내 상해로 인한 1일이상 입원시(180일 한도) 1만 5천원 보장\r\n- 질병입원(일당) : 보험기간 내 질병으로 인한 1일이상 입원시(180일 한도) 1만 5천원 보장\r\n- 정신질환위로금 : 보험기간 중 정신질환으로 진단 확정 시 보험가입금액 100만원 지급(1회한)\r\n- 손/발가락 수술비 : 보험기간 내 상해·질병으로 인하여 특정 손/발가락 수술 시 20만원 보장(1회한)\r\n- 골절발생위로금(회당) : 보험기간 내 사고로 인한 골절진단 시 10만원 보장(치아파절 제외)\r\n- 화상발생위로금(회당) : 보험기간 내 사고로 인한 화상진단 시 10만원 보장(심재성 2도 이상 화상)\r\n- 외상성절단진단비: 보험기간 내 사고로 인한 외상성절단 진단 확정 시 50만원 보장(1회한)\r\n- 상해사망장례지원금: 보험기간 내 상해로 사망하여 장례비가 발생한 경우 100만원 보장",
-    "target": "인천시에 주민등록을 둔 현역 군복무(현역병, 상근예비역) 청년\r\n* 육군·해군·공군·해병대, 상근예비역",
-    "deadline": "보험기간 2024.3.1. ~  2026.12.31.(보험 청구기간 3년 내 보험사로 청구(3년 내 미청구시 청구권 소멸))",
-    "method": "직접입력",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128009&bnefType=all&svcId=628000000746",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 65
     },
     "region": "인천",
     "sigungu": null,
@@ -41209,32 +40968,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "628000000769",
-    "name": "근로자 무료 합동 결혼식 지원",
-    "summary": "생활이 어려운 근로자들의 합동 결혼식 비용 지원",
-    "support": "예시)\r\n○ 근로자 무료 합동 결혼식\r\n   - 3~5쌍 부부 대상 합동 결혼식 비용 일체 지원",
-    "target": "○ 생계가 어려워 결혼식을 올리지 못한 근로자",
-    "deadline": "추후 공지",
-    "method": "직접입력",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154216&bnefType=all&svcId=628000000769",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 65
-    },
-    "region": "인천",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "628000000775",
     "name": "여성안심드림(Dream)",
     "summary": "범죄에 취약한 여성 1인 가구 및 여성 1인 점포에 범죄 예방 안심 장비 제공",
@@ -41248,6 +40981,32 @@ window.BENEFITS = [
     "age": {
       "min": 18,
       "max": 120
+    },
+    "region": "인천",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "628000000769",
+    "name": "근로자 무료 합동 결혼식 지원",
+    "summary": "생활이 어려운 근로자들의 합동 결혼식 비용 지원",
+    "support": "예시)\r\n○ 근로자 무료 합동 결혼식\r\n   - 3~5쌍 부부 대상 합동 결혼식 비용 일체 지원",
+    "target": "○ 생계가 어려워 결혼식을 올리지 못한 근로자",
+    "deadline": "추후 공지",
+    "method": "직접입력",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154216&bnefType=all&svcId=628000000769",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 65
     },
     "region": "인천",
     "sigungu": null,
@@ -45406,32 +45165,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "647000000139",
-    "name": "귀농인정착지원",
-    "summary": "전입 귀농인에게 영농기반 소요비용 지원",
-    "support": "○ 귀농초기 영농기반에 소요되는 비용 지원\r\n\r\n○ 지원조건 : 농가당 5백만원 한도 80% 지원",
-    "target": "○ 우리 도 농촌지역으로 전입하기 전 타 시․도 농촌 외의 지역에서 농업 외 타 산업 분야에 종사하며 1년 이상 거주하다가 기준일 현재 농업 경영을 목적으로 우리 도에 가족(부부이상)이 함께 전입한지 5년 이내인자 중 만65세 이하 세대주로서 실제 영농에 종사하는 자(부부는 1인만 지원)",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "경상북도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004140&bnefType=all&svcId=647000000139",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 65
-    },
-    "region": "경북",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "647000000142",
     "name": "친환경농업지속직접지불제",
     "summary": "농업인에게 소득감소분 및 생산비 차익 일부 지원",
@@ -45445,6 +45178,32 @@ window.BENEFITS = [
     "age": {
       "min": 18,
       "max": 120
+    },
+    "region": "경북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "647000000139",
+    "name": "귀농인정착지원",
+    "summary": "전입 귀농인에게 영농기반 소요비용 지원",
+    "support": "○ 귀농초기 영농기반에 소요되는 비용 지원\r\n\r\n○ 지원조건 : 농가당 5백만원 한도 80% 지원",
+    "target": "○ 우리 도 농촌지역으로 전입하기 전 타 시․도 농촌 외의 지역에서 농업 외 타 산업 분야에 종사하며 1년 이상 거주하다가 기준일 현재 농업 경영을 목적으로 우리 도에 가족(부부이상)이 함께 전입한지 5년 이내인자 중 만65세 이하 세대주로서 실제 영농에 종사하는 자(부부는 1인만 지원)",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "경상북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004140&bnefType=all&svcId=647000000139",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 65
     },
     "region": "경북",
     "sigungu": null,
@@ -46010,6 +45769,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "650000000230",
+    "name": "조손가정 학습 지원",
+    "summary": "경제적으로 어려운 조손 가정에 아동 교육 프로그램 지원",
+    "support": "○ 조손 가정 아동 교육 : 학습, 미술교육, NIE프로그램",
+    "target": "○ 경제적으로 어려운 조손 가정",
+    "deadline": "보조사업으로 공모를 통해 신청(통상적 공모시기 : 2월)",
+    "method": "신청불필요",
+    "agency": "제주특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000781&bnefType=all&svcId=650000000230",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 120
+    },
+    "region": "제주",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "650000000233",
     "name": "수출용 화훼종구(묘) 구입지원",
     "summary": "수출 화훼농가에 수출용 화훼 종구(묘) 구입비 일부 지원",
@@ -46088,21 +45873,21 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "653000000012",
-    "name": "신혼부부 주거자금 대출이자 지원",
-    "summary": "신혼부부 가구 전·월세 대출금 이자 상환액 지원",
-    "support": "도내 혼인신고일로부터 7년 이내 신혼부부 중 부부합산 연소득 8천만 원 이하 무주택 가구 대상 전·월세 대출금 이자 상환액 지원",
-    "target": "도내 혼인신고일로부터 7년 이내 신혼부부 중 부부합산 연소득 8천만 원 이하 무주택 가구",
-    "deadline": "2026-06-01~2026-08-31",
-    "method": "기타 온라인신청",
-    "agency": "강원특별자치도",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128428&bnefType=all&svcId=653000000012",
+    "id": "628000000761",
+    "name": "여성농업인 특수건강검진",
+    "summary": "여성농업인에 2년주기로 특수건강검진 서비스 제공",
+    "support": "ㅇ건강검진 서비스 제공\r\n  -검진항목: 근골격계, 심혈관계, 골절손상위험도, 폐활량, 농약중독\r\n  -예방교육: 근골격계질환, 농약중독, 낙상에 의한 골절, 심혈관계질환",
+    "target": "ㅇ검진대상지 군구에 거주하는 짝수년도 출생한 51세~80세 여성농업인*('26.1.1기준, '46.1.1~'75.12.31.기간 출생자 중 짝수년도 출생자)\r\n  *「농어업경영체 육성 및 지원에 관한 법률」제4조에 따른 농업경영체 등록 경영주 또는 공동경영주, 경영주 외 농업종사자로 등록되어있는 자",
+    "deadline": "상시신청",
+    "method": "방문신청||직접입력",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149616&bnefType=all&svcId=628000000761",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
-      "max": 120
+      "min": 51,
+      "max": 80
     },
-    "region": "강원",
+    "region": "인천",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -46111,7 +45896,9 @@ window.BENEFITS = [
     "categories": [
       "혜택"
     ],
-    "specialTarget": []
+    "specialTarget": [
+      "농어업인"
+    ]
   },
   {
     "id": "611000000155",
@@ -46171,90 +45958,6 @@ window.BENEFITS = [
     ]
   },
   {
-    "id": "628000000761",
-    "name": "여성농업인 특수건강검진",
-    "summary": "여성농업인에 2년주기로 특수건강검진 서비스 제공",
-    "support": "ㅇ건강검진 서비스 제공\r\n  -검진항목: 근골격계, 심혈관계, 골절손상위험도, 폐활량, 농약중독\r\n  -예방교육: 근골격계질환, 농약중독, 낙상에 의한 골절, 심혈관계질환",
-    "target": "ㅇ검진대상지 군구에 거주하는 짝수년도 출생한 51세~80세 여성농업인*('26.1.1기준, '46.1.1~'75.12.31.기간 출생자 중 짝수년도 출생자)\r\n  *「농어업경영체 육성 및 지원에 관한 법률」제4조에 따른 농업경영체 등록 경영주 또는 공동경영주, 경영주 외 농업종사자로 등록되어있는 자",
-    "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149616&bnefType=all&svcId=628000000761",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 51,
-      "max": 80
-    },
-    "region": "인천",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": [
-      "농어업인"
-    ]
-  },
-  {
-    "id": "627000000147",
-    "name": "사각지대 다문화가족 지원",
-    "summary": "결혼이민자 및 다문화가족에게 통역풀(POOL), 소통도우미 파견 지원",
-    "support": "소통에 어려움을 겪는 다문화가족에게 통역풀(POOL) 및 소통도우미 파견 지원",
-    "target": "결혼이민자 및 다문화가족",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005008&bnefType=all&svcId=627000000147",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 44
-    },
-    "region": "대구",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "문화"
-    ],
-    "specialTarget": [
-      "다문화가족"
-    ]
-  },
-  {
-    "id": "630000000158",
-    "name": "대전시 한방난임 치료비 지원",
-    "summary": "난임여성에게 한방치료비(비급여 한약비) 3개월치 지원  및 관찰,  사후관리",
-    "support": "대전시 6개월 이상 거주 44세 이하 난임여성에게 한방치료비(비급여 한약비 3개월치, 1인 180만원 한도) 지원",
-    "target": "대전시 6개월이상 거주 44세 이하(1983년도 이후 출생자) 난임여성 / 소득기준 없음\r\n 단, 대전 소재 군부대 근무 군인에 한하여 거주요건 미적용",
-    "deadline": "2026.1.1.~2026.12.31.",
-    "method": "방문신청",
-    "agency": "대전광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006381&bnefType=all&svcId=630000000158",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 44
-    },
-    "region": "대전",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "문화"
-    ],
-    "specialTarget": [
-      "임산부"
-    ]
-  },
-  {
     "id": "630000000144",
     "name": "노인장기요양 의료급여부담금 지원",
     "summary": "기초수급권자 등에게 장기요양보험비용 지원",
@@ -46286,6 +45989,34 @@ window.BENEFITS = [
     ]
   },
   {
+    "id": "627000000147",
+    "name": "사각지대 다문화가족 지원",
+    "summary": "결혼이민자 및 다문화가족에게 통역풀(POOL), 소통도우미 파견 지원",
+    "support": "소통에 어려움을 겪는 다문화가족에게 통역풀(POOL) 및 소통도우미 파견 지원",
+    "target": "결혼이민자 및 다문화가족",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "대구광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005008&bnefType=all&svcId=627000000147",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "대구",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "문화"
+    ],
+    "specialTarget": [
+      "다문화가족"
+    ]
+  },
+  {
     "id": "611000019600",
     "name": "서울시 엄마 북(Book)돋움",
     "summary": "서울시 거주 임산부 대상 책꾸러미 상자 배송",
@@ -46311,34 +46042,6 @@ window.BENEFITS = [
     ],
     "specialTarget": [
       "다문화가족",
-      "임산부"
-    ]
-  },
-  {
-    "id": "611000019610",
-    "name": "서울형 산후조리경비 지원",
-    "summary": "산후조리경비 바우처 지원",
-    "support": "⦁ 지원금액 : 자녀 수에 따른 차등지원(2026. 3. 30일 부터)\r\n   ※ 첫째 100만원, 둘째 120만원, 셋째 이상 150만원\r\n   ※ 다태아 유·사산 산모의 경우 단태아 기준 100만원 \r\n\r\n⦁ 거주요건 : 출산모 신청일 기준 90일(초입 산입) 이상 계속 서울 거주,  출생아 신청일 기준 서울 거주(2026. 7. 1일 부터)\r\n⦁ 출생등록 : 신청 전 주민등록상 서울시 출생신고 \r\n⦁ 신청기한  : 자녀 출산(유산․사산) 후 180일(초입 불산입) 이내(2026. 3. 30일 부터)\r\n⦁ 사용카드 : 산후조리경비 지원 협약카드사에 본인명의 카드 소지\r\n   ※ 신한카드(국민행복카드만 신청가능), 삼성카드, KB국민카드, 우리카드, BC카드(IBK기업은행, 신협, 새마을금고, 우체국, NH농협 BC국민행복카드)\r\n\r\n⦁ 사용항목 : 산모․신생아 건강관리, 심리상담, 의약품 및 건강식품구매, 한약조제(한약방, 한의원), 산후운동, 보건복지부 산모·신생아 건강관리서비스 본인부담금\r\n⦁ 사용지역 : 서울소재 가맹점에서 바우처 사용(2026. 7. 1일 부터)\r\n⦁ 사용기한 : 산모 출산일로부터 1년이 되는 달의 말일",
-    "target": "신청일 기준 90일 이상 서울에 거주하고 있는 출산모",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청",
-    "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2144816&bnefType=all&svcId=611000019610",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 15,
-      "max": 49
-    },
-    "region": "서울",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": [
       "임산부"
     ]
   },
@@ -46407,21 +46110,21 @@ window.BENEFITS = [
     ]
   },
   {
-    "id": "628000000140",
-    "name": "I-Mom 방문건강관리 지원",
-    "summary": "임산부 및 만 2세 미만 영유아 가정에 방문건강관리 서비스 지원",
-    "support": "○ 방문 건강관리 지원\r\n   - 산전․산후 우울증 검사 및 평가, 우울증 고위험군 지역자원 연계\r\n   - 임산부․신생아․영유아의 건강문제 스크리닝 및 예방접종 관리\r\n   - 산욕기 평가에 따른 산후 건강관리 및 모유수유 정보제공․상담",
-    "target": "○ 임산부 및 만 2세 미만 영유아 가정",
+    "id": "611000019610",
+    "name": "서울형 산후조리경비 지원",
+    "summary": "산후조리경비 바우처 지원",
+    "support": "⦁ 지원금액 : 자녀 수에 따른 차등지원(2026. 3. 30일 부터)\r\n   ※ 첫째 100만원, 둘째 120만원, 셋째 이상 150만원\r\n   ※ 다태아 유·사산 산모의 경우 단태아 기준 100만원 \r\n\r\n⦁ 거주요건 : 출산모 신청일 기준 90일(초입 산입) 이상 계속 서울 거주,  출생아 신청일 기준 서울 거주(2026. 7. 1일 부터)\r\n⦁ 출생등록 : 신청 전 주민등록상 서울시 출생신고 \r\n⦁ 신청기한  : 자녀 출산(유산․사산) 후 180일(초입 불산입) 이내(2026. 3. 30일 부터)\r\n⦁ 사용카드 : 산후조리경비 지원 협약카드사에 본인명의 카드 소지\r\n   ※ 신한카드(국민행복카드만 신청가능), 삼성카드, KB국민카드, 우리카드, BC카드(IBK기업은행, 신협, 새마을금고, 우체국, NH농협 BC국민행복카드)\r\n\r\n⦁ 사용항목 : 산모․신생아 건강관리, 심리상담, 의약품 및 건강식품구매, 한약조제(한약방, 한의원), 산후운동, 보건복지부 산모·신생아 건강관리서비스 본인부담금\r\n⦁ 사용지역 : 서울소재 가맹점에서 바우처 사용(2026. 7. 1일 부터)\r\n⦁ 사용기한 : 산모 출산일로부터 1년이 되는 달의 말일",
+    "target": "신청일 기준 90일 이상 서울에 거주하고 있는 출산모",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "인천광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004443&bnefType=all&svcId=628000000140",
+    "method": "기타 온라인신청",
+    "agency": "서울특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2144816&bnefType=all&svcId=611000019610",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 44
+      "min": 15,
+      "max": 49
     },
-    "region": "인천",
+    "region": "서울",
     "sigungu": null,
     "regionCheck": false,
     "income": {
@@ -46497,37 +46200,30 @@ window.BENEFITS = [
     ]
   },
   {
-    "id": "631000000741",
-    "name": "지역사회서비스 투자사업(임산부 생활건강지원서비스)",
-    "summary": "심리지원서비스, 산모학교서비스, 건강증진서비스 제공",
-    "support": "1. 심리지원서비스\r\n  ① 출산 전·후 우울증 예방, 공포심 해소 등을 위한 심리상담\r\n  ② 출산 전·후 신체·환경변화 등에 따른 우울증 치유 상담 등\r\n2. 산모학교서비스\r\n  ① 산전교육: 태교, 출산교육, 임산부 위생교육\r\n  ② 산후교육: 신생아관리 위생교육, 베이비마사지, 이유식만들기 등\r\n  ③ 식단관리: 건강 이상증후에 따른 개인 맞춤형 건강식 제공, 식단관리 등 \r\n3. 건강증진서비스\r\n  ① 정서안정: 심신안정과 정서함양을 위한 서비스(명상·태교 교실)\r\n  ② 건강체조: 가벼운 생활스트레칭, 임산부체조\r\n  ③ 체형교정: 출산 전·후 체형관리(골반교정, 안마 등)를 위한 부가서비스\r\n  ※체형교정 서비스는 '의료법 제82조 및 안마사에 관한 규칙 제3조에 의한 안마사'만 제공가능함.",
-    "target": "○ 소    득 : 중위소득 160% 이하\r\n○ 연    령 : 제한없음\r\n○ 선정기준 : 임신 12주 이상 임부 또는 출산 후 3년 미만 산모\r\n   ((출산 전)산모수첩, 임신확인서 등, (출산 후)가족관계증명서 등 증빙서류 필요)\r\n※ 가족이음서비스, 건강증진맞춤운동지도서비스, 사랑나눔안마서비스, 성인심리지원서비스 제공받는 중이면 신청불가\r\n○ 우선순위 : 1.미혼모, 한부모, 2.첫아이가구, 3. 다문화가정, 4.기초생활수급자\r\n※ 우선순위 별 세부 순위는 이용자의 나이(많은) 순, 소득수준 순",
-    "deadline": "해당연도 1~2월(모집기간 별도)",
+    "id": "628000000140",
+    "name": "I-Mom 방문건강관리 지원",
+    "summary": "임산부 및 만 2세 미만 영유아 가정에 방문건강관리 서비스 지원",
+    "support": "○ 방문 건강관리 지원\r\n   - 산전․산후 우울증 검사 및 평가, 우울증 고위험군 지역자원 연계\r\n   - 임산부․신생아․영유아의 건강문제 스크리닝 및 예방접종 관리\r\n   - 산욕기 평가에 따른 산후 건강관리 및 모유수유 정보제공․상담",
+    "target": "○ 임산부 및 만 2세 미만 영유아 가정",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "울산광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170959&bnefType=all&svcId=631000000741",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004443&bnefType=all&svcId=628000000140",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 48
+      "max": 44
     },
-    "region": "울산",
+    "region": "인천",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
     ],
     "specialTarget": [
-      "다문화가족",
       "임산부"
     ]
   },
@@ -46596,30 +46292,37 @@ window.BENEFITS = [
     ]
   },
   {
-    "id": "611000000124",
-    "name": "산모·신생아건강관리지원",
-    "summary": "서울시 출산가정에 산모의 산후회복과 신생아의 양육을 지원",
-    "support": "○ 서울특별시에 주민등록 되어 있는 산모 \r\n\r\n○ 바우처 유형 : 건강보험료 본인부담금에 의한 기준중위소득 150% 기준으로 유형 판정 \r\n   - 정부지원금: 태아유형, 출산순위, 소득수준, 서비스기간에 따라 차등지급\r\n   - 본인부담금: 유형별 서비스 가격에서 정부지원금을 뺀 차액을 자기부담\r\n\r\n○ 서비스내용\r\n    - 산모 건강관리 : 유방관리, 부종관리, 영양관리 등\r\n    - 신생아 건강관리 : 신생아 청결·위생관리(목욕, 배꼽관리,기저귀교체, 용품소독), 수유 및 예방접종 지원 등\r\n    - 산모·신생아 가사지원 : 산모 식사준비, 산모 및 신생아주 생활공간 청소, 산모 및 신생아 의류 세탁\r\n    - 산모 정보제공 및 정서지원 : 응급상황 발견 및 대응, 감염 예방 및 관리, 정서 상태 이해 및 지지\r\n\r\n ※ 소득에 따라 서비스 유형과 기간, 지원금액 및 본인부담금이 상이\r\n ※ 산모·신생아 외 다른 가족 돌봄이나 일반 가사활동영역은 표준 서비스에 포함되지 않는 부가 서비스이므로 원하는 경우 별도로 추가구매가 필요함",
-    "target": "○ 서울시 모든 출산 산모",
-    "deadline": "상시신청",
+    "id": "631000000741",
+    "name": "지역사회서비스 투자사업(임산부 생활건강지원서비스)",
+    "summary": "심리지원서비스, 산모학교서비스, 건강증진서비스 제공",
+    "support": "1. 심리지원서비스\r\n  ① 출산 전·후 우울증 예방, 공포심 해소 등을 위한 심리상담\r\n  ② 출산 전·후 신체·환경변화 등에 따른 우울증 치유 상담 등\r\n2. 산모학교서비스\r\n  ① 산전교육: 태교, 출산교육, 임산부 위생교육\r\n  ② 산후교육: 신생아관리 위생교육, 베이비마사지, 이유식만들기 등\r\n  ③ 식단관리: 건강 이상증후에 따른 개인 맞춤형 건강식 제공, 식단관리 등 \r\n3. 건강증진서비스\r\n  ① 정서안정: 심신안정과 정서함양을 위한 서비스(명상·태교 교실)\r\n  ② 건강체조: 가벼운 생활스트레칭, 임산부체조\r\n  ③ 체형교정: 출산 전·후 체형관리(골반교정, 안마 등)를 위한 부가서비스\r\n  ※체형교정 서비스는 '의료법 제82조 및 안마사에 관한 규칙 제3조에 의한 안마사'만 제공가능함.",
+    "target": "○ 소    득 : 중위소득 160% 이하\r\n○ 연    령 : 제한없음\r\n○ 선정기준 : 임신 12주 이상 임부 또는 출산 후 3년 미만 산모\r\n   ((출산 전)산모수첩, 임신확인서 등, (출산 후)가족관계증명서 등 증빙서류 필요)\r\n※ 가족이음서비스, 건강증진맞춤운동지도서비스, 사랑나눔안마서비스, 성인심리지원서비스 제공받는 중이면 신청불가\r\n○ 우선순위 : 1.미혼모, 한부모, 2.첫아이가구, 3. 다문화가정, 4.기초생활수급자\r\n※ 우선순위 별 세부 순위는 이용자의 나이(많은) 순, 소득수준 순",
+    "deadline": "해당연도 1~2월(모집기간 별도)",
     "method": "방문신청",
-    "agency": "서울특별시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002454&bnefType=all&svcId=611000000124",
+    "agency": "울산광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170959&bnefType=all&svcId=631000000741",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 44
+      "max": 48
     },
-    "region": "서울",
+    "region": "울산",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
     ],
     "specialTarget": [
+      "다문화가족",
       "임산부"
     ]
   },
@@ -46655,18 +46358,18 @@ window.BENEFITS = [
     ]
   },
   {
-    "id": "630000000665",
-    "name": "대전광역시 청년부부 결혼장려금 지원",
-    "summary": "결혼 장려 시책",
-    "support": "○ 지원대상 :  대전시에 주민등록을 둔 18세 ~ 39세 청년 중 초혼 혼인신고한 내국인 개인당 일정 지원조건(연령, 혼인, 거주 등)을 충족할 경우 지원\r\n                         / 자세한 요건은 공고문 확인 필수\r\n\r\n○ 지원금액 : 1인 당 250만 원 ※ 부부 각자 신청 원칙\r\n\r\n○ 접수기간 : 2026. 1. 1. ~ 2026. 12. 31.※ 혼인신고 후 1년 이내\r\n\r\n○ 전용계좌 개설 및 계좌정보 등록 : 대전두리하나통장(하나은행) ※ 등록일로부터 2개월 이내 지급",
-    "target": "○ 다음 조건을 모두 충족하는 자(개인 기준)\r\n  ① (연령) 혼인신고일 기준 18세 ~ 39세 청년(외국인 제외)\r\n    - 연령기준은 혼인신고일 기준(민법 제158조로 연령 계산)으로 생일도래 기준\r\n  ② (혼인) 초혼 혼인신고자로서, 혼인신고일로부터 1년 이내 신청한 경우\r\n     - 혼인신고일이 ~ 2025. 1. 1. 포함하여 그 이전인 경우에는 2026년 결혼장려금 신청 불가\r\n        ※ 아래의 신청기한(혼인신고일로부터 1년 이내) 예시 참조\r\n  ③ (거주) 혼인신고일 포함하여 결혼장려금 신청일까지 계속해서 대전 내에 \r\n           6개월 이상 주민등록을 두고 거주한 자(혼인신고일 전, 후 기간 포함)\r\n    ※「6개월 이상 주민등록」은 최종 대전시 전입 후 6개월 이상을 의미\r\n       (주민등록 말소기간은 거주기간에 산입금지, 말소자 지급 금지)",
-    "deadline": "2026. 1. 1. ~ 2026. 12. 31. ※ 공고문 확인 필수",
+    "id": "630000000686",
+    "name": "청년만남지원사업 <연In대전> 프로그램 참가 안내",
+    "summary": "대전 미혼 청년들을 위한 청년만남지원사",
+    "support": "대전을 생활 기반으로 하는 직장인, 개인 사업자(프리랜서) 등 25~39세의 미혼 청년들에게 자연스러운 만남과 소통의 기회를 제공하고 청년들의 다양한 관심사를 연결하는 프로그램 운영",
+    "target": "대전을 생활 기반으로 하는 직장인, 개인 사업자(프리랜서) 등 25~39세의 미혼 남녀\r\n(직업 제한 없으며 초혼자에 한함, 외국인은 참여 불가)",
+    "deadline": "접수기관 별 상이",
     "method": "기타 온라인신청",
     "agency": "대전광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159226&bnefType=all&svcId=630000000665",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163316&bnefType=all&svcId=630000000686",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 25,
       "max": 39
     },
     "region": "대전",
@@ -46680,6 +46383,68 @@ window.BENEFITS = [
     ],
     "specialTarget": [
       "임산부"
+    ]
+  },
+  {
+    "id": "611000000124",
+    "name": "산모·신생아건강관리지원",
+    "summary": "서울시 출산가정에 산모의 산후회복과 신생아의 양육을 지원",
+    "support": "○ 서울특별시에 주민등록 되어 있는 산모 \r\n\r\n○ 바우처 유형 : 건강보험료 본인부담금에 의한 기준중위소득 150% 기준으로 유형 판정 \r\n   - 정부지원금: 태아유형, 출산순위, 소득수준, 서비스기간에 따라 차등지급\r\n   - 본인부담금: 유형별 서비스 가격에서 정부지원금을 뺀 차액을 자기부담\r\n\r\n○ 서비스내용\r\n    - 산모 건강관리 : 유방관리, 부종관리, 영양관리 등\r\n    - 신생아 건강관리 : 신생아 청결·위생관리(목욕, 배꼽관리,기저귀교체, 용품소독), 수유 및 예방접종 지원 등\r\n    - 산모·신생아 가사지원 : 산모 식사준비, 산모 및 신생아주 생활공간 청소, 산모 및 신생아 의류 세탁\r\n    - 산모 정보제공 및 정서지원 : 응급상황 발견 및 대응, 감염 예방 및 관리, 정서 상태 이해 및 지지\r\n\r\n ※ 소득에 따라 서비스 유형과 기간, 지원금액 및 본인부담금이 상이\r\n ※ 산모·신생아 외 다른 가족 돌봄이나 일반 가사활동영역은 표준 서비스에 포함되지 않는 부가 서비스이므로 원하는 경우 별도로 추가구매가 필요함",
+    "target": "○ 서울시 모든 출산 산모",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "서울특별시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002454&bnefType=all&svcId=611000000124",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "서울",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "임산부"
+    ]
+  },
+  {
+    "id": "628000000763",
+    "name": "자원봉사와 함께하는 병원동행 서비스",
+    "summary": "65세 어르신이 병원 내원시 자원봉사자 동행하여 처방약 수령 등 지원",
+    "support": "○ 지원내용 : 어르신이 병원 내원시 자원봉사자가 무료로 병원까지 이동(자원봉사자 자차 또는 택시)시켜 드리고 접수, 수납, 처방약 수령 등을 도와 드림 (월 4회 이내)",
+    "target": "○ 대       상 : 65세 이상 기초 연금대상자 (단, 거동이 불편하여 서비스 제공이 어렵거나, 유사 복지 서비스 이용자는 제외)\r\n    - 거동불편 예) 장기요양 1~3등급\r\n    - 유사 복지 서비스 예) 노인장기요양보험 동행서비스, 장애인 활동지원사업, 국가보훈처 보훈재가 복지서비스, 가사 간병 방문지원 사업 등",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149930&bnefType=all&svcId=628000000763",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "인천",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "장애인"
     ]
   },
   {
@@ -46712,34 +46477,6 @@ window.BENEFITS = [
     ]
   },
   {
-    "id": "630000000686",
-    "name": "청년만남지원사업 <연In대전> 프로그램 참가 안내",
-    "summary": "대전 미혼 청년들을 위한 청년만남지원사",
-    "support": "대전을 생활 기반으로 하는 직장인, 개인 사업자(프리랜서) 등 25~39세의 미혼 청년들에게 자연스러운 만남과 소통의 기회를 제공하고 청년들의 다양한 관심사를 연결하는 프로그램 운영",
-    "target": "대전을 생활 기반으로 하는 직장인, 개인 사업자(프리랜서) 등 25~39세의 미혼 남녀\r\n(직업 제한 없으며 초혼자에 한함, 외국인은 참여 불가)",
-    "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청",
-    "agency": "대전광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163316&bnefType=all&svcId=630000000686",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 25,
-      "max": 39
-    },
-    "region": "대전",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": [
-      "임산부"
-    ]
-  },
-  {
     "id": "611000000153",
     "name": "장애인가정 홈헬퍼 지원",
     "summary": "장애인가정을 대상으로 임신, 출산, 자녀양육을 돕는 홈헬퍼 지원",
@@ -46766,6 +46503,34 @@ window.BENEFITS = [
     "specialTarget": [
       "장애인",
       "임산부"
+    ]
+  },
+  {
+    "id": "628000000773",
+    "name": "장애인 전동보장구 전용보험 가입 지원",
+    "summary": "전동보장구 운행 중 발생한 제3자의 대인·대물 배상책임 : 사고당 5천만원 한도",
+    "support": "○ 보험기간 : 2026.01.01. ~ 2026.12.31.\r\n\r\n○ 보장내역 : 전동보장구 운행 중 발생한 제3자의 대인·대물 배상책임\r\n\r\n○ 보장금액 : 사고당 5천만원 한도, 피보험자 자부담 5만원\r\n\r\n○ 청구기간 : 보험 보장기간 중 발생한 사고에 대해 발생일로부터 3년 이내\r\n\r\n○ 청구절차 : 피보험자 또는 법정상속인이 보험업체에 직접 청구",
+    "target": "○ 인천광역시에 주소를 두고 전동보장구(전동휠체어, 전동스쿠터)를 이용하는 장애인 및 만 65세 이상 노인 ※ 별도의 가입 절차 없음",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159822&bnefType=all&svcId=628000000773",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 65,
+      "max": 120
+    },
+    "region": "인천",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "장애인"
     ]
   },
   {
@@ -46944,6 +46709,35 @@ window.BENEFITS = [
     ]
   },
   {
+    "id": "628000000106",
+    "name": "산모·신생아 건강관리 지원",
+    "summary": "출산가정에 산모신생아 건강관리 서비스 지원",
+    "support": "○ 산모신생아 건강관리 지원 : 건강관리사가 출산가정을 방문하여 산후관리를 도와주는 서비스 이용권 지급(5~40일 바우처)",
+    "target": "○ 기준중위소득 150%이하, 둘째아이상 출산 가정, 분만취약지, 희귀난친성질환 산모, 장애인산모 및 장애신생아, 쌍태아 이상 출산가정, 새터민, 결혼이민 산모, 미혼모, 이른둥이(미숙아) 출산가정",
+    "deadline": "출산예정일 40일전부터 출산후 60일 이내",
+    "method": "방문신청",
+    "agency": "인천광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002279&bnefType=all&svcId=628000000106",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "인천",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "장애인",
+      "임산부"
+    ]
+  },
+  {
     "id": "630000000124",
     "name": "출산장려 지원(대전형 양육기본수당)",
     "summary": "0세~1세 매월 15만원, 2세 매월 30만원 지급",
@@ -46966,6 +46760,66 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
+    ],
+    "specialTarget": [
+      "임산부"
+    ]
+  },
+  {
+    "id": "630000000152",
+    "name": "산모·신생아 건강관리 지원(자체)",
+    "summary": "출산가정( 150% 초과)기준중위 에 건강관리사를 파견비용(바우처)을 지원",
+    "support": "기준중위소득 150% 초과 출산가정에 건강관리사 파견비용(바우처)을 지원하여 산모의 산후회복과 신생아 양육을 지원(정부 산모신생아건강관리지원 사업을 확대한 지자체사업)",
+    "target": "기준중위소득 150% 초과 출산가정\r\n단, 서비스 신청일 기준으로 산모가 대전광역시에 주민등록상 주소를 두어야 함\r\n동 사업과 유사급여, 서비스(입양숙려기간 모자지원 사업)를 받은 경우 지원 대상에서 제외(중복지원 불가)",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "대전광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005541&bnefType=all&svcId=630000000152",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "대전",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "101~200%",
+        "200% 초과"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "임산부"
+    ]
+  },
+  {
+    "id": "630000000680",
+    "name": "임산부 교통약자 이동지원 서비스 신청 안내",
+    "summary": "임산부 교통약자 이동지원 서비스",
+    "support": "월 2만원 바우처 한도 내 최대 월 4회 까지 이용가능(월 4회 또는 월 바우처 소진시 종료)\r\n신청서류를 첨부하여 회원등록 접수(팩스, 문자, 누리집, 방문 등)\r\n-이용지역 : 대전지역\r\n-이용요금 : 기본요금 3km/1,000원, 거리요금 440m/100원, 시간요금 107초/100원 적용. 유료도로통행료는 이용자부담\r\n-이용시간 : 바우처 택시 평일 및 주말 00~24시",
+    "target": "대전시에 주소를 둔 임산부(임신 중이거나 출산후 6개월 미만)\r\n\r\n-출산전: 임신확인서(출산예정일을 확인가능할 수 있는 서류, 단, 산모수첩은 해당안됨), 주민등록등본(3개월 이내 발급)\r\n-출산후: 주민등록등본(3개월 이내 발급)",
+    "deadline": "상시신청",
+    "method": "직접입력",
+    "agency": "대전광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163225&bnefType=all&svcId=630000000680",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 48
+    },
+    "region": "대전",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
     ],
     "specialTarget": [
       "임산부"
@@ -47199,6 +47053,40 @@ window.BENEFITS = [
     ]
   },
   {
+    "id": "642000000703",
+    "name": "산모·신생아 건강관리 본인부담금 지원",
+    "summary": "출산가정에 산모신생아 건강관리 서비스 본인부담금 등 지원",
+    "support": "○ 산모신생아건강관리 서비스를 이용한 대상(기준 중위소득 150%이하)중, 보건소 신청일 기준 도내 6개월 이상 거주한 산모에게 본인 부담금 지원\r\n\r\n○ 산모·신생아 건강관리지원 표준서비스 본인부담금: 1인 10일 최대 20만원(90% 지원, 10% 자부담원칙)\r\n\r\n○ 산모·신생아 건강관리지원 큰아이 돌봄 부가서비스 지원: \r\n ① 큰아이가 영유아인 경우(지원 금액 확대)\r\n   · 큰아이 1명 : 서비스 가격의 90% 지원(10% 자부담 원칙)\r\n   · 큰아이 2명 이상 : 서비스 가격의 90% 지원(10% 자부담 원칙)\r\n ② 큰아이가 영유아가 아닌 경우(현행 사업과 동일)\r\n   · 큰아이 1명 : 10일 최대 9만 원(90% 지원, 10% 자부담 원칙)\r\n   · 큰아이 2명 이상 : 10일 최대 14만 원(90% 지원, 10% 자부담 원칙)",
+    "target": "○ 산모신생아 건강관리 기본지원 대상자(기준 중위소득 150%이하 출산가정) 중 보건소 신청일 기준 도내 6개월 이상 거주한 산모",
+    "deadline": "서비스 이용 후 30일까지",
+    "method": "방문신청",
+    "agency": "강원특별자치도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003931&bnefType=all&svcId=642000000703",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 44
+    },
+    "region": "강원",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "임산부"
+    ]
+  },
+  {
     "id": "643000000731",
     "name": "결혼·출산가정 대출이자 지원",
     "summary": "가구당 연 최대 50만원 대출이자 지원",
@@ -47330,6 +47218,62 @@ window.BENEFITS = [
     "age": {
       "min": 18,
       "max": 53
+    },
+    "region": "충북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "임산부"
+    ]
+  },
+  {
+    "id": "643000000756",
+    "name": "충청북도 맘(Mom)편한 태교 패키지 지원",
+    "summary": "인구감소지역 거주 임신부 태교 패키지 지원",
+    "support": "인구감소지역 거주 임신부의 사업 신청 및 온라인 예약을 통해 지역특색과 연계한 태교 패키지 서비스 제공",
+    "target": "도내 인구감소지역 주민등록을 두고 거주 중인 임신부\r\n    ※ 신청일 기준 본인 또는 배우자가 도내 인구감소지역에 거주해야 함",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "충청북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149217&bnefType=all&svcId=643000000756",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 15,
+      "max": 49
+    },
+    "region": "충북",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "임산부"
+    ]
+  },
+  {
+    "id": "643000000764",
+    "name": "모바일 임신증명서 발급 지원",
+    "summary": "도내 거주 임산부 대상 모바일 임신증명서 발급",
+    "support": "모바일 임신증명서 발급\r\n\r\n- 신청대상 : 신청일 기준 충청북도에 주민등록을 두고 거주하며, 임신중이거나 2026년에 분만예정인 자 \r\n- 증명서 유효기간 : 임신진단일 ~ 분만(출산)예정일 후 6개월\r\n- 신청방법 :  충청북도 가치자람플랫폼에서 신청 → 승인(7일 이내)\r\n- 신청 시 제출서류 : 임신확인서, 주민등록등본\r\n * 임신확인서 : 산부인과, 여성병원, 요양병원 등에서 발급되어 담당의사의 확인이 완료된 임신확인서\r\n * 주민등록등본 : 도내 거주 여부 확인용, 임신증명서 발급 신청 전 1개월 이내에 발급된 등본\r\n- 사용처 : 도내 지방자치단체 민원실, 보건소, 농협, 청남대, 조령산자연휴양림 등",
+    "target": "- 신청대상 : 신청일 기준 충청북도에 주민등록을 두고 거주하며, 임신중이거나 2026년에 분만예정인 자 \r\n ※ 증명서 유효기간 : 임신진단일 ~ 분만(출산)예정일 후 6개월",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
+    "agency": "충청북도",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2176716&bnefType=all&svcId=643000000764",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 48
     },
     "region": "충북",
     "sigungu": null,
@@ -47839,6 +47783,34 @@ window.BENEFITS = [
     ]
   },
   {
+    "id": "627000000118",
+    "name": "장애인 보조기기 수리 지원",
+    "summary": "이동보조기기 소지 장애인을 위해 수리비 지원",
+    "support": "○ 대상 : 전동휠체어 등 장애인이동보조기기 소지 장애인\r\n\r\n○ 내용 : 구군별수리업체 지정하여 관내장애인 수리비지원\r\n - 지원금액 : 기초/차상위(연 30만원내), 일반(연 20만원내)\r\n - 수리내용 : 모터 컨트롤러 및 발판, 타이어, 튜브 등 수리",
+    "target": "○ 기초(생계, 의료, 주거, 교육), 차상위, 일반까지 전동휠체어 등 장애인이동보조기기 소지 장애인",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "대구광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001548&bnefType=all&svcId=627000000118",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "대구",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "장애인"
+    ]
+  },
+  {
     "id": "627000000741",
     "name": "중증장애인 동료상담 서비스",
     "summary": "ㅇ초기상담, 동료상담(개별상담, 집단상담), 자조모임, 사례관리 및 사회자원 연계",
@@ -47867,15 +47839,15 @@ window.BENEFITS = [
     ]
   },
   {
-    "id": "627000000118",
-    "name": "장애인 보조기기 수리 지원",
-    "summary": "이동보조기기 소지 장애인을 위해 수리비 지원",
-    "support": "○ 대상 : 전동휠체어 등 장애인이동보조기기 소지 장애인\r\n\r\n○ 내용 : 구군별수리업체 지정하여 관내장애인 수리비지원\r\n - 지원금액 : 기초/차상위(연 30만원내), 일반(연 20만원내)\r\n - 수리내용 : 모터 컨트롤러 및 발판, 타이어, 튜브 등 수리",
-    "target": "○ 기초(생계, 의료, 주거, 교육), 차상위, 일반까지 전동휠체어 등 장애인이동보조기기 소지 장애인",
+    "id": "627000000122",
+    "name": "노인 장기요양급여비 지원",
+    "summary": "요양등급 인정자 중 수급자에게 장기요양급여비 지원",
+    "support": "○ 장기요양 등급인정자 중 수급자(기초생활 · 의료  급여 · 기타)의 요양급 여비(시설급여 및 재가급여) 지원",
+    "target": "○ 요양등급 인정자중 수급자(기초생활 · 의료급여 · 기타)",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001548&bnefType=all&svcId=627000000118",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001815&bnefType=all&svcId=627000000122",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -47885,13 +47857,16 @@ window.BENEFITS = [
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
     ],
     "specialTarget": [
-      "장애인"
+      "의료급여 수급자"
     ]
   },
   {
@@ -47961,15 +47936,71 @@ window.BENEFITS = [
     ]
   },
   {
-    "id": "627000000122",
-    "name": "노인 장기요양급여비 지원",
-    "summary": "요양등급 인정자 중 수급자에게 장기요양급여비 지원",
-    "support": "○ 장기요양 등급인정자 중 수급자(기초생활 · 의료  급여 · 기타)의 요양급 여비(시설급여 및 재가급여) 지원",
-    "target": "○ 요양등급 인정자중 수급자(기초생활 · 의료급여 · 기타)",
+    "id": "627000000125",
+    "name": "장애인 자립생활주택 지원",
+    "summary": "시설 퇴소 재가장애인에게 주거공간 및 자립생활 역량강화훈련 제공",
+    "support": "○ 자립을 희망하는 시설 및 재가 장애인에게 독립적인 생활이 가능 한 주거공간을 제공하고, 자립생활 역량강화훈련 제공",
+    "target": "○ 시설(퇴소) 및 재가 장애인 중 자립생활 훈련이 필요한 자",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "대구광역시",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001815&bnefType=all&svcId=627000000122",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001818&bnefType=all&svcId=627000000125",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "대구",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "장애인"
+    ]
+  },
+  {
+    "id": "627000000124",
+    "name": "예방접종지자체지원",
+    "summary": "취약계층 등을 대상으로 독감(인플루엔자) 예방접종 지원",
+    "support": "○ 만 15-64세 심한 장애인 및 일부 사회복지시설생활자에게 독감(인플루엔자) 예방접종 지원",
+    "target": "○ 관할 주소지인 자 중 만15세~64세 중 심한 장애인(기존 1,2,3 급) 및  사회복지시설생활자",
+    "deadline": "10월~12월경 독감예방접종 기간 중",
+    "method": "방문신청",
+    "agency": "대구광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001817&bnefType=all&svcId=627000000124",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 15,
+      "max": 64
+    },
+    "region": "대구",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": [
+      "장애인"
+    ]
+  },
+  {
+    "id": "627000000739",
+    "name": "장애인 맞춤주택 리모델링 서비스",
+    "summary": "장애인 맞춤주택 리모델링 지원사업",
+    "support": "지원대상 : 기초생활보장 수급자 및 차상위계층인 등록장애인으로 자가소유자 또는 임대주택 거주자 대상\r\n지원단가 : 가구당 최대 8백만원\r\n지원내용 : 경사로설치, 화장실 개조, 문턱제거, 싱크대, 장판 교체, 도배 등",
+    "target": "기초생활수급자 및 차상위계층인 등록장애인",
+    "deadline": "2026. 4월 ~ 11월",
+    "method": "방문신청",
+    "agency": "대구광역시",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2130028&bnefType=all&svcId=627000000739",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -47988,8 +48019,34 @@ window.BENEFITS = [
       "혜택"
     ],
     "specialTarget": [
-      "의료급여 수급자"
+      "장애인"
     ]
+  },
+  {
+    "id": "SD0000008913",
+    "name": "일본군 위안부 피해자 생활안정 지원",
+    "summary": "일본군위안부 피해자를 위한 생활안정지원금, 건강치료비 등을 지원",
+    "support": "○생활안정지원금\r\n - 월 지원금 : 월 197만6천원 ('26년 예산상 단가)\r\n - 간병비 : 월 372만2천원('26년 예산상 단가)\r\n - 특별지원금 : 4,300만원(신규 등록 시 일시금*) \r\n  * 관련법에 생활안정지원 대상자로 결정 및 등록된 경우에 1회에 한하여 일시금 지급 \r\n\r\n○간병비 지원\r\n - 병원 또는 가정에서 간병인을 사용하고 간병인 지원에 드는 비용을 지급(피해자별 월 평균 월 328만2천원 지원)\r\n\r\n○건강치료 및 맞춤형 지원 \r\n - 건강치료 : 피해자별로 의료보호가 적용되지 않는 의료수요(비급여 의료비, 호스피스·완화의료 및 장기요양 입원·치료비 등) 파악하여 지원  \r\n - 맞춤형 지원 : 개인별 수요에 따른 일상생활에 필요한 활동 보조 기구(전동 휠체어 등) 및 낙상 예방 등을 위한 주거환경개선 지원\r\n\r\n○일본군 '위안부'피해자와 관련한 명예회복, 손해배상 관련 법률상담과 소송 등 지원",
+    "target": "○ 일본군위안부 피해자 중 생존자로서 일본군위안부 피해자 지원 및 기념사업 심의위원회의 심의를 거쳐 생활안정지원대상자로 결정∙등록된 자",
+    "deadline": "연중접수기관에 문의",
+    "method": "방문신청",
+    "agency": "성평등가족부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=753686&bnefType=all&svcId=SD0000008913",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 80,
+      "max": 120
+    },
+    "region": "전국",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
   },
   {
     "id": "149200005029",
@@ -48018,18 +48075,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "SD0000008913",
-    "name": "일본군 위안부 피해자 생활안정 지원",
-    "summary": "일본군위안부 피해자를 위한 생활안정지원금, 건강치료비 등을 지원",
-    "support": "○생활안정지원금\r\n - 월 지원금 : 월 197만6천원 ('26년 예산상 단가)\r\n - 간병비 : 월 372만2천원('26년 예산상 단가)\r\n - 특별지원금 : 4,300만원(신규 등록 시 일시금*) \r\n  * 관련법에 생활안정지원 대상자로 결정 및 등록된 경우에 1회에 한하여 일시금 지급 \r\n\r\n○간병비 지원\r\n - 병원 또는 가정에서 간병인을 사용하고 간병인 지원에 드는 비용을 지급(피해자별 월 평균 월 328만2천원 지원)\r\n\r\n○건강치료 및 맞춤형 지원 \r\n - 건강치료 : 피해자별로 의료보호가 적용되지 않는 의료수요(비급여 의료비, 호스피스·완화의료 및 장기요양 입원·치료비 등) 파악하여 지원  \r\n - 맞춤형 지원 : 개인별 수요에 따른 일상생활에 필요한 활동 보조 기구(전동 휠체어 등) 및 낙상 예방 등을 위한 주거환경개선 지원\r\n\r\n○일본군 '위안부'피해자와 관련한 명예회복, 손해배상 관련 법률상담과 소송 등 지원",
-    "target": "○ 일본군위안부 피해자 중 생존자로서 일본군위안부 피해자 지원 및 기념사업 심의위원회의 심의를 거쳐 생활안정지원대상자로 결정∙등록된 자",
-    "deadline": "연중접수기관에 문의",
+    "id": "135200000082",
+    "name": "보건소 방문건강관리 서비스",
+    "summary": "건강 취약계층 대상으로 전담인력이 가정 등을 방문하여 건강관리서비스 제공",
+    "support": "○ 간호사, 물리치료사, 영양사, 운동전문가 등 전문인력이 가정 등을 방문하여 개별 건강문제를 평가하고 운동·영양 상담 등  건강관리서비스 제공",
+    "target": "사회·문화·경제적 건강취약계층\r\n - (예) 거동불편 65세 이상 독거노인",
+    "deadline": "보건소마다 상이하므로 신청 시 보건소에 사전 문의 필요",
     "method": "방문신청",
-    "agency": "성평등가족부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=753686&bnefType=all&svcId=SD0000008913",
+    "agency": "보건복지부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999137&bnefType=all&svcId=135200000082",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 80,
+      "min": 65,
       "max": 120
     },
     "region": "전국",
@@ -48099,25 +48156,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "135200000082",
-    "name": "보건소 방문건강관리 서비스",
-    "summary": "건강 취약계층 대상으로 전담인력이 가정 등을 방문하여 건강관리서비스 제공",
-    "support": "○ 간호사, 물리치료사, 영양사, 운동전문가 등 전문인력이 가정 등을 방문하여 개별 건강문제를 평가하고 운동·영양 상담 등  건강관리서비스 제공",
-    "target": "사회·문화·경제적 건강취약계층\r\n - (예) 거동불편 65세 이상 독거노인",
-    "deadline": "보건소마다 상이하므로 신청 시 보건소에 사전 문의 필요",
+    "id": "135200005034",
+    "name": "노인 안검진 및 개안수술",
+    "summary": "노인들의 실명 예방 및 일상생활 가능한 시력 유지",
+    "support": "○ 노인 안검진 사업 \r\n○  검진항목\r\n- 시력검사, 안압검사, 굴절검사, 안저검사, 세극등현미경 정밀검사 등 5종\r\n- 정밀검사시 간단한 치료 및 안약처방\r\n\r\n○ 노인 개안수술비 지원 사업 \r\n○  수술비 지원범위\r\n- (지원한도) 1안당 본인부담금 전액\r\n- (지원범위) 수술비, 안구내주입술‑ 수술비: 안과진료관련  초음파검사비 등 사전검사비 1회, 수술비, 수술관련 재료비 등‑ 안구내주입술(승인 후 3개월내) : 1안당 2회, 사전검사비 2회 지원*\r\n * 다만, 2회차는 재단 별도 사업으로 지원 가능\r\n※ 지원 제외(노인성 질환 의료 지원 기준 등에 관한 고시 )‑ 간병비･상급병실 입원료･제증명료･보호자 식대 등의 비급여 항목‑ 지원대상자로 선정되기 이전에 발생한 비용‑ 외래진료비, 특수렌즈(난시교정․다초점･조절성 인공수정체)‑ 개안수술과 관련이 없는 검사, 치료 및 입원료 등\r\n- (중복지원 제외) 노인 개안수술비 지원 사업의 지원 대상자로서 의료비 지원을 받은 경우, 실손 보험금 수령 및 기타 타 기관과의 지원 중복 수령(긴급복지의료지원 등)이 발생할 경우, 지원 선정 취소 및 향후 지원사업 참여 제한, 지원금 환수 조치 등 불이익을 받을 수 있음",
+    "target": "○ 노인 안검진 사업 지원대상 : 만 60세 이상 모든 노령자(저소득층 우선)\r\n○  검진대상자 우선순위\r\n- 안과 병･의원이 없는 읍･면･동 지역의 만 60세 이상 기초생활보장 수급권자\r\n- 시･도지사가 안과 병･의원 접근도가 특히 낮다고 인정한 지역의 만 60세 이상  기초생활보장 수급권자\r\n- 최근 2년 이내에 노인건강검진에서 안과 검진이 제외된 지역의 만 60세 이상 기초생활보장 수급권자\r\n- 기타 시･도지사가 선정한 지역의 만 60세 이상 기초생활보장 수급권자 및 차상위 계층\r\n- 기타 자치단체장이나 보건소장이 노인안검진이 필요하다고 인정하는 만 60세 이상의 노인 \r\n※ 단, 검진대상자가 계획인원보다 많을 경우 만 65세 이상의 저소득 노인을 우선으로 선정 \r\n○ 노인 개안수술비 지원 사업  지원대상 : 만 60세 이상 노인\r\n○ 다음의 수술대상 질환자\r\n-  (백내장) 안과전문의에 의한 백내장 진단을 받고 해당 눈 시력이 0.3이하인 환자‑\r\n- (망막질환) 안과전문의에 의한 당뇨성 망막병증, 망막박리, 기타 망막질환의 진단을 받고 수술이 필요하다고 인정받은 환자\r\n- (녹내장 등 기타 안질환) 안과전문의에 의한 진단을 받고 수술이 필요하다고 인정받은 환자\r\n※ 복시가 동반된 사시, 안검하수증 등 노인성 안질환에 대해 성형 목적 외 수술이 필요하다고 안과전문의가 \r\n인정하는 안질환은 지원 가능\r\n- ｢국민기초생활 보장법｣에 따른 수급자 또는 차상위계층, ｢한부모가족지원법｣에 따른 지원대상자",
+    "deadline": "상시신청",
     "method": "방문신청",
     "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999137&bnefType=all&svcId=135200000082",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156718&bnefType=all&svcId=135200005034",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "전국",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -48183,31 +48246,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "135200005034",
-    "name": "노인 안검진 및 개안수술",
-    "summary": "노인들의 실명 예방 및 일상생활 가능한 시력 유지",
-    "support": "○ 노인 안검진 사업 \r\n○  검진항목\r\n- 시력검사, 안압검사, 굴절검사, 안저검사, 세극등현미경 정밀검사 등 5종\r\n- 정밀검사시 간단한 치료 및 안약처방\r\n\r\n○ 노인 개안수술비 지원 사업 \r\n○  수술비 지원범위\r\n- (지원한도) 1안당 본인부담금 전액\r\n- (지원범위) 수술비, 안구내주입술‑ 수술비: 안과진료관련  초음파검사비 등 사전검사비 1회, 수술비, 수술관련 재료비 등‑ 안구내주입술(승인 후 3개월내) : 1안당 2회, 사전검사비 2회 지원*\r\n * 다만, 2회차는 재단 별도 사업으로 지원 가능\r\n※ 지원 제외(노인성 질환 의료 지원 기준 등에 관한 고시 )‑ 간병비･상급병실 입원료･제증명료･보호자 식대 등의 비급여 항목‑ 지원대상자로 선정되기 이전에 발생한 비용‑ 외래진료비, 특수렌즈(난시교정․다초점･조절성 인공수정체)‑ 개안수술과 관련이 없는 검사, 치료 및 입원료 등\r\n- (중복지원 제외) 노인 개안수술비 지원 사업의 지원 대상자로서 의료비 지원을 받은 경우, 실손 보험금 수령 및 기타 타 기관과의 지원 중복 수령(긴급복지의료지원 등)이 발생할 경우, 지원 선정 취소 및 향후 지원사업 참여 제한, 지원금 환수 조치 등 불이익을 받을 수 있음",
-    "target": "○ 노인 안검진 사업 지원대상 : 만 60세 이상 모든 노령자(저소득층 우선)\r\n○  검진대상자 우선순위\r\n- 안과 병･의원이 없는 읍･면･동 지역의 만 60세 이상 기초생활보장 수급권자\r\n- 시･도지사가 안과 병･의원 접근도가 특히 낮다고 인정한 지역의 만 60세 이상  기초생활보장 수급권자\r\n- 최근 2년 이내에 노인건강검진에서 안과 검진이 제외된 지역의 만 60세 이상 기초생활보장 수급권자\r\n- 기타 시･도지사가 선정한 지역의 만 60세 이상 기초생활보장 수급권자 및 차상위 계층\r\n- 기타 자치단체장이나 보건소장이 노인안검진이 필요하다고 인정하는 만 60세 이상의 노인 \r\n※ 단, 검진대상자가 계획인원보다 많을 경우 만 65세 이상의 저소득 노인을 우선으로 선정 \r\n○ 노인 개안수술비 지원 사업  지원대상 : 만 60세 이상 노인\r\n○ 다음의 수술대상 질환자\r\n-  (백내장) 안과전문의에 의한 백내장 진단을 받고 해당 눈 시력이 0.3이하인 환자‑\r\n- (망막질환) 안과전문의에 의한 당뇨성 망막병증, 망막박리, 기타 망막질환의 진단을 받고 수술이 필요하다고 인정받은 환자\r\n- (녹내장 등 기타 안질환) 안과전문의에 의한 진단을 받고 수술이 필요하다고 인정받은 환자\r\n※ 복시가 동반된 사시, 안검하수증 등 노인성 안질환에 대해 성형 목적 외 수술이 필요하다고 안과전문의가 \r\n인정하는 안질환은 지원 가능\r\n- ｢국민기초생활 보장법｣에 따른 수급자 또는 차상위계층, ｢한부모가족지원법｣에 따른 지원대상자",
+    "id": "GMW000000210",
+    "name": "고혈압·당뇨병 등록관리서비스",
+    "summary": "19시군구 65세 이상 고혈압·당뇨병환자 대상 의료비 정액 지원",
+    "support": "19개 시군구 65세이상 고혈압당뇨병 환자 대상 의료비 지원 : 진료비 1,000~1,700원/월, 약제비 2,000원/월(질환별) 지원\r\n\r\n* 사업참여지역(19개 시군구) 한정: 서울 성동구, 광주 광산구, 울산 중구, 세종시, 경기 광명시/남양주시/부천시/안산시/하남시, 강원 동해시/홍천군, 전북 진안군\r\n                                                          전남 목포시/여수시/장성군, 경북 포항시/경주시, 경남 사천시, 제주 제주시\r\n** 지자체별 지원금액 상이하여 해당 지역 보건소 문의 필요",
+    "target": "○ 필수 대상 : 만 65세 이상 일차의료기관을 이용하는 고혈압·당뇨병 환자에게 의료비 지원, 교육 및 알림 상담 서비스 제공\r\n   - 단, 외국인일 경우 건강보험가입자만 해당\r\n\r\n○ 권고 대상 : 만 30세-64세 고혈압·당뇨병 환자 (교육 및 알림 상담 서비스 제공)\r\n\r\n * 사업지역(19개 시군구) \r\n: 서울 성동구, 광주 광산구, 울산 중구, 세종시, 경기 광명시, 남양주시, 안산시(단원구, 상록구), 부천시(원미구, 소사구, 오정구), 하남시, \r\n  강원 동해시, 강원 홍천군, 전북 진안군, 전남 목포시, 전남 여수시, 전남 장성군, 경북 경주시, 경북 포항시(남구,북구), 경남 사천시, 제주(제주시, 서부, 동부)",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156718&bnefType=all&svcId=135200005034",
+    "agency": "질병관리청",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999128&bnefType=all&svcId=GMW000000210",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
     "region": "전국",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -48267,15 +48324,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "GMW000000210",
-    "name": "고혈압·당뇨병 등록관리서비스",
-    "summary": "19시군구 65세 이상 고혈압·당뇨병환자 대상 의료비 정액 지원",
-    "support": "19개 시군구 65세이상 고혈압당뇨병 환자 대상 의료비 지원 : 진료비 1,000~1,700원/월, 약제비 2,000원/월(질환별) 지원\r\n\r\n* 사업참여지역(19개 시군구) 한정: 서울 성동구, 광주 광산구, 울산 중구, 세종시, 경기 광명시/남양주시/부천시/안산시/하남시, 강원 동해시/홍천군, 전북 진안군\r\n                                                          전남 목포시/여수시/장성군, 경북 포항시/경주시, 경남 사천시, 제주 제주시\r\n** 지자체별 지원금액 상이하여 해당 지역 보건소 문의 필요",
-    "target": "○ 필수 대상 : 만 65세 이상 일차의료기관을 이용하는 고혈압·당뇨병 환자에게 의료비 지원, 교육 및 알림 상담 서비스 제공\r\n   - 단, 외국인일 경우 건강보험가입자만 해당\r\n\r\n○ 권고 대상 : 만 30세-64세 고혈압·당뇨병 환자 (교육 및 알림 상담 서비스 제공)\r\n\r\n * 사업지역(19개 시군구) \r\n: 서울 성동구, 광주 광산구, 울산 중구, 세종시, 경기 광명시, 남양주시, 안산시(단원구, 상록구), 부천시(원미구, 소사구, 오정구), 하남시, \r\n  강원 동해시, 강원 홍천군, 전북 진안군, 전남 목포시, 전남 여수시, 전남 장성군, 경북 경주시, 경북 포항시(남구,북구), 경남 사천시, 제주(제주시, 서부, 동부)",
+    "id": "SSE000000030",
+    "name": "기타재가급여 (장기요양보험 복지용구)",
+    "summary": "장기요양기관에 입소한 어르신 대상으로 필요한 용구 지원 (18개 품목)",
+    "support": "○ 노인의료복지시설 등에 장기간 동안 입소하여 신체활동 지원 및 심신기능의 유지 향상을 위한 교육훈련 등을 제공하는 장기 요양급여",
+    "target": "○ 65세 이상 노인 및 노인성 질병을 가진 65세 미만의 국민으로서 혼자서 일상생활을 수행하기 어려워 장기 요양 1~2등급을 받은 수급자 및 3~5등급 수급자 중 시설급여 가능한 수급자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "질병관리청",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999128&bnefType=all&svcId=GMW000000210",
+    "agency": "보건복지부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=716766&bnefType=all&svcId=SSE000000030",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -48345,15 +48402,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "SSE000000030",
-    "name": "기타재가급여 (장기요양보험 복지용구)",
-    "summary": "장기요양기관에 입소한 어르신 대상으로 필요한 용구 지원 (18개 품목)",
-    "support": "○ 노인의료복지시설 등에 장기간 동안 입소하여 신체활동 지원 및 심신기능의 유지 향상을 위한 교육훈련 등을 제공하는 장기 요양급여",
-    "target": "○ 65세 이상 노인 및 노인성 질병을 가진 65세 미만의 국민으로서 혼자서 일상생활을 수행하기 어려워 장기 요양 1~2등급을 받은 수급자 및 3~5등급 수급자 중 시설급여 가능한 수급자",
+    "id": "SSE000000050",
+    "name": "노인맞춤돌봄서비스",
+    "summary": "65세 이상 국민기초생활수급자, 차상위계층 또는 기초연금수급자에게 돌봄서비스 제공",
+    "support": "○ 방문형, 통원형(집단 프로그램) 등의 직접서비스 및 연계서비스 제공\r\n- 직접서비스: 안전지원, 사회참여, 생활교육, 일상생활지원\r\n- 연계 서비스(민간후원 자원)\r\n- 특화서비스\r\n- 퇴원환자 단기집중 서비스",
+    "target": "○ 65세 이상 ①국민기초생활수급자, ②차상위계층 또는 ③기초연금수급자로서 유사중복사업 자격에 해당되지 않는 자\r\n     (다만, 시장･군수･구청장이 서비스가 필요하다고 인정하는 경우 예외적으로 제공 가능)\r\n   - 독거･조손･고령부부 가구 노인 등 돌봄이 필요한 노인\r\n   - 신체적 기능 저하, 정신적 어려움(인지저하, 우울감 등) 등으로 돌봄이 필요한 노인\r\n   - 고독사 및 자살 위험이 높은 노인\r\n① 일반돌봄군 : 사회적인 관계 단절 및 일상생활의 어려움으로 돌봄 필요가 있는 대상\r\n② 중점돌봄군 : 신체적인 기능제한으로 일상생활지원 필요가 큰 대상\r\n- 사회관계 단절, 우울증 등으로 집중적인 서비스가 필요한 대상(특화서비스)",
     "deadline": "상시신청",
-    "method": "방문신청",
+    "method": "기타 온라인신청||방문신청||직접입력",
     "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=716766&bnefType=all&svcId=SSE000000030",
+    "officialUrl": "http://www.bokjiro.go.kr",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -48363,7 +48420,10 @@ window.BENEFITS = [
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -48449,18 +48509,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "SSE000000050",
-    "name": "노인맞춤돌봄서비스",
-    "summary": "65세 이상 국민기초생활수급자, 차상위계층 또는 기초연금수급자에게 돌봄서비스 제공",
-    "support": "○ 방문형, 통원형(집단 프로그램) 등의 직접서비스 및 연계서비스 제공\r\n- 직접서비스: 안전지원, 사회참여, 생활교육, 일상생활지원\r\n- 연계 서비스(민간후원 자원)\r\n- 특화서비스\r\n- 퇴원환자 단기집중 서비스",
-    "target": "○ 65세 이상 ①국민기초생활수급자, ②차상위계층 또는 ③기초연금수급자로서 유사중복사업 자격에 해당되지 않는 자\r\n     (다만, 시장･군수･구청장이 서비스가 필요하다고 인정하는 경우 예외적으로 제공 가능)\r\n   - 독거･조손･고령부부 가구 노인 등 돌봄이 필요한 노인\r\n   - 신체적 기능 저하, 정신적 어려움(인지저하, 우울감 등) 등으로 돌봄이 필요한 노인\r\n   - 고독사 및 자살 위험이 높은 노인\r\n① 일반돌봄군 : 사회적인 관계 단절 및 일상생활의 어려움으로 돌봄 필요가 있는 대상\r\n② 중점돌봄군 : 신체적인 기능제한으로 일상생활지원 필요가 큰 대상\r\n- 사회관계 단절, 우울증 등으로 집중적인 서비스가 필요한 대상(특화서비스)",
+    "id": "183000000001",
+    "name": "생계지원금 지급",
+    "summary": "매월 15만원 지급",
+    "support": "생활수준조사결과 중위소득 50%이하 대상자에게 매월 15만원 지급",
+    "target": "○ 80세 이상으로서 기준중위소득 50%이하 참전유공자 및 배우자(참전유공자가 사망한 경우에 한정,), 고엽제후유의증환자 본인와 특수임무유공자, 5.18민주유공자 본인과 선순위유족 * 참전유공자 배우자는 2026.3.17.부터 신청 가능",
     "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청||직접입력",
-    "agency": "보건복지부",
-    "officialUrl": "http://www.bokjiro.go.kr",
+    "method": "방문신청",
+    "agency": "국가보훈부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2115903&bnefType=all&svcId=183000000001",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 80,
       "max": 120
     },
     "region": "전국",
@@ -48530,18 +48590,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "183000000001",
-    "name": "생계지원금 지급",
-    "summary": "매월 15만원 지급",
-    "support": "생활수준조사결과 중위소득 50%이하 대상자에게 매월 15만원 지급",
-    "target": "○ 80세 이상으로서 기준중위소득 50%이하 참전유공자 및 배우자(참전유공자가 사망한 경우에 한정,), 고엽제후유의증환자 본인와 특수임무유공자, 5.18민주유공자 본인과 선순위유족 * 참전유공자 배우자는 2026.3.17.부터 신청 가능",
+    "id": "135200000125",
+    "name": "치매 치료관리비 지원",
+    "summary": "치매 어르신에게 약제비와 진료비의 본인부담금 지원 (최대 월 3만 원)",
+    "support": "○ 지원내용\r\n - 치매치료관리비 보험급여분 중 본인부담금에 대해 월 3만원(연36만원)\r\n   상한 내 실비 지원\r\n  (치매약제비 본인부담금 + 약 처방 당일의 진료비 본인부담금)\r\n - 비급여항목(상급병실료 등) 제외",
+    "target": "○ 주민등록기준 보건소(치매안심센터)에 치매환자로 등록된 자로서 \r\n치매치료관리비 지원을 받고자하는 자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "국가보훈부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2115903&bnefType=all&svcId=183000000001",
+    "agency": "보건복지부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=701075&bnefType=all&svcId=135200000125",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 80,
+      "min": 60,
       "max": 120
     },
     "region": "전국",
@@ -48549,7 +48609,10 @@ window.BENEFITS = [
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%"
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
       ],
       "partial": true
     },
@@ -48611,31 +48674,25 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "135200000125",
-    "name": "치매 치료관리비 지원",
-    "summary": "치매 어르신에게 약제비와 진료비의 본인부담금 지원 (최대 월 3만 원)",
-    "support": "○ 지원내용\r\n - 치매치료관리비 보험급여분 중 본인부담금에 대해 월 3만원(연36만원)\r\n   상한 내 실비 지원\r\n  (치매약제비 본인부담금 + 약 처방 당일의 진료비 본인부담금)\r\n - 비급여항목(상급병실료 등) 제외",
-    "target": "○ 주민등록기준 보건소(치매안심센터)에 치매환자로 등록된 자로서 \r\n치매치료관리비 지원을 받고자하는 자",
+    "id": "135200005006",
+    "name": "시설급여",
+    "summary": "노인의료복지시설에 장기간 입소하여 신체활동 지원 및 심신 기능 유지·향상 지원 훈련 제공",
+    "support": "○ 노인의료복지시설 등에 장기간 동안 입소하여 신체활동 지원 및 심신기능의 유지 향상을 위한 교육훈련 등을 제공하는 장기요양급여",
+    "target": "○ 장기 요양 1~2등급을 받은 수급자 및 3~5등급자이지만 시설급여 이용이 필요하다고 판단되어 등급판정위원회가 인정하여 시설급여 가능한 수급자",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=701075&bnefType=all&svcId=135200000125",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999143&bnefType=all&svcId=135200005006",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
     "region": "전국",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -48702,25 +48759,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "135200005006",
-    "name": "시설급여",
-    "summary": "노인의료복지시설에 장기간 입소하여 신체활동 지원 및 심신 기능 유지·향상 지원 훈련 제공",
-    "support": "○ 노인의료복지시설 등에 장기간 동안 입소하여 신체활동 지원 및 심신기능의 유지 향상을 위한 교육훈련 등을 제공하는 장기요양급여",
-    "target": "○ 장기 요양 1~2등급을 받은 수급자 및 3~5등급자이지만 시설급여 이용이 필요하다고 판단되어 등급판정위원회가 인정하여 시설급여 가능한 수급자",
+    "id": "135200005043",
+    "name": "치매검진 지원",
+    "summary": "어르신의 치매를 조기 발견하고 즉시 치료할 수 있도록 지원",
+    "support": "○ 선별검사 : 치매 선별을 위한 간단한 인지 선별 검사(CIST) : 보건소에서 무료 실시\r\n○ 진단검사 : 전문의 진찰, 치매 척도 검사, 치매 신경 인지 검사, 일상생활척도검사 등 : 협약 병원에서 실시한 검사비(15만 원 한도 내) 지원\r\n○ 감별검사 : 혈액 검사, 간 기능 검사, 신장 기능 검사, 뇌 영상 촬영 등 : 협약 병원에서 실시한 검사비(병․의원, 종합병원 급 8만 원, 상급 종합병원 11만 원 한도 내) 지원",
+    "target": "○ 선별 검사 : 만 60세 이상 어르신(만 60세 미만으로 인지 능력이 현저히 저하되는 조기 검진이 필요하다고 판단되는 경우 포함)\r\n○ 진단 · 감별 검사 : 만 60세 이상으로 소득이 기준 중위 소득 120% 이하인 어르신",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999143&bnefType=all&svcId=135200005006",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2157716&bnefType=all&svcId=135200005043",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
+      "min": 60,
       "max": 120
     },
     "region": "전국",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -48780,34 +48843,29 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "135200005043",
-    "name": "치매검진 지원",
-    "summary": "어르신의 치매를 조기 발견하고 즉시 치료할 수 있도록 지원",
-    "support": "○ 선별검사 : 치매 선별을 위한 간단한 인지 선별 검사(CIST) : 보건소에서 무료 실시\r\n○ 진단검사 : 전문의 진찰, 치매 척도 검사, 치매 신경 인지 검사, 일상생활척도검사 등 : 협약 병원에서 실시한 검사비(15만 원 한도 내) 지원\r\n○ 감별검사 : 혈액 검사, 간 기능 검사, 신장 기능 검사, 뇌 영상 촬영 등 : 협약 병원에서 실시한 검사비(병․의원, 종합병원 급 8만 원, 상급 종합병원 11만 원 한도 내) 지원",
-    "target": "○ 선별 검사 : 만 60세 이상 어르신(만 60세 미만으로 인지 능력이 현저히 저하되는 조기 검진이 필요하다고 판단되는 경우 포함)\r\n○ 진단 · 감별 검사 : 만 60세 이상으로 소득이 기준 중위 소득 120% 이하인 어르신",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2157716&bnefType=all&svcId=135200005043",
+    "id": "137100000033",
+    "name": "지역맞춤형 생활체육 활성화(어르신 스포츠강좌 프로그램 지원)",
+    "summary": "65세 이상 어르신을 중심으로 한 생활체육교실 운영 및 지자체별 기획사업 추진",
+    "support": "○ 어르신 대상 맞춤형 생활체육교실 운영\r\n○ 지자체별 어르신 대상 생활체육 기획사업   * 지자체별 사업내용 상이",
+    "target": "○ 65세 이상 어르신 누구나\r\n    * 사업대상을 65세 이상 어르신 중심으로 하되, 지자체 여건에따라 50세 이상 포함, 세대통합형 가능",
+    "deadline": "접수기관 별 상이",
+    "method": "직접입력",
+    "agency": "문화체육관광부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=790133&bnefType=all&svcId=137100000033",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 50,
       "max": 120
     },
     "region": "전국",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육",
+      "문화"
     ],
     "specialTarget": []
   },
@@ -48867,18 +48925,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "137100000033",
-    "name": "지역맞춤형 생활체육 활성화(어르신 스포츠강좌 프로그램 지원)",
-    "summary": "65세 이상 어르신을 중심으로 한 생활체육교실 운영 및 지자체별 기획사업 추진",
-    "support": "○ 어르신 대상 맞춤형 생활체육교실 운영\r\n○ 지자체별 어르신 대상 생활체육 기획사업   * 지자체별 사업내용 상이",
-    "target": "○ 65세 이상 어르신 누구나\r\n    * 사업대상을 65세 이상 어르신 중심으로 하되, 지자체 여건에따라 50세 이상 포함, 세대통합형 가능",
-    "deadline": "접수기관 별 상이",
-    "method": "직접입력",
-    "agency": "문화체육관광부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=790133&bnefType=all&svcId=137100000033",
+    "id": "154300000128",
+    "name": "농지연금",
+    "summary": "고령 농업인의 소유 농지를 담보로 생활자금 지급 (상한액 3백만원/월)",
+    "support": "○ 농지가격을  평가하여 매월 생활안정자금(월 지급금)을 지원\r\n - 월 지급금은 농지가격, 가입연령, 지급방식(기간형, 종신형, 전후후박형, 수시인출형, 경영이양형)에 따라 결정됨",
+    "target": "○ 대상자:  60세 이상, 영농경력 5년 이상 농업인(은퇴직불형의 경우 65세 이상 79세 이하, 영농경력 10년 이상 농업인)\r\n○ 대상농지(담보농지):  공부상 지목이 전,답,과수원이면서 실제 영농에 이용중인 농지로 2년 이상 보유(주소지에서 30킬로미터 이내)\r\n  - 단, 근저당이 설정된 농지는 채권최고액이 담보농지 가격의 100분의 15 미만인 경우 가입 허용\r\n  - 그 외 '농지연금 기간형 지원방식의 가입연령, 담보농지의 기준 및 위험부담금 산출에 적용되는 요율' 고시 제4조의 요건을 충족할 것",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "농림축산식품부",
+    "officialUrl": "http://www.fbo.or.kr",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 50,
+      "min": 60,
       "max": 120
     },
     "region": "전국",
@@ -48888,8 +48946,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "교육",
-      "문화"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -48946,19 +49003,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "154300000128",
-    "name": "농지연금",
-    "summary": "고령 농업인의 소유 농지를 담보로 생활자금 지급 (상한액 3백만원/월)",
-    "support": "○ 농지가격을  평가하여 매월 생활안정자금(월 지급금)을 지원\r\n - 월 지급금은 농지가격, 가입연령, 지급방식(기간형, 종신형, 전후후박형, 수시인출형, 경영이양형)에 따라 결정됨",
-    "target": "○ 대상자:  60세 이상, 영농경력 5년 이상 농업인(은퇴직불형의 경우 65세 이상 79세 이하, 영농경력 10년 이상 농업인)\r\n○ 대상농지(담보농지):  공부상 지목이 전,답,과수원이면서 실제 영농에 이용중인 농지로 2년 이상 보유(주소지에서 30킬로미터 이내)\r\n  - 단, 근저당이 설정된 농지는 채권최고액이 담보농지 가격의 100분의 15 미만인 경우 가입 허용\r\n  - 그 외 '농지연금 기간형 지원방식의 가입연령, 담보농지의 기준 및 위험부담금 산출에 적용되는 요율' 고시 제4조의 요건을 충족할 것",
+    "id": "154300005026",
+    "name": "은퇴고령농 농지이양은퇴직불금 지급",
+    "summary": "65~84세 고령 농업인이 3년 이상 소유한 농지를 이양하는 경우 1~10년간 직불금 지급",
+    "support": "○ 농지이양 은퇴직불\r\n - 가입연령: 65~84세 고령 농업인\r\n - 기입요건: 10년 이상 농업에 종사\r\n - 지급대상 농지: 신청인 본인이 3년 이상 소유한 농지로 진흥지역의 논, 밭, 과수원 또는 경지 정리된 비진흥 지역 농지 등\r\n - 지급단가: (매도) 600만원/ha, (매도 조건부 임대) 480만원/ha\r\n - 지급기한: 1~10년간, 85세까지",
+    "target": "○ 10년 이상 농업에 종사한 65~84세 고령 농업인이 3년 이상 소유한 농지를 이양(매도 또는 매도 조건부 임대)하는 경우 지원\r\n - (농지) 진흥 지역 논, 밭, 과수원 또는 비진흥 지역의 경지정리된 농지 등\r\n - (매도) 본인이 소유한 농지를 즉시 한국농어촌공사 등에 매도\r\n - (매도 조건부 임대) 은퇴직불형 농지연금에 가입하여 일정기간(최대 10년) 임대 후 매도",
     "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
+    "method": "방문신청",
     "agency": "농림축산식품부",
-    "officialUrl": "http://www.fbo.or.kr",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116306&bnefType=all&svcId=154300005026",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
-      "max": 120
+      "min": 65,
+      "max": 84
     },
     "region": "전국",
     "sigungu": null,
@@ -49024,19 +49081,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "154300005026",
-    "name": "은퇴고령농 농지이양은퇴직불금 지급",
-    "summary": "65~84세 고령 농업인이 3년 이상 소유한 농지를 이양하는 경우 1~10년간 직불금 지급",
-    "support": "○ 농지이양 은퇴직불\r\n - 가입연령: 65~84세 고령 농업인\r\n - 기입요건: 10년 이상 농업에 종사\r\n - 지급대상 농지: 신청인 본인이 3년 이상 소유한 농지로 진흥지역의 논, 밭, 과수원 또는 경지 정리된 비진흥 지역 농지 등\r\n - 지급단가: (매도) 600만원/ha, (매도 조건부 임대) 480만원/ha\r\n - 지급기한: 1~10년간, 85세까지",
-    "target": "○ 10년 이상 농업에 종사한 65~84세 고령 농업인이 3년 이상 소유한 농지를 이양(매도 또는 매도 조건부 임대)하는 경우 지원\r\n - (농지) 진흥 지역 논, 밭, 과수원 또는 비진흥 지역의 경지정리된 농지 등\r\n - (매도) 본인이 소유한 농지를 즉시 한국농어촌공사 등에 매도\r\n - (매도 조건부 임대) 은퇴직불형 농지연금에 가입하여 일정기간(최대 10년) 임대 후 매도",
+    "id": "183000000017",
+    "name": "무공영예수당",
+    "summary": "국가유공자 등 보훈가족의 영예로운 삶이 유지･보장되도록 보훈급여금 등을 지원",
+    "support": "○ 훈격에 따라 매월 수당 지급\r\n● 태극 : 57만 원\r\n● 을지 : 56만 5,000원 \r\n● 충무 : 56만 원 \r\n● 화랑 : 55만 5,000원 \r\n● 인헌 : 55만 원",
+    "target": "○ 만 60세 이상의 무공훈장(태극, 을지, 충무, 화랑, 인헌) 수여자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "농림축산식품부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116306&bnefType=all&svcId=154300005026",
+    "agency": "국가보훈부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156421&bnefType=all&svcId=183000000017",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 65,
-      "max": 84
+      "min": 60,
+      "max": 120
     },
     "region": "전국",
     "sigungu": null,
@@ -49102,18 +49159,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "183000000017",
-    "name": "무공영예수당",
-    "summary": "국가유공자 등 보훈가족의 영예로운 삶이 유지･보장되도록 보훈급여금 등을 지원",
-    "support": "○ 훈격에 따라 매월 수당 지급\r\n● 태극 : 57만 원\r\n● 을지 : 56만 5,000원 \r\n● 충무 : 56만 원 \r\n● 화랑 : 55만 5,000원 \r\n● 인헌 : 55만 원",
-    "target": "○ 만 60세 이상의 무공훈장(태극, 을지, 충무, 화랑, 인헌) 수여자",
+    "id": "183000000023",
+    "name": "국가보훈대상자 장기요양급여 이용지원",
+    "summary": "장기요양급여 이용에 따라 발생한 본인부담금의 일부 지원",
+    "support": "○  장기요양급여 이용에 따라 발생한 본인부담금의 일부 지원\r\n  - 독립유공자, 상이유공자 → 본인부담금 지원 비율 : 80%\r\n  - 그 외 유공자, 배우자, 부모(유족) → 본인부담금 지원 비율 :  40%(의료급여수급자 및 감경대상자는 60%)\r\n  - 장애등급 판정 고엽제후유의증환자, 참전유공자 → 본인부담금 지원 비율 : 60%(의료급여수급자 및 감경대상자)",
+    "target": "○  국가보훈부에서 정한 생활수준 기준에 해당되고 장기요양등급(1~5급, 인지지원등급) 판정을 받아 민간시설에서 장기요양급여를 받는 고령의 국가보훈대상자",
     "deadline": "상시신청",
     "method": "방문신청",
     "agency": "국가보훈부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156421&bnefType=all&svcId=183000000017",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156427&bnefType=all&svcId=183000000023",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 60,
+      "min": 65,
       "max": 120
     },
     "region": "전국",
@@ -49186,15 +49243,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "183000000023",
-    "name": "국가보훈대상자 장기요양급여 이용지원",
-    "summary": "장기요양급여 이용에 따라 발생한 본인부담금의 일부 지원",
-    "support": "○  장기요양급여 이용에 따라 발생한 본인부담금의 일부 지원\r\n  - 독립유공자, 상이유공자 → 본인부담금 지원 비율 : 80%\r\n  - 그 외 유공자, 배우자, 부모(유족) → 본인부담금 지원 비율 :  40%(의료급여수급자 및 감경대상자는 60%)\r\n  - 장애등급 판정 고엽제후유의증환자, 참전유공자 → 본인부담금 지원 비율 : 60%(의료급여수급자 및 감경대상자)",
-    "target": "○  국가보훈부에서 정한 생활수준 기준에 해당되고 장기요양등급(1~5급, 인지지원등급) 판정을 받아 민간시설에서 장기요양급여를 받는 고령의 국가보훈대상자",
-    "deadline": "상시신청",
+    "id": "999000000047",
+    "name": "치매 환자 공공후견 지원",
+    "summary": "저소득 치매어르신을 대상으로 민법상의 성년 후견제도를 이용할 수 있도록 신청 및 선정 지원",
+    "support": "○ 자기 결정 능력이 저하되고, 가족을 통한 지원도 곤란한 저소득 치매환자에게 민법의 성년후견제도 이용 지원\r\n - 공공후견인 신청 및 선정 지원(특정후견 원칙)",
+    "target": "○ 치매어르신",
+    "deadline": "접수기관 별 상이",
     "method": "방문신청",
-    "agency": "국가보훈부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156427&bnefType=all&svcId=183000000023",
+    "agency": "보건복지부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999167&bnefType=all&svcId=999000000047",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -49204,7 +49261,11 @@ window.BENEFITS = [
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%"
+      ],
+      "partial": true
     },
     "categories": [
       "혜택"
@@ -49264,15 +49325,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "999000000047",
-    "name": "치매 환자 공공후견 지원",
-    "summary": "저소득 치매어르신을 대상으로 민법상의 성년 후견제도를 이용할 수 있도록 신청 및 선정 지원",
-    "support": "○ 자기 결정 능력이 저하되고, 가족을 통한 지원도 곤란한 저소득 치매환자에게 민법의 성년후견제도 이용 지원\r\n - 공공후견인 신청 및 선정 지원(특정후견 원칙)",
-    "target": "○ 치매어르신",
+    "id": "GMW000000110",
+    "name": "노인복지용구제공",
+    "summary": "재가급여이용 수급자에게 일상생활 등에 필요한 용구를 연간 160만원 한도에서 제공",
+    "support": "○ 일상생활, 신체활동 지원에 필요한 용구를 제공(연간 160만 원)\r\n -18개 품목(구입 10, 대여 7, 구입 또는 대여 2)",
+    "target": "○ 노인장기요양 등급판정(1~5등급, 인지지원등급)을 받은 재가급여이용 수급자",
     "deadline": "접수기관 별 상이",
     "method": "방문신청",
     "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999167&bnefType=all&svcId=999000000047",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999131&bnefType=all&svcId=GMW000000110",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -49283,8 +49344,7 @@ window.BENEFITS = [
     "regionCheck": false,
     "income": {
       "brackets": [
-        "0~50%",
-        "51~75%"
+        "0~50%"
       ],
       "partial": true
     },
@@ -49352,15 +49412,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "GMW000000110",
-    "name": "노인복지용구제공",
-    "summary": "재가급여이용 수급자에게 일상생활 등에 필요한 용구를 연간 160만원 한도에서 제공",
-    "support": "○ 일상생활, 신체활동 지원에 필요한 용구를 제공(연간 160만 원)\r\n -18개 품목(구입 10, 대여 7, 구입 또는 대여 2)",
-    "target": "○ 노인장기요양 등급판정(1~5등급, 인지지원등급)을 받은 재가급여이용 수급자",
+    "id": "SD0000015528",
+    "name": "고령운전자 교통안전교육 서비스 제공",
+    "summary": "65세 이상 고령운전자를 대상으로 인지지각검사, 야광지팡이 등 교통안전교육 및 용품 제공",
+    "support": "○ 고령 운전자 대상으로 ‘노인 특별 교통안전 교육’ 활성화 65세 이상 노인이 도로교통공단에서 실시하는 교통안전교육을 받으면(인지 지각검사 1시간, 교통안전교육 2시간) 2년간 5% 보험료 할인\r\n\r\n○ 노인 보행자에 대한 시인성 제고를 위한 야광지팡이 등 맞춤형 안전용품 제작 배포",
+    "target": "○ 65세 이상의 개인 한정 또는 부부 특약 자동차 운전보험 가입자로서 인지 지각검사에 합격하고 3년 이내 이수한 교육 수료증 제출한 자",
     "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999131&bnefType=all&svcId=GMW000000110",
+    "method": "기타 온라인신청",
+    "agency": "경찰청",
+    "officialUrl": "https://www.safedriving.or.kr/eduSeOldWebEdu/eduSeOldWebEduOperGuide.do?menuCode=MN-PO-1322",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -49370,13 +49430,10 @@ window.BENEFITS = [
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -49433,15 +49490,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "SD0000015528",
-    "name": "고령운전자 교통안전교육 서비스 제공",
-    "summary": "65세 이상 고령운전자를 대상으로 인지지각검사, 야광지팡이 등 교통안전교육 및 용품 제공",
-    "support": "○ 고령 운전자 대상으로 ‘노인 특별 교통안전 교육’ 활성화 65세 이상 노인이 도로교통공단에서 실시하는 교통안전교육을 받으면(인지 지각검사 1시간, 교통안전교육 2시간) 2년간 5% 보험료 할인\r\n\r\n○ 노인 보행자에 대한 시인성 제고를 위한 야광지팡이 등 맞춤형 안전용품 제작 배포",
-    "target": "○ 65세 이상의 개인 한정 또는 부부 특약 자동차 운전보험 가입자로서 인지 지각검사에 합격하고 3년 이내 이수한 교육 수료증 제출한 자",
-    "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청",
-    "agency": "경찰청",
-    "officialUrl": "https://www.safedriving.or.kr/eduSeOldWebEdu/eduSeOldWebEduOperGuide.do?menuCode=MN-PO-1322",
+    "id": "SD0000016141",
+    "name": "65세 이상 폐렴구균 국가예방접종사업",
+    "summary": "65세 이상 연령층에게 폐렴구균 23가 다당 백신(PPSV23), 1회 접종 지원",
+    "support": "○ (지원내용) 폐렴구균 23가 다당 백신(PPSV23), 1회 접종비용 지원\r\n○ (접종기관) 전국 65세 이상 폐렴구균 국가예방접종사업 위탁의료기관 및 보건소\r\n     ※ 보건소는 지자체 상황에 따라 예방접종이 어려울 수 있으니, 방문 전 확인 필요\r\n     ※ 위탁의료기관은 예방접종도우미 누리집(https://nip.kdca.go.kr)에서 확인 가능",
+    "target": "65세 이상 연령에서 폐렴구균 23가 다당 백신(PPSV23)을 접종하지 않은 성인 (1961.12.31. 이전 출생자, 2026년 기준)\r\n   ※ 65세 이상 연령에서 PPSV23 접종했다면 → 추가접종 불필요(비용지원 불가)\r\n   ※ 65세 미만 연령에서 PPSV23 접종했다면 → 의사와 추가접종 상의 필요",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "질병관리청",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=746536&bnefType=all&svcId=SD0000016141",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -49454,7 +49511,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -49511,15 +49568,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "SD0000016141",
-    "name": "65세 이상 폐렴구균 국가예방접종사업",
-    "summary": "65세 이상 연령층에게 폐렴구균 23가 다당 백신(PPSV23), 1회 접종 지원",
-    "support": "○ (지원내용) 폐렴구균 23가 다당 백신(PPSV23), 1회 접종비용 지원\r\n○ (접종기관) 전국 65세 이상 폐렴구균 국가예방접종사업 위탁의료기관 및 보건소\r\n     ※ 보건소는 지자체 상황에 따라 예방접종이 어려울 수 있으니, 방문 전 확인 필요\r\n     ※ 위탁의료기관은 예방접종도우미 누리집(https://nip.kdca.go.kr)에서 확인 가능",
-    "target": "65세 이상 연령에서 폐렴구균 23가 다당 백신(PPSV23)을 접종하지 않은 성인 (1961.12.31. 이전 출생자, 2026년 기준)\r\n   ※ 65세 이상 연령에서 PPSV23 접종했다면 → 추가접종 불필요(비용지원 불가)\r\n   ※ 65세 미만 연령에서 PPSV23 접종했다면 → 의사와 추가접종 상의 필요",
+    "id": "SSE000000020",
+    "name": "재가급여",
+    "summary": "장기요양원이 수급자 가정을 방문하여 신체활동, 가사, 목욕, 간호 등 서비스 제공",
+    "support": "○ 장기 요양요원이 수급자의 가정을 방문하여 신체활동, 가사활동 지원, 목욕, 간호 서비스 제공(방문요양, 방문목욕, 방문간호)\r\n\r\n○ 장기요양기관에서 수급자의 신체활동 지원 및 심신기능의 유지 향상을 위하여 교육훈련을 제공(주야간보호, 단기보호)",
+    "target": "○ 65세 이상 노인 및 노인성 질병을 가진 65세 미만의 국민으로서 혼자서 일상생활을 수행하기 어려워 장기 요양 1~5등급을 받은 수급자",
     "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "질병관리청",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=746536&bnefType=all&svcId=SD0000016141",
+    "agency": "보건복지부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=716770&bnefType=all&svcId=SSE000000020",
     "checkedOn": "확인 필요",
     "age": {
       "min": 65,
@@ -49562,32 +49619,6 @@ window.BENEFITS = [
         "101~200%"
       ],
       "partial": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "SSE000000020",
-    "name": "재가급여",
-    "summary": "장기요양원이 수급자 가정을 방문하여 신체활동, 가사, 목욕, 간호 등 서비스 제공",
-    "support": "○ 장기 요양요원이 수급자의 가정을 방문하여 신체활동, 가사활동 지원, 목욕, 간호 서비스 제공(방문요양, 방문목욕, 방문간호)\r\n\r\n○ 장기요양기관에서 수급자의 신체활동 지원 및 심신기능의 유지 향상을 위하여 교육훈련을 제공(주야간보호, 단기보호)",
-    "target": "○ 65세 이상 노인 및 노인성 질병을 가진 65세 미만의 국민으로서 혼자서 일상생활을 수행하기 어려워 장기 요양 1~5등급을 받은 수급자",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=716770&bnefType=all&svcId=SSE000000020",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 65,
-      "max": 120
-    },
-    "region": "전국",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
     },
     "categories": [
       "혜택"
@@ -49673,15 +49704,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "148000000001",
-    "name": "석면피해 구제급여 지급",
-    "summary": "석면피해자 및 유족에게 요양급여와 생활수당, 장례비 등 구제서비스 제공",
-    "support": "○ 요양급여 :치료에 소요되는 비용중 급여항목의 일부본인부담금 지원(매월 지급)\r\n\r\n○ 요양 생활수당 : 요양급여 외 석면 질병의 치료·요양 및 생활에 필요한 경비(매월 지급)\r\n\r\n○  장례비 : 피 인정자가 석면 질병으로 사망한 경우 그 장례를 지낸 유족에게 지급\r\n\r\n○ 특별유족 조의금 및 특별장례비 : 법 시행일 전 석면 질병으로 사망한 사람, 신청하지 아니하고, 법 시행 후 석면 질병으로 사망한 사람, 신청하였으나 인정받기 전에 석면 질병으로 사망한 사람 유족에게 지급\r\n\r\n○ 구제급여조정금 : 피 인정자가 해당 석면 질병으로 사망한 경우 해당 석면 질병에 관하여 받은 요양급여와 요양 생활수당의 합계액이 특별유족조위금의 액수보다 적은 때 지급",
-    "target": "○ 구제 대상자 : 석면으로 인한 건강피해자 및 유족\r\n\r\n○ 대상 질병 : 원발성 악성중피종, 원발성 폐암, 석면폐증, 미만성 흉막비후",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "기후에너지환경부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=558735&bnefType=all&svcId=148000000001",
+    "id": "137100000173",
+    "name": "도박문제 전화·온라인 상담(도박문제 헬프라인 1336(무료)/넷라인) 서비스",
+    "summary": "도박문제로 어려움을 겪고 있는 이들을 위해 전화 및 온라인 등으로 상담 지원",
+    "support": "○ 도박문제 전화상담 서비스(국번 없이 ☎1336(무료))\r\n - 365일(24시간) 운영되는 전국 단위의 도박문제 전화상담 제공\r\n   * 코로나19 관련 사회적 거리두기 3단계일 경우 운영시간이 조정될 수 있음\r\n - 지역센터(14개), 민간상담전문기관(34개) 등 유관기관 연계서비스 제공\r\n\r\n○ 도박문제 온라인상담 서비스(https://netline.kcgp.or.kr)\r\n - 365일(09:00~21:30) 운영되는 온라인 기반 실시간 채팅 및 게시판 상담 제공 \r\n - 넷라인 사이트를 통한 상담 서비스, 치유콘텐츠, 자가치유 서비스 등 제공\r\n\r\n○ 상담 안내  \r\n - 전화상담 : 국번없이 ☎1336(무료)  \r\n - 온라인상담 : 도박문제 넷라인 사이트 접속(https://netline.kcgp.or.kr) \r\n - 상담비 : 무료",
+    "target": "○ 도박문제로 어려움을 겪고 있는 당사자 및 가족 등",
+    "deadline": "접수기관 별 상이",
+    "method": "기타 온라인신청||직접입력",
+    "agency": "문화체육관광부",
+    "officialUrl": "https://netline.kcgp.or.kr",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -49695,6 +49726,32 @@ window.BENEFITS = [
     },
     "categories": [
       "문화"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "134200000011",
+    "name": "인문100년장학금",
+    "summary": "대학교 인문사회계열 학과(부) 재학생 대상으로 등록금 및 생활비 지원",
+    "support": "□ 전공탐색유형\r\n ㅇ 지원내용 : 대학 인문사회계열 학과(부) 1학년 신입생 장학금 지원\r\n  - (Ⅰ유형) 등록금 전액, 생활비 학기당 250만원\r\n  - (Ⅱ유형) 등록금 전액\r\n   ※ 기초생활수급자 생활비 250만원 추가 지원(Ⅰ·Ⅱ유형 공통)\r\nㅇ 지원기간 : 대학 재학 중 최대 4년(정규학기 내 최대 8학기) \r\n\r\n□ 전공확립유형\r\n ㅇ 지원내용 : 대학 인문사회계열 학과(부) 3학년 재학생 장학금 지원\r\n  - (Ⅰ유형) 등록금 전액, 생활비 학기당 250만원\r\n  - (Ⅱ유형) 등록금 전액\r\n   ※ 기초생활수급자 생활비 250만원 추가 지원(Ⅰ·Ⅱ유형 공통) \r\n ㅇ 지원기간 : 대학 재학 중 최대 2년(정규학기 내 최대 4학기)",
+    "target": "ㅇ 대한민국 국적 소지자로서 사업 참여대학의 인문사회계열 학과(부) 재학생 중 선발기준을 충족한 우수학생",
+    "deadline": "사업별 공고 확인",
+    "method": "기타 온라인신청",
+    "agency": "교육부",
+    "officialUrl": "http://www.kosaf.go.kr",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 0,
+      "max": 120
+    },
+    "region": "전국",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "교육"
     ],
     "specialTarget": []
   },
@@ -49751,18 +49808,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "134200000011",
-    "name": "인문100년장학금",
-    "summary": "대학교 인문사회계열 학과(부) 재학생 대상으로 등록금 및 생활비 지원",
-    "support": "□ 전공탐색유형\r\n ㅇ 지원내용 : 대학 인문사회계열 학과(부) 1학년 신입생 장학금 지원\r\n  - (Ⅰ유형) 등록금 전액, 생활비 학기당 250만원\r\n  - (Ⅱ유형) 등록금 전액\r\n   ※ 기초생활수급자 생활비 250만원 추가 지원(Ⅰ·Ⅱ유형 공통)\r\nㅇ 지원기간 : 대학 재학 중 최대 4년(정규학기 내 최대 8학기) \r\n\r\n□ 전공확립유형\r\n ㅇ 지원내용 : 대학 인문사회계열 학과(부) 3학년 재학생 장학금 지원\r\n  - (Ⅰ유형) 등록금 전액, 생활비 학기당 250만원\r\n  - (Ⅱ유형) 등록금 전액\r\n   ※ 기초생활수급자 생활비 250만원 추가 지원(Ⅰ·Ⅱ유형 공통) \r\n ㅇ 지원기간 : 대학 재학 중 최대 2년(정규학기 내 최대 4학기)",
-    "target": "ㅇ 대한민국 국적 소지자로서 사업 참여대학의 인문사회계열 학과(부) 재학생 중 선발기준을 충족한 우수학생",
-    "deadline": "사업별 공고 확인",
-    "method": "기타 온라인신청",
-    "agency": "교육부",
-    "officialUrl": "http://www.kosaf.go.kr",
+    "id": "135200000089",
+    "name": "마약류 중독자 치료보호 지원",
+    "summary": "마약류 중독자에게 판별검사 및 치료보호에 소요되는 비용 지원",
+    "support": "○ 판별검사 및 치료 보호에 소요되는 비용\r\n  (2024.7.5. 부터 건강보험 급여항목에 한해서는 건강보험료로 지급되며 그외 항목에 대해서는 지원)",
+    "target": "○ 보건복지부 장관 또는 시ㆍ도지사는 마약류 사용자의 마약류 중독 여부를 판별하거나 마약류 중독자로 판명된 자",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "보건복지부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=596567&bnefType=all&svcId=135200000089",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 18,
       "max": 120
     },
     "region": "전국",
@@ -49772,7 +49829,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -49829,18 +49886,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "135200000089",
-    "name": "마약류 중독자 치료보호 지원",
-    "summary": "마약류 중독자에게 판별검사 및 치료보호에 소요되는 비용 지원",
-    "support": "○ 판별검사 및 치료 보호에 소요되는 비용\r\n  (2024.7.5. 부터 건강보험 급여항목에 한해서는 건강보험료로 지급되며 그외 항목에 대해서는 지원)",
-    "target": "○ 보건복지부 장관 또는 시ㆍ도지사는 마약류 사용자의 마약류 중독 여부를 판별하거나 마약류 중독자로 판명된 자",
-    "deadline": "접수기관 별 상이",
+    "id": "135200000091",
+    "name": "격리대상 감염병환자 격리치료비 지원",
+    "summary": "격리대상 감염병 환자의 격리 치료비를 요양급여기준에 의거하여 지급",
+    "support": "○ 보건복지부 요양급여기준에 의한 본인부담금 범위내에서 지급(건강보험 비급여 부분 제외)",
+    "target": "○  대상 감염병\r\n가) 제1급감염병: 에볼라바이러스병, 마버그열, 라싸열, 크리미안콩고출혈열, 남아메리카출혈열, 두창, 페스트, 신종감염병증후군, 중증급성호흡기증후군(SARS), 중동호흡기증후군(MERS), 동물인플루엔자 인체감염증, 신종인플루엔자, 디프테리아, 니파바이러스감염증\r\n나) 제2급감염병：결핵, 홍역, 콜레라, 폴리오, 수막구균 감염증\r\n\r\n○  입원치료 환자범위\r\n가) 제1급 감염병: 환자 및 의사환자\r\n       * 해당 감염병 관리지침에 따라 조사대상 유증상자, 조사대상 의심환자는 필요시\r\n       * 동물인플루엔자 인체감염증의 경우 의사환자는 필요시 \r\n       * 신종인플루엔자의 경우 질병관리청장이 정하는 기간 동안의 환자 및 의사환자\r\n나) 제2급 감염병\r\n○ 콜레라 : 환자, 의사환자, 병원체보유자\r\n○ 홍역, 폴리오, 수막구균 감염증: 환자 및 의사환자\r\n○ 결핵: 다제내성(광범위약제내성 포함) 전염성 호흡기 결핵환자*, 치료 비순응 환자 등**\r\n       *결핵예방법 제15조에 따라 특별자치도지사 또는 시장･군수･ 구청장이 동거자 또는 제3자에게 결핵을 전염시킬 우려가 있다고 인정한 경우\r\n       *신속내성검사 및 X-pert검사 결과 리팜핀 내성의 경우도 다제내성결핵으로 간주하여 입원 명령 가능\r\n      ** 진료 의사가 입원명령이 필요하다고 판단하고 시･도지사 또는 지자체장이 승인한 경우",
+    "deadline": "국가재정법 제96조(금전채권·채무의 소멸시효)에 따라 5년 동안 행사하지 아니하면 시효로 인하여 소멸",
     "method": "방문신청",
-    "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=596567&bnefType=all&svcId=135200000089",
+    "agency": "질병관리청",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999125&bnefType=all&svcId=135200000091",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 0,
       "max": 120
     },
     "region": "전국",
@@ -49907,15 +49964,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "135200000091",
-    "name": "격리대상 감염병환자 격리치료비 지원",
-    "summary": "격리대상 감염병 환자의 격리 치료비를 요양급여기준에 의거하여 지급",
-    "support": "○ 보건복지부 요양급여기준에 의한 본인부담금 범위내에서 지급(건강보험 비급여 부분 제외)",
-    "target": "○  대상 감염병\r\n가) 제1급감염병: 에볼라바이러스병, 마버그열, 라싸열, 크리미안콩고출혈열, 남아메리카출혈열, 두창, 페스트, 신종감염병증후군, 중증급성호흡기증후군(SARS), 중동호흡기증후군(MERS), 동물인플루엔자 인체감염증, 신종인플루엔자, 디프테리아, 니파바이러스감염증\r\n나) 제2급감염병：결핵, 홍역, 콜레라, 폴리오, 수막구균 감염증\r\n\r\n○  입원치료 환자범위\r\n가) 제1급 감염병: 환자 및 의사환자\r\n       * 해당 감염병 관리지침에 따라 조사대상 유증상자, 조사대상 의심환자는 필요시\r\n       * 동물인플루엔자 인체감염증의 경우 의사환자는 필요시 \r\n       * 신종인플루엔자의 경우 질병관리청장이 정하는 기간 동안의 환자 및 의사환자\r\n나) 제2급 감염병\r\n○ 콜레라 : 환자, 의사환자, 병원체보유자\r\n○ 홍역, 폴리오, 수막구균 감염증: 환자 및 의사환자\r\n○ 결핵: 다제내성(광범위약제내성 포함) 전염성 호흡기 결핵환자*, 치료 비순응 환자 등**\r\n       *결핵예방법 제15조에 따라 특별자치도지사 또는 시장･군수･ 구청장이 동거자 또는 제3자에게 결핵을 전염시킬 우려가 있다고 인정한 경우\r\n       *신속내성검사 및 X-pert검사 결과 리팜핀 내성의 경우도 다제내성결핵으로 간주하여 입원 명령 가능\r\n      ** 진료 의사가 입원명령이 필요하다고 판단하고 시･도지사 또는 지자체장이 승인한 경우",
-    "deadline": "국가재정법 제96조(금전채권·채무의 소멸시효)에 따라 5년 동안 행사하지 아니하면 시효로 인하여 소멸",
-    "method": "방문신청",
-    "agency": "질병관리청",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999125&bnefType=all&svcId=135200000091",
+    "id": "135200005026",
+    "name": "긴급돌봄 지원",
+    "summary": "일시적 위기상황에 대응하기 위한 한시적 재가 방문형 돌봄·가사 및 이동지원 서비스 제공",
+    "support": "○ 일시적 위기상황에 대응하기 위한 한시적 재가 방문형 돌봄·가사 및 이동지원 및 방문목욕 서비스 제공\r\n  * 방문목욕은 일부 시·도에서 제공 중이며, 현장방문 결과와 상관없이 본인이 희망하는 경우 서비스를 제공받을 수 있음 (서비스 제공기간 내 최대 4회)\r\n  - (내용) 일정 자격을 갖춘 서비스 제공인력이 대상자의 가정을 방문해 기본돌봄 서비스(재가 돌봄, 가사·이동 지원) 및 방문목욕 서비스를 제공\r\n  - (시간) 최대 72시간의 범위 내에서 지원하며, 가급적 30일 이내에 사용을 권고\r\n   * 자세한 사항은 지자체(읍·면·동, 시·군·구)에 문의",
+    "target": "주 돌봄자 부재, 질병, 부상 등으로 긴급하고 일시적 돌봄 지원이 필요하나 기존 서비스로 돌봄을 받기 어려운 국민",
+    "deadline": "지자체별 상이",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "보건복지부",
+    "officialUrl": "http://www.bokjiro.go.kr",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -49985,15 +50042,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "135200005026",
-    "name": "긴급돌봄 지원",
-    "summary": "일시적 위기상황에 대응하기 위한 한시적 재가 방문형 돌봄·가사 및 이동지원 서비스 제공",
-    "support": "○ 일시적 위기상황에 대응하기 위한 한시적 재가 방문형 돌봄·가사 및 이동지원 및 방문목욕 서비스 제공\r\n  * 방문목욕은 일부 시·도에서 제공 중이며, 현장방문 결과와 상관없이 본인이 희망하는 경우 서비스를 제공받을 수 있음 (서비스 제공기간 내 최대 4회)\r\n  - (내용) 일정 자격을 갖춘 서비스 제공인력이 대상자의 가정을 방문해 기본돌봄 서비스(재가 돌봄, 가사·이동 지원) 및 방문목욕 서비스를 제공\r\n  - (시간) 최대 72시간의 범위 내에서 지원하며, 가급적 30일 이내에 사용을 권고\r\n   * 자세한 사항은 지자체(읍·면·동, 시·군·구)에 문의",
-    "target": "주 돌봄자 부재, 질병, 부상 등으로 긴급하고 일시적 돌봄 지원이 필요하나 기존 서비스로 돌봄을 받기 어려운 국민",
-    "deadline": "지자체별 상이",
-    "method": "기타 온라인신청||방문신청",
+    "id": "135200005045",
+    "name": "전국민 마음투자 지원",
+    "summary": "대화 기반의 전문 심리 상담 서비스를 제공",
+    "support": "○ 심리 검사 및 심리 상담을 받을 수 있는 바우처 제공(1인 당 회 당 최소 50분, 바우처 생성일로부터 120일 이내 총 8회)\r\n○ 서비스 가격(바우처 단가) : 심리 상담 센터의 상담 제공 인력 기준에 따라 1급 및 2급으로 분류(1급 제공 인력 8만 원, 2급 제공 인력 7만 원)\r\n○ 본인 부담금 : 기준 중위소득(건강보험료 납부액)에 따라 차등화(0%~30%)",
+    "target": "○ 우울·불안 등 정서적 어려움이 있는 국민 중 아래 기준에 해당하는 자로, 나이 및 소득 기준은 없음 \r\n① 정신건강복지센터, 대학교 상담 센터, 청소년상담복지센터, Wee센터/Wee클래스 등에서 심리 상담이 필요하다고 인정하는 주민\r\n② 정신 의료 기관 등에서 우울·불안 등으로 인하여 심리 상담이 필요하다고 인정하는 주민\r\n③ 국가 건강 검진 중 정신 건강 검사 결과에서 중간 정도 이상의 우울이 확인된 주민\r\n④ 자립 준비 청년 및 보호 연장 아동\r\n⑤ 서비스 신청 일로부터 5년 이내의 재난 피해를 입은 본인 또는 재난 피해로 사망한 자(실종자 포함)의 유가족",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청",
     "agency": "보건복지부",
-    "officialUrl": "http://www.bokjiro.go.kr",
+    "officialUrl": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -50063,18 +50120,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "135200005045",
-    "name": "전국민 마음투자 지원",
-    "summary": "대화 기반의 전문 심리 상담 서비스를 제공",
-    "support": "○ 심리 검사 및 심리 상담을 받을 수 있는 바우처 제공(1인 당 회 당 최소 50분, 바우처 생성일로부터 120일 이내 총 8회)\r\n○ 서비스 가격(바우처 단가) : 심리 상담 센터의 상담 제공 인력 기준에 따라 1급 및 2급으로 분류(1급 제공 인력 8만 원, 2급 제공 인력 7만 원)\r\n○ 본인 부담금 : 기준 중위소득(건강보험료 납부액)에 따라 차등화(0%~30%)",
-    "target": "○ 우울·불안 등 정서적 어려움이 있는 국민 중 아래 기준에 해당하는 자로, 나이 및 소득 기준은 없음 \r\n① 정신건강복지센터, 대학교 상담 센터, 청소년상담복지센터, Wee센터/Wee클래스 등에서 심리 상담이 필요하다고 인정하는 주민\r\n② 정신 의료 기관 등에서 우울·불안 등으로 인하여 심리 상담이 필요하다고 인정하는 주민\r\n③ 국가 건강 검진 중 정신 건강 검사 결과에서 중간 정도 이상의 우울이 확인된 주민\r\n④ 자립 준비 청년 및 보호 연장 아동\r\n⑤ 서비스 신청 일로부터 5년 이내의 재난 피해를 입은 본인 또는 재난 피해로 사망한 자(실종자 포함)의 유가족",
+    "id": "138300000038",
+    "name": "중앙디지털성범죄피해자지원센터 지원",
+    "summary": "디지털 성범죄 피해자 대상으로 상담, 삭제 지원, 수사 지원,법률‧의료 지원 연계 등 제공",
+    "support": "○ 전문 상담 및 피해자 지원 서비스 연계\r\n - 디지털성범죄 피해 특화 상담 \r\n -  심리치료, 의료지원, 법률지원 등을 위한 과계기관 연계 \r\n\r\n○ 삭제 지원\r\n - 피해 접수된 영상물에 대한 유포 현황 모니터링 및 삭제 요청\r\n - 경찰 신고를 위한 비동의 유포 정황 증거 자료 수집 및 제공",
+    "target": "○ 성폭력방지법제7조의3에 따른 피해자",
     "deadline": "상시신청",
     "method": "기타 온라인신청",
-    "agency": "보건복지부",
-    "officialUrl": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+    "agency": "성평등가족부",
+    "officialUrl": "https://d4u.stop.or.kr",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 19,
       "max": 120
     },
     "region": "전국",
@@ -50141,18 +50198,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "138300000038",
-    "name": "중앙디지털성범죄피해자지원센터 지원",
-    "summary": "디지털 성범죄 피해자 대상으로 상담, 삭제 지원, 수사 지원,법률‧의료 지원 연계 등 제공",
-    "support": "○ 전문 상담 및 피해자 지원 서비스 연계\r\n - 디지털성범죄 피해 특화 상담 \r\n -  심리치료, 의료지원, 법률지원 등을 위한 과계기관 연계 \r\n\r\n○ 삭제 지원\r\n - 피해 접수된 영상물에 대한 유포 현황 모니터링 및 삭제 요청\r\n - 경찰 신고를 위한 비동의 유포 정황 증거 자료 수집 및 제공",
-    "target": "○ 성폭력방지법제7조의3에 따른 피해자",
+    "id": "138300000043",
+    "name": "지역디지털성범죄피해자지원센터",
+    "summary": "디지털 성범죄 피해자 대상 전문상담, 피해영상물 삭제 지원, 수사동행, 법률‧의료 지원연계",
+    "support": "○ 전문 상담 및 피해자 지원 서비스 연계\r\n - 디지털 성폭력 피해의 신고 접수와 이에 관한 상담\r\n - 디지털 성범죄로 인하여 정상적인 가정생활 또는 사회생활이 곤란하거나 그 밖의 사정으로 긴급히 보호할 필요가 있는 사람과 성폭력 피해자 보호시설 등의 연계\r\n - 피해자의 질병 치료와 건강관리를 위하여 의료기관에 인도하는 등 의료지원 연계\r\n - 피해자에 대한 수사기관의 조사와 법원의 증인신문 등에의 동행\r\n - 디지털 성폭력 행위자에 대한 고소와 피해배상청구 등 처벌 절차에 관하여 대한법률구조공단 등 관계 기관에 필요한 협조 및 지원 요청\r\n\r\n○ 삭제 지원\r\n - 피해영상물 접수 및 관련 상담 \r\n - 디지털 성범죄 피해자 지원센터와의 연계를 통한 피해영상물 삭제지원\r\n - 긴급,필요시 플랫폼 사업자에게 피해영상물 삭제요청 및 방심위에 심의 요청 \r\n                                                                            \r\n○ 치유회복프로그램 운영                                                                                                                                                                                                                                  \r\n - 디지털 성범죄 피해자 맞춤 치유회복 프로그램을 통해 피해자의 조속한 일상회복을 도움 (개별상담, 집단상담, 회복 캠프 등)",
+    "target": "○ 성폭력방지법 제7조의3 등에 따른 디지털 성범죄 피해자",
     "deadline": "상시신청",
-    "method": "기타 온라인신청",
+    "method": "직접입력",
     "agency": "성평등가족부",
-    "officialUrl": "https://d4u.stop.or.kr",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=805588&bnefType=all&svcId=138300000043",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 0,
       "max": 120
     },
     "region": "전국",
@@ -50219,18 +50276,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "138300000043",
-    "name": "지역디지털성범죄피해자지원센터",
-    "summary": "디지털 성범죄 피해자 대상 전문상담, 피해영상물 삭제 지원, 수사동행, 법률‧의료 지원연계",
-    "support": "○ 전문 상담 및 피해자 지원 서비스 연계\r\n - 디지털 성폭력 피해의 신고 접수와 이에 관한 상담\r\n - 디지털 성범죄로 인하여 정상적인 가정생활 또는 사회생활이 곤란하거나 그 밖의 사정으로 긴급히 보호할 필요가 있는 사람과 성폭력 피해자 보호시설 등의 연계\r\n - 피해자의 질병 치료와 건강관리를 위하여 의료기관에 인도하는 등 의료지원 연계\r\n - 피해자에 대한 수사기관의 조사와 법원의 증인신문 등에의 동행\r\n - 디지털 성폭력 행위자에 대한 고소와 피해배상청구 등 처벌 절차에 관하여 대한법률구조공단 등 관계 기관에 필요한 협조 및 지원 요청\r\n\r\n○ 삭제 지원\r\n - 피해영상물 접수 및 관련 상담 \r\n - 디지털 성범죄 피해자 지원센터와의 연계를 통한 피해영상물 삭제지원\r\n - 긴급,필요시 플랫폼 사업자에게 피해영상물 삭제요청 및 방심위에 심의 요청 \r\n                                                                            \r\n○ 치유회복프로그램 운영                                                                                                                                                                                                                                  \r\n - 디지털 성범죄 피해자 맞춤 치유회복 프로그램을 통해 피해자의 조속한 일상회복을 도움 (개별상담, 집단상담, 회복 캠프 등)",
-    "target": "○ 성폭력방지법 제7조의3 등에 따른 디지털 성범죄 피해자",
-    "deadline": "상시신청",
-    "method": "직접입력",
-    "agency": "성평등가족부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=805588&bnefType=all&svcId=138300000043",
+    "id": "140000000194",
+    "name": "목재이용명예 감시원 일자리 제공",
+    "summary": "목재감시활동을 수행하는 자원봉사자 등을 대상으로 활동수당 및 교육비 등 지원",
+    "support": "○ 활동수당(5만원/1일), 교육비, 여비, 감시 물품 등 지원\r\n○ 2024년부터 목재이용명예감시원 미운영(관련 예산 없음)",
+    "target": "○ 소비자·생산자 단체 및 비영리법인의 회원·직원(장의 추천)\r\n\r\n○ 자원봉사자(목재제품의 유통에 관심이 있는 자 등)\r\n\r\n○ 산림청의 설립허가를 받은 법인의 회원·직원(법인의 장 추천)",
+    "deadline": "지방산림청(국유림관리소)별로 모집(2~3월)(2024년 미운영)",
+    "method": "방문신청",
+    "agency": "산림청",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588450&bnefType=all&svcId=140000000194",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 19,
       "max": 120
     },
     "region": "전국",
@@ -50240,7 +50297,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -50297,18 +50354,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "140000000194",
-    "name": "목재이용명예 감시원 일자리 제공",
-    "summary": "목재감시활동을 수행하는 자원봉사자 등을 대상으로 활동수당 및 교육비 등 지원",
-    "support": "○ 활동수당(5만원/1일), 교육비, 여비, 감시 물품 등 지원\r\n○ 2024년부터 목재이용명예감시원 미운영(관련 예산 없음)",
-    "target": "○ 소비자·생산자 단체 및 비영리법인의 회원·직원(장의 추천)\r\n\r\n○ 자원봉사자(목재제품의 유통에 관심이 있는 자 등)\r\n\r\n○ 산림청의 설립허가를 받은 법인의 회원·직원(법인의 장 추천)",
-    "deadline": "지방산림청(국유림관리소)별로 모집(2~3월)(2024년 미운영)",
+    "id": "148000000001",
+    "name": "석면피해 구제급여 지급",
+    "summary": "석면피해자 및 유족에게 요양급여와 생활수당, 장례비 등 구제서비스 제공",
+    "support": "○ 요양급여 :치료에 소요되는 비용중 급여항목의 일부본인부담금 지원(매월 지급)\r\n\r\n○ 요양 생활수당 : 요양급여 외 석면 질병의 치료·요양 및 생활에 필요한 경비(매월 지급)\r\n\r\n○  장례비 : 피 인정자가 석면 질병으로 사망한 경우 그 장례를 지낸 유족에게 지급\r\n\r\n○ 특별유족 조의금 및 특별장례비 : 법 시행일 전 석면 질병으로 사망한 사람, 신청하지 아니하고, 법 시행 후 석면 질병으로 사망한 사람, 신청하였으나 인정받기 전에 석면 질병으로 사망한 사람 유족에게 지급\r\n\r\n○ 구제급여조정금 : 피 인정자가 해당 석면 질병으로 사망한 경우 해당 석면 질병에 관하여 받은 요양급여와 요양 생활수당의 합계액이 특별유족조위금의 액수보다 적은 때 지급",
+    "target": "○ 구제 대상자 : 석면으로 인한 건강피해자 및 유족\r\n\r\n○ 대상 질병 : 원발성 악성중피종, 원발성 폐암, 석면폐증, 미만성 흉막비후",
+    "deadline": "상시신청",
     "method": "방문신청",
-    "agency": "산림청",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588450&bnefType=all&svcId=140000000194",
+    "agency": "기후에너지환경부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=558735&bnefType=all&svcId=148000000001",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 0,
       "max": 120
     },
     "region": "전국",
@@ -50318,7 +50375,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "일자리"
+      "문화"
     ],
     "specialTarget": []
   },
@@ -50820,15 +50877,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "137100000173",
-    "name": "도박문제 전화·온라인 상담(도박문제 헬프라인 1336(무료)/넷라인) 서비스",
-    "summary": "도박문제로 어려움을 겪고 있는 이들을 위해 전화 및 온라인 등으로 상담 지원",
-    "support": "○ 도박문제 전화상담 서비스(국번 없이 ☎1336(무료))\r\n - 365일(24시간) 운영되는 전국 단위의 도박문제 전화상담 제공\r\n   * 코로나19 관련 사회적 거리두기 3단계일 경우 운영시간이 조정될 수 있음\r\n - 지역센터(14개), 민간상담전문기관(34개) 등 유관기관 연계서비스 제공\r\n\r\n○ 도박문제 온라인상담 서비스(https://netline.kcgp.or.kr)\r\n - 365일(09:00~21:30) 운영되는 온라인 기반 실시간 채팅 및 게시판 상담 제공 \r\n - 넷라인 사이트를 통한 상담 서비스, 치유콘텐츠, 자가치유 서비스 등 제공\r\n\r\n○ 상담 안내  \r\n - 전화상담 : 국번없이 ☎1336(무료)  \r\n - 온라인상담 : 도박문제 넷라인 사이트 접속(https://netline.kcgp.or.kr) \r\n - 상담비 : 무료",
-    "target": "○ 도박문제로 어려움을 겪고 있는 당사자 및 가족 등",
+    "id": "138300000008",
+    "name": "국립청소년인터넷드림마을 운영 지원",
+    "summary": "청소년을 대상으로 인터넷·스마트폰 중독 예방 상담, 수련활동 등 프로그램 제공",
+    "support": "○ 운영 규모 : 1, 2, 3, 4주 과정 총 22회\r\n -심층 프로그램\r\n  · 3주 및 4주 과정 : 인터넷 , 스마트폰 과의존 고위험군 청소년 대상\r\n -일반 프로그램\r\n  · 1주 및 2주 과정 : 인터넷,스마트폰 과의존 위험군 및 사이버도박 문제 청소년 대상\r\n\r\n○ 주요 프로그램\r\n -전문가들의 정확한 과의존 정도 진단 및 평가 \r\n -개별적 원인에 따른 맞춤형 개인상담\r\n -또래와 함께하는 집단상담\r\n -가족의 환경에 맞도록 구성된 부모교육 및 가족 상담\r\n -인터넷을 대체할 대안놀이 체험 및 수련활동\r\n -자율성, 성취감, 자존감을 높이는 자치활동 등\r\n -지역 청소년동반자를 통한 사후 상담",
+    "target": "○ 인터넷·스마트폰 과의존 및 사이버도박 문제 청소년(중·고등학생)",
     "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청||직접입력",
-    "agency": "문화체육관광부",
-    "officialUrl": "https://netline.kcgp.or.kr",
+    "method": "기타 온라인신청",
+    "agency": "성평등가족부",
+    "officialUrl": "https://nyit.or.kr",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -50841,6 +50898,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
+      "교육",
       "문화"
     ],
     "specialTarget": []
@@ -50898,18 +50956,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "138300000008",
-    "name": "국립청소년인터넷드림마을 운영 지원",
-    "summary": "청소년을 대상으로 인터넷·스마트폰 중독 예방 상담, 수련활동 등 프로그램 제공",
-    "support": "○ 운영 규모 : 1, 2, 3, 4주 과정 총 22회\r\n -심층 프로그램\r\n  · 3주 및 4주 과정 : 인터넷 , 스마트폰 과의존 고위험군 청소년 대상\r\n -일반 프로그램\r\n  · 1주 및 2주 과정 : 인터넷,스마트폰 과의존 위험군 및 사이버도박 문제 청소년 대상\r\n\r\n○ 주요 프로그램\r\n -전문가들의 정확한 과의존 정도 진단 및 평가 \r\n -개별적 원인에 따른 맞춤형 개인상담\r\n -또래와 함께하는 집단상담\r\n -가족의 환경에 맞도록 구성된 부모교육 및 가족 상담\r\n -인터넷을 대체할 대안놀이 체험 및 수련활동\r\n -자율성, 성취감, 자존감을 높이는 자치활동 등\r\n -지역 청소년동반자를 통한 사후 상담",
-    "target": "○ 인터넷·스마트폰 과의존 및 사이버도박 문제 청소년(중·고등학생)",
+    "id": "138300000055",
+    "name": "경력보유여성 등 취업지원",
+    "summary": "구직을 희망하는 여성에게 새일센터를 통해 종합적인 취업지원서비스 제공",
+    "support": "○ 여성 새로 일하기 센터에서 구직자 1:1 상담 후 적합한 취업 지원 서비스 연계",
+    "target": "경력보유여성 등 구직 희망 여성",
     "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청",
+    "method": "방문신청",
     "agency": "성평등가족부",
-    "officialUrl": "https://nyit.or.kr",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149016&bnefType=all&svcId=138300000055",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
+      "min": 18,
       "max": 120
     },
     "region": "전국",
@@ -50919,8 +50977,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "교육",
-      "문화"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -50978,18 +51035,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "138300000055",
-    "name": "경력보유여성 등 취업지원",
-    "summary": "구직을 희망하는 여성에게 새일센터를 통해 종합적인 취업지원서비스 제공",
-    "support": "○ 여성 새로 일하기 센터에서 구직자 1:1 상담 후 적합한 취업 지원 서비스 연계",
-    "target": "경력보유여성 등 구직 희망 여성",
+    "id": "143000000006",
+    "name": "생활발명 발굴 지원(생활발명 코리아)",
+    "summary": "여성이 참여하여 아이디어 창출 교육, 멘토링부터 특허출원까지 지원하는 사업",
+    "support": "○ 아이디어 접수 후 멘토링 및 특허출원 지원\r\n - (교육 및 상담회) 지원 대상작으로 선정된 제안자 대상 지식 재산권 기초 및 신제품 마케팅 전략 교육 상품 전문가 멘토단을 통해 개별 상담\r\n - (멘토링) 아이디어 1건당 2명의 멘토 매칭, 제안자와 공동연구개발\r\n - (결과물 산출) 완성된 아이디어와 지식 재산권 출원 및 시제품 제작\r\n - (공개 평가 및 시상식) 결과물의 온·오프라인 공개, 예비 소비자 평가(온라인)와 전문가 평가(오프라인)를 합산하여 대통령상 등 정부시상",
+    "target": "○ 대한민국 여성",
     "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "성평등가족부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149016&bnefType=all&svcId=138300000055",
+    "method": "기타 온라인신청",
+    "agency": "지식재산처",
+    "officialUrl": "http://www.womanidea.net/",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
+      "min": 19,
       "max": 120
     },
     "region": "전국",
@@ -50999,7 +51056,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -51056,28 +51113,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "143000000006",
-    "name": "생활발명 발굴 지원(생활발명 코리아)",
-    "summary": "여성이 참여하여 아이디어 창출 교육, 멘토링부터 특허출원까지 지원하는 사업",
-    "support": "○ 아이디어 접수 후 멘토링 및 특허출원 지원\r\n - (교육 및 상담회) 지원 대상작으로 선정된 제안자 대상 지식 재산권 기초 및 신제품 마케팅 전략 교육 상품 전문가 멘토단을 통해 개별 상담\r\n - (멘토링) 아이디어 1건당 2명의 멘토 매칭, 제안자와 공동연구개발\r\n - (결과물 산출) 완성된 아이디어와 지식 재산권 출원 및 시제품 제작\r\n - (공개 평가 및 시상식) 결과물의 온·오프라인 공개, 예비 소비자 평가(온라인)와 전문가 평가(오프라인)를 합산하여 대통령상 등 정부시상",
-    "target": "○ 대한민국 여성",
-    "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청",
-    "agency": "지식재산처",
-    "officialUrl": "http://www.womanidea.net/",
+    "id": "149200000037",
+    "name": "직업훈련 생계비대부사업",
+    "summary": "취약계층을 대상으로 장기 직업훈련 참여자에게 생계비 대부(융자 1인당 1,000만원 한도)",
+    "support": "○ 소득요건 : 가구원합산 연소득이 기준 중위소득의 80% 이하인 자\r\n  * KDT, 중장년내일센터 참여자는 100% 이하, 국기훈련 참여자는 120% 이하 \r\n\r\n○ 1인당 대부 한도액 : 1,000만 원 (특별고용지원업종 및 고용위기지역, 특별재난지역은 2,000만원)\r\n\r\n○ 월별 대부 한도액 : 200만 원(최소 50만 원) \r\n\r\n○ 상환 조건 : 연 1.0% 금리(1년 거치 3년 분할 상환, 2년 거치 4년 분할 상환, 3년 거치 5년 분할 상환 중 선택)\r\n\r\n○ 지원절차 : 근로복지공단에 직업훈련 생계비 대부를 신청하면 훈련사실 및 지원대상 여부를 확인, 결정하여 대부 실행",
+    "target": "○  140시간 이상 직업훈련*에 참여하는 비정규직 근로자, 전직실업자, 무급휴직자, 자영업자인 피보험자 중 \r\n     가구원 합산 소득이 기준 중위소득의 80% 이하인 자\r\n     - 첨단산업 디지털 핵심 실무인재 양성훈련, 중장년내일센터 프로그램 참여자의 경우 기준 중위소득의 100%이하인 자, 국가기간산업직종 훈련 참여자의 경우 기준 중위소득의 120%이하인 자\r\n     - 전직실업자인 경우 실업급여 수급중인 자는 제외\r\n       * 직업훈련: 「국민 평생 직업능력 개발법」에 의해 지원되는 국민내일배움카드 과정(원격훈련은 비대면 실시간 훈련에 한정), 사업주 직업능력개발훈련, 폴리텍대학 전문기술(기능사)과정, 「고용보험법」및 「국민 평생 직업능력 개발법」에 의해 지원되는 국가인적자원개발컨소시엄 훈련과정 등",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "고용노동부",
+    "officialUrl": "https://welfare.comwel.or.kr/default/index.do",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 120
+      "min": 18,
+      "max": 64
     },
     "region": "전국",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%"
+      ],
+      "partial": true
     },
     "categories": [
-      "혜택"
+      "교육",
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -51134,15 +51195,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "149200000037",
-    "name": "직업훈련 생계비대부사업",
-    "summary": "취약계층을 대상으로 장기 직업훈련 참여자에게 생계비 대부(융자 1인당 1,000만원 한도)",
-    "support": "○ 소득요건 : 가구원합산 연소득이 기준 중위소득의 80% 이하인 자\r\n  * KDT, 중장년내일센터 참여자는 100% 이하, 국기훈련 참여자는 120% 이하 \r\n\r\n○ 1인당 대부 한도액 : 1,000만 원 (특별고용지원업종 및 고용위기지역, 특별재난지역은 2,000만원)\r\n\r\n○ 월별 대부 한도액 : 200만 원(최소 50만 원) \r\n\r\n○ 상환 조건 : 연 1.0% 금리(1년 거치 3년 분할 상환, 2년 거치 4년 분할 상환, 3년 거치 5년 분할 상환 중 선택)\r\n\r\n○ 지원절차 : 근로복지공단에 직업훈련 생계비 대부를 신청하면 훈련사실 및 지원대상 여부를 확인, 결정하여 대부 실행",
-    "target": "○  140시간 이상 직업훈련*에 참여하는 비정규직 근로자, 전직실업자, 무급휴직자, 자영업자인 피보험자 중 \r\n     가구원 합산 소득이 기준 중위소득의 80% 이하인 자\r\n     - 첨단산업 디지털 핵심 실무인재 양성훈련, 중장년내일센터 프로그램 참여자의 경우 기준 중위소득의 100%이하인 자, 국가기간산업직종 훈련 참여자의 경우 기준 중위소득의 120%이하인 자\r\n     - 전직실업자인 경우 실업급여 수급중인 자는 제외\r\n       * 직업훈련: 「국민 평생 직업능력 개발법」에 의해 지원되는 국민내일배움카드 과정(원격훈련은 비대면 실시간 훈련에 한정), 사업주 직업능력개발훈련, 폴리텍대학 전문기술(기능사)과정, 「고용보험법」및 「국민 평생 직업능력 개발법」에 의해 지원되는 국가인적자원개발컨소시엄 훈련과정 등",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
+    "id": "149200000043",
+    "name": "소규모사업장 근로자 건강상담서비스 제공(근로자건강센터)",
+    "summary": "50인 미만 사업장 근로자에게 직업병, 근무환경, 스트레스 등에 대한 예방·상담 지원",
+    "support": "○ 근로자 직업병 등 건강에 관한 모든 상담\r\n\r\n○ 근로자 건강진단결과 사후관리 소견에 따른 상담\r\n\r\n○ 근무환경 및 작업관리 상담\r\n\r\n○ 직무 스트레스 예방 상담\r\n\r\n○ 요통 등 근골격계질환 예방\r\n\r\n○ 업무상 뇌 심혈관질환 예방",
+    "target": "○ 50인 미만 사업장 근로자",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
     "agency": "고용노동부",
-    "officialUrl": "https://welfare.comwel.or.kr/default/index.do",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=592044&bnefType=all&svcId=149200000043",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
@@ -51152,14 +51213,10 @@ window.BENEFITS = [
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "교육",
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -51222,19 +51279,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "149200000043",
-    "name": "소규모사업장 근로자 건강상담서비스 제공(근로자건강센터)",
-    "summary": "50인 미만 사업장 근로자에게 직업병, 근무환경, 스트레스 등에 대한 예방·상담 지원",
-    "support": "○ 근로자 직업병 등 건강에 관한 모든 상담\r\n\r\n○ 근로자 건강진단결과 사후관리 소견에 따른 상담\r\n\r\n○ 근무환경 및 작업관리 상담\r\n\r\n○ 직무 스트레스 예방 상담\r\n\r\n○ 요통 등 근골격계질환 예방\r\n\r\n○ 업무상 뇌 심혈관질환 예방",
-    "target": "○ 50인 미만 사업장 근로자",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
+    "id": "149200000063",
+    "name": "조기재취업수당",
+    "summary": "구직급여 수급자 중 조기에 재취업한 경우 인센티브 지원(미지급일수의 1/2 일시지급)",
+    "support": "○ 잔여 소정급여일수의 1/2를 지급",
+    "target": "○ 수급자격자가 실업의 신고일로부터 14일이 지난 후 재취업한 날의 전날을 기준으로 구직급여 소정급여일수를 1/2 이상 남기고 재취업하여 12개월 이상 계속 고용되거나 사업을 영위한 경우(이직일 기준 65세 이상 수급자의 경우 6개월 이상 계속 고용되거나 사업을 영위할 것으로 고용노동부 장관이 인정하는 경우) 수당을 지급하며, 아래의 경우 중 어느 하나에 해당하면 지급하지 않음\r\n - 수급자가 마지막으로 이직한 사업장에 다시 취업한 경우\r\n - 수급자가 마지막으로 이직한 사업주와 합병, 분할 관계에 있거나 그 사업을 넘겨받은 사업주에 취업한 경우\r\n - 실업의 신고일(수급자격 신청일) 이전에 채용을 약속한 사업주에게 고용된 경우\r\n - 고용노동부장관이 고시한 고임금액 직장에 취직한 경우('25년 고시 임금액: 월 5,740,000원)\r\n - 국가공무원법 및 지방공무원법에 따른 공무원으로 임용된 경우(다만, 별정직 또는 임기제 공무원 제외)\r\n - 병역법에 따른 승선근무예비역, 전문연구요원 또는 산업기능요원으로 근무 또는 복무하는 경우\r\n - 실업의 신고일로부터 14일 이내에 취업한 경우\r\n - 재취업한 날의 전날을 기준으로 소정급여일수가 1/2 미만 남아있는 경우\r\n - 재취업한 날 또는 스스로 영리를 목적으로 사업을 시작한 날 이전 2년 이내에 조기재취업수당을 받은 이력이 있는 경우\r\n - 재취업 후 12개월 사이에 하루라도 고용이 단절되거나 사업 영위 기간이 단절된 경우\r\n - 거짓이나 그 밖의 부정한 방법으로 실업급여를 받았거나 받으려 한 경우\r\n\r\n* 자영업자, 예술인, 노무제공자 자격으로 구직급여 수급자격을 인정받은 수급자는 조기재취업수당 대상 제외",
+    "deadline": "조기 재취업하여 12개월 이상 고용(또는 사업 개시)된 날 다음 날부터 3년 이내 신청 가능",
+    "method": "기타 온라인신청||방문신청",
     "agency": "고용노동부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=592044&bnefType=all&svcId=149200000043",
+    "officialUrl": "http://www.work24.go.kr/",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 64
+      "min": 19,
+      "max": 120
     },
     "region": "전국",
     "sigungu": null,
@@ -51243,7 +51300,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -51300,19 +51357,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "149200000063",
-    "name": "조기재취업수당",
-    "summary": "구직급여 수급자 중 조기에 재취업한 경우 인센티브 지원(미지급일수의 1/2 일시지급)",
-    "support": "○ 잔여 소정급여일수의 1/2를 지급",
-    "target": "○ 수급자격자가 실업의 신고일로부터 14일이 지난 후 재취업한 날의 전날을 기준으로 구직급여 소정급여일수를 1/2 이상 남기고 재취업하여 12개월 이상 계속 고용되거나 사업을 영위한 경우(이직일 기준 65세 이상 수급자의 경우 6개월 이상 계속 고용되거나 사업을 영위할 것으로 고용노동부 장관이 인정하는 경우) 수당을 지급하며, 아래의 경우 중 어느 하나에 해당하면 지급하지 않음\r\n - 수급자가 마지막으로 이직한 사업장에 다시 취업한 경우\r\n - 수급자가 마지막으로 이직한 사업주와 합병, 분할 관계에 있거나 그 사업을 넘겨받은 사업주에 취업한 경우\r\n - 실업의 신고일(수급자격 신청일) 이전에 채용을 약속한 사업주에게 고용된 경우\r\n - 고용노동부장관이 고시한 고임금액 직장에 취직한 경우('25년 고시 임금액: 월 5,740,000원)\r\n - 국가공무원법 및 지방공무원법에 따른 공무원으로 임용된 경우(다만, 별정직 또는 임기제 공무원 제외)\r\n - 병역법에 따른 승선근무예비역, 전문연구요원 또는 산업기능요원으로 근무 또는 복무하는 경우\r\n - 실업의 신고일로부터 14일 이내에 취업한 경우\r\n - 재취업한 날의 전날을 기준으로 소정급여일수가 1/2 미만 남아있는 경우\r\n - 재취업한 날 또는 스스로 영리를 목적으로 사업을 시작한 날 이전 2년 이내에 조기재취업수당을 받은 이력이 있는 경우\r\n - 재취업 후 12개월 사이에 하루라도 고용이 단절되거나 사업 영위 기간이 단절된 경우\r\n - 거짓이나 그 밖의 부정한 방법으로 실업급여를 받았거나 받으려 한 경우\r\n\r\n* 자영업자, 예술인, 노무제공자 자격으로 구직급여 수급자격을 인정받은 수급자는 조기재취업수당 대상 제외",
-    "deadline": "조기 재취업하여 12개월 이상 고용(또는 사업 개시)된 날 다음 날부터 3년 이내 신청 가능",
-    "method": "기타 온라인신청||방문신청",
+    "id": "149200000135",
+    "name": "한국폴리텍대학 훈련생 훈련장려금등 지원",
+    "summary": "폴리텍대 훈련생인 15세 이상 미취업자에게 교통비 및 훈련장려금 지급",
+    "support": "○ 교통비 및 훈련장려금 지급\r\n - 교통비: 출석 일수 * 2,500원(월 5만원 한도), 기숙사생 제외\r\n - 훈련장려금: 출석 일수 * 3,300원(월 6만 6천원 한도)",
+    "target": "○ 15세 이상 미취업자로 폴리텍대학 직업훈련과정을 수강 중인 훈련생으로 매월 80% 이상 출석한 자",
+    "deadline": "접수기관 별 상이",
+    "method": "기타 온라인신청",
     "agency": "고용노동부",
-    "officialUrl": "http://www.work24.go.kr/",
+    "officialUrl": "http://www.kopo.ac.kr",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 120
+      "min": 15,
+      "max": 64
     },
     "region": "전국",
     "sigungu": null,
@@ -51321,6 +51378,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
+      "교육",
       "일자리"
     ],
     "specialTarget": []
@@ -51378,18 +51436,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "149200000135",
-    "name": "한국폴리텍대학 훈련생 훈련장려금등 지원",
-    "summary": "폴리텍대 훈련생인 15세 이상 미취업자에게 교통비 및 훈련장려금 지급",
-    "support": "○ 교통비 및 훈련장려금 지급\r\n - 교통비: 출석 일수 * 2,500원(월 5만원 한도), 기숙사생 제외\r\n - 훈련장려금: 출석 일수 * 3,300원(월 6만 6천원 한도)",
-    "target": "○ 15세 이상 미취업자로 폴리텍대학 직업훈련과정을 수강 중인 훈련생으로 매월 80% 이상 출석한 자",
+    "id": "149200000146",
+    "name": "심리안정지원",
+    "summary": "스트레스, 불안/우울 등을 호소하는 구직자에게 심리안정을 위한 전문상담 서비스 제공",
+    "support": "ㅇ 1회기 : 1차 스트레스 측정 및 스트레스 관리기법 전수, 개인별 주 호소문제 확인\r\nㅇ 6회기까지 : 개인별 고충 문제에 따른 후속 심층 상담, 추가 스트레스 측정 및 만족도 조사 실시\r\nㅇ 필요시 정신건강복지센터, 전국민마음투자지원사업 등 정신건강서비스 연계 지원",
+    "target": "○  실직으로 인한 불안, 우울 등을 호소하는 취업 취약계층",
     "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청",
+    "method": "방문신청",
     "agency": "고용노동부",
-    "officialUrl": "http://www.kopo.ac.kr",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=699170&bnefType=all&svcId=149200000146",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 15,
+      "min": 18,
       "max": 64
     },
     "region": "전국",
@@ -51399,7 +51457,6 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "교육",
       "일자리"
     ],
     "specialTarget": []
@@ -51457,19 +51514,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "149200000146",
-    "name": "심리안정지원",
-    "summary": "스트레스, 불안/우울 등을 호소하는 구직자에게 심리안정을 위한 전문상담 서비스 제공",
-    "support": "ㅇ 1회기 : 1차 스트레스 측정 및 스트레스 관리기법 전수, 개인별 주 호소문제 확인\r\nㅇ 6회기까지 : 개인별 고충 문제에 따른 후속 심층 상담, 추가 스트레스 측정 및 만족도 조사 실시\r\nㅇ 필요시 정신건강복지센터, 전국민마음투자지원사업 등 정신건강서비스 연계 지원",
-    "target": "○  실직으로 인한 불안, 우울 등을 호소하는 취업 취약계층",
+    "id": "149200000147",
+    "name": "구직자 취업역량강화 프로그램",
+    "summary": "집단상담, 취업특강 등 구직자 취업역량강화프로그램 운영",
+    "support": "직업탐색, 구직기술 향상 등을 집중 지원하는 집단상담, 취업특강 등의 다양한 취업역량강화 프로그램 운영",
+    "target": "○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자",
     "deadline": "접수기관 별 상이",
-    "method": "방문신청",
+    "method": "기타 온라인신청||방문신청",
     "agency": "고용노동부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=699170&bnefType=all&svcId=149200000146",
+    "officialUrl": "http://www.work24.go.kr",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 64
+      "max": 65
     },
     "region": "전국",
     "sigungu": null,
@@ -51535,19 +51592,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "149200000147",
-    "name": "구직자 취업역량강화 프로그램",
-    "summary": "집단상담, 취업특강 등 구직자 취업역량강화프로그램 운영",
-    "support": "직업탐색, 구직기술 향상 등을 집중 지원하는 집단상담, 취업특강 등의 다양한 취업역량강화 프로그램 운영",
-    "target": "○ 직업선택을 고민하고 있거나 취업의욕 고취 및 구직기술 향상이 필요한 구직자",
-    "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "고용노동부",
-    "officialUrl": "http://www.work24.go.kr",
+    "id": "154300000022",
+    "name": "농업 경영·기술 심층컨설팅",
+    "summary": "농업경영체를 대상으로 대규모 영농투자 전 전문분야 컨설팅를 통해 농업투자 실패 예방",
+    "support": "○ 농업경영체를 대상으로 대규모 영농투자 전 전문분야 컨설팅를 통해 농업투자 실패 예방 및 적정 투자 유도\r\n○ 영농 분야별(기술, 경영)로 심층컨설팅을 통해 창업투자 타당성 분석 및 투자 제언, 전문가 방문상담 지원(국비 70%, 자부담 30%)",
+    "target": "○ 사업대상자\r\n 가. 개별경영체(농업인: 후계농, 귀농인, 청창농 등 포함)\r\n 나. 법인경영체(영농조합법인, 농업회사법인)\r\n  - 법인의 경우 재정사업관리 기본규정의 농업법인 지원요건을 충족하는 경영체",
+    "deadline": "연도별 공모 시기 상이(일반적으로 전년 말)",
+    "method": "방문신청",
+    "agency": "농림축산식품부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=593893&bnefType=all&svcId=154300000022",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 65
+      "min": 19,
+      "max": 120
     },
     "region": "전국",
     "sigungu": null,
@@ -51556,7 +51613,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -51613,18 +51670,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "154300000022",
-    "name": "농업 경영·기술 심층컨설팅",
-    "summary": "농업경영체를 대상으로 대규모 영농투자 전 전문분야 컨설팅를 통해 농업투자 실패 예방",
-    "support": "○ 농업경영체를 대상으로 대규모 영농투자 전 전문분야 컨설팅를 통해 농업투자 실패 예방 및 적정 투자 유도\r\n○ 영농 분야별(기술, 경영)로 심층컨설팅을 통해 창업투자 타당성 분석 및 투자 제언, 전문가 방문상담 지원(국비 70%, 자부담 30%)",
-    "target": "○ 사업대상자\r\n 가. 개별경영체(농업인: 후계농, 귀농인, 청창농 등 포함)\r\n 나. 법인경영체(영농조합법인, 농업회사법인)\r\n  - 법인의 경우 재정사업관리 기본규정의 농업법인 지원요건을 충족하는 경영체",
-    "deadline": "연도별 공모 시기 상이(일반적으로 전년 말)",
-    "method": "방문신청",
+    "id": "154300000321",
+    "name": "귀농귀촌종합센터 운영",
+    "summary": "(예비)귀농·귀촌인에게 상담,교육,홍보등 귀농·귀촌 플랫폼 운영",
+    "support": "○ 청년, 도시민 등 (예비) 귀농귀촌인에게 상담, 교육, 홍보, 협의회 운영 등",
+    "target": "○ 청년, 도시민 등 (예비) 귀농·귀촌인",
+    "deadline": "접수기관 별 상이",
+    "method": "기타 온라인신청||방문신청",
     "agency": "농림축산식품부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=593893&bnefType=all&svcId=154300000022",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=696670&bnefType=all&svcId=154300000321",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 18,
       "max": 120
     },
     "region": "전국",
@@ -51634,7 +51691,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육"
     ],
     "specialTarget": []
   },
@@ -51691,19 +51748,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "154300000321",
-    "name": "귀농귀촌종합센터 운영",
-    "summary": "(예비)귀농·귀촌인에게 상담,교육,홍보등 귀농·귀촌 플랫폼 운영",
-    "support": "○ 청년, 도시민 등 (예비) 귀농귀촌인에게 상담, 교육, 홍보, 협의회 운영 등",
-    "target": "○ 청년, 도시민 등 (예비) 귀농·귀촌인",
-    "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "농림축산식품부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=696670&bnefType=all&svcId=154300000321",
+    "id": "174100000088",
+    "name": "구직자 도약보장 패키지",
+    "summary": "일대일(1:1) 심층상담을 통한 맞춤형 취업지원 서비스 제공",
+    "support": "○ 구직자의 경력개발단계, 구직애로 유형 등에 따라 AI 기반으로 '진단-심층경력 설계-맞춤형 취업지원'을 패키지로 제공 \r\n\r\n- 경력개발을 희망하는 구직자의 특성을 진단하여 경력설계-경력유지-경력전환 유형 파악\r\n\r\n- 희망직종 관련 노동시장 정보 분석을 통한 일자리 소개 및 직무 추천  \r\n\r\n- 구직자 특성 진단을 통한 경력설계를 위한 목표 수립, 구체적인 프로그램 계획·실천 지원",
+    "target": "▴ 일자리를 구하고 있지만 오랫동안 경력이 단절되어 새로운 일자리를 찾기 어려운 사람 \r\n▴ 진로,직업선택을 고민하고 있는 청년 \r\n▴ 직업을 바꾸기 위해 실질적인 도움이 필요한 사람 \r\n▴ 일자리를 잃고 처음 실업급여를 신청한 사람 \r\n▴ 실업급여를 수급하면서 다시 취업하기 위해 노력하고 있는 사람 \r\n▴ 직업훈련을 통해 새로운 직업을 찾고 있는 사람",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "고용노동부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128278&bnefType=all&svcId=174100000088",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 120
+      "max": 65
     },
     "region": "전국",
     "sigungu": null,
@@ -51712,7 +51769,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "교육"
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -51769,19 +51826,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "174100000088",
-    "name": "구직자 도약보장 패키지",
-    "summary": "일대일(1:1) 심층상담을 통한 맞춤형 취업지원 서비스 제공",
-    "support": "○ 구직자의 경력개발단계, 구직애로 유형 등에 따라 AI 기반으로 '진단-심층경력 설계-맞춤형 취업지원'을 패키지로 제공 \r\n\r\n- 경력개발을 희망하는 구직자의 특성을 진단하여 경력설계-경력유지-경력전환 유형 파악\r\n\r\n- 희망직종 관련 노동시장 정보 분석을 통한 일자리 소개 및 직무 추천  \r\n\r\n- 구직자 특성 진단을 통한 경력설계를 위한 목표 수립, 구체적인 프로그램 계획·실천 지원",
-    "target": "▴ 일자리를 구하고 있지만 오랫동안 경력이 단절되어 새로운 일자리를 찾기 어려운 사람 \r\n▴ 진로,직업선택을 고민하고 있는 청년 \r\n▴ 직업을 바꾸기 위해 실질적인 도움이 필요한 사람 \r\n▴ 일자리를 잃고 처음 실업급여를 신청한 사람 \r\n▴ 실업급여를 수급하면서 다시 취업하기 위해 노력하고 있는 사람 \r\n▴ 직업훈련을 통해 새로운 직업을 찾고 있는 사람",
+    "id": "183000000024",
+    "name": "제대군인 직업교육훈련",
+    "summary": "제대군인 직업교육훈련 지원",
+    "support": "○ (직업능력개발교육비) 전역(예정)자 역량개발 위해 자금 지원\r\n   - 희망직종 관련 자격증 취득 및 훈련기관․과정 직접 선택 수강 가능\r\n   - 전역 후 3년 이내 150만원까지 지원(자부담 20%) \r\n\r\n○ (전문기관 위탁교육) 취업전문 교육기관에 교육과정 개설 \r\n   - 취업 연계 및 제대군인 특성 고려, 연간 40여개 과정 운영(자부담 10%)\r\n   - 1인당 3과정 지원(일반과정당 120만원․4차산업관련 과정당 180만원) \r\n\r\n○ (사이버교육) 전역 전·후 직업능력 개발을 위한 사이버교육 지원\r\n   - 공무원 시험 및 자격증 과정 등 일반분야 1,000여과목 개설\r\n   - 1인당 연간 12개 과목 선택하여 수강",
+    "target": "5년 이상 복무한 중장기복무 제대군인 및 전역예정자",
     "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "고용노동부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128278&bnefType=all&svcId=174100000088",
+    "method": "방문신청||직접입력",
+    "agency": "국가보훈부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2186021&bnefType=all&svcId=183000000024",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 65
+      "max": 120
     },
     "region": "전국",
     "sigungu": null,
@@ -51790,6 +51847,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
+      "교육",
       "일자리"
     ],
     "specialTarget": []
@@ -51850,19 +51908,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "183000000024",
-    "name": "제대군인 직업교육훈련",
-    "summary": "제대군인 직업교육훈련 지원",
-    "support": "○ (직업능력개발교육비) 전역(예정)자 역량개발 위해 자금 지원\r\n   - 희망직종 관련 자격증 취득 및 훈련기관․과정 직접 선택 수강 가능\r\n   - 전역 후 3년 이내 150만원까지 지원(자부담 20%) \r\n\r\n○ (전문기관 위탁교육) 취업전문 교육기관에 교육과정 개설 \r\n   - 취업 연계 및 제대군인 특성 고려, 연간 40여개 과정 운영(자부담 10%)\r\n   - 1인당 3과정 지원(일반과정당 120만원․4차산업관련 과정당 180만원) \r\n\r\n○ (사이버교육) 전역 전·후 직업능력 개발을 위한 사이버교육 지원\r\n   - 공무원 시험 및 자격증 과정 등 일반분야 1,000여과목 개설\r\n   - 1인당 연간 12개 과목 선택하여 수강",
-    "target": "5년 이상 복무한 중장기복무 제대군인 및 전역예정자",
-    "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "국가보훈부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2186021&bnefType=all&svcId=183000000024",
+    "id": "999000000012",
+    "name": "훈련연장급여",
+    "summary": "직업능력개발 훈련 등을 받는 대상자에게 훈련기간 동안 구직급여 지급(최대 2년)",
+    "support": "○ 훈련을 받는 기간 중 실업의 인정을 받은 날에 대해 구직급여의 100%를 최대 2년간 지급",
+    "target": "○ 다음의 요건을 모두 갖춘 경우에 훈련을 받도록 지시할 수 있고, 지시 받은 훈련을 받는 사람\r\n - 직업능력개발훈련을 받으면 재취업이 쉽다고 인정될 것\r\n - 국가기술자격증이 없거나 있는 경우에도 그 기술에 대한 노동시장의 수요가 급격히 감소하였을 것\r\n - 최근 1년간 직업능력개발훈련을 받은 사실이 없어야 함\r\n - 고용센터의 직업소개 또는 집단, 심층상담에 3회 이상 응하였으나 취업하지 못한 경우",
+    "deadline": "해당 실업인정일",
+    "method": "방문신청",
+    "agency": "고용노동부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999044&bnefType=all&svcId=999000000012",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 120
+      "max": 64
     },
     "region": "전국",
     "sigungu": null,
@@ -51935,19 +51993,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "999000000012",
-    "name": "훈련연장급여",
-    "summary": "직업능력개발 훈련 등을 받는 대상자에게 훈련기간 동안 구직급여 지급(최대 2년)",
-    "support": "○ 훈련을 받는 기간 중 실업의 인정을 받은 날에 대해 구직급여의 100%를 최대 2년간 지급",
-    "target": "○ 다음의 요건을 모두 갖춘 경우에 훈련을 받도록 지시할 수 있고, 지시 받은 훈련을 받는 사람\r\n - 직업능력개발훈련을 받으면 재취업이 쉽다고 인정될 것\r\n - 국가기술자격증이 없거나 있는 경우에도 그 기술에 대한 노동시장의 수요가 급격히 감소하였을 것\r\n - 최근 1년간 직업능력개발훈련을 받은 사실이 없어야 함\r\n - 고용센터의 직업소개 또는 집단, 심층상담에 3회 이상 응하였으나 취업하지 못한 경우",
-    "deadline": "해당 실업인정일",
-    "method": "방문신청",
-    "agency": "고용노동부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999044&bnefType=all&svcId=999000000012",
+    "id": "999000000060",
+    "name": "산림기술자격증 온라인발급 신청",
+    "summary": "산림기술자 자격증 발급신청을 산림기술정보통합관리시스템으로 실시간 신청 가능",
+    "support": "o 산림기술자 자격증 발급신청을 산림기술정보체계로 실시간 신청 가능\r\n\r\no 한국산림기술인회를 통해 우편, 방문접수 가능",
+    "target": "○ 산림기술자",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청",
+    "agency": "산림청",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999227&bnefType=all&svcId=999000000060",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 64
+      "min": 19,
+      "max": 120
     },
     "region": "전국",
     "sigungu": null,
@@ -51956,7 +52014,6 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "교육",
       "일자리"
     ],
     "specialTarget": []
@@ -52014,19 +52071,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "999000000060",
-    "name": "산림기술자격증 온라인발급 신청",
-    "summary": "산림기술자 자격증 발급신청을 산림기술정보통합관리시스템으로 실시간 신청 가능",
-    "support": "o 산림기술자 자격증 발급신청을 산림기술정보체계로 실시간 신청 가능\r\n\r\no 한국산림기술인회를 통해 우편, 방문접수 가능",
-    "target": "○ 산림기술자",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "산림청",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=999227&bnefType=all&svcId=999000000060",
+    "id": "GEF000000070",
+    "name": "여성새로일하기센터 운영지원",
+    "summary": "구직을 희망하는 여성에게 새일센터를 통해 종합적인 취업지원서비스 제공",
+    "support": "○ 여성새로일하기센터에서 구직자 1:1 상담 후 적합한 취업 지원 서비스 연계",
+    "target": "사업 지원 대상:  법정 인력 및 시설을 갖춘 비영리법인 또는 단체로써 시도의 추천을 통해 성평등가족부 ·고용노동부 장관이 지정한  여성새로일하기센터 \r\n최종 사업 수혜자:  재취업을 희망하는 경력단절여성 등",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "성평등가족부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=577963&bnefType=all&svcId=GEF000000070",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
-      "max": 120
+      "min": 18,
+      "max": 64
     },
     "region": "전국",
     "sigungu": null,
@@ -52092,25 +52149,31 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "GEF000000070",
-    "name": "여성새로일하기센터 운영지원",
-    "summary": "구직을 희망하는 여성에게 새일센터를 통해 종합적인 취업지원서비스 제공",
-    "support": "○ 여성새로일하기센터에서 구직자 1:1 상담 후 적합한 취업 지원 서비스 연계",
-    "target": "사업 지원 대상:  법정 인력 및 시설을 갖춘 비영리법인 또는 단체로써 시도의 추천을 통해 성평등가족부 ·고용노동부 장관이 지정한  여성새로일하기센터 \r\n최종 사업 수혜자:  재취업을 희망하는 경력단절여성 등",
-    "deadline": "접수기관 별 상이",
+    "id": "GFO000000030",
+    "name": "산림서비스도우미(산림복지일자리)",
+    "summary": "지침 기준에 충족하는 대상자에게 산림복지일자리 임금 등을 제공",
+    "support": "[인부임금]\r\n○ 산림복지일자리 : 82,560원/일(숲생태관리인, 숲길등산지도사, 수목원코디네이터,  도시녹지관리원, 학교숲코디네이터, 산림휴양서비스매니저)\r\n\r\n[지급방식]\r\n○ 일급, 주급 또는 월급 형태로 지급가능하며, 사업참여자 개인별 통장입금을 원칙으로 함\r\n\r\n[4대보험료(국민연금, 산재/고용/건강보험료) 지급]\r\n○ 관계법령 시행으로 4대 보험(자치단체장 등)에 사용자가 의무가입 조치(참여자 본인부담금 공제 후 임금 지급)\r\n\r\n○ 사회복지정책 확대 일환으로 시행하고 있는 4대 보험 가입의 불가피성 및 보험료 공제 사전 홍보\r\n - 4대 보험 사업장 가입신고 및 보험료 납부절차 등은 관련기관을 통해 처리 \r\n\r\n[채용 후 교육훈련비 지원]\r\n○ 채용 후 교육훈련 기간 중 임금을 동일하게 지급\r\n\r\n○ 교육생에 대한 여비(교통비, 숙박비, 일비 등)는 공무원여비규정 별표1 여비지급구분표 제2호에 따라 지급\r\n\r\n○ 교육훈련비는 사업시행기관에서 교육훈련기관에 직접 지급",
+    "target": "신청일 기준으로 만 18세 이상인 자로서 사업별 지침에서 정한 사람(직접일자리사업 종합지침)\r\n1) 공통 신청자격\r\n○ 신청일 현재 만 18세 이상인 자로서 산림서비스도우미 사업별(숲생태관리인, 숲길등산지도사, 도시녹지관리원, 학교숲코디네이터, 수목원코디네이터, 산림휴양서비스매니저) 지침에서 정한 자\r\n\r\n2) 사업별 신청자격\r\n○ 숲생태관리인 : 숲생태관리인으로 종사한 경험이 있는 자, 산림 관련 업무에 종사하였거나 관련 학과 전공자, 기타\r\n\r\n○ 숲길등산지도사 :  재정지원일자리사업 종합지침의 공통적용사항에서 정한 신청자격이 있는 자로서 숲길체험지도사 활동에 적합하다고 인정되는 자\r\n\r\n○ 도시녹지관리원 : 산림분야(조경 포함) 자격증 소지자, 조경수조성관리사 민간자격 취득자,임업훈련기관에서 기술교육 이수자, 임업･조경관련 고등학교 이상 졸업자(졸업 예정자 포함) 등\r\n\r\n○ 학교숲코디네이터 : ｢국가기술자격법｣에 의한 산림･조경･식물분야 자격증 소지자로 해당업종에서 2년 이상 근무경험이 있는 자, 기타 학교숲코디네이터 활동에 적합하다고 인정하는 자 등\r\n\r\n○ 수목원코디네이터 : 수목원전문가 교육기관에서 수목원전문가교육을 수료한 자,  ｢국가기술자격법｣에 의한 산림･식물분야 자격증 소지자, 전문대학 이상의 관련 학과(산림자원학, 조경학, 원예학, 식물학 등)를 졸업한 자 등\r\n\r\n○ 산림휴양서비스매니저 : 산림관련 업무에 종사하였거나 관련 학과 전공자, 기타 산림휴양서비스매니저 활동에 적합하다고 인정되는 자",
+    "deadline": "수행기관 공고일에 따름",
     "method": "방문신청",
-    "agency": "성평등가족부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=577963&bnefType=all&svcId=GEF000000070",
+    "agency": "산림청",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=579594&bnefType=all&svcId=GFO000000030",
     "checkedOn": "확인 필요",
     "age": {
       "min": 18,
-      "max": 64
+      "max": 65
     },
     "region": "전국",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "unlimited": true
+      "brackets": [
+        "0~50%",
+        "51~75%",
+        "76~100%",
+        "101~200%"
+      ],
+      "partial": true
     },
     "categories": [
       "일자리"
@@ -52170,34 +52233,28 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "GFO000000030",
-    "name": "산림서비스도우미(산림복지일자리)",
-    "summary": "지침 기준에 충족하는 대상자에게 산림복지일자리 임금 등을 제공",
-    "support": "[인부임금]\r\n○ 산림복지일자리 : 82,560원/일(숲생태관리인, 숲길등산지도사, 수목원코디네이터,  도시녹지관리원, 학교숲코디네이터, 산림휴양서비스매니저)\r\n\r\n[지급방식]\r\n○ 일급, 주급 또는 월급 형태로 지급가능하며, 사업참여자 개인별 통장입금을 원칙으로 함\r\n\r\n[4대보험료(국민연금, 산재/고용/건강보험료) 지급]\r\n○ 관계법령 시행으로 4대 보험(자치단체장 등)에 사용자가 의무가입 조치(참여자 본인부담금 공제 후 임금 지급)\r\n\r\n○ 사회복지정책 확대 일환으로 시행하고 있는 4대 보험 가입의 불가피성 및 보험료 공제 사전 홍보\r\n - 4대 보험 사업장 가입신고 및 보험료 납부절차 등은 관련기관을 통해 처리 \r\n\r\n[채용 후 교육훈련비 지원]\r\n○ 채용 후 교육훈련 기간 중 임금을 동일하게 지급\r\n\r\n○ 교육생에 대한 여비(교통비, 숙박비, 일비 등)는 공무원여비규정 별표1 여비지급구분표 제2호에 따라 지급\r\n\r\n○ 교육훈련비는 사업시행기관에서 교육훈련기관에 직접 지급",
-    "target": "신청일 기준으로 만 18세 이상인 자로서 사업별 지침에서 정한 사람(직접일자리사업 종합지침)\r\n1) 공통 신청자격\r\n○ 신청일 현재 만 18세 이상인 자로서 산림서비스도우미 사업별(숲생태관리인, 숲길등산지도사, 도시녹지관리원, 학교숲코디네이터, 수목원코디네이터, 산림휴양서비스매니저) 지침에서 정한 자\r\n\r\n2) 사업별 신청자격\r\n○ 숲생태관리인 : 숲생태관리인으로 종사한 경험이 있는 자, 산림 관련 업무에 종사하였거나 관련 학과 전공자, 기타\r\n\r\n○ 숲길등산지도사 :  재정지원일자리사업 종합지침의 공통적용사항에서 정한 신청자격이 있는 자로서 숲길체험지도사 활동에 적합하다고 인정되는 자\r\n\r\n○ 도시녹지관리원 : 산림분야(조경 포함) 자격증 소지자, 조경수조성관리사 민간자격 취득자,임업훈련기관에서 기술교육 이수자, 임업･조경관련 고등학교 이상 졸업자(졸업 예정자 포함) 등\r\n\r\n○ 학교숲코디네이터 : ｢국가기술자격법｣에 의한 산림･조경･식물분야 자격증 소지자로 해당업종에서 2년 이상 근무경험이 있는 자, 기타 학교숲코디네이터 활동에 적합하다고 인정하는 자 등\r\n\r\n○ 수목원코디네이터 : 수목원전문가 교육기관에서 수목원전문가교육을 수료한 자,  ｢국가기술자격법｣에 의한 산림･식물분야 자격증 소지자, 전문대학 이상의 관련 학과(산림자원학, 조경학, 원예학, 식물학 등)를 졸업한 자 등\r\n\r\n○ 산림휴양서비스매니저 : 산림관련 업무에 종사하였거나 관련 학과 전공자, 기타 산림휴양서비스매니저 활동에 적합하다고 인정되는 자",
-    "deadline": "수행기관 공고일에 따름",
+    "id": "GMW000000270",
+    "name": "노숙자 등 중독자 사례관리 사업",
+    "summary": "노숙인 등에게 자활을 위한 상담, 치료, 재활지원 서비스 제공 및 사례관리",
+    "support": "○ 유관기관 연계망 구축, 유관기관 역량 지원(교육 및 교육 프로그램 제공 등)\r\n\r\n○ 대상자 발굴 및 사례관리 서비스\r\n\r\n○ 집단상담교육 프로그램 운영",
+    "target": "○ 전국 6개소 중독관리통합지원센터 지원\r\n\r\n○ 이용대상\r\n -상담, 치료, 재활서비스를 해야 하는 노숙인 및 취약계층(유관기관과 연계하여 대상자 발굴 및 서비스 제공) \r\n * 지원 대상기관 : 노숙자 쉼터 등 노숙인 관련 시설, 보호관찰소, 사회복지관, 경찰서, 소방서, 가정폭력상담소, 여성의 전화 등 \r\n * 연계 대상기관 : 정신 의료기관, 사회복귀시설, 기타 정신보건시설\r\n -해당 지역 내 노숙자 및 취약계층 알코올중독자",
+    "deadline": "접수기관 별 상이",
     "method": "방문신청",
-    "agency": "산림청",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=579594&bnefType=all&svcId=GFO000000030",
+    "agency": "보건복지부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=93335&bnefType=all&svcId=GMW000000270",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 65
+      "min": 0,
+      "max": 120
     },
     "region": "전국",
     "sigungu": null,
     "regionCheck": false,
     "income": {
-      "brackets": [
-        "0~50%",
-        "51~75%",
-        "76~100%",
-        "101~200%"
-      ],
-      "partial": true
+      "unlimited": true
     },
     "categories": [
-      "일자리"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -52254,15 +52311,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "GMW000000270",
-    "name": "노숙자 등 중독자 사례관리 사업",
-    "summary": "노숙인 등에게 자활을 위한 상담, 치료, 재활지원 서비스 제공 및 사례관리",
-    "support": "○ 유관기관 연계망 구축, 유관기관 역량 지원(교육 및 교육 프로그램 제공 등)\r\n\r\n○ 대상자 발굴 및 사례관리 서비스\r\n\r\n○ 집단상담교육 프로그램 운영",
-    "target": "○ 전국 6개소 중독관리통합지원센터 지원\r\n\r\n○ 이용대상\r\n -상담, 치료, 재활서비스를 해야 하는 노숙인 및 취약계층(유관기관과 연계하여 대상자 발굴 및 서비스 제공) \r\n * 지원 대상기관 : 노숙자 쉼터 등 노숙인 관련 시설, 보호관찰소, 사회복지관, 경찰서, 소방서, 가정폭력상담소, 여성의 전화 등 \r\n * 연계 대상기관 : 정신 의료기관, 사회복귀시설, 기타 정신보건시설\r\n -해당 지역 내 노숙자 및 취약계층 알코올중독자",
+    "id": "PTR000051460",
+    "name": "도박중독 치유 상담 서비스",
+    "summary": "도박중독자 및 가족을 위한 치유상담, 최대 1년간 추후관리서비스 제공",
+    "support": "○ 서비스 절차\r\n - 전화와 온라인을 통해 접수 후 지역센터 및 민간상담전문기관에 연계되면 종합 평가 및 면담을 통해 개입계획이 수립되고, 계획에 따라 집중 정규서비스(상담 및 프로그램 등) 제공. 정규상담 종결 후에는 추후관리계획을 수립, 최대 1년간 추후관리가 이루어짐\r\n\r\n○ 서비스 내용 \r\n - 도박중독 회복을 위한 생물심리사회적 개입 및 필요시 재정법률 · 의료서비스 지원",
+    "target": "○ 도박중독자 및 도박중독자 가족",
     "deadline": "접수기관 별 상이",
-    "method": "방문신청",
-    "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=93335&bnefType=all&svcId=GMW000000270",
+    "method": "기타 온라인신청||직접입력",
+    "agency": "문화체육관광부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=777886&bnefType=all&svcId=PTR000051460",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -52275,7 +52332,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "문화"
     ],
     "specialTarget": []
   },
@@ -52332,15 +52389,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "PTR000051460",
-    "name": "도박중독 치유 상담 서비스",
-    "summary": "도박중독자 및 가족을 위한 치유상담, 최대 1년간 추후관리서비스 제공",
-    "support": "○ 서비스 절차\r\n - 전화와 온라인을 통해 접수 후 지역센터 및 민간상담전문기관에 연계되면 종합 평가 및 면담을 통해 개입계획이 수립되고, 계획에 따라 집중 정규서비스(상담 및 프로그램 등) 제공. 정규상담 종결 후에는 추후관리계획을 수립, 최대 1년간 추후관리가 이루어짐\r\n\r\n○ 서비스 내용 \r\n - 도박중독 회복을 위한 생물심리사회적 개입 및 필요시 재정법률 · 의료서비스 지원",
-    "target": "○ 도박중독자 및 도박중독자 가족",
+    "id": "PTR000051664",
+    "name": "재난심리회복지원 서비스",
+    "summary": "재난경험자의 심리회복을 위한 상담 및 심리적 응급처치",
+    "support": "○ 재난심리회복지원 서비스란?\r\n\r\n - 각종 재난으로 인한 재난경험자의 정신적, 심리적 충격을 완화하고 후유증을 예방하며, 일상생활로 조속히 복귀할 수 있도록 전문 심리상담을 실시하고 \r\n   필요시 전문병원에 의뢰함으로써 사회병리 현상을 악화되는 것을 방지하는 일련의 활동을 말한다.\r\n\r\n○ 수행기관 : 17개 시도 재난심리회복지원센터\r\n\r\n○ 주요내용\r\n\r\n - 심리회복을 위한 상담 및 심리적 응급처치 \r\n - 재난심리회복지원 프로그램 개발 및 운영\r\n - 재난심리회복지원 활동가 양성 및 교육 훈련 프로그램 추진",
+    "target": "- 재난피해 정도 등에 관계없이 재난경험자면 누구나 서비스를 지원 받을 수 있음\r\n- 재난경험자: 직접 피해를 입은 당사자, 피해자의 가족, 목격자, 재난현장에서 구호, 봉사, 지원, 복구 활동에 참여한 사람 등",
     "deadline": "접수기관 별 상이",
-    "method": "기타 온라인신청||직접입력",
-    "agency": "문화체육관광부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=777886&bnefType=all&svcId=PTR000051460",
+    "method": "방문신청",
+    "agency": "행정안전부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=51664&bnefType=all&svcId=PTR000051664",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -52353,7 +52410,7 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "문화"
+      "혜택"
     ],
     "specialTarget": []
   },
@@ -52410,19 +52467,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "PTR000051664",
-    "name": "재난심리회복지원 서비스",
-    "summary": "재난경험자의 심리회복을 위한 상담 및 심리적 응급처치",
-    "support": "○ 재난심리회복지원 서비스란?\r\n\r\n - 각종 재난으로 인한 재난경험자의 정신적, 심리적 충격을 완화하고 후유증을 예방하며, 일상생활로 조속히 복귀할 수 있도록 전문 심리상담을 실시하고 \r\n   필요시 전문병원에 의뢰함으로써 사회병리 현상을 악화되는 것을 방지하는 일련의 활동을 말한다.\r\n\r\n○ 수행기관 : 17개 시도 재난심리회복지원센터\r\n\r\n○ 주요내용\r\n\r\n - 심리회복을 위한 상담 및 심리적 응급처치 \r\n - 재난심리회복지원 프로그램 개발 및 운영\r\n - 재난심리회복지원 활동가 양성 및 교육 훈련 프로그램 추진",
-    "target": "- 재난피해 정도 등에 관계없이 재난경험자면 누구나 서비스를 지원 받을 수 있음\r\n- 재난경험자: 직접 피해를 입은 당사자, 피해자의 가족, 목격자, 재난현장에서 구호, 봉사, 지원, 복구 활동에 참여한 사람 등",
+    "id": "PTR000052157",
+    "name": "무료 변리사 상담 서비스 제공",
+    "summary": "지원대상 제한없이 지식재산권 출원, 법률 등에 대한 상담 무료 지원",
+    "support": "○ 지식재산처 서울사무소 고객지원실 방문인원 대상으로 특허 등 지식재산권 출원, 분쟁절차, 법률 등 상담",
+    "target": "○ 변리사 상담이 필요한 모든 인원",
     "deadline": "접수기관 별 상이",
     "method": "방문신청",
-    "agency": "행정안전부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=51664&bnefType=all&svcId=PTR000051664",
+    "agency": "지식재산처",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=557987&bnefType=all&svcId=PTR000052157",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
-      "max": 120
+      "min": 18,
+      "max": 64
     },
     "region": "전국",
     "sigungu": null,
@@ -52488,19 +52545,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "PTR000052157",
-    "name": "무료 변리사 상담 서비스 제공",
-    "summary": "지원대상 제한없이 지식재산권 출원, 법률 등에 대한 상담 무료 지원",
-    "support": "○ 지식재산처 서울사무소 고객지원실 방문인원 대상으로 특허 등 지식재산권 출원, 분쟁절차, 법률 등 상담",
-    "target": "○ 변리사 상담이 필요한 모든 인원",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청",
+    "id": "SD0000012652",
+    "name": "사회적 약자의 지재권 보호 지원",
+    "summary": "사회적 약자 대상 지식재산 상담 등 무료 변리서비스 제공",
+    "support": "사회적 약자의 지식재산권에 대한 상담, 서류작성 지원, 심판 및 심결취소소송 대리, 침해관련 민사소송 비용지원 등 무료 변리서비스 제공",
+    "target": "발명진흥법에서 정하는 사회적 약자",
+    "deadline": "상시신청",
+    "method": "기타 온라인신청||방문신청",
     "agency": "지식재산처",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=557987&bnefType=all&svcId=PTR000052157",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 18,
-      "max": 64
+      "min": 19,
+      "max": 120
     },
     "region": "전국",
     "sigungu": null,
@@ -52569,18 +52626,18 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "SD0000012652",
-    "name": "사회적 약자의 지재권 보호 지원",
-    "summary": "사회적 약자 대상 지식재산 상담 등 무료 변리서비스 제공",
-    "support": "사회적 약자의 지식재산권에 대한 상담, 서류작성 지원, 심판 및 심결취소소송 대리, 침해관련 민사소송 비용지원 등 무료 변리서비스 제공",
-    "target": "발명진흥법에서 정하는 사회적 약자",
-    "deadline": "상시신청",
-    "method": "기타 온라인신청||방문신청",
-    "agency": "지식재산처",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=512413&bnefType=all&svcId=SD0000012652",
+    "id": "WII000000700",
+    "name": "성폭력 피해 상담소 운영",
+    "summary": "성폭력 피해자 및 가족을 위한 상담, 의료, 법률, 치료회복 프로그램 지원",
+    "support": "심리, 정서, 신체적으로 위기 상태에 있는 성폭력 피해자에게 상담 및 의료·수사·법률 지원 서비스 연계, 치료회복 프로그램 지원을 통해 피해 회복 지원",
+    "target": "성폭력 피해자 및 그 가족",
+    "deadline": "접수기관 별 상이",
+    "method": "방문신청",
+    "agency": "성평등가족부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=91172&bnefType=all&svcId=WII000000700",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 19,
+      "min": 0,
       "max": 120
     },
     "region": "전국",
@@ -52648,15 +52705,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "WII000000700",
-    "name": "성폭력 피해 상담소 운영",
-    "summary": "성폭력 피해자 및 가족을 위한 상담, 의료, 법률, 치료회복 프로그램 지원",
-    "support": "심리, 정서, 신체적으로 위기 상태에 있는 성폭력 피해자에게 상담 및 의료·수사·법률 지원 서비스 연계, 치료회복 프로그램 지원을 통해 피해 회복 지원",
-    "target": "성폭력 피해자 및 그 가족",
+    "id": "WII000001480",
+    "name": "가정폭력 상담소 운영 지원",
+    "summary": "가정폭력 등 피해자 및 가족을 위해 상담, 임시보호, 의료기관 보호시설 등과 연계 지원",
+    "support": "○ 가정폭력, 스토킹, 교제폭력 피해를 신고 받거나 이에 관한 상담에 응하는 일\r\n○ 가정폭력으로 정상적인 가정생활 및 사회생활이 어렵거나 그 밖에 긴급히 보호를 필요로 하는 피해자 및 피해자가 동반한 가정구성원을 임시로 보호하거나 의료기관 또는 가정폭력피해자 보호시설로 인도\r\n○ 행위자에 대한 고발 등 법률적 사항에 관하여 자문하기 위한 대한변호사협회 또는 지방변호사회, 법률구조법에 따른 법률 구조법인 등에 대한 필요한 협조와 지원의 요청\r\n○그 밖에 피해자 등을 보호하기 위하여 필요한 업무 등",
+    "target": "○ 가정폭력, 스토킹, 교제폭력 등 피해자 및 그 가족",
     "deadline": "접수기관 별 상이",
     "method": "방문신청",
     "agency": "성평등가족부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=91172&bnefType=all&svcId=WII000000700",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=724939&bnefType=all&svcId=WII000001480",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -52726,15 +52783,15 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "WII000001480",
-    "name": "가정폭력 상담소 운영 지원",
-    "summary": "가정폭력 등 피해자 및 가족을 위해 상담, 임시보호, 의료기관 보호시설 등과 연계 지원",
-    "support": "○ 가정폭력, 스토킹, 교제폭력 피해를 신고 받거나 이에 관한 상담에 응하는 일\r\n○ 가정폭력으로 정상적인 가정생활 및 사회생활이 어렵거나 그 밖에 긴급히 보호를 필요로 하는 피해자 및 피해자가 동반한 가정구성원을 임시로 보호하거나 의료기관 또는 가정폭력피해자 보호시설로 인도\r\n○ 행위자에 대한 고발 등 법률적 사항에 관하여 자문하기 위한 대한변호사협회 또는 지방변호사회, 법률구조법에 따른 법률 구조법인 등에 대한 필요한 협조와 지원의 요청\r\n○그 밖에 피해자 등을 보호하기 위하여 필요한 업무 등",
-    "target": "○ 가정폭력, 스토킹, 교제폭력 등 피해자 및 그 가족",
+    "id": "WII000001500",
+    "name": "여성긴급전화 1366센터 운영 지원",
+    "summary": "긴급보호 및 상담이 필요한 여성을 위해 긴급상담, 서비스 연계 등 위기개입 서비스 제공",
+    "support": "○ 폭력 피해자에 대한 1차 긴급상담, 서비스 연계(의료기관, 상담기관, 법률구조기관, 보호시설 등) 등 위기개입 서비스 제공\r\n- 가정폭력, 성폭력,  교제폭력, 스토킹,  디지털성범죄, 성매매 등 폭력피해자가 이 여성긴급전화 1366으로 전화 시 현장상담원이 현장에 출동하여 긴급 보호·상담 및 의료·법률 지원 등의 서비스 제공",
+    "target": "○ 가정폭력, 성폭력,  교제폭력, 스토킹,  디지털성범죄, 성매매 등 폭력 피해로 긴급한 보호 또는 상담이 필요한 피해자",
     "deadline": "접수기관 별 상이",
-    "method": "방문신청",
+    "method": "방문신청||직접입력",
     "agency": "성평등가족부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=724939&bnefType=all&svcId=WII000001480",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=47683&bnefType=all&svcId=WII000001500",
     "checkedOn": "확인 필요",
     "age": {
       "min": 0,
@@ -52804,19 +52861,19 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "WII000001500",
-    "name": "여성긴급전화 1366센터 운영 지원",
-    "summary": "긴급보호 및 상담이 필요한 여성을 위해 긴급상담, 서비스 연계 등 위기개입 서비스 제공",
-    "support": "○ 폭력 피해자에 대한 1차 긴급상담, 서비스 연계(의료기관, 상담기관, 법률구조기관, 보호시설 등) 등 위기개입 서비스 제공\r\n- 가정폭력, 성폭력,  교제폭력, 스토킹,  디지털성범죄, 성매매 등 폭력피해자가 이 여성긴급전화 1366으로 전화 시 현장상담원이 현장에 출동하여 긴급 보호·상담 및 의료·법률 지원 등의 서비스 제공",
-    "target": "○ 가정폭력, 성폭력,  교제폭력, 스토킹,  디지털성범죄, 성매매 등 폭력 피해로 긴급한 보호 또는 상담이 필요한 피해자",
-    "deadline": "접수기관 별 상이",
-    "method": "방문신청||직접입력",
-    "agency": "성평등가족부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=47683&bnefType=all&svcId=WII000001500",
+    "id": "135200000096",
+    "name": "유휴간호사 등 교육 및 취업 연계 서비스 제공",
+    "summary": "유휴간호사를 위한 교육 및 취업연계 서비스 지원",
+    "support": "○ 교육 지원 및 취업 연계",
+    "target": "○ 유휴·이직 간호사\r\n\r\n○ 간호간병통합서비스 실시 병원의 간호사 및 간호조무사\r\n\r\n○ 간호대학 졸업예정자\r\n\r\n○ 의료기관 신규 및 재직간호사",
+    "deadline": "연중신청가능",
+    "method": "기타 온라인신청",
+    "agency": "보건복지부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588506&bnefType=all&svcId=135200000096",
     "checkedOn": "확인 필요",
     "age": {
-      "min": 0,
-      "max": 120
+      "min": 18,
+      "max": 64
     },
     "region": "전국",
     "sigungu": null,
@@ -52825,7 +52882,8 @@ window.BENEFITS = [
       "unlimited": true
     },
     "categories": [
-      "혜택"
+      "교육",
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -52855,33 +52913,6 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "135200000096",
-    "name": "유휴간호사 등 교육 및 취업 연계 서비스 제공",
-    "summary": "유휴간호사를 위한 교육 및 취업연계 서비스 지원",
-    "support": "○ 교육 지원 및 취업 연계",
-    "target": "○ 유휴·이직 간호사\r\n\r\n○ 간호간병통합서비스 실시 병원의 간호사 및 간호조무사\r\n\r\n○ 간호대학 졸업예정자\r\n\r\n○ 의료기관 신규 및 재직간호사",
-    "deadline": "연중신청가능",
-    "method": "기타 온라인신청",
-    "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588506&bnefType=all&svcId=135200000096",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 64
-    },
-    "region": "전국",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "교육",
-      "일자리"
     ],
     "specialTarget": []
   },
@@ -53116,32 +53147,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "135200005059",
-    "name": "두루누리 사회보험료 지원",
-    "summary": "사회보험 사각지대를 해소",
-    "support": "○ 근로자 유형\r\n - (지원수준) :  신규가입 근로자 및 사업주가 부담하는 고용보험과 국민연금 보험료의 80%\r\n* 고용보험의 경우 근로자는 월 최대 16,560원, 그 사업주는 월 최대 21,160원까지 지원하며, 국민연금의 경우 근로자와 그 사업주는 각각 월 최대 82,800원까지 지원\r\n - (지원기간) :  2018년 1월 1일 부터 신규 가입자 및 기 가입자 지원을 합산하여 36개월까지만 지원\r\n    * 기가입자는 '18.1.1. 이후 지원받은 개월 수가 36개월 미만이라도 '21.1.1.부터 지원되지 않음\r\n\r\n○ 건설 · 벌목업 유형 \r\n -  (지원수준 및 지원기간) : 사업주 및 근로자가 부담하는 고용보험료의 80% 지원(근로자별 최대 36개월)\r\n -  (대상 근로자) : 지원 신청일 직전 1년 간 고용보험 피보험자격을 취득한 이력이 없는 근로자(상용근로자의 경우 일용 이력은 제외하고 판단)\r\n -  (지원금) : 1인 당 월 별 최대 지원금 37,720원(사업주 지원금 21,160원 + 근로자 지원금 16,560원)\r\n -  (지원기간) :  2018. 1. 1.부터 근로자 별로 최대 36개월까지만 지원\r\n\r\n○ 예술인 유형\r\n - (지원수준) : 해당 예술인의 고용보험의 취득이력에 관계없이 예술인 및 사업주가 부담하는 고용보험료의 80% 지원\r\n* 예술인 및 그 사업주는 각각 월 최대 14,720원까지 지원\r\n - (지원기간) :  예술인인 피보험자로서 최대 36개월까지 지원\r\n* 근로자 및 예술인으로 동시에 지원받는 경우, 근로자·예술인으로서 각각 36개월 지원\r\n - (피보험자격 이중취득) :  근로자 및 예술인으로 동시에 피보험자격을 취득한 경우에는 지원요건 등에 따라 각각 지원\r\n※ 다만, 재산·종합소득 등 지원 제한 요건 미만의 소득을 가진 피보험자만 지원 가능\r\n\r\n○ 노무 제공자 유형 \r\n -  (지원수준) :  사업주와 노무제공자가 부담하는 고용보험료의 각 80% 지원\r\n* 노무제공자 및 그 사업주는 각각 월 최대 14,720원까지 지원\r\n* 기존 고용보험 가입 이력과 관계없이 지원\r\n - (지원기간) :  최장 36개월까지 지원\r\n＊ 노무제공자로서 둘 이상 사업에 동시에 고용보험 피보험자격을 취득한 경우 취득한 사업의 월 보수액을 합한 금액이 270만원 미만인 경우 지원\r\n※ 다만, 재산·종합소득이 고시 기준에 따른 지원 요건을 충족하는 피보험자만 지원",
-    "target": "○ 근로자 유형\r\n  -  근로자 수가 10명 미만인 사업에 고용된 근로자 중 월 평균 보수가 270만 원 미만인 신규가입 근로자와 그 사업주\r\n ＊2021년부터는 신규가입자에 대해서만 지원\r\n    * 신규가입자 : 지원 신청일 직전 1년 간 고용보험과 국민연금 자격취득 이력이 없는 근로자\r\n    * 기가입자 : 신규가입자에 해당하지 않는 근로자(2021년부터 지원되지 않음)\r\n※ 지원 제외 대상\r\n -  지원신청일이 속한 보험연도의 전년도 재산의 과세표준액 합계가 6억 원 이상인 자\r\n -  지원신청일이 속한 보험연도의 전년도(소득자료 입수 시기에 따라 보험연도의 전년도 또는 전전년도) 종합소득이 4,300만 원 이상인 자\r\n\r\n○ 건설,벌목업 유형 \r\n ＊2024년도 기준 근로자 수 10명 미만인 사업의 월 평균보수 270만 원 미만 근로자와 그 사업주\r\n - 전년도 월평균 고용보험 피보험자 수(건설/벌목 본사+건설/벌목 현장)가 10인 미만\r\n - 개인은 사업자번호, 법인은 법인등록번호 단위로 근로자 수 합산하여 판단\r\n - 월 단위 피보험자 수: 상용근로자수(매월 말일 기준) + 일용근로자수(=월 사용 연인원÷22.3)\r\n※ 지원 제외대상\r\n - 지원신청일이 속한 보험연도의 전년도 재산의 과세표준액 합계가 6억 원 이상인 자\r\n - 지원신청일이 속한 보험연도의 전년도(소득자료 입수 시기에 따라 보험연도의 전년도 또는 전전년도) 종합소득이 4,300만 원 이상인 자\r\n\r\n○ 예술인 유형 \r\n ＊문화예술용역 관련 계약을 체결한 사업이 근로자인 피보험자수가 10명 미만인 사업의 월평균보수가 270만원 미만인 예술인과 그 사업주\r\n※ 피보험자 수는 근로자 기준으로 산정(예술인은 산정에서 제외)\r\n - 예술인이 둘 이상의 사업에서 피보험자격을 취득한 경우 월 평균보수 또는 월 별로 지급된 보수를 합한 금액이 270만 원 미만인 경우에만 지원\r\n - 문화예술사업의 도급사업 특례적용을 받는 경우에는 개별 하수급인 사업주와 그 예술인이 보험료 지원신청을 할 수 있으며,해당 하수급 사업의 규모가 근로자 수 10인 미만인 경우 지원\r\n※ 단, 근로자인 피보험자 수가 10인 이상인 경우도 예술인은 지원 대상\r\n※ 지원 제외 대상\r\n - 지원신청일이 속한 보험연도의 전년도 재산의 과세표준액 합계가 6억 원 이상인 자\r\n - 지원신청일이 속한 보험연도의 전년도(소득자료 입수 시기에 따라 보험연도의 전년도 또는 전전년도) 종합소득이 4,300만 원 이상인 자\r\n\r\n○ 노무 제공자 유형\r\n ＊ 근로자인 피보험자 수가 10인 미만인 사업의 월 보수액 270만 원 미만인 노무제공자자와 그 사업주\r\n※ 단, 근로자인 피보험자수가 10인 이상인 경우도 노무제공자는 지원대상\r\n※ 적용대상 직종\r\n ＊ [2021. 7. 1. 적용] ① 보험설계사(보험설계사 중 교차 보험모집인은 제외), ② 학습지 방문강사, ③ 교육교구 방문강사,\r\n④ 택배기사, ⑤ 대출모집인, ⑥ 신용카드회원 모집인(신용카드회원 모집인 중 제휴업체 카드 모집인은 제외),\r\n⑦ 방문판매원(자가소비 방문판매원 제외), ⑧ 대여제품 방문점검원, ⑨ 가전제품배송·설치기사,\r\n⑩방과후학교 강사(초·중등학교), ⑪ 건설기계조종사, ⑫ 화물차주\r\n ＊ [2022. 1. 1. 적용] 플랫폼노무제공자(퀵서비스기사, 대리운전기사)\r\n ＊ [2022.7.1.적용]①관광통역안내사 ②화물차주(유통배송기사, 택배지․간선 기사, 자동차․곡물가루,곡물․사료 운반기사)③어린이 통학버스 기사\r\n※ 지원 제외대상\r\n - 지원신청일이 속한 보험연도의 전년도 재산의 과세표준액 합계가 6억 원 이상인 자\r\n - 지원신청일이 속한 보험연도의 전년도(소득자료 입수 시기에 따라 보험연도의 전년도 또는 전전년도) 종합소득이\r\n4,300만 원 이상인 자",
-    "deadline": "상시신청",
-    "method": "방문신청||직접입력",
-    "agency": "보건복지부",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156150&bnefType=all&svcId=135200005059",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 65
-    },
-    "region": "전국",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "135200005060",
     "name": "노숙인 등 복지 지원",
     "summary": "자립 및 사회 복귀를 증진할 수 있도록 지원",
@@ -53164,6 +53169,32 @@ window.BENEFITS = [
     },
     "categories": [
       "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "135200005059",
+    "name": "두루누리 사회보험료 지원",
+    "summary": "사회보험 사각지대를 해소",
+    "support": "○ 근로자 유형\r\n - (지원수준) :  신규가입 근로자 및 사업주가 부담하는 고용보험과 국민연금 보험료의 80%\r\n* 고용보험의 경우 근로자는 월 최대 16,560원, 그 사업주는 월 최대 21,160원까지 지원하며, 국민연금의 경우 근로자와 그 사업주는 각각 월 최대 82,800원까지 지원\r\n - (지원기간) :  2018년 1월 1일 부터 신규 가입자 및 기 가입자 지원을 합산하여 36개월까지만 지원\r\n    * 기가입자는 '18.1.1. 이후 지원받은 개월 수가 36개월 미만이라도 '21.1.1.부터 지원되지 않음\r\n\r\n○ 건설 · 벌목업 유형 \r\n -  (지원수준 및 지원기간) : 사업주 및 근로자가 부담하는 고용보험료의 80% 지원(근로자별 최대 36개월)\r\n -  (대상 근로자) : 지원 신청일 직전 1년 간 고용보험 피보험자격을 취득한 이력이 없는 근로자(상용근로자의 경우 일용 이력은 제외하고 판단)\r\n -  (지원금) : 1인 당 월 별 최대 지원금 37,720원(사업주 지원금 21,160원 + 근로자 지원금 16,560원)\r\n -  (지원기간) :  2018. 1. 1.부터 근로자 별로 최대 36개월까지만 지원\r\n\r\n○ 예술인 유형\r\n - (지원수준) : 해당 예술인의 고용보험의 취득이력에 관계없이 예술인 및 사업주가 부담하는 고용보험료의 80% 지원\r\n* 예술인 및 그 사업주는 각각 월 최대 14,720원까지 지원\r\n - (지원기간) :  예술인인 피보험자로서 최대 36개월까지 지원\r\n* 근로자 및 예술인으로 동시에 지원받는 경우, 근로자·예술인으로서 각각 36개월 지원\r\n - (피보험자격 이중취득) :  근로자 및 예술인으로 동시에 피보험자격을 취득한 경우에는 지원요건 등에 따라 각각 지원\r\n※ 다만, 재산·종합소득 등 지원 제한 요건 미만의 소득을 가진 피보험자만 지원 가능\r\n\r\n○ 노무 제공자 유형 \r\n -  (지원수준) :  사업주와 노무제공자가 부담하는 고용보험료의 각 80% 지원\r\n* 노무제공자 및 그 사업주는 각각 월 최대 14,720원까지 지원\r\n* 기존 고용보험 가입 이력과 관계없이 지원\r\n - (지원기간) :  최장 36개월까지 지원\r\n＊ 노무제공자로서 둘 이상 사업에 동시에 고용보험 피보험자격을 취득한 경우 취득한 사업의 월 보수액을 합한 금액이 270만원 미만인 경우 지원\r\n※ 다만, 재산·종합소득이 고시 기준에 따른 지원 요건을 충족하는 피보험자만 지원",
+    "target": "○ 근로자 유형\r\n  -  근로자 수가 10명 미만인 사업에 고용된 근로자 중 월 평균 보수가 270만 원 미만인 신규가입 근로자와 그 사업주\r\n ＊2021년부터는 신규가입자에 대해서만 지원\r\n    * 신규가입자 : 지원 신청일 직전 1년 간 고용보험과 국민연금 자격취득 이력이 없는 근로자\r\n    * 기가입자 : 신규가입자에 해당하지 않는 근로자(2021년부터 지원되지 않음)\r\n※ 지원 제외 대상\r\n -  지원신청일이 속한 보험연도의 전년도 재산의 과세표준액 합계가 6억 원 이상인 자\r\n -  지원신청일이 속한 보험연도의 전년도(소득자료 입수 시기에 따라 보험연도의 전년도 또는 전전년도) 종합소득이 4,300만 원 이상인 자\r\n\r\n○ 건설,벌목업 유형 \r\n ＊2024년도 기준 근로자 수 10명 미만인 사업의 월 평균보수 270만 원 미만 근로자와 그 사업주\r\n - 전년도 월평균 고용보험 피보험자 수(건설/벌목 본사+건설/벌목 현장)가 10인 미만\r\n - 개인은 사업자번호, 법인은 법인등록번호 단위로 근로자 수 합산하여 판단\r\n - 월 단위 피보험자 수: 상용근로자수(매월 말일 기준) + 일용근로자수(=월 사용 연인원÷22.3)\r\n※ 지원 제외대상\r\n - 지원신청일이 속한 보험연도의 전년도 재산의 과세표준액 합계가 6억 원 이상인 자\r\n - 지원신청일이 속한 보험연도의 전년도(소득자료 입수 시기에 따라 보험연도의 전년도 또는 전전년도) 종합소득이 4,300만 원 이상인 자\r\n\r\n○ 예술인 유형 \r\n ＊문화예술용역 관련 계약을 체결한 사업이 근로자인 피보험자수가 10명 미만인 사업의 월평균보수가 270만원 미만인 예술인과 그 사업주\r\n※ 피보험자 수는 근로자 기준으로 산정(예술인은 산정에서 제외)\r\n - 예술인이 둘 이상의 사업에서 피보험자격을 취득한 경우 월 평균보수 또는 월 별로 지급된 보수를 합한 금액이 270만 원 미만인 경우에만 지원\r\n - 문화예술사업의 도급사업 특례적용을 받는 경우에는 개별 하수급인 사업주와 그 예술인이 보험료 지원신청을 할 수 있으며,해당 하수급 사업의 규모가 근로자 수 10인 미만인 경우 지원\r\n※ 단, 근로자인 피보험자 수가 10인 이상인 경우도 예술인은 지원 대상\r\n※ 지원 제외 대상\r\n - 지원신청일이 속한 보험연도의 전년도 재산의 과세표준액 합계가 6억 원 이상인 자\r\n - 지원신청일이 속한 보험연도의 전년도(소득자료 입수 시기에 따라 보험연도의 전년도 또는 전전년도) 종합소득이 4,300만 원 이상인 자\r\n\r\n○ 노무 제공자 유형\r\n ＊ 근로자인 피보험자 수가 10인 미만인 사업의 월 보수액 270만 원 미만인 노무제공자자와 그 사업주\r\n※ 단, 근로자인 피보험자수가 10인 이상인 경우도 노무제공자는 지원대상\r\n※ 적용대상 직종\r\n ＊ [2021. 7. 1. 적용] ① 보험설계사(보험설계사 중 교차 보험모집인은 제외), ② 학습지 방문강사, ③ 교육교구 방문강사,\r\n④ 택배기사, ⑤ 대출모집인, ⑥ 신용카드회원 모집인(신용카드회원 모집인 중 제휴업체 카드 모집인은 제외),\r\n⑦ 방문판매원(자가소비 방문판매원 제외), ⑧ 대여제품 방문점검원, ⑨ 가전제품배송·설치기사,\r\n⑩방과후학교 강사(초·중등학교), ⑪ 건설기계조종사, ⑫ 화물차주\r\n ＊ [2022. 1. 1. 적용] 플랫폼노무제공자(퀵서비스기사, 대리운전기사)\r\n ＊ [2022.7.1.적용]①관광통역안내사 ②화물차주(유통배송기사, 택배지․간선 기사, 자동차․곡물가루,곡물․사료 운반기사)③어린이 통학버스 기사\r\n※ 지원 제외대상\r\n - 지원신청일이 속한 보험연도의 전년도 재산의 과세표준액 합계가 6억 원 이상인 자\r\n - 지원신청일이 속한 보험연도의 전년도(소득자료 입수 시기에 따라 보험연도의 전년도 또는 전전년도) 종합소득이\r\n4,300만 원 이상인 자",
+    "deadline": "상시신청",
+    "method": "방문신청||직접입력",
+    "agency": "보건복지부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2156150&bnefType=all&svcId=135200005059",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 65
+    },
+    "region": "전국",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
     ],
     "specialTarget": []
   },
@@ -53518,30 +53549,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "140000000175",
-    "name": "사립휴양시설 조성·보완·운영 사업비 융자",
-    "summary": "휴양림, 숲속야영장 조성계획 승인을 받은 자에게 조성·보완 사업비를 8억원 이내로 융자지원",
-    "support": "○ 주요내용 :  사립 수목원‧정원, 자연휴양림‧숲속야영장, 수목장림‧치유의 숲 조성‧보완‧운영을 위한 사업비 및 \r\n                        산림교육전문가양성기관, 사립 유아숲체험원, 산림교육센터 등 운영비 융자 지원\r\n\r\n○ 융자한도 : 개소당 8억원 이내/ 설계금액의 80%이내(신규조성), 소요자금의 80% 이내(보완사업, 운영)  \r\n\r\n○ 융자기간 : 거치 10년, 상환 10년 \r\n\r\n○ 금       리 : 고정금리(3.0%) 또는 변동금리 중 선택\r\n   - 고정금리 : 대출금 만기시까지 3,0% 고정금리 적용\r\n   - 변동금리 : 최초금리는 대출시점 기준금리에 의해 결정되고 일정주기에 따라 금리 변동됨\r\n\r\n○ 대출시기\r\n   - 자부담 집행 후 잔액 사전융자 가능 : 수목원, 민간정원, 수목장림, 치유의 숲, 산림교육전문가 양성기관, 사립 유아숲체험원, 사립 산림교육센터 등\r\n   - 사후융자(자부담 우선집행 및 사업추진실적에 따라 대출) : 자연휴양림, 숲속야영장, 숲경영체험림 등",
-    "target": "ㅇ 수목원 \r\n     - ｢수목원‧정원의 조성 및 진흥에 관한 법률｣제7조 규정에 따라 해당 시‧도지사로부터 수목원조성계획 승인을 얻은 자\r\n     - ｢수목원‧정원의 조성 및 진흥에 관한 법률｣제9조, 제10조에 따라 산림청장 또는 해당  시‧도지사에게 수목원을 등록한 자 \r\n\r\n ㅇ 정원\r\n     - 민간정원 조성을 목적으로 하여 개발행위 허가 등을 얻은 자\r\n     - ｢수목원‧정원의 조성 및 진흥에 관한 법률｣제18조의4에 따라 산림청장 또는 해당 시‧도지사에게 정원 등록증을 교부 받은 자\r\n \r\n ㅇ 자연휴양림 :  ｢산림문화·휴양에 관한 법률｣제13조 및 제14조에 따라 해당 시·도지사로부터 ‘자연휴양림조성계획’ 승인을 받은 자\r\n \r\n ㅇ 숲속야영장 :  ｢산림문화·휴양에 관한 법률｣제20조에 따라 해당 시·도지사로부터 ‘숲속야영장 조성계획’ 승인을 받은 자\r\n \r\n ㅇ 수목장림 :  ｢장사 등에 관한 법률｣ 제16조에 따라 해당 시장·군수·구청장으로부터 수목장림 조성을 허가 받은 자\r\n \r\n ㅇ 치유의 숲 :  ｢산림문화‧휴양에 관한 법률｣제20조에 따라 해당 시‧도지사로부터 '치유의 숲 조성계획' 승인을 받은 자\r\n \r\n ㅇ 산림교육전문가 양성기관 : ｢산림교육의 활성화에 관한 법률｣제7조에 따라 산림교육전문가 양성기관으로 지정받은 자\r\n \r\n ㅇ 유아숲체험원 :  ｢산림교육의 활성화에 관한 법률｣제12조에 따라 사립 유아숲체험원을 등록한 자\r\n \r\n ㅇ 산림교육센터 :  ｢산림교육의 활성화에 관한 법률｣제13조에 따라 사립 산림교육센터로 지정 받은 자 \r\n \r\n ㅇ 숲경영체험림 :  ｢산림문화·휴양에 관한 법률｣제21조의3에 따라 시장·군수·구청장으로부터 ‘숲경영체험림 조성계획’ 승인을 받은 자",
-    "deadline": "연중 신청 가능(단, 사업예산 소진 시 지원 불가)",
-    "method": "방문신청",
-    "agency": "산림청",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=752698&bnefType=all&svcId=140000000175",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 64
-    },
-    "region": "전국",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": null,
-    "categories": [
-      "문화"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "140000000179",
     "name": "숲사랑지도원 혜택 지원",
     "summary": "임업인 등에게 국·공립자연휴양림과 수목원 무료입장 혜택을 제공",
@@ -53562,6 +53569,30 @@ window.BENEFITS = [
     "income": {
       "unlimited": true
     },
+    "categories": [
+      "문화"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "140000000175",
+    "name": "사립휴양시설 조성·보완·운영 사업비 융자",
+    "summary": "휴양림, 숲속야영장 조성계획 승인을 받은 자에게 조성·보완 사업비를 8억원 이내로 융자지원",
+    "support": "○ 주요내용 :  사립 수목원‧정원, 자연휴양림‧숲속야영장, 수목장림‧치유의 숲 조성‧보완‧운영을 위한 사업비 및 \r\n                        산림교육전문가양성기관, 사립 유아숲체험원, 산림교육센터 등 운영비 융자 지원\r\n\r\n○ 융자한도 : 개소당 8억원 이내/ 설계금액의 80%이내(신규조성), 소요자금의 80% 이내(보완사업, 운영)  \r\n\r\n○ 융자기간 : 거치 10년, 상환 10년 \r\n\r\n○ 금       리 : 고정금리(3.0%) 또는 변동금리 중 선택\r\n   - 고정금리 : 대출금 만기시까지 3,0% 고정금리 적용\r\n   - 변동금리 : 최초금리는 대출시점 기준금리에 의해 결정되고 일정주기에 따라 금리 변동됨\r\n\r\n○ 대출시기\r\n   - 자부담 집행 후 잔액 사전융자 가능 : 수목원, 민간정원, 수목장림, 치유의 숲, 산림교육전문가 양성기관, 사립 유아숲체험원, 사립 산림교육센터 등\r\n   - 사후융자(자부담 우선집행 및 사업추진실적에 따라 대출) : 자연휴양림, 숲속야영장, 숲경영체험림 등",
+    "target": "ㅇ 수목원 \r\n     - ｢수목원‧정원의 조성 및 진흥에 관한 법률｣제7조 규정에 따라 해당 시‧도지사로부터 수목원조성계획 승인을 얻은 자\r\n     - ｢수목원‧정원의 조성 및 진흥에 관한 법률｣제9조, 제10조에 따라 산림청장 또는 해당  시‧도지사에게 수목원을 등록한 자 \r\n\r\n ㅇ 정원\r\n     - 민간정원 조성을 목적으로 하여 개발행위 허가 등을 얻은 자\r\n     - ｢수목원‧정원의 조성 및 진흥에 관한 법률｣제18조의4에 따라 산림청장 또는 해당 시‧도지사에게 정원 등록증을 교부 받은 자\r\n \r\n ㅇ 자연휴양림 :  ｢산림문화·휴양에 관한 법률｣제13조 및 제14조에 따라 해당 시·도지사로부터 ‘자연휴양림조성계획’ 승인을 받은 자\r\n \r\n ㅇ 숲속야영장 :  ｢산림문화·휴양에 관한 법률｣제20조에 따라 해당 시·도지사로부터 ‘숲속야영장 조성계획’ 승인을 받은 자\r\n \r\n ㅇ 수목장림 :  ｢장사 등에 관한 법률｣ 제16조에 따라 해당 시장·군수·구청장으로부터 수목장림 조성을 허가 받은 자\r\n \r\n ㅇ 치유의 숲 :  ｢산림문화‧휴양에 관한 법률｣제20조에 따라 해당 시‧도지사로부터 '치유의 숲 조성계획' 승인을 받은 자\r\n \r\n ㅇ 산림교육전문가 양성기관 : ｢산림교육의 활성화에 관한 법률｣제7조에 따라 산림교육전문가 양성기관으로 지정받은 자\r\n \r\n ㅇ 유아숲체험원 :  ｢산림교육의 활성화에 관한 법률｣제12조에 따라 사립 유아숲체험원을 등록한 자\r\n \r\n ㅇ 산림교육센터 :  ｢산림교육의 활성화에 관한 법률｣제13조에 따라 사립 산림교육센터로 지정 받은 자 \r\n \r\n ㅇ 숲경영체험림 :  ｢산림문화·휴양에 관한 법률｣제21조의3에 따라 시장·군수·구청장으로부터 ‘숲경영체험림 조성계획’ 승인을 받은 자",
+    "deadline": "연중 신청 가능(단, 사업예산 소진 시 지원 불가)",
+    "method": "방문신청",
+    "agency": "산림청",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=752698&bnefType=all&svcId=140000000175",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 64
+    },
+    "region": "전국",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": null,
     "categories": [
       "문화"
     ],
@@ -53594,32 +53625,6 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
-    "id": "140000000185",
-    "name": "귀산촌인 창업 및 주택 구입 지원",
-    "summary": "귀산촌인에게 창업자금, 주택구입비용, 목조주택신축비용 등을 위한 융자 지원",
-    "support": "○ 임산물 생산․유통 등 기반 조성 분야 창업 : 금리 2.0%, 융자기간 15년(거치5, 상환10), 융자한도 300백만원\r\n - 임산물 생산·재배·이용·가공·유통·보관 등에 소요되는 자금\r\n  ㆍ 임야 매입·임차\r\n  ㆍ 재료 구입\r\n  ㆍ 시설의 설치 및 기계·장비 구입·임차\r\n  ㆍ 생산 체험장 설치\r\n  ㆍ 기타 임업 기반시설의 설치 등 일체 소요비용\r\n\r\n○ 주택구입‧개량 : 금리 2.0%, 융자기간 15년(거치5, 상환10), 융자한도 75백만원\r\n - 주택구입‧신축(대지 구입 포함) 및 노후 임가 주택의 증‧개축‧재축‧리모델링\r\n\r\n○ 국산목조주택 신축 : 금리 2.0%, 융자기간 15년(거치5, 상환10), 융자한도 100백만원\r\n - 전체 목재사용량의 30%이상을 국산목재를 이용하여 건축 연면적 150㎡이하의 목조주택 신축\r\n\r\n○ 중복수혜불가 조건\r\n - 다음의 경우 귀산촌인 창업 및 주택구입 지원사업과 중복지원 불가\r\n  * 귀농농업창업 및 주택구입  지원사업으로 3억원을 지원받은 자\r\n  * 귀어귀촌창업 및 주택구입 지원사업으로 3억원을 지원받은 자\r\n\r\n - 단, 지원받은 금액이 3억원 미만인 경우 지원받은 사업을 모두 합하여 3억원까지 지원 가능",
-    "target": "○ 사업대상자\r\n - 산촌으로 이주하여 임업에 종사하고 있거나 하고자 하는 자로서, 귀산촌한 지 만 5년이 경과하지 않은 자(단, 신청일 기준 만 65세 이하인 자)\r\n  ㆍ (정착자금) 산촌지역으로 이주하여 주택자금(목조주택 포함) 대출 예정인 자는 대출금 수령 후 2개월 이내 주소지 이전을 증명하여야 함\r\n  ㆍ (창업자금) 대출신청자는 주소지 이전(전입)이 완료된 상태에서 신청하여야 하며, 이주할 예정인 자는 신청 불가\r\n  ㆍ 주택구입, 국산목조주택신축 자금은 연령기준을 적용하지 않음",
-    "deadline": "상시신청",
-    "method": "방문신청",
-    "agency": "산림청",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=752978&bnefType=all&svcId=140000000185",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 65
-    },
-    "region": "전국",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
-      "혜택"
-    ],
-    "specialTarget": []
-  },
-  {
     "id": "140000000189",
     "name": "백두대간 산림소유자 소득감소분 지원",
     "summary": "백두대간 산림소유자가 벌채 유보를 할 시 소득감소분에 대해 보전지원",
@@ -53633,6 +53638,32 @@ window.BENEFITS = [
     "age": {
       "min": 18,
       "max": 120
+    },
+    "region": "전국",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "혜택"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "140000000185",
+    "name": "귀산촌인 창업 및 주택 구입 지원",
+    "summary": "귀산촌인에게 창업자금, 주택구입비용, 목조주택신축비용 등을 위한 융자 지원",
+    "support": "○ 임산물 생산․유통 등 기반 조성 분야 창업 : 금리 2.0%, 융자기간 15년(거치5, 상환10), 융자한도 300백만원\r\n - 임산물 생산·재배·이용·가공·유통·보관 등에 소요되는 자금\r\n  ㆍ 임야 매입·임차\r\n  ㆍ 재료 구입\r\n  ㆍ 시설의 설치 및 기계·장비 구입·임차\r\n  ㆍ 생산 체험장 설치\r\n  ㆍ 기타 임업 기반시설의 설치 등 일체 소요비용\r\n\r\n○ 주택구입‧개량 : 금리 2.0%, 융자기간 15년(거치5, 상환10), 융자한도 75백만원\r\n - 주택구입‧신축(대지 구입 포함) 및 노후 임가 주택의 증‧개축‧재축‧리모델링\r\n\r\n○ 국산목조주택 신축 : 금리 2.0%, 융자기간 15년(거치5, 상환10), 융자한도 100백만원\r\n - 전체 목재사용량의 30%이상을 국산목재를 이용하여 건축 연면적 150㎡이하의 목조주택 신축\r\n\r\n○ 중복수혜불가 조건\r\n - 다음의 경우 귀산촌인 창업 및 주택구입 지원사업과 중복지원 불가\r\n  * 귀농농업창업 및 주택구입  지원사업으로 3억원을 지원받은 자\r\n  * 귀어귀촌창업 및 주택구입 지원사업으로 3억원을 지원받은 자\r\n\r\n - 단, 지원받은 금액이 3억원 미만인 경우 지원받은 사업을 모두 합하여 3억원까지 지원 가능",
+    "target": "○ 사업대상자\r\n - 산촌으로 이주하여 임업에 종사하고 있거나 하고자 하는 자로서, 귀산촌한 지 만 5년이 경과하지 않은 자(단, 신청일 기준 만 65세 이하인 자)\r\n  ㆍ (정착자금) 산촌지역으로 이주하여 주택자금(목조주택 포함) 대출 예정인 자는 대출금 수령 후 2개월 이내 주소지 이전을 증명하여야 함\r\n  ㆍ (창업자금) 대출신청자는 주소지 이전(전입)이 완료된 상태에서 신청하여야 하며, 이주할 예정인 자는 신청 불가\r\n  ㆍ 주택구입, 국산목조주택신축 자금은 연령기준을 적용하지 않음",
+    "deadline": "상시신청",
+    "method": "방문신청",
+    "agency": "산림청",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=752978&bnefType=all&svcId=140000000185",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 65
     },
     "region": "전국",
     "sigungu": null,
@@ -53724,6 +53755,32 @@ window.BENEFITS = [
     "specialTarget": []
   },
   {
+    "id": "140000000218",
+    "name": "산림보호지원단 일자리 제공",
+    "summary": "○ 산림보호 업무(현장근무)",
+    "support": "○ 산림 내 불법행위 계도･감시 및 산림보호 업무보조(현장근무)\r\n○ 산림 내 정화활동(현장근무)",
+    "target": "신청일 현재 만18세 이상인 자\r\n(자세한 내용은 산림청 홈페이지 채용게시판에서 '산림보호지원단' 검색)",
+    "deadline": "접수기관 별 상이",
+    "method": "직접입력",
+    "agency": "산림청",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=801987&bnefType=all&svcId=140000000218",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 18,
+      "max": 64
+    },
+    "region": "전국",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "일자리"
+    ],
+    "specialTarget": []
+  },
+  {
     "id": "142000000085",
     "name": "중소기업 인식개선 교육 등",
     "summary": "특성화고생 및 학부모 등에게  중소기업 인식개선을 위한 교육실시",
@@ -53746,32 +53803,6 @@ window.BENEFITS = [
     },
     "categories": [
       "교육",
-      "일자리"
-    ],
-    "specialTarget": []
-  },
-  {
-    "id": "140000000218",
-    "name": "산림보호지원단 일자리 제공",
-    "summary": "○ 산림보호 업무(현장근무)",
-    "support": "○ 산림 내 불법행위 계도･감시 및 산림보호 업무보조(현장근무)\r\n○ 산림 내 정화활동(현장근무)",
-    "target": "신청일 현재 만18세 이상인 자\r\n(자세한 내용은 산림청 홈페이지 채용게시판에서 '산림보호지원단' 검색)",
-    "deadline": "접수기관 별 상이",
-    "method": "직접입력",
-    "agency": "산림청",
-    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=801987&bnefType=all&svcId=140000000218",
-    "checkedOn": "확인 필요",
-    "age": {
-      "min": 18,
-      "max": 64
-    },
-    "region": "전국",
-    "sigungu": null,
-    "regionCheck": false,
-    "income": {
-      "unlimited": true
-    },
-    "categories": [
       "일자리"
     ],
     "specialTarget": []
@@ -54123,6 +54154,32 @@ window.BENEFITS = [
     "method": "기타 온라인신청||방문신청",
     "agency": "기후에너지환경부",
     "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=554772&bnefType=all&svcId=148000000014",
+    "checkedOn": "확인 필요",
+    "age": {
+      "min": 19,
+      "max": 120
+    },
+    "region": "전국",
+    "sigungu": null,
+    "regionCheck": false,
+    "income": {
+      "unlimited": true
+    },
+    "categories": [
+      "문화"
+    ],
+    "specialTarget": []
+  },
+  {
+    "id": "148000000035",
+    "name": "한강수계 주민지원(일반지원사업)",
+    "summary": "재산상 불이익을 받는 한강 상수원관리지역 주민 등에게 소득증대, 편의시설 등의 사업 지원",
+    "support": "○ (간접지원사업) 소득증대사업, 복지증진사업, 육영사업, 오염물질정화사업 등을 마을단위로 지원\r\n\r\n○ (직접지원사업) 공공요금 납부지원 및 주거생활의 편의도모를 위한 사업 등 가구별 생활지원사업",
+    "target": "○ 상수원관리지역 규제로 인하여 토지, 건축물 등의 재산상 불이익을 받거나, 각종 행위규제로 피해를 받는 주민 및 마을\r\n\r\n○ 서울특별시(송파, 강동, 광진), 경기도(남양주, 용인, 이천, 하남, 여주, 광주, 가평, 양평), 강원도(춘천, 원주), 충청북도(충주)",
+    "deadline": "매년 사업계획 신청기한 내 제출",
+    "method": "방문신청",
+    "agency": "기후에너지환경부",
+    "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=588602&bnefType=all&svcId=148000000035",
     "checkedOn": "확인 필요",
     "age": {
       "min": 19,

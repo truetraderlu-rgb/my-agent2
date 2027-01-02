@@ -45,6 +45,8 @@
     return true;
   }
   youth = youth.filter(tidy);
+  // 온통청년은 해가 바뀌면 지난해 정책을 마감합니다. 지난해에 모은 자료의 '상시'는 지금도 열려 있다고 보지 않습니다.
+  var stale = String(window.YOUTH_COLLECTED_ON || '').slice(0, 4) < today.slice(0, 4);
 
   function dayText(iso) { var p = iso.split('-'); return Number(p[1]) + '월 ' + Number(p[2]) + '일'; }
   function keyOf(benefit) {
@@ -61,6 +63,7 @@
     if (open) { benefit.applicationStatus = '신청 중'; benefit.applyLabel = dayText(open[1]) + '까지 신청'; }
     else if (soon) { benefit.applicationStatus = '신청 예정'; benefit.applyLabel = dayText(soon[0]) + '부터 신청'; }
     else if (periods.length) benefit.applicationStatus = '마감';
+    if (!open && !soon && (stale || benefit.lastYear)) { benefit.lastYear = true; benefit.applicationStatus = '마감'; benefit.deadline = '지난해 정책이에요. 새해 공고를 확인하세요'; periods = benefit.periods = []; }
     var key = keyOf(benefit);
     var at = index[key];
     if (key.charAt(0) === '|' || at === undefined) { index[key] = merged.push(benefit) - 1; return; }

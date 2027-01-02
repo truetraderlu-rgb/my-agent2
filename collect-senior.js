@@ -67,10 +67,11 @@ function toJob(item) {
   const named = SIDO_NAME.find(([word]) => place.includes(word));
   const region = SIDO_CODE[code.slice(0, 2)] || (named ? named[1] : '');
   const sigungu = (place.replace(/특별자치시|특별자치도|특별시|광역시|세종시/g, ' ').match(/(?:^|\s)([가-힣]{1,4}(?:시|군|구))(?=\s|청|$)/) || [])[1] || '';
+  const area = /^(대구)$/.test(sigungu) ? '' : sigungu;
   const link = Object.values(item).map((v) => String(v == null ? '' : v)).map((v) => (v.match(/https?:\/\/[^\s"'<>|,]+/) || [])[0]).filter(Boolean);
   const named2 = pick(item, [/dtl.*url/i, /^url$/i, /hmpg|link/i, /url|href/i]);
   return {
-    title: title.slice(0, 120), agency, region, sigungu,
+    title: title.slice(0, 120), agency, region, sigungu: area,
     date: dateOf(pick(item, [/^reg.*(ymd|dt)$/i, /pbanc.*(ymd|dt)$/i, /reg/i, /(ymd|dt)$/i])),
     url: /^https?:\/\//.test(named2) ? (named2.match(/https?:\/\/[^\s"'<>|,]+/) || [''])[0] : link[0] || ''
   };

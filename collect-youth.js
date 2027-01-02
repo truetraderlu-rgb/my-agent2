@@ -129,6 +129,15 @@ async function fetchPage(pageNum) {
   return list || [];
 }
 
+function pastPolicies(newIds, today) {
+  if (!fs.existsSync(OUT)) return [];
+  const window = {};
+  try { require('vm').runInNewContext(fs.readFileSync(OUT, 'utf8'), { window }); } catch (error) { return []; }
+  const lastYear = String(Number(today.slice(0, 4)) - 1);
+  return (window.YOUTH_BENEFITS || []).filter((b) => !newIds.has(b.id) && String(b.checkedOn).slice(0, 4) === lastYear)
+    .map((b) => ({ ...b, lastYear: true, periods: [], deadline: '지난해 정책이에요. 새해 공고를 확인하세요' }));
+}
+
 async function main() {
   key = readKey();
   let isNew = false;
@@ -163,7 +172,9 @@ async function main() {
     else if (result.benefit.name) benefits.push(result.benefit);
   }
   if (benefits.length < 20) throw new Error(`쓸 수 있는 정책이 ${benefits.length}개뿐이라 저장하지 않았어요. 기존 파일은 그대로예요.`);
-  fs.writeFileSync(`${OUT}.tmp`, `window.YOUTH_COLLECTED_ON = '${today}';\nwindow.YOUTH_BENEFITS = ${JSON.stringify(benefits, null, 1)};\n`, 'utf8');
+  // 지난해에 있던 정책은 지우지 않고 '지난해 정책'으로 남깁니다. 올해 다시 열릴 때가 많아서예요.
+  const past = pastPolicies(new Set(benefits.map((b) => b.id)), today);
+  fs.writeFileSync(`${OUT}.tmp`, `window.YOUTH_COLLECTED_ON = '${today}';\nwindow.YOUTH_BENEFITS = ${JSON.stringify([...benefits, ...past], null, 1)};\n`, 'utf8');
   fs.renameSync(`${OUT}.tmp`, OUT);
 
   const count = (test) => benefits.filter(test).length;
@@ -171,6 +182,7 @@ async function main() {
   console.log(`- 지금 신청 중: ${count((b) => b.periods.some((p) => p[0] <= today && p[1] >= today))}개`);
   console.log(`- 곧 신청 시작: ${count((b) => b.periods.length && b.periods.every((p) => p[0] > today))}개`);
   console.log(`- 상시 신청: ${count((b) => b.deadline === '상시신청')}개 / 기간 확인 필요: ${count((b) => b.deadline === '확인 필요')}개`);
+  console.log(`- 지난해 정책으로 남긴 것: ${past.length}개`);
   console.log(`- 뺀 것: ${Object.entries(skipped).map(([name, n]) => `${name} ${n}개`).join(', ') || '없음'}`);
   console.log(`- 전국 ${count((b) => b.region === '전국')}개, 지역을 모르는 것 ${count((b) => !b.region)}개, 나이를 모르는 것 ${count((b) => !b.age)}개`);
   console.log(`API 호출: ${calls}회`);

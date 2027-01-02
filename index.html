@@ -5725,6 +5725,7 @@ img {
 
     function applicationStatusLabel(benefit) {
       var status = applicationStatus(benefit);
+      if (benefit.lastYear) return '지난해 정책 · 새해 공고 확인';
       if (status === '마감') return '올해 신청 마감 · 다음 공고 확인';
       if (isSoon(benefit)) return daysLeft(benefit) === 0 ? '오늘 마감' : daysLeft(benefit) + '일 뒤 마감';
       if (benefit.applyLabel) return benefit.applyLabel;
