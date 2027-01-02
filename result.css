@@ -157,3 +157,82 @@
 .rc-go { flex: 0 0 auto; color: #8a96a6; font-size: 1.6rem; line-height: 1; }
 @media (min-width: 760px) { .rc-row > button { padding: 16px 22px; } .rc-card { padding: 22px; } }
 #result-screen .view > .browse-title { margin: 0 0 12px !important; padding-top: 0 !important; border-top: 0 !important; }
+
+/* ── 더 단순하게 (2027-01-03): 하나만 강조하고 나머지는 목록으로 ── */
+#result-screen { background: none; }
+#result-screen .rguide { align-items: center; margin: 4px 0 6px; }
+#result-screen .rguide-bubble { padding: 0; border: 0; border-radius: 0; background: none; }
+#result-screen .rguide-bubble h2 { font-size: 1.45rem; }
+#result-screen .rguide-text:empty { display: none; }
+#result-screen .rguide-text { color: #b42318; font-weight: 700; }
+#result-screen .condition-bar { margin: 0 0 14px; padding: 0 !important; border: 0 !important; border-radius: 0; background: none !important; box-shadow: none !important; }
+#result-screen .condition-inner { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 10px; padding: 0 !important; border: 0 !important; border-radius: 0; background: none !important; box-shadow: none !important; }
+#result-screen .condition-summary { flex: 1 1 auto; min-width: 0; }
+#result-screen .condition-text { display: block; line-height: 1.6; }
+#result-screen .condition-chip { display: inline; padding: 0 !important; border: 0 !important; background: none !important; color: #4b5563 !important; font-size: 1rem; font-weight: 500; }
+#result-screen .condition-chip + .condition-chip::before { content: " · "; }
+#result-screen .condition-bar #edit-conditions { flex: 0 0 auto; padding: 0 4px; border: 0; background: none; text-decoration: underline; text-underline-offset: 4px; }
+#result-screen .edit-panel { margin-top: 12px; padding: 18px; border: 1px solid #e0e6ee; border-radius: 18px; background: #fff; }
+
+#result-screen .board { margin: 0; }
+#result-screen .board-cards { gap: 0; padding: 6px 0; border-radius: 18px; background: #fff; }
+#result-screen .board-card { min-height: 76px; gap: 0; padding: 8px 4px; border: 0; border-radius: 14px; background: none; }
+#result-screen .board-card + .board-card { box-shadow: -1px 0 0 #e9eef5; border-radius: 0; }
+#result-screen .board-card .board-count { font-size: 1.5rem; }
+#result-screen .board-card strong { font-size: 1rem; }
+#result-screen .board-card .board-name { color: #4b5563; font-size: .92rem; font-weight: 500; }
+#result-screen .board-card.is-zero .board-count, #result-screen .board-card.is-zero strong { color: #6b7684; }
+#result-screen .board-card:hover .board-name { color: #1f59f0; text-decoration: underline; }
+
+#result-screen .rc-section { margin-top: 32px; }
+#result-screen .rc-section[hidden], #result-screen .rc-section > h3[hidden] { display: none; }
+#result-screen .rc-section > h3 { margin-bottom: 12px; }
+#result-screen .rc-section > h3 + div { margin-top: 0; }
+#result-screen #first-list, #result-screen #recommend-list { display: block; }
+.rc-icon { flex: 0 0 44px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: #eaf1ff; color: #1f59f0; }
+.rc-icon svg { width: 26px; height: 26px; }
+.rc-kind { color: #4b5563; font-weight: 700; }
+#result-screen .rc-card.is-first { gap: 8px; padding: 22px 20px 20px; border: 0; border-radius: 22px; box-shadow: 0 8px 28px rgba(31, 89, 240, .14); }
+.rc-card.is-first .rc-save { min-height: 44px; }
+#result-screen .rc-card.is-first .rc-name { margin-top: 6px; font-size: 1.45rem; }
+.rc-card.is-first .rc-amount { font-size: 1.35rem; font-weight: 800; }
+.rc-card.is-first .rc-amount.is-text { color: #191f28; font-size: 1.12rem; font-weight: 600; }
+.rc-card.is-first .rc-reason { color: #4b5563; font-size: 1rem; }
+.rc-card.is-first .rc-actions > button { min-height: 58px; border-radius: 14px; font-size: 1.1rem; }
+.rc-rows { border: 0; }
+.rc-row > button { align-items: flex-start; gap: 14px; padding: 18px 16px; }
+.rc-row .rc-go { align-self: center; }
+.rc-row .rc-amount { font-size: 1.08rem; }
+.rc-row .rc-amount.is-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 1rem; }
+.rc-row .rc-state { font-size: .92rem; }
+.rc-row .rc-state b { font-weight: 600; }
+
+/* 상세: 지원 내용 → 신청 자격 → 확인할 조건 → 체크리스트 → 공식 신청 페이지 */
+.detail-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+#detail-screen .detail-panel { padding-bottom: 0; }
+#detail-screen .detail-body { padding-bottom: 24px; }
+#detail-screen .detail-save, #detail-screen .detail-hide { min-height: 44px; padding: 0 14px; }
+#detail-screen .detail-close { width: 44px; min-height: 44px; }
+#detail-screen .detail-money { font-size: 1.35rem; }
+#detail-screen .detail-money.is-long { font-size: 1.08rem; }
+#detail-screen .detail-money.is-unknown { color: #56616f; font-size: 1.05rem; }
+#detail-screen .detail-amount { margin-bottom: 0; }
+#detail-screen .detail-amount p { margin: 0; }
+#detail-screen .detail-part, #detail-screen .an-box, #detail-screen .prep { margin: 24px 0 0; padding: 24px 0 0; border: 0; border-top: 1px solid #e4e8ed; border-radius: 0; word-break: keep-all; overflow-wrap: anywhere; }
+#detail-screen .detail-part h3, #detail-screen .an-box h3, #detail-screen .prep h3 { margin: 0 0 10px; font-size: 1.22rem; line-height: 1.4; }
+#detail-screen #detail-facts { margin-top: 0; }
+#detail-screen .detail-official { position: static; margin-top: 14px; padding: 0; }
+#detail-prepare:focus { outline: none; }
+.detail-bar { position: sticky; bottom: 0; margin: 0 -20px; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid #e4e8ed; background: #fff; }
+.detail-bar[hidden] { display: none; }
+.detail-bar .primary { width: 100%; min-height: 56px; margin: 0; border-radius: 14px; font-size: 1.08rem; font-weight: 700; }
+.detail-bar .primary:focus-visible { outline: 3px solid #9dbcff; outline-offset: 2px; }
+@media (min-width: 760px) {
+  #result-screen .rguide-bubble { padding: 0; }
+  #result-screen .rguide .rguide-mascot { flex-basis: 104px; width: 104px; max-width: 104px; }
+  #result-screen .rc-card.is-first { padding: 28px; }
+  #result-screen .rc-card.is-first .rc-name { font-size: 1.65rem; }
+  .rc-card.is-first .rc-amount { font-size: 1.5rem; }
+  .rc-card.is-first .rc-actions > button { flex: 0 1 300px; }
+  .rc-row > button { padding: 20px 22px; }
+}

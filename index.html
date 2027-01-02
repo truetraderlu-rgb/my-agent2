@@ -1502,7 +1502,6 @@ img {
   /* 혜택이 끝 */
 </style>
 <link rel="stylesheet" href="result.css">
-<link rel="stylesheet" href="chat.css">
 </head>
 <body>
 <style>
@@ -2999,7 +2998,7 @@ img {
     <div class="condition-bar">
       <div class="wrap condition-inner">
         <div class="condition-summary">
-          <span class="condition-label">내 조건</span>
+          <span class="condition-label sr-only">내 조건</span>
           <span id="condition-text" class="condition-text"></span>
         </div>
         <button type="button" id="edit-conditions" class="ghost" aria-label="조건 수정" aria-expanded="false" aria-controls="edit-screen">조건 수정</button>
@@ -3024,24 +3023,22 @@ img {
     </div>
 
     <div id="view-pick" class="view" role="tabpanel" aria-labelledby="view-tab-pick">
-    <section class="board" aria-labelledby="board-title">
-      <h3 id="board-title">맞춤 혜택 현황판</h3>
+    <section class="board" aria-label="내 혜택 한눈에 보기">
       <div class="board-cards">
-        <button type="button" class="board-card match" data-board="match" aria-pressed="false"><span class="board-name">기본 조건 일치</span><strong><span class="board-count">0</span>건</strong></button>
-        <button type="button" class="board-card check" data-board="check" aria-pressed="false"><span class="board-name">추가 확인 필요</span><strong><span class="board-count">0</span>건</strong></button>
-        <button type="button" class="board-card soon" data-board="soon" aria-pressed="false"><span class="board-name">7일 이내 마감</span><strong><span class="board-count">0</span>건</strong></button>
+        <button type="button" class="board-card match" data-board="match" aria-pressed="false"><strong><span class="board-count">0</span>건</strong><span class="board-name">조건 일치</span></button>
+        <button type="button" class="board-card check" data-board="check" aria-pressed="false"><strong><span class="board-count">0</span>건</strong><span class="board-name">확인 필요</span></button>
+        <button type="button" class="board-card soon" data-board="soon" aria-pressed="false"><strong><span class="board-count">0</span>건</strong><span class="board-name">7일 안에 마감</span></button>
       </div>
     </section>
 
     <section class="rc-section" id="first-section" aria-labelledby="first-title">
-      <h3 id="first-title">지금 먼저 챙길 혜택</h3>
-      <p class="rc-lead" id="first-lead"></p>
+      <h3 id="first-title">가장 먼저 챙겨 보세요</h3>
       <div id="first-list" class="rc-list"></div>
     </section>
 
-    <section class="rc-section" aria-labelledby="recommend-title">
-      <h3 id="recommend-title">맞춤 추천 혜택 TOP 3</h3>
-      <div id="recommend-list" class="rc-list"></div>
+    <section class="rc-section" id="recommend-section" aria-labelledby="recommend-title">
+      <h3 id="recommend-title">이런 혜택도 추천해요</h3>
+      <div id="recommend-list" class="rc-rows"></div>
     </section>
     <button type="button" class="ghost view-more" data-go-view="all">맞춤 혜택 <span id="view-more-count"></span>개 모두 보기</button>
     </div>
@@ -3221,22 +3218,24 @@ img {
           <button type="button" id="detail-close" class="detail-close" aria-label="닫기">×</button>
         </div>
         <div class="detail-body">
+          <div id="detail-head" class="detail-head"></div>
           <h2 id="detail-name" class="detail-name"></h2>
           <div id="detail-amount" class="detail-amount"></div>
-          <div id="detail-status"></div>
-          <div id="detail-analysis"></div>
-          <div id="detail-prepare"></div>
-          <div id="detail-assistant" class="detail-assistant" hidden></div>
-          <section class="detail-info" aria-label="공고 내용">
-            <h3>공고 내용</h3>
-            <p class="detail-section"><strong>무엇을 받나요</strong></p>
-            <div id="detail-support" class="support-text"></div>
-            <p class="detail-section"><strong>누가 받나요</strong> <span id="detail-target"></span></p>
-            <p class="detail-section"><strong>언제 신청하나요</strong> <span id="detail-deadline"></span></p>
-            <p class="detail-section"><strong>어떻게 신청하나요</strong> <span id="detail-method"></span></p>
+          <section class="detail-part" aria-labelledby="detail-support-title">
+            <h3 id="detail-support-title">지원 내용</h3>
+            <div id="detail-support"></div>
           </section>
-          <div id="detail-official" class="detail-official"></div>
+          <div id="detail-analysis"></div>
+          <div id="detail-prepare" tabindex="-1"></div>
+          <section class="detail-part" aria-labelledby="detail-official-title">
+            <h3 id="detail-official-title">공식 신청 페이지</h3>
+            <dl class="an-facts" id="detail-facts"></dl>
+            <div id="detail-official" class="detail-official"></div>
+          </section>
+          <div id="detail-status"></div>
+          <div id="detail-assistant" class="detail-assistant" hidden></div>
         </div>
+        <div id="detail-bar" class="detail-bar"><button type="button" class="primary" id="detail-go"></button></div>
       </section>
     </div>
 
@@ -4575,7 +4574,7 @@ img {
       });
       window.BENEFITS.forEach(rememberMine);
       window.ModuMy.adopt(loadPrefs().saved);
-      var picked = renderRecommendations();
+      renderRecommendations();
       triggerResultMascot();
 
       resultMode.textContent = MODE_LABEL[state.mode] + ' 결과';
@@ -4590,8 +4589,8 @@ img {
         return isGenerallyShown(result.benefit) && !isFit(result.benefit) && isListed(result.benefit);
       }).length;
       var listedCount = resultCount + extraLearning;
-      resultTitle.textContent = listedCount ? '내 조건으로 혜택 ' + listedCount + '개를 찾았어요' : '딱 맞는 혜택은 아직 없어요';
-      resultSummary.textContent = guideText(picked);
+      resultTitle.textContent = listedCount ? '맞춤 혜택 ' + listedCount + '개' : '딱 맞는 혜택은 아직 없어요';
+      resultSummary.textContent = guideText();
       document.getElementById('view-count-all').textContent = listedCount;
       document.getElementById('view-more-count').textContent = listedCount;
       updateViewCounts();
@@ -4653,7 +4652,7 @@ img {
 
     // 현황판: 지금 목록(맞는 것만/전체)을 세 묶음으로 셉니다.
     var boardFilter = '';
-    var BOARD_NAMES = { match: '기본 조건 일치', check: '추가 확인 필요', soon: '7일 이내 마감' };
+    var BOARD_NAMES = { match: '조건 일치', check: '확인 필요', soon: '7일 안에 마감' };
     var scheduleCache = new Map();
     function scheduleOf(benefit) {
       var day = new Date().toDateString();
@@ -4681,6 +4680,7 @@ img {
       document.querySelectorAll('[data-board]').forEach(function (card) {
         var name = card.dataset.board;
         card.querySelector('.board-count').textContent = items.filter(function (result) { return inBoard(result, name); }).length;
+        card.classList.toggle('is-zero', card.querySelector('.board-count').textContent === '0');
         card.setAttribute('aria-pressed', boardFilter === name ? 'true' : 'false');
       });
       var bar = document.getElementById('board-filter');
@@ -4712,7 +4712,10 @@ img {
           save.firstChild.textContent = mine ? '담았어요' : '관심';
         }
         var main = card.querySelector('[data-prepare]');
-        if (main) main.firstChild.textContent = mine === 'prepare' ? '이어서 준비' : mine && mine !== 'interest' ? '내 기록 보기' : '신청 준비하기';
+        if (main) {
+          var shown = (state.evaluated || []).filter(function (result) { return preferenceKey(result.benefit) === key; })[0];
+          if (shown) main.firstChild.textContent = actionText(shown.benefit, mine);
+        }
       });
       if (!detailScreen.hidden && detailScreen.dataset.key === key) setDetailSaveText(key);
     });
@@ -4802,7 +4805,7 @@ img {
       }
       var visible = items.slice(0, visibleCount);
       var remaining = items.length - visible.length;
-      tabPanel.innerHTML = '<div class="rc-rows">' + visible.map(function (result) { return cardHtml(result, { row: true }); }).join('') + '</div>' +
+      tabPanel.innerHTML = '<div class="rc-rows">' + visible.map(function (result) { return rowHtml(result); }).join('') + '</div>' +
         (remaining > 0 ? '<button type="button" id="more-results" class="more-button">더 보기</button>' : '');
       var more = document.getElementById('more-results');
       if (more) {
@@ -5295,13 +5298,6 @@ img {
       if (when.state === 'closed') return '<span class="rc-day off">마감</span>';
       return '';
     }
-    function statusBadgeHtml(benefit) {
-      var when = scheduleOf(benefit);
-      return '<span class="rc-when"><b>신청</b> ' + esc(applicationStatusLabel(benefit)) + (when.state === 'open' && when.budget ? ' · 예산이 떨어지면 일찍 끝나요' : '') + '</span>';
-    }
-    function fitBadgeHtml(result) {
-      return result.allMatch ? '<span class="rc-fit ok">기본 조건 일치</span>' : '<span class="rc-fit">추가 확인 필요</span>';
-    }
     function askList(result) {
       var list = [];
       result.pending.forEach(function (check) {
@@ -5321,30 +5317,66 @@ img {
       var summary = shortText(benefit.summary, 46);
       return '<' + tag + ' class="rc-amount is-text">' + esc(summary && summary !== '확인 필요' ? summary : '지원 내용은 공고에서 확인하세요') + '</' + tag + '>';
     }
+    // 추천 이유는 고른 조건으로 만든 한 문장입니다.
     function reasonText(result) {
       var parts = fitParts(result.benefit);
-      return parts.length ? parts.slice(0, 3).join(' · ') : recommendationReason(result).replace(/ 추천해요\.$|\.$/, '');
+      var interest = parts.filter(function (part) { return / 관심$/.test(part); }).map(function (part) { return part.replace(/ 관심$/, ''); })[0];
+      var home = parts.filter(function (part) { return / 주민$/.test(part); }).map(function (part) { return part.replace(/ 주민$/, ''); })[0];
+      var custom = parts.filter(function (part) { return selectedCustom().indexOf(part) !== -1; })[0];
+      var ages = parts.filter(function (part) { return /^\d+~\d+세$/.test(part); })[0];
+      if (interest) return (home ? home + '에 살고 ' : '') + interest + '에 관심이 있어서 추천해요.';
+      if (custom) return '‘' + custom + '’ 상황을 고르셔서 추천해요.';
+      if (home) return home + '에 사는 분을 위한 혜택이에요.';
+      if (ages) return ages + '를 위한 혜택이에요.';
+      return recommendationReason(result);
     }
-    function cardHtml(result, options) {
-      options = options || {};
+    // 분야 아이콘
+    var KINDS = [
+      { name: '주거', test: /주거|월세|주택|전세|임차|임대|기숙사|보증금|이사비/, path: '<path d="M4 11.2 12 4.5l8 6.7"/><path d="M6.2 9.8V19.5h11.6V9.8"/><path d="M10 19.5v-5h4v5"/>' },
+      { name: '금융', test: /금융|대출|저축|적금|보험료|통장|자산|이자|융자|신용/, path: '<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7"/><path d="M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>' },
+      { name: '취업', test: /취업|일자리|일경험|채용|구직|고용|창업|인턴|면접|직업/, path: '<rect x="3.8" y="8" width="16.4" height="11.5" rx="2"/><path d="M9 8V5.8c0-.7.5-1.3 1.2-1.3h3.6c.7 0 1.2.6 1.2 1.3V8"/><path d="M3.8 13h16.4"/>' },
+      { name: '교육', test: /교육|장학|학자금|등록금|배움|학습|수강|자격|훈련|강좌|평생/, path: '<path d="M2.8 9.3 12 5l9.2 4.3L12 13.6z"/><path d="M6.8 11.4v4.7c1.3 1.3 3.1 2 5.2 2s3.900-.7 5.200-2v-4.700"/><path d="M21.200 9.300v5"/>' },
+      { name: '건강·돌봄', test: /건강|돌봄|의료|치매|무릎|요양|접종|검진|심리|마음|임신|출산|병원|간병/, path: '<path d="M12 20S4 15.300 4 9.700A4.200 4.200 0 0 1 12 7.800 4.200 4.200 0 0 1 20 9.700C20 15.300 12 20 12 20z"/><path d="M12 10.300v4.400M9.800 12.500h4.400"/>' },
+      { name: '문화', test: /문화|공연|체육|여행|관광|예술|스포츠|도서/, path: '<path d="M3.800 7h16.400v3.200a1.900 1.900 0 0 0 0 3.700V17H3.800v-3.100a1.900 1.900 0 0 0 0-3.700z"/><path d="M14.500 7v10" stroke-dasharray="2 2"/>' },
+      { name: '생활비', test: /생활|수당|연금|생계|급여|교통|에너지|요금|바우처/, path: '<path d="M4 7.500h14.500c.8 0 1.500.700 1.500 1.500v8.500c0 .8-.7 1.500-1.500 1.500h-13A1.500 1.500 0 0 1 4 17.500z"/><path d="M4 7.500 15.500 4.500v3"/><path d="M20 11.500h-4a1.800 1.800 0 0 0 0 3.500h4"/>' },
+      { name: '생활 지원', test: /$^/, path: '<rect x="4" y="9" width="16" height="4"/><path d="M5.500 13v6.500h13V13M12 9v10.500"/><path d="M12 9S10.800 4.500 8.500 4.500 6.500 9 12 9zM12 9s1.200-4.500 3.500-4.500S17.500 9 12 9z"/>' }
+    ];
+    function kindOf(benefit) {
+      var categories = benefit.categories || [];
+      var byName = KINDS.filter(function (kind) { return kind.test.test(benefit.name || ''); })[0];
+      var wanted = categories.indexOf('일자리') !== -1 ? '취업' : categories.indexOf('교육') !== -1 ? '교육' : categories.indexOf('문화') !== -1 ? '문화' : '생활 지원';
+      return byName || KINDS.filter(function (kind) { return kind.name === wanted; })[0];
+    }
+    function iconHtml(benefit) {
+      return '<span class="rc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + kindOf(benefit).path + '</svg></span>';
+    }
+    // 상태는 두 가지만 짧게: 조건이 맞는지, 언제까지인지.
+    function metaHtml(result, key) {
+      var benefit = result.benefit;
+      var when = scheduleOf(benefit);
+      var fit = when.state === 'closed' ? '' : result.allMatch ? '<b class="ok">조건 일치</b>' : '<b class="wait">확인할 것 ' + Math.max(1, askList(result).length) + '가지</b>';
+      var time = when.state === 'closed' || (when.days !== null && when.days <= 30) ? dayHtml(benefit) : '<span>' + esc(applicationStatusLabel(benefit)) + '</span>';
+      return '<span class="rc-state">' + fit + time + (key ? window.ModuMy.chipHtml(key) : '') + '</span>';
+    }
+    function rowHtml(result) {
       var benefit = result.benefit;
       var key = rememberMine(benefit);
-      var when = scheduleOf(benefit);
-      var asks = askList(result);
+      return '<article class="rc-row" data-card="' + esc(key) + '"><button type="button" data-open="' + esc(key) + '">' + iconHtml(benefit) + '<span class="rc-row-main"><strong class="rc-name">' + esc(benefit.name) + '</strong>' + benefitLine(benefit, 'span') + metaHtml(result, key) + '</span><span class="rc-go" aria-hidden="true">›</span></button></article>';
+    }
+    function actionText(benefit, mine) {
+      return mine === 'prepare' ? '이어서 준비하기' : mine && mine !== 'interest' ? '내 기록 보기' : scheduleOf(benefit).state === 'upcoming' ? '미리 준비하기' : '신청 준비하기';
+    }
+    // 가장 먼저 챙길 혜택 하나만 크게 보여 줍니다.
+    function cardHtml(result) {
+      var benefit = result.benefit;
+      var key = rememberMine(benefit);
       var mine = window.ModuMy.get(key);
-      var closed = when.state === 'closed';
-      var action = closed ? '자세히 보기' : mine === 'prepare' ? '이어서 준비' : mine && mine !== 'interest' ? '내 기록 보기' : when.state === 'upcoming' ? '미리 준비하기' : '신청 준비하기';
-      var state1 = '<span class="rc-state">' + (closed ? '' : result.allMatch ? '<b class="ok">조건 일치</b>' : '<b class="wait">확인할 것 ' + Math.max(1, asks.length) + '가지</b>') + dayHtml(benefit) + '<span>' + esc(applicationStatusLabel(benefit)) + '</span>' + window.ModuMy.chipHtml(key) + '</span>';
-      if (options.row) {
-        return '<article class="rc-row" data-card="' + esc(key) + '"><button type="button" data-open="' + esc(key) + '"><span class="rc-row-main"><strong class="rc-name">' + esc(benefit.name) + '</strong>' + benefitLine(benefit, 'span') + state1 + '</span><span class="rc-go" aria-hidden="true">›</span></button></article>';
-      }
-      return '<article class="rc-card' + (options.rank ? ' is-top' : '') + (options.why ? ' is-first' : '') + '" data-card="' + esc(key) + '">' +
-        '<div class="rc-top">' + (options.rank ? '<span class="rc-rank">' + options.rank + '</span>' : '') + (options.why ? '<p class="rc-why">' + esc(options.why) + '</p>' : '') +
+      return '<article class="rc-card is-first" data-card="' + esc(key) + '">' +
+        '<div class="rc-top">' + iconHtml(benefit) + '<span class="rc-kind">' + kindOf(benefit).name + '</span>' +
         '<button type="button" class="rc-save" data-card-action="save" data-benefit-key="' + esc(key) + '" aria-pressed="' + (mine ? 'true' : 'false') + '">' + (mine ? '담았어요' : '관심') + '<span class="sr-only"> ' + esc(benefit.name) + '</span></button></div>' +
         '<h4><button type="button" class="rc-name" data-open="' + esc(key) + '">' + esc(benefit.name) + '</button></h4>' +
-        benefitLine(benefit) + state1 +
-        '<p class="rc-reason">추천 이유: ' + esc(reasonText(result)) + '</p>' +
-        '<div class="rc-actions"><button type="button" class="' + (options.why ? 'primary' : 'rc-sub') + '" data-open="' + esc(key) + '"' + (closed ? '' : ' data-prepare="1"') + '>' + action + '<span class="sr-only"> ' + esc(benefit.name) + '</span></button></div>' +
+        benefitLine(benefit) + '<p class="rc-reason">' + esc(reasonText(result)) + '</p>' + metaHtml(result, key) +
+        '<div class="rc-actions"><button type="button" class="primary" data-open="' + esc(key) + '" data-prepare="1">' + actionText(benefit, mine) + '<span class="sr-only"> ' + esc(benefit.name) + '</span></button></div>' +
       '</article>';
     }
     // '나의 혜택'이 이름과 링크를 알 수 있게 알려 줍니다.
@@ -5468,46 +5500,63 @@ img {
       });
     }
 
-    function recommendationItems() {
-      var seen = new Set();
-      var items = (state.evaluated || []).filter(recommendationEligible).filter(function (result) {
-        return isGenerallyShown(result.benefit) && isFit(result.benefit);
-      }).filter(function (result) {
-        var key = recommendationKey(result.benefit);
-        if (seen.has(key)) return false;
-        seen.add(key);
+    // 이름만 조금 다른 같은 혜택인지 봅니다. 추천에만 쓰고, 전체 목록에서는 모두 보여 줍니다.
+    function sameKeys(benefit) {
+      var clean = function (text) {
+        var full = String(text || '').replace(/20\d\d\s*년?도?/g, '').replace(/[^가-힣a-z0-9]/gi, '');
+        return full.replace(/(지원사업|지원|사업|안내|모집|공고|신청|서비스)/g, '') || full;
+      };
+      var base = recommendationKey(benefit).split('::')[1].replace(/\(.*?\)|\[.*?\]|［.*?］/g, '');
+      return [clean(benefit.agency) + '::' + clean(base), clean(benefit.name)];
+    }
+    function withoutSame(items, used) {
+      var seen = {};
+      (used || []).forEach(function (result) { sameKeys(result.benefit).forEach(function (key) { seen[key] = true; }); });
+      return items.filter(function (result) {
+        var keys = sameKeys(result.benefit);
+        if (keys.some(function (key) { return seen[key]; })) return false;
+        keys.forEach(function (key) { seen[key] = true; });
         return true;
       });
-      var localResult = findLocalResult(items);
-      return items.sort(function (a, b) { return recommendationScore(b, localResult) - recommendationScore(a, localResult); });
     }
-    // 지금 먼저 챙길 것: 30일 안에 끝나거나 시작하는 것을 날짜순으로. 없으면 조건이 모두 맞고 지금 신청 중인 것 하나.
-    function firstItems(items) {
-      // 추천 대상이 아니어도 목록에 있고 7일 안에 끝나는 것은 놓치지 않게 함께 봅니다.
-      var closing = baseResults().filter(function (result) {
-        var days = daysLeft(result.benefit);
-        return days !== null && days <= 7 && items.indexOf(result) === -1 && isGenerallyShown(result.benefit) && isListed(result.benefit);
+    // 나이 조건은 맞아도 추천하기 어색한 것: 40세 전 노후 준비, 어른에게 초·중·고 학생 혜택.
+    function isOddForAge(benefit) {
+      var age = Number(state.answers.age);
+      var text = [benefit.name, benefit.summary].join(' ');
+      if (age < 40 && /노후/.test(benefit.name || '')) return true;
+      return age >= 20 && selectedCustom().indexOf('자녀가 있어요') === -1 && /초등학생|중학생|고등학생|중·고등|초·중·고|고교생/.test(text) && !/대학|청년|일반/.test(text);
+    }
+    function recommendationItems() {
+      var items = (state.evaluated || []).filter(recommendationEligible).filter(function (result) {
+        return isGenerallyShown(result.benefit) && isFit(result.benefit) && !isOddForAge(result.benefit);
       });
-      var dated = items.concat(closing).map(function (result) {
-        var when = scheduleOf(result.benefit);
-        if (when.state === 'open' && when.days !== null && when.days <= 30) return { result: result, order: when.days, why: when.days === 0 ? '오늘이 마지막 날이에요' : when.days + '일 뒤에 마감돼요' };
-        if (when.state === 'upcoming' && when.startsIn <= 30) return { result: result, order: 31 + when.startsIn, why: window.ModuSchedule.dateText(when.start) + '에 신청이 시작돼요' };
-        return null;
-      }).filter(Boolean).sort(function (a, b) { return a.order - b.order || (b.result.allMatch ? 1 : 0) - (a.result.allMatch ? 1 : 0); }).slice(0, 3);
-      if (dated.length) return dated;
-      var ready = items.filter(function (result) { return result.allMatch && scheduleOf(result.benefit).state === 'open' && !window.ModuFilter.isOldInfo(result.benefit); })[0];
-      return ready ? [{ result: ready, ready: true, why: '지금 바로 신청할 수 있어요' }] : [];
+      var localResult = findLocalResult(items);
+      return withoutSame(items.sort(function (a, b) { return recommendationScore(b, localResult) - recommendationScore(a, localResult); }));
+    }
+    // 먼저 챙길 것 하나: 30일 안에 끝나는 것 → 추천 상위 3개 중 조건이 맞고 지금 신청 중인 것 → 곧 시작하는 것 → 추천 점수가 가장 높은 것.
+    function pickRecommendations() {
+      var items = recommendationItems();
+      var byDay = function (a, b) { return daysLeft(a.benefit) - daysLeft(b.benefit) || (b.allMatch ? 1 : 0) - (a.allMatch ? 1 : 0); };
+      var closesIn = function (max) { return function (result) { var days = daysLeft(result.benefit); return scheduleOf(result.benefit).state === 'open' && days !== null && days <= max; }; };
+      var closing = items.filter(closesIn(30)).sort(byDay);
+      var ready = items.slice(0, 3).filter(function (result) { return result.allMatch && scheduleOf(result.benefit).state === 'open' && !window.ModuFilter.isOldInfo(result.benefit); });
+      var coming = items.filter(function (result) { var when = scheduleOf(result.benefit); return when.state === 'upcoming' && when.startsIn <= 30; }).sort(function (a, b) { return scheduleOf(a.benefit).startsIn - scheduleOf(b.benefit).startsIn; });
+      // 확인할 것이 너무 많은 혜택보다 바로 살펴보기 쉬운 혜택을 먼저 보여 줍니다.
+      var easy = items.slice(0, 3).filter(function (result) { return askList(result).length <= 2; });
+      var first = closing[0] || ready[0] || coming[0] || easy[0] || items[0] || null;
+      if (!first) return { first: null, rest: [] };
+      // 추천 대상이 아니어도 목록에 있고 7일 안에 끝나는 것은 놓치지 않게 함께 보여 줍니다.
+      var urgent = baseResults().filter(function (result) { return items.indexOf(result) === -1 && isGenerallyShown(result.benefit) && isListed(result.benefit); }).filter(closesIn(7)).sort(byDay);
+      var dated = withoutSame(closing.concat(urgent, coming), [first]).slice(0, 2);
+      return { first: first, rest: dated.concat(withoutSame(items, [first].concat(dated)).slice(0, 4 - dated.length)) };
     }
     function renderRecommendations() {
-      var items = recommendationItems();
-      var first = firstItems(items);
-      var used = first.map(function (item) { return item.result; });
-      var top = items.filter(function (result) { return used.indexOf(result) === -1; }).slice(0, 3);
-      document.getElementById('first-lead').textContent = !first.length ? '마감이 가까운 혜택은 없어요. 아래 추천부터 천천히 보세요.' : '';
-      document.getElementById('first-list').innerHTML = first.map(function (item) { return cardHtml(item.result, { why: item.why }); }).join('');
-      document.getElementById('recommend-title').textContent = top.length && top.length < 3 ? '추천 혜택 ' + top.length + '개' : '추천 혜택 TOP 3';
-      recommendList.innerHTML = top.length ? top.map(function (result, index) { return cardHtml(result, { rank: index + 1 }); }).join('') : noResultMarkup('추천할 혜택이 아직 없어요.', '조건을 바꾸거나 아래 전체 혜택을 살펴보세요.');
-      return { first: first, top: top };
+      var picked = pickRecommendations();
+      document.getElementById('first-list').innerHTML = picked.first ? cardHtml(picked.first) : noResultMarkup('추천할 혜택이 아직 없어요.', '조건을 바꾸거나 전체 혜택을 살펴보세요.');
+      document.getElementById('first-title').hidden = !picked.first;
+      document.getElementById('recommend-section').hidden = !picked.rest.length;
+      recommendList.innerHTML = picked.rest.map(rowHtml).join('');
+      return picked;
     }
     // 결과를 추천 / 전체 / 나의 혜택으로 나눠 보여 줍니다.
     var viewTabs = Array.prototype.slice.call(document.querySelectorAll('[data-view]'));
@@ -5535,12 +5584,10 @@ img {
     });
     document.querySelector('[data-go-view]').addEventListener('click', function (event) { setView(event.currentTarget.dataset.goView, true); });
     document.addEventListener('modu-my', updateViewCounts);
-    function guideText(picked) {
-      var soon = picked.first.filter(function (item) { return daysLeft(item.result.benefit) !== null && daysLeft(item.result.benefit) <= 7; }).length;
-      if (soon) return '7일 안에 끝나는 혜택이 있어요. 그것부터 챙겨요!';
-      if (picked.first.length) return '맨 위 혜택부터 챙겨 보세요!';
-      if (picked.top.length) return '추천 혜택부터 살펴보세요!';
-      return '조건을 바꾸거나 ‘더 많은 혜택’을 살펴보세요.';
+    // 급한 것이 있을 때만 혜택이가 한마디 합니다.
+    function guideText() {
+      var soon = baseResults().filter(function (result) { return isGenerallyShown(result.benefit) && isListed(result.benefit) && isSoon(result.benefit); }).length;
+      return soon ? '7일 안에 끝나는 혜택이 ' + soon + '개 있어요!' : '';
     }
 
     function renderSaved() {
@@ -5595,6 +5642,10 @@ img {
       var button = document.getElementById('detail-save');
       button.textContent = mine ? '담았어요' : '관심';
       button.setAttribute('aria-pressed', mine ? 'true' : 'false');
+      // 아직 준비를 시작하지 않았을 때만 아래에 '신청 준비하기'를 띄웁니다.
+      var result = (state.evaluated || []).filter(function (item) { return preferenceKey(item.benefit) === key; })[0];
+      document.getElementById('detail-bar').hidden = !result || (!!mine && mine !== 'interest') || scheduleOf(result.benefit).state === 'closed';
+      if (result) document.getElementById('detail-go').textContent = actionText(result.benefit, mine);
     }
     function openDetail(key, opener, prepare) {
       var result = (state.evaluated || []).find(function (item) { return preferenceKey(item.benefit) === key; });
@@ -5603,20 +5654,22 @@ img {
       detailOpener = opener;
       detailScreen.dataset.key = key;
       document.getElementById('detail-name').textContent = benefit.name;
-      document.getElementById('detail-amount').innerHTML = '<div class="rc-badges">' + fitBadgeHtml(result) + dayHtml(benefit) + '</div>' + amountHtml(benefit, 'detail-money') + statusBadgeHtml(benefit);
+      document.getElementById('detail-head').innerHTML = iconHtml(benefit) + '<span class="rc-kind">' + kindOf(benefit).name + '</span>';
+      document.getElementById('detail-amount').innerHTML = amountHtml(benefit, 'detail-money') + metaHtml(result) + '<p class="rc-reason">' + esc(reasonText(result)) + '</p>';
       var when = scheduleOf(benefit);
       // '신청 준비하기'를 누르면 나의 혜택에 담고 체크리스트로 바로 갑니다.
       if (prepare && when.state !== 'closed' && (!window.ModuMy.get(key) || window.ModuMy.get(key) === 'interest')) window.ModuMy.set(key, 'prepare');
       document.getElementById('detail-status').innerHTML = window.ModuMy.controlHtml(key);
-      document.getElementById('detail-target').textContent = displayTarget(benefit);
-      document.getElementById('detail-deadline').textContent = deadlineLabel(benefit);
-      document.getElementById('detail-method').textContent = String(benefit.method || '확인 필요').split('||').join(', ');
-      document.getElementById('detail-support').textContent = benefit.support || '확인 필요';
+      document.getElementById('detail-support').innerHTML = window.ModuPrepare.foldHtml(benefit.support || '확인 필요');
+      document.getElementById('detail-facts').innerHTML = window.ModuPrepare.factsHtml(result, [
+        ['신청 기간', applicationStatusLabel(benefit) + (when.state === 'open' && when.budget ? ' · 예산이 떨어지면 일찍 끝나요' : '')],
+        ['신청 방법', String(benefit.method || '확인 필요').split('||').join(', ')]
+      ]);
       document.getElementById('detail-official').innerHTML = officialLinkHtml(benefit);
       document.getElementById('detail-save').dataset.benefitKey = key;
       document.getElementById('detail-hide').dataset.benefitKey = key;
       setDetailSaveText(key);
-      document.getElementById('detail-analysis').innerHTML = window.ModuPrepare.analysisHtml(result, reasonText(result));
+      document.getElementById('detail-analysis').innerHTML = window.ModuPrepare.analysisHtml(result);
       document.getElementById('detail-prepare').innerHTML = window.ModuPrepare.checklistHtml(benefit, key, result);
       detailScreen.hidden = false;
       detailScreen.querySelector('.detail-panel').scrollTop = 0;
@@ -5626,6 +5679,12 @@ img {
       if (prepare && when.state !== 'closed') document.getElementById('detail-prepare').scrollIntoView({ block: 'start' });
       pushHistory('result');
     }
+    document.getElementById('detail-go').addEventListener('click', function () {
+      window.ModuMy.set(detailScreen.dataset.key, 'prepare');
+      var list = document.getElementById('detail-prepare');
+      list.focus({ preventScroll: true });
+      list.scrollIntoView({ block: 'start' });
+    });
     // 닫기 버튼도 뒤로 가기와 똑같이 움직입니다.
     function requestCloseDetail() {
       if (detailScreen.hidden) return;
@@ -5850,6 +5909,5 @@ document.querySelectorAll('.hyetaek').forEach(function (b) {
 </script>
 <script src="child-benefits.js"></script>
 <script src="child.js"></script>
-<script src="chat.js"></script>
 </body>
 </html>

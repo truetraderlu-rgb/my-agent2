@@ -1,5 +1,7 @@
 # 혜택이 AI 상담 안내
 
+> 지금은 화면에서 상담을 빼 두었습니다. 나중에 열 때는 `index.html`에 `chat.css`와 `chat.js`를 다시 연결해야 합니다.
+
 ## 켜는 법
 1. https://platform.claude.com 에서 가입하고 결제 수단을 등록한 뒤 인증키(API key)를 만듭니다. Claude 구독과 API 요금은 따로입니다.
 2. `혜택이-시작.bat`을 더블클릭합니다.
