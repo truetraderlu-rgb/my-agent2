@@ -130,5 +130,5 @@
     if (key && window.ModuPrepare.percent(key) > 0 && (!get(key) || get(key) === 'interest')) set(key, 'prepare');
     else refresh();
   });
-  window.ModuMy = { STATUS: STATUS, get: get, set: set, know: know, adopt: adopt, nameOf: nameOf, controlHtml: controlHtml, chipHtml: chipHtml, listHtml: listHtml, refresh: refresh };
+  window.ModuMy = { STATUS: STATUS, get: get, set: set, count: function () { return Object.keys(store.items).length; }, know: know, adopt: adopt, nameOf: nameOf, controlHtml: controlHtml, chipHtml: chipHtml, listHtml: listHtml, refresh: refresh };
 })();

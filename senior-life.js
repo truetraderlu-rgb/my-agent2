@@ -41,7 +41,7 @@
       box = document.createElement('section');
       box.id = 'senior-jobs-section';
       box.className = 'senior-jobs';
-      document.getElementById('browse-title').before(box);
+      document.querySelector('.view-more').before(box);
       box.addEventListener('click', function (event) {
         if (event.target.closest('.more-button')) { shown += 5; box.redraw(); }
       });
